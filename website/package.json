@@ -19,6 +19,7 @@
     "links:validate": "tsx scripts/validate-links.ts",
     "build": "npm run canon:prepare && next build",
     "validate": "npm run canon:prepare && npm run typecheck && npm run lint && npm run test:unit && next build && npm run links:validate",
+    "validate:quiet": "node scripts/validate-quiet.mjs",
     "entity:new-organization": "tsx scripts/entity-new.ts organization",
     "entity:new-team": "tsx scripts/entity-new.ts team",
     "entity:new-player": "tsx scripts/entity-new.ts player",

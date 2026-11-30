@@ -86,7 +86,7 @@ export default async function TournamentPage({ params }: { params: Promise<{ slu
     const regionalExternalLogo = team.teamId === "external-lol-team-leviatan" || team.teamId === "external-lol-team-los"
       ? orgLogo(team.teamId === "external-lol-team-leviatan" ? "external-leviatan" : "external-los", team.name)
       : undefined;
-    const logoTone = ["external-fluxo-w7m", "external-furia", "external-team-liquid"].includes(externalTeam?.slug ?? "")
+    const logoTone = ["external-fluxo-w7m", "external-furia", "external-team-liquid", "external-galions", "external-solary"].includes(externalTeam?.slug ?? tier2Slug ?? "")
       ? "dark" as const
       : undefined;
     return { key: `${team.teamId}-${index}`, name: team.name, href, logo: logo ?? regionalExternalLogo, logoTone, roster: rosterFor(team.teamId) };

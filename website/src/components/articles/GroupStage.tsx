@@ -26,8 +26,7 @@ export interface GroupStageMatch {
   format: string;
   mapsA: number | null;
   mapsB: number | null;
-  /** Short text such as "Nuke 13-9 · Dust II 13-?" shown under a played series. */
-  mapDetail?: string;
+  maps?: Array<{ map: string; scoreA: number | null; scoreB: number | null }>;
   date?: string | null;
 }
 
@@ -71,18 +70,25 @@ export function GroupMatches({ groups, title }: { groups: Array<{ name: string; 
     <div className={styles.grid}>
       {groups.map((group) => <details className={styles.block} key={group.name} open aria-label={`${group.name} matches`}>
         <summary className={styles.matchHead}><span>{group.name}</span><span className={styles.chevron} aria-hidden="true" /></summary>
-        {[1, 2, 3].map((round) => <div className={styles.round} key={round}>
-          <div className={styles.roundLabel}>Round {round}</div>
+        {Array.from(new Set(group.matches.map((match) => match.round))).sort((a, b) => a - b).map((round) => <details className={styles.round} key={round} open>
+          <summary className={styles.roundLabel}>Round {round}<span className={styles.chevron} aria-hidden="true" /></summary>
           {group.matches.filter((match) => match.round === round).map((match) => {
             const played = match.mapsA !== null && match.mapsB !== null;
             return <div key={match.key} className={styles.match}>
               <span className={`${styles.side} ${played && match.mapsA! > match.mapsB! ? styles.won : ""}`}><TeamCell team={match.teamA} /></span>
               <span className={styles.score}>{played ? `${match.mapsA} : ${match.mapsB}` : "x"}</span>
               <span className={`${styles.side} ${styles.right} ${played && match.mapsB! > match.mapsA! ? styles.won : ""}`}><TeamCell team={match.teamB} /></span>
-              {played && (match.mapDetail || match.date) && <span className={styles.detail}>{[match.date, match.mapDetail].filter(Boolean).join(" · ")}</span>}
+              {match.date && <time className={styles.detail} dateTime={match.date}>{match.date}</time>}
+              {!!match.maps?.length && <ol className={styles.maps} aria-label={`Maps for ${match.teamA.name} versus ${match.teamB.name}`}>
+                {match.maps.map(({ map, scoreA, scoreB }, index) => <li key={index}>
+                  <span className={scoreA !== null && scoreB !== null && scoreA > scoreB ? styles.mapWinner : undefined} aria-label={`${match.teamA.name}: ${scoreA ?? "unreported"}`}>{scoreA ?? "–"}</span>
+                  <span>{map}</span>
+                  <span className={scoreA !== null && scoreB !== null && scoreB > scoreA ? styles.mapWinner : undefined} aria-label={`${match.teamB.name}: ${scoreB ?? "unreported"}`}>{scoreB ?? "–"}</span>
+                </li>)}
+              </ol>}
             </div>;
           })}
-        </div>)}
+        </details>)}
       </details>)}
     </div>
   </div>;

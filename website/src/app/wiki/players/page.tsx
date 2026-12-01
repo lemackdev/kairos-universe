@@ -12,11 +12,17 @@ import styles from "./players.module.css";
 
 export const metadata = { title: "Players" };
 
-const lolRoleOrder = ["top", "jungle", "mid", "bot", "adc", "support"];
-const roleRank = (role: string) => {
-  const index = lolRoleOrder.indexOf(role.trim().toLowerCase());
-  return index === -1 ? lolRoleOrder.length : index;
-};
+const leagueRoles = ["Top", "Jungle", "Mid", "ADC", "Support"];
+const csRoles = ["IGL", "AWPer", "Rifler"];
+
+function directoryRole(role: string, isCs: boolean) {
+  if (isCs) {
+    if (/igl/i.test(role)) return "IGL";
+    if (/awper/i.test(role)) return "AWPer";
+    return "Rifler";
+  }
+  return /^bot/i.test(role) ? "ADC" : role;
+}
 
 export default function PlayersPage() {
   const catalog = getCatalog();
@@ -36,7 +42,9 @@ export default function PlayersPage() {
       />
       {teams.map(({ team, players }) => {
         const isCs = team.gameName.toLowerCase().includes("counter");
-        const sorted = [...players].sort((a, b) => Number(b.isCaptain) - Number(a.isCaptain) || roleRank(a.role) - roleRank(b.role) || a.nickname.localeCompare(b.nickname));
+        const roles = isCs ? csRoles : leagueRoles;
+        const sorted = players.map(player => ({ ...player, role: directoryRole(player.role, isCs) }))
+          .sort((a, b) => roles.indexOf(a.role) - roles.indexOf(b.role) || a.nickname.localeCompare(b.nickname));
         return (
           <section className={styles.team} key={team.id} aria-labelledby={`team-${team.id}`}>
             <div className={styles.teamHead}>

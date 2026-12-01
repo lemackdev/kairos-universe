@@ -32,8 +32,8 @@ export function PlayoffBracket({ title, rounds }: { title: string; rounds: Brack
         {rounds.map((round, r) => {
           const span = 2 ** (r + 1);
           const last = r === rounds.length - 1;
-          return <div className={styles.round} key={round.name}>
-            <div className={styles.roundName}>{round.name}{round.matchFormat && <span className={styles.bo}>{round.matchFormat}</span>}</div>
+          return <details className={styles.round} key={round.name} open>
+            <summary className={styles.roundName}>{round.name}{round.matchFormat && <span className={styles.bo}>{round.matchFormat}</span>}</summary>
             <div className={styles.column} style={{ gridTemplateRows: `repeat(${base * 2}, var(--unit))` }}>
               {round.matches.map((match, i) => <div
                 key={i}
@@ -43,7 +43,7 @@ export function PlayoffBracket({ title, rounds }: { title: string; rounds: Brack
                 <div className={styles.box}><Slot team={match.teamA} seed={match.seedA} /><Slot team={match.teamB} seed={match.seedB} /></div>
               </div>)}
             </div>
-          </div>;
+          </details>;
         })}
       </div>
     </div>

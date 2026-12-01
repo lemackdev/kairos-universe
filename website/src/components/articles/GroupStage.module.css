@@ -2,7 +2,7 @@
 .note { margin: 0 0 8px; font-size: 13px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; align-items: start; }
 .group { border-collapse: collapse; width: 100%; font-size: 13px; }
-.group caption { background: var(--article-bar); color: #f2f5f7; font-size: 12px; font-weight: 600; padding: 6px 10px; text-align: left; }
+.group caption { background: var(--article-bar); color: #f2f5f7; font-size: 12px; font-weight: 600; padding: 6px 10px; text-align: center; }
 .group th, .group td { padding: 6px 8px; border: 1px solid var(--article-line); text-align: left; }
 .group th { width: 28px; text-align: center; color: var(--article-muted); font-weight: 600; background: var(--article-panel); }
 .team { display: inline-flex; align-items: center; gap: 8px; }
@@ -72,3 +72,13 @@ details:not([open]) > .sectionHead .chevron { transform: rotate(-45deg); margin:
 .tbdTeam { color: color-mix(in srgb, currentColor 55%, transparent); }
 .tbdMark { width: 28px; height: 28px; display: inline-grid; place-items: center; font-weight: 800; font-size: 16px; }
 .detail { grid-column: 1 / -1; text-align: center; font-size: 11px; color: var(--article-muted); font-variant-numeric: tabular-nums; }
+
+.matchHead, .roundLabel { position: relative; display: block; text-align: center; padding: 6px 24px; cursor: pointer; list-style: none; }
+.matchHead .chevron, .roundLabel .chevron { position: absolute; right: 12px; top: 50%; margin-top: -5px; }
+.roundLabel::-webkit-details-marker { display: none; }
+.roundLabel:focus-visible { outline: 2px solid #8fc4ea; outline-offset: -2px; }
+details:not([open]) > .roundLabel .chevron { transform: rotate(-45deg); }
+.maps { grid-column: 1 / -1; width: min(100%, 310px); justify-self: center; margin: 0 0 4px; padding: 0; list-style: none; }
+.maps li { display: grid; grid-template-columns: 1fr minmax(7em, auto) 1fr; padding: 4px 8px; text-align: center; background: var(--article-panel); font-variant-numeric: tabular-nums; }
+.maps li + li { border-top: 1px solid var(--article-line); }
+.mapWinner { color: #82c99c; font-weight: 700; }

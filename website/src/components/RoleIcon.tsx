@@ -9,9 +9,9 @@ const roles: Record<string, { file: string; label: string }> = {
 };
 
 const aliases: Record<string, keyof typeof roles> = {
-  top: "top", jungle: "jungle", mid: "mid", midlane: "mid",
+  top: "top", jungle: "jungle", jng: "jungle", mid: "mid", midlane: "mid",
   bot: "bot", adc: "bot", "bot/adc": "bot", "bot / adc": "bot", carry: "bot",
-  support: "support", supp: "support",
+  support: "support", supp: "support", sup: "support",
 };
 
 export function RoleIcon({ role }: { role: string }) {

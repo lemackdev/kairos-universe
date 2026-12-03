@@ -96,6 +96,53 @@
             "assists": 2,
             "adr": 32.7
           }
+        ],
+        "opponentPlayers": [
+          {
+            "playerId": "external-cs-player-zevy",
+            "displayName": "zevy",
+            "team": "external-cs-team-fluxo",
+            "kills": 17,
+            "deaths": 7,
+            "assists": 5,
+            "adr": 116.4
+          },
+          {
+            "playerId": "external-cs-player-exit",
+            "displayName": "exit",
+            "team": "external-cs-team-fluxo",
+            "kills": 15,
+            "deaths": 7,
+            "assists": 4,
+            "adr": 100.7
+          },
+          {
+            "playerId": "external-cs-player-ltz",
+            "displayName": "Ltz",
+            "team": "external-cs-team-fluxo",
+            "kills": 13,
+            "deaths": 6,
+            "assists": 4,
+            "adr": 88.1
+          },
+          {
+            "playerId": "external-cs-player-dav1deus",
+            "displayName": "dav1deuS",
+            "team": "external-cs-team-fluxo",
+            "kills": 11,
+            "deaths": 6,
+            "assists": 4,
+            "adr": 80.9
+          },
+          {
+            "playerId": "external-cs-player-kye",
+            "displayName": "kye",
+            "team": "external-cs-team-fluxo",
+            "kills": 10,
+            "deaths": 6,
+            "assists": 3,
+            "adr": 74.8
+          }
         ]
       },
       {
@@ -153,6 +200,53 @@
             "deaths": 10,
             "assists": 7,
             "adr": 72.8
+          }
+        ],
+        "opponentPlayers": [
+          {
+            "playerId": "external-cs-player-dav1deus",
+            "displayName": "dav1deuS",
+            "team": "external-cs-team-fluxo",
+            "kills": 10,
+            "deaths": 15,
+            "assists": 2,
+            "adr": 59.6
+          },
+          {
+            "playerId": "external-cs-player-ltz",
+            "displayName": "Ltz",
+            "team": "external-cs-team-fluxo",
+            "kills": 10,
+            "deaths": 15,
+            "assists": 4,
+            "adr": 60.3
+          },
+          {
+            "playerId": "external-cs-player-kye",
+            "displayName": "kye",
+            "team": "external-cs-team-fluxo",
+            "kills": 10,
+            "deaths": 17,
+            "assists": 4,
+            "adr": 64.0
+          },
+          {
+            "playerId": "external-cs-player-zevy",
+            "displayName": "zevy",
+            "team": "external-cs-team-fluxo",
+            "kills": 9,
+            "deaths": 15,
+            "assists": 2,
+            "adr": 52.9
+          },
+          {
+            "playerId": "external-cs-player-exit",
+            "displayName": "exit",
+            "team": "external-cs-team-fluxo",
+            "kills": 8,
+            "deaths": 16,
+            "assists": 3,
+            "adr": 50.2
           }
         ]
       },
@@ -212,6 +306,53 @@
             "assists": 4,
             "adr": 64.8
           }
+        ],
+        "opponentPlayers": [
+          {
+            "playerId": "external-cs-player-ltz",
+            "displayName": "Ltz",
+            "team": "external-cs-team-fluxo",
+            "kills": 20,
+            "deaths": 14,
+            "assists": 3,
+            "adr": 95.2
+          },
+          {
+            "playerId": "external-cs-player-dav1deus",
+            "displayName": "dav1deuS",
+            "team": "external-cs-team-fluxo",
+            "kills": 18,
+            "deaths": 13,
+            "assists": 5,
+            "adr": 92.6
+          },
+          {
+            "playerId": "external-cs-player-exit",
+            "displayName": "exit",
+            "team": "external-cs-team-fluxo",
+            "kills": 17,
+            "deaths": 13,
+            "assists": 7,
+            "adr": 84.2
+          },
+          {
+            "playerId": "external-cs-player-zevy",
+            "displayName": "zevy",
+            "team": "external-cs-team-fluxo",
+            "kills": 17,
+            "deaths": 14,
+            "assists": 5,
+            "adr": 85.4
+          },
+          {
+            "playerId": "external-cs-player-kye",
+            "displayName": "kye",
+            "team": "external-cs-team-fluxo",
+            "kills": 12,
+            "deaths": 14,
+            "assists": 5,
+            "adr": 64.2
+          }
         ]
       }
     ],
@@ -261,7 +402,9 @@
         "assists": 14,
         "adr": 62.0
       }
-    ]
+    ],
+    "opponentStatsProvenance": "author-authorized-simulation",
+    "opponentStatsNote": "Opponent player statistics are simulated by author authorization; Episodes 130-134 do not narrate them. Map scores are narrated canon."
   },
   "statistics": {},
   "sources": [
@@ -276,7 +419,7 @@
     "It was the first official series in Kairos history; Zayn was the registered reserve and played no map."
   ],
   "unconfirmedDetails": [
-    "Individual statistics of the opponents are not established; no rating is given."
+    "Opponent player statistics are simulated by author authorization; Episodes 130-134 do not narrate them. Map scores are narrated canon."
   ],
   "canonNotes": [
     "Official CCT North America #1 series."

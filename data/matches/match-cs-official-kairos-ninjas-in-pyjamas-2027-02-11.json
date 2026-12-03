@@ -96,6 +96,53 @@
             "assists": 2,
             "adr": 43.0
           }
+        ],
+        "opponentPlayers": [
+          {
+            "playerId": "external-cs-player-adamb",
+            "displayName": "adamb",
+            "team": "external-cs-team-ninjas-in-pyjamas",
+            "kills": 20,
+            "deaths": 8,
+            "assists": 4,
+            "adr": 123.4
+          },
+          {
+            "playerId": "external-cs-player-xkacpersky",
+            "displayName": "xKacpersky",
+            "team": "external-cs-team-ninjas-in-pyjamas",
+            "kills": 17,
+            "deaths": 8,
+            "assists": 4,
+            "adr": 114.3
+          },
+          {
+            "playerId": "external-cs-player-stavn",
+            "displayName": "stavn",
+            "team": "external-cs-team-ninjas-in-pyjamas",
+            "kills": 11,
+            "deaths": 7,
+            "assists": 7,
+            "adr": 85.8
+          },
+          {
+            "playerId": "external-cs-player-sjuush",
+            "displayName": "sjuush",
+            "team": "external-cs-team-ninjas-in-pyjamas",
+            "kills": 10,
+            "deaths": 7,
+            "assists": 3,
+            "adr": 64.9
+          },
+          {
+            "playerId": "external-cs-player-krimbo",
+            "displayName": "Krimbo",
+            "team": "external-cs-team-ninjas-in-pyjamas",
+            "kills": 10,
+            "deaths": 7,
+            "assists": 5,
+            "adr": 69.8
+          }
         ]
       },
       {
@@ -154,6 +201,53 @@
             "assists": 7,
             "adr": 65.0
           }
+        ],
+        "opponentPlayers": [
+          {
+            "playerId": "external-cs-player-xkacpersky",
+            "displayName": "xKacpersky",
+            "team": "external-cs-team-ninjas-in-pyjamas",
+            "kills": 28,
+            "deaths": 17,
+            "assists": 11,
+            "adr": 100.3
+          },
+          {
+            "playerId": "external-cs-player-adamb",
+            "displayName": "adamb",
+            "team": "external-cs-team-ninjas-in-pyjamas",
+            "kills": 24,
+            "deaths": 21,
+            "assists": 6,
+            "adr": 86.1
+          },
+          {
+            "playerId": "external-cs-player-krimbo",
+            "displayName": "Krimbo",
+            "team": "external-cs-team-ninjas-in-pyjamas",
+            "kills": 21,
+            "deaths": 20,
+            "assists": 5,
+            "adr": 70.4
+          },
+          {
+            "playerId": "external-cs-player-stavn",
+            "displayName": "stavn",
+            "team": "external-cs-team-ninjas-in-pyjamas",
+            "kills": 21,
+            "deaths": 24,
+            "assists": 6,
+            "adr": 71.3
+          },
+          {
+            "playerId": "external-cs-player-sjuush",
+            "displayName": "sjuush",
+            "team": "external-cs-team-ninjas-in-pyjamas",
+            "kills": 20,
+            "deaths": 18,
+            "assists": 7,
+            "adr": 67.7
+          }
         ]
       }
     ],
@@ -203,7 +297,9 @@
         "assists": 9,
         "adr": 57.3
       }
-    ]
+    ],
+    "opponentStatsProvenance": "author-authorized-simulation",
+    "opponentStatsNote": "Opponent player statistics are simulated by author authorization; Episodes 130-134 do not narrate them. Map scores are narrated canon."
   },
   "statistics": {},
   "sources": [
@@ -218,7 +314,7 @@
     "Zayn kept Mold's place. Kairos Gaming finished 5th-8th and earned USD 4,000, with two series won and two lost and five maps won and five lost."
   ],
   "unconfirmedDetails": [
-    "Individual statistics of the opponents are not established; no rating is given.",
+    "Opponent player statistics are simulated by author authorization; Episodes 130-134 do not narrate them. Map scores are narrated canon.",
     "Who picked Overpass is not stated."
   ],
   "canonNotes": [

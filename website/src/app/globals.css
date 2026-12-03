@@ -1766,3 +1766,17 @@ body:has(.wikiGrid) { background: var(--paper-muted); }
 .campusCard dt { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; font-weight: 600; font-size: 15px; }
 .campusCard dt .badge { flex: 0 0 auto; padding: 2px 8px; border-radius: 4px; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; white-space: nowrap; }
 .campusCard dd { margin: 8px 0 0; font-size: 13.5px; line-height: 1.55; color: var(--muted, #8a9490); }
+
+.championRow {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3px;
+}
+
+.championIcon {
+  display: block;
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgba(0, 0, 0, 0.55);
+}

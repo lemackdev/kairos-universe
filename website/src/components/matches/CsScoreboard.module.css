@@ -1,0 +1,284 @@
+.board {
+  border: 1px solid var(--line);
+  background: var(--paper-raised);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  padding: 0.5rem 0.6rem;
+  background: var(--paper-muted);
+}
+
+.tab {
+  padding: 0.3rem 0.65rem;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.tab[aria-pressed="true"] {
+  border-bottom-color: var(--gold);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.summary {
+  margin: 0;
+  padding: 0.55rem 0.9rem;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 0.9rem;
+}
+
+.table th,
+.table td {
+  padding: 0.55rem 0.5rem;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+
+.table thead th {
+  width: 12%;
+  background: var(--paper-muted);
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.table thead th:first-child {
+  width: 40%;
+}
+
+.table thead small {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 400;
+}
+
+.table th:first-child {
+  text-align: left;
+  font-weight: 400;
+}
+
+.table td {
+  border-left: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+.table thead th.team {
+  color: var(--ink);
+  font-size: 1rem;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin-right: 0.5rem;
+  vertical-align: middle;
+  overflow: hidden;
+}
+
+.logo img,
+.logo svg {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.player {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.flag {
+  flex: none;
+  width: 20px;
+  height: 15px;
+  object-fit: cover;
+}
+
+.rating {
+  font-weight: 700;
+}
+
+.good {
+  color: #1d8a2e;
+}
+
+.bad {
+  color: #c4372b;
+}
+
+.even {
+  color: var(--ink-soft);
+}
+
+@media (prefers-color-scheme: dark) {
+  .good {
+    color: #4ecb5f;
+  }
+
+  .bad {
+    color: #f0665a;
+  }
+}
+
+.championList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px;
+}
+
+.champion {
+  width: 28px;
+  height: 28px;
+  border: 1px solid rgb(0 0 0 / 55%);
+}
+
+.table.lol thead th {
+  width: 11%;
+}
+
+.table.lol thead th:first-child {
+  width: 40%;
+}
+
+.table.lol thead th:nth-child(2) {
+  width: 14%;
+}
+
+.table.lol thead th:nth-child(3) {
+  width: 13%;
+}
+
+.table.lol td {
+  white-space: nowrap;
+}
+
+.table.lol td.champions {
+  white-space: normal;
+}
+
+.details {
+  padding: 0.7rem 0.9rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.85rem;
+}
+
+.details > * {
+  margin: 0 0 0.45rem;
+}
+
+.details > :last-child {
+  margin-bottom: 0;
+}
+
+.bans {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3px;
+}
+
+.bans img {
+  width: 22px;
+  height: 22px;
+  filter: grayscale(1);
+}
+
+@media (max-width: 640px) {
+  .table {
+    font-size: 0.78rem;
+  }
+
+  .table th,
+  .table td {
+    padding: 0.45rem 0.2rem;
+  }
+
+  .table thead th {
+    width: 11.6%;
+  }
+
+  .table thead th:first-child {
+    width: 42%;
+    padding-left: 0.4rem;
+  }
+
+  .table tbody th {
+    padding-left: 0.4rem;
+    overflow-wrap: anywhere;
+  }
+
+  .player {
+    gap: 0.3rem;
+  }
+
+  .flag {
+    width: 16px;
+    height: 12px;
+  }
+
+  .legal {
+    display: none;
+  }
+
+  .champion {
+    width: 20px;
+    height: 20px;
+  }
+
+  .table.lol thead th {
+    width: 9%;
+    padding-right: 0.1rem;
+    padding-left: 0.1rem;
+  }
+
+  .table.lol thead th:first-child {
+    width: 31%;
+  }
+
+  .table.lol thead th:nth-child(2) {
+    width: 13%;
+  }
+
+  .table.lol thead th:nth-child(3) {
+    width: 19%;
+  }
+
+  .table.lol thead th:nth-child(5) {
+    width: 11%;
+  }
+
+  .table.lol thead th:last-child {
+    width: 17%;
+  }
+
+  .table.lol tbody td {
+    padding-right: 0.1rem;
+    padding-left: 0.1rem;
+    font-size: 0.7rem;
+  }
+
+  .table.lol .flag {
+    display: none;
+  }
+}

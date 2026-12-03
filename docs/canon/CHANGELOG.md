@@ -1,5 +1,10 @@
 # Canon Changelog
 
+## 0.36.1 - Counter-Strike scoreboards
+
+- Author authorization, not narration: simulated opponent kills, deaths, assists and ADR for the four official Kairos CS2 series (`opponentPlayers` in the match records, `opponentStatsProvenance: author-authorized-simulation`). Opponent kills and deaths mirror the narrated Kairos box score per map. Map scores and Kairos figures are unchanged.
+- Website: match pages show both teams, all maps or one map, with K-D, assists, +/-, ADR and Rating 3.0. Rating 3.0 is a Kairospedia calculation (`website/src/lib/matches/csStats.ts`) based on the community reconstruction of HLTV Rating 2.0; HLTV publishes no 3.0 formula. The internal scrims keep their recorded ratings.
+
 ## 0.36.0 - North American Open Circuit
 
 - Author directive, not an episode: the independent Tier 3 North American Open Circuit (NAOC) for 2027; see NAOC_2027.md. The narrative date stays 2027-02-11 and no announcement date is established.

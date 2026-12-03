@@ -96,6 +96,53 @@
             "assists": 8,
             "adr": 68.0
           }
+        ],
+        "opponentPlayers": [
+          {
+            "playerId": "external-cs-player-decenty",
+            "displayName": "decenty",
+            "team": "external-cs-team-imperial",
+            "kills": 27,
+            "deaths": 19,
+            "assists": 3,
+            "adr": 89.1
+          },
+          {
+            "playerId": "external-cs-player-chelo",
+            "displayName": "chelo",
+            "team": "external-cs-team-imperial",
+            "kills": 20,
+            "deaths": 18,
+            "assists": 4,
+            "adr": 72.1
+          },
+          {
+            "playerId": "external-cs-player-noway",
+            "displayName": "noway",
+            "team": "external-cs-team-imperial",
+            "kills": 20,
+            "deaths": 19,
+            "assists": 8,
+            "adr": 75.1
+          },
+          {
+            "playerId": "external-cs-player-saadzin",
+            "displayName": "saadzin",
+            "team": "external-cs-team-imperial",
+            "kills": 13,
+            "deaths": 18,
+            "assists": 8,
+            "adr": 56.9
+          },
+          {
+            "playerId": "external-cs-player-vini",
+            "displayName": "VINI",
+            "team": "external-cs-team-imperial",
+            "kills": 13,
+            "deaths": 24,
+            "assists": 6,
+            "adr": 52.3
+          }
         ]
       },
       {
@@ -154,6 +201,53 @@
             "assists": 6,
             "adr": 67.0
           }
+        ],
+        "opponentPlayers": [
+          {
+            "playerId": "external-cs-player-decenty",
+            "displayName": "decenty",
+            "team": "external-cs-team-imperial",
+            "kills": 12,
+            "deaths": 12,
+            "assists": 2,
+            "adr": 70.0
+          },
+          {
+            "playerId": "external-cs-player-chelo",
+            "displayName": "chelo",
+            "team": "external-cs-team-imperial",
+            "kills": 11,
+            "deaths": 12,
+            "assists": 4,
+            "adr": 76.3
+          },
+          {
+            "playerId": "external-cs-player-noway",
+            "displayName": "noway",
+            "team": "external-cs-team-imperial",
+            "kills": 9,
+            "deaths": 13,
+            "assists": 4,
+            "adr": 60.6
+          },
+          {
+            "playerId": "external-cs-player-vini",
+            "displayName": "VINI",
+            "team": "external-cs-team-imperial",
+            "kills": 8,
+            "deaths": 14,
+            "assists": 2,
+            "adr": 49.6
+          },
+          {
+            "playerId": "external-cs-player-saadzin",
+            "displayName": "saadzin",
+            "team": "external-cs-team-imperial",
+            "kills": 7,
+            "deaths": 17,
+            "assists": 3,
+            "adr": 47.9
+          }
         ]
       }
     ],
@@ -203,7 +297,9 @@
         "assists": 14,
         "adr": 72.0
       }
-    ]
+    ],
+    "opponentStatsProvenance": "author-authorized-simulation",
+    "opponentStatsNote": "Opponent player statistics are simulated by author authorization; Episodes 130-134 do not narrate them. Map scores are narrated canon."
   },
   "statistics": {},
   "sources": [
@@ -218,7 +314,7 @@
     "It was the first official win in Kairos history. Nuke, the decider, was not played."
   ],
   "unconfirmedDetails": [
-    "Individual statistics of the opponents are not established; no rating is given."
+    "Opponent player statistics are simulated by author authorization; Episodes 130-134 do not narrate them. Map scores are narrated canon."
   ],
   "canonNotes": [
     "Official CCT North America #1 series.",

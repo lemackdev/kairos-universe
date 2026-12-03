@@ -96,6 +96,53 @@
             "assists": 4,
             "adr": 48.0
           }
+        ],
+        "opponentPlayers": [
+          {
+            "playerId": "external-cs-player-d1ledez",
+            "displayName": "d1Ledez",
+            "team": "external-cs-team-betboom",
+            "kills": 20,
+            "deaths": 10,
+            "assists": 5,
+            "adr": 115.6
+          },
+          {
+            "playerId": "external-cs-player-s1ren",
+            "displayName": "S1ren",
+            "team": "external-cs-team-betboom",
+            "kills": 16,
+            "deaths": 8,
+            "assists": 4,
+            "adr": 97.7
+          },
+          {
+            "playerId": "external-cs-player-magnojez",
+            "displayName": "Magnojez",
+            "team": "external-cs-team-betboom",
+            "kills": 14,
+            "deaths": 10,
+            "assists": 4,
+            "adr": 85.4
+          },
+          {
+            "playerId": "external-cs-player-zorte",
+            "displayName": "zorte",
+            "team": "external-cs-team-betboom",
+            "kills": 12,
+            "deaths": 11,
+            "assists": 6,
+            "adr": 76.8
+          },
+          {
+            "playerId": "external-cs-player-boombl4",
+            "displayName": "Boombl4",
+            "team": "external-cs-team-betboom",
+            "kills": 11,
+            "deaths": 8,
+            "assists": 7,
+            "adr": 71.8
+          }
         ]
       },
       {
@@ -153,6 +200,53 @@
             "deaths": 10,
             "assists": 6,
             "adr": 72.0
+          }
+        ],
+        "opponentPlayers": [
+          {
+            "playerId": "external-cs-player-d1ledez",
+            "displayName": "d1Ledez",
+            "team": "external-cs-team-betboom",
+            "kills": 15,
+            "deaths": 15,
+            "assists": 4,
+            "adr": 82.1
+          },
+          {
+            "playerId": "external-cs-player-s1ren",
+            "displayName": "S1ren",
+            "team": "external-cs-team-betboom",
+            "kills": 11,
+            "deaths": 14,
+            "assists": 3,
+            "adr": 64.4
+          },
+          {
+            "playerId": "external-cs-player-zorte",
+            "displayName": "zorte",
+            "team": "external-cs-team-betboom",
+            "kills": 11,
+            "deaths": 16,
+            "assists": 3,
+            "adr": 64.4
+          },
+          {
+            "playerId": "external-cs-player-boombl4",
+            "displayName": "Boombl4",
+            "team": "external-cs-team-betboom",
+            "kills": 7,
+            "deaths": 17,
+            "assists": 2,
+            "adr": 39.9
+          },
+          {
+            "playerId": "external-cs-player-magnojez",
+            "displayName": "Magnojez",
+            "team": "external-cs-team-betboom",
+            "kills": 6,
+            "deaths": 16,
+            "assists": 3,
+            "adr": 40.9
           }
         ]
       },
@@ -212,6 +306,53 @@
             "assists": 8,
             "adr": 72.0
           }
+        ],
+        "opponentPlayers": [
+          {
+            "playerId": "external-cs-player-d1ledez",
+            "displayName": "d1Ledez",
+            "team": "external-cs-team-betboom",
+            "kills": 30,
+            "deaths": 20,
+            "assists": 7,
+            "adr": 106.5
+          },
+          {
+            "playerId": "external-cs-player-s1ren",
+            "displayName": "S1ren",
+            "team": "external-cs-team-betboom",
+            "kills": 23,
+            "deaths": 22,
+            "assists": 7,
+            "adr": 85.9
+          },
+          {
+            "playerId": "external-cs-player-boombl4",
+            "displayName": "Boombl4",
+            "team": "external-cs-team-betboom",
+            "kills": 19,
+            "deaths": 24,
+            "assists": 6,
+            "adr": 68.7
+          },
+          {
+            "playerId": "external-cs-player-magnojez",
+            "displayName": "Magnojez",
+            "team": "external-cs-team-betboom",
+            "kills": 19,
+            "deaths": 27,
+            "assists": 9,
+            "adr": 72.8
+          },
+          {
+            "playerId": "external-cs-player-zorte",
+            "displayName": "zorte",
+            "team": "external-cs-team-betboom",
+            "kills": 14,
+            "deaths": 20,
+            "assists": 4,
+            "adr": 49.4
+          }
         ]
       }
     ],
@@ -261,7 +402,9 @@
         "assists": 18,
         "adr": 65.6
       }
-    ]
+    ],
+    "opponentStatsProvenance": "author-authorized-simulation",
+    "opponentStatsNote": "Opponent player statistics are simulated by author authorization; Episodes 130-134 do not narrate them. Map scores are narrated canon."
   },
   "statistics": {},
   "sources": [
@@ -276,7 +419,7 @@
     "Zayn, 16, made his professional debut as the approved substitute for Mold, who sat out the series with right-wrist discomfort; he led the series with 56 kills and 93.4 ADR."
   ],
   "unconfirmedDetails": [
-    "Individual statistics of the opponents are not established; no rating is given.",
+    "Opponent player statistics are simulated by author authorization; Episodes 130-134 do not narrate them. Map scores are narrated canon.",
     "No diagnosis of Mold's wrist is established."
   ],
   "canonNotes": [

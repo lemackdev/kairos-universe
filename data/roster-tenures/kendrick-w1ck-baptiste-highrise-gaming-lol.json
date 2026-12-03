@@ -1,0 +1,23 @@
+{
+  "id": "kendrick-w1ck-baptiste-highrise-gaming-lol",
+  "slug": "kendrick-w1ck-baptiste-highrise-gaming-lol",
+  "continuityId": "kairos-universe",
+  "playerId": "kendrick-w1ck-baptiste",
+  "organizationId": "highrise-gaming",
+  "teamId": "highrise-gaming-lol",
+  "gameId": "game-league-of-legends",
+  "roleId": "role-jungle",
+  "rosterStatus": "active",
+  "isCaptain": false,
+  "isStarter": true,
+  "joinedDate": "TBD",
+  "leftDate": null,
+  "datePrecision": "unknown",
+  "announcementDate": "TBD",
+  "effectiveDate": "TBD",
+  "endReason": null,
+  "sourceIds": [
+    "source-canon-directive-naoc-2027"
+  ],
+  "canonStatus": "confirmed"
+}

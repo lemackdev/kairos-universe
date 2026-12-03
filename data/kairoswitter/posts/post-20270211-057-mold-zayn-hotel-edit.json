@@ -1,0 +1,35 @@
+{
+  "id": "post-20270211-057",
+  "slug": "mold-zayn-hotel-edit",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "cameron-mold-ruiz",
+  "text": "Last night in Austin. Asked Zayn to help me finish the video. He’s seen his overtime rounds. Now he gets to see what the Green guys looked like watching them.",
+  "postedAt": "2027-02-11T20:21",
+  "timeZone": "PT",
+  "storyDate": "2027-02-11",
+  "episodeIds": [
+    "episode-134"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main",
+    "kairos-cs-academy"
+  ],
+  "relatedPlayerIds": [
+    "zayn-parkinglot-haddad"
+  ],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "cct-north-america-1-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": [],
+  "media": {
+    "src": "/kairoswitter/media/mold-hotel-outtake-pov.png",
+    "alt": "From Mold’s end of the hotel bed, Zayn laughs into his sleeve with one hand on the laptop keyboard."
+  }
+}

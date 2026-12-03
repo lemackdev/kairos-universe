@@ -140,11 +140,11 @@
       "description": "A status currently represented in shared status data."
     },
     "knownRosterLevel": {
-      "enum": ["academy", "academy-blue", "academy-white", "main", "prospect"],
+      "enum": ["academy", "academy-blue", "academy-white", "main", "prospect", "tier-3"],
       "description": "A roster level currently represented in shared data."
     },
     "knownCompetitionOrPurpose": {
-      "enum": ["LCS", "NACL", "U19 development", "TBD"],
+      "enum": ["LCS", "NACL", "North American Open Circuit", "U19 development", "TBD"],
       "description": "A current competition destination or explicitly documented development purpose."
     },
     "nonNegativeIntegerOrTbd": {

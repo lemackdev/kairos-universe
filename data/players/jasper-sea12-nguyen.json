@@ -1,0 +1,66 @@
+{
+  "id": "jasper-sea12-nguyen",
+  "slug": "jasper-sea12-nguyen",
+  "realName": "Jasper Nguyen",
+  "nickname": "SEA12",
+  "historicalAliases": [],
+  "nationality": "American",
+  "nationalities": [
+    "American",
+    "Canadian"
+  ],
+  "city": "TBD",
+  "birthPlace": {
+    "city": "Seattle",
+    "region": "Washington",
+    "country": "United States"
+  },
+  "dateOfBirth": "TBD",
+  "ageAtCurrentStoryDate": 17,
+  "referenceAge": {
+    "age": 17,
+    "asOf": "2027-02"
+  },
+  "game": "League of Legends",
+  "role": "ADC",
+  "currentTeam": "rainfield-collective-lol",
+  "rosterLevel": "tier-3",
+  "status": "active",
+  "isCaptain": null,
+  "firstAppearance": "TBD",
+  "joinedKairos": "TBD",
+  "contract": null,
+  "personality": "TBD",
+  "playstyle": "TBD",
+  "strengths": [],
+  "weaknesses": [],
+  "inspirations": [],
+  "objectives": [],
+  "insecurities": [],
+  "relationships": [],
+  "careerHistory": [
+    {
+      "organizationId": "rainfield-collective",
+      "teamId": "rainfield-collective-lol",
+      "status": "active",
+      "joinedKairos": "TBD",
+      "firstProfessionalTeam": "TBD"
+    }
+  ],
+  "individualTimeline": [],
+  "statistics": {},
+  "achievements": [],
+  "trivia": [],
+  "confirmedFacts": [
+    "Jasper Nguyen, known as SEA12, is the ADC player of Rainfield Collective in the 2027 North American Open Circuit.",
+    "The player is 17 as of February 2027.",
+    "The player was born in Seattle, Washington, United States.",
+    "Confirmed nationalities: American, Canadian."
+  ],
+  "unconfirmedDetails": [
+    "Exact birth date, contract dates, salary, signing date, residence, biography, personality, champion pool, captaincy and first professional appearance are TBD."
+  ],
+  "canonNotes": [
+    "The reference age is confirmed without a birth date; no birth date may be derived from it."
+  ]
+}

@@ -1,3 +1,5 @@
+import { formatDate } from "@/lib/formatting/date";
+
 export function NarrativeDateDisplay({
   date,
   episode,
@@ -19,13 +21,4 @@ export function NarrativeDateDisplay({
       </div>
     </dl>
   );
-}
-
-function formatDate(value: string): string {
-  return new Intl.DateTimeFormat("en-US", {
-    year: "numeric",
-    month: "short",
-    day: "numeric",
-    timeZone: "UTC",
-  }).format(new Date(`${value}T00:00:00Z`));
 }

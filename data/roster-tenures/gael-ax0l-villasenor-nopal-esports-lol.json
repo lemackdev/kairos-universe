@@ -1,0 +1,23 @@
+{
+  "id": "gael-ax0l-villasenor-nopal-esports-lol",
+  "slug": "gael-ax0l-villasenor-nopal-esports-lol",
+  "continuityId": "kairos-universe",
+  "playerId": "gael-ax0l-villasenor",
+  "organizationId": "nopal-esports",
+  "teamId": "nopal-esports-lol",
+  "gameId": "game-league-of-legends",
+  "roleId": "role-mid",
+  "rosterStatus": "active",
+  "isCaptain": false,
+  "isStarter": true,
+  "joinedDate": "TBD",
+  "leftDate": null,
+  "datePrecision": "unknown",
+  "announcementDate": "TBD",
+  "effectiveDate": "TBD",
+  "endReason": null,
+  "sourceIds": [
+    "source-canon-directive-naoc-2027"
+  ],
+  "canonStatus": "confirmed"
+}

@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import { OPEN_CIRCUIT_SERIES, stageSummary } from "@/lib/openCircuit";
 import type { CompetitionView } from "@/types/catalog";
 
 const MONTHS = [
@@ -184,7 +185,11 @@ function CalendarRow({ competition }: { competition: CompetitionView }) {
       <span className="srOnly">{competition.gameName} —{" "}</span>
       <span className="calendarRowName">{competition.name}</span>
       {competition.kairosParticipating && <span className="calendarRowKairos" title="Kairos participating">K</span>}
-      {competition.startDate && <span className="calendarRowDate">{dateRange(competition.startDate, competition.endDate)}</span>}
+      <span className="calendarRowDate">{competition.startDate ? dateRange(competition.startDate, competition.endDate) : "Date TBD"}</span>
     </Link>
+    {competition.seriesId === OPEN_CIRCUIT_SERIES && <p className="calendarRowDetail">
+      League of Legends · Tier 3 · North America · Split {competition.splitNumber} · {competition.status === "planned" ? "Planned" : competition.status} · Online regular season · LAN playoffs in {stageSummary(competition).playoffCity}
+      {competition.participants.some((team) => team.id === "kairos-lol-academy-white") && " · Academy White participating"}
+    </p>}
   </li>;
 }

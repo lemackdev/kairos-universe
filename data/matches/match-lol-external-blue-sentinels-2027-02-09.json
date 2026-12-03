@@ -1,0 +1,174 @@
+{
+  "id": "match-lol-external-blue-sentinels-2027-02-09",
+  "slug": "match-lol-external-blue-sentinels-2027-02-09",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-february-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-blue",
+    "opponent-sentinels"
+  ],
+  "scheduledDate": "2027-02-09",
+  "date": "2027-02-09",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-blue",
+  "teamBId": "opponent-sentinels",
+  "bestOf": 3,
+  "teamAScore": 0,
+  "teamBScore": 2,
+  "winnerTeamId": "opponent-sentinels",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-133"
+  ],
+  "relatedPlayerIds": [
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_129_134_import/episode_133.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Sentinels",
+    "opponentLeague": "NACL (Horder, Tomio, shochi, Spawn, Only35)",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "opponent-sentinels",
+        "provenance": "narrated-canon",
+        "durationMinutes": 22,
+        "kairosKills": 4,
+        "opponentKills": 20,
+        "playerLines": [
+          {
+            "playerId": "connor-mako-sullivan",
+            "displayName": "SullCon",
+            "champion": "Sion",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 1,
+            "cs": 156,
+            "damageThousands": 10.4,
+            "killParticipation": 50
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Vi",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 2,
+            "cs": 117,
+            "damageThousands": 6.8,
+            "killParticipation": 75
+          },
+          {
+            "playerId": "owen-kite-hughes",
+            "displayName": "Kite",
+            "champion": "Ahri",
+            "kills": 1,
+            "deaths": 3,
+            "assists": 1,
+            "cs": 178,
+            "damageThousands": 11.3,
+            "killParticipation": 50
+          },
+          {
+            "playerId": "tyler-murmur-grant",
+            "displayName": "Murmur",
+            "champion": "Jinx",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 2,
+            "cs": 183,
+            "damageThousands": 12.9,
+            "killParticipation": 75
+          },
+          {
+            "playerId": "lucas-grit-foster",
+            "displayName": "japalenogrits",
+            "champion": "Tahm Kench",
+            "kills": 0,
+            "deaths": 5,
+            "assists": 3,
+            "cs": 27,
+            "damageThousands": 3.5,
+            "killParticipation": 75
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "opponent-sentinels",
+        "provenance": "narrated-canon",
+        "durationMinutes": 36,
+        "kairosKills": 17,
+        "opponentKills": 19
+      }
+    ],
+    "seriesTotals": [
+      {
+        "playerId": "connor-mako-sullivan",
+        "displayName": "SullCon",
+        "kda": "4/7/8",
+        "damageThousands": 34.2
+      },
+      {
+        "playerId": "jacob-xnox-price",
+        "displayName": "xNox",
+        "kda": "5/8/10",
+        "damageThousands": 26.5
+      },
+      {
+        "playerId": "owen-kite-hughes",
+        "displayName": "Kite",
+        "kda": "5/7/8",
+        "damageThousands": 42.1
+      },
+      {
+        "playerId": "tyler-murmur-grant",
+        "displayName": "Murmur",
+        "kda": "7/7/8",
+        "damageThousands": 46.0
+      },
+      {
+        "playerId": "lucas-grit-foster",
+        "displayName": "japalenogrits",
+        "kda": "0/10/15",
+        "damageThousands": 10.7
+      }
+    ],
+    "opponentDraft": {
+      "Horder": "Jayce",
+      "Tomio": "Nidalee",
+      "shochi": "LeBlanc",
+      "Spawn": "Varus",
+      "Only35": "Karma"
+    },
+    "highlightedPlayer": "Murmur"
+  },
+  "confirmedFacts": [
+    "The NACL Sentinels beat Kairos Academy Blue 2-0 in a private Fearless Draft MD3 on 2027-02-09 (Episode 133)."
+  ],
+  "unconfirmedDetails": [
+    "Per-player lines of Game 2 are not established; only series totals are."
+  ],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing.",
+    "Fearless Draft: champions used in earlier games of the series cannot be picked again by either team."
+  ]
+}

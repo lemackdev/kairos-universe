@@ -1,0 +1,41 @@
+{
+  "id": "boreal-gaming",
+  "slug": "boreal-gaming",
+  "name": "Boréal Gaming",
+  "type": "independent-esports-organization",
+  "status": "active",
+  "headquarters": {
+    "city": "Québec City",
+    "region": "Québec",
+    "country": "Canada"
+  },
+  "description": "Boréal Gaming is a French-Canadian project: all five players come from the province of Québec and communicate in French.",
+  "divisions": [
+    {
+      "id": "boreal-gaming-league-of-legends",
+      "slug": "league-of-legends",
+      "name": "League of Legends",
+      "status": "planned",
+      "teams": [
+        {
+          "id": "boreal-gaming-lol",
+          "name": "Boréal Gaming",
+          "purpose": "North American Open Circuit (Tier 3)"
+        }
+      ]
+    }
+  ],
+  "confirmedFacts": [
+    "Boréal Gaming is a fictional independent esports organization headquartered in Québec City, Québec, Canada.",
+    "Boréal Gaming is a French-Canadian project: all five players come from the province of Québec and communicate in French.",
+    "Boréal Gaming fields one League of Legends team in the 2027 North American Open Circuit."
+  ],
+  "unconfirmedDetails": [
+    "Founders, owners, coaches, staff, sponsors, investors, salaries, budgets, facilities, founding date and commercial agreements are TBD."
+  ],
+  "canonNotes": [
+    "Created by the North American Open Circuit author directive; no episode depicts the organization.",
+    "A headquarters city does not establish a facility.",
+    "Not operated by Riot Games."
+  ]
+}

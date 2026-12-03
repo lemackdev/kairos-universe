@@ -1,0 +1,41 @@
+{
+  "id": "nopal-esports",
+  "slug": "nopal-esports",
+  "name": "Nopal Esports",
+  "type": "independent-esports-organization",
+  "status": "active",
+  "headquarters": {
+    "city": "Guadalajara",
+    "region": "Jalisco",
+    "country": "Mexico"
+  },
+  "description": "Nopal Esports is dedicated exclusively to Mexican talent: it fields an all-Mexican lineup that communicates in Spanish.",
+  "divisions": [
+    {
+      "id": "nopal-esports-league-of-legends",
+      "slug": "league-of-legends",
+      "name": "League of Legends",
+      "status": "planned",
+      "teams": [
+        {
+          "id": "nopal-esports-lol",
+          "name": "Nopal Esports",
+          "purpose": "North American Open Circuit (Tier 3)"
+        }
+      ]
+    }
+  ],
+  "confirmedFacts": [
+    "Nopal Esports is a fictional independent esports organization headquartered in Guadalajara, Jalisco, Mexico.",
+    "Nopal Esports is dedicated exclusively to Mexican talent: it fields an all-Mexican lineup that communicates in Spanish.",
+    "Nopal Esports fields one League of Legends team in the 2027 North American Open Circuit."
+  ],
+  "unconfirmedDetails": [
+    "Founders, owners, coaches, staff, sponsors, investors, salaries, budgets, facilities, founding date and commercial agreements are TBD."
+  ],
+  "canonNotes": [
+    "Created by the North American Open Circuit author directive; no episode depicts the organization.",
+    "A headquarters city does not establish a facility.",
+    "Not operated by Riot Games."
+  ]
+}

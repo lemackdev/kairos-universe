@@ -1,0 +1,23 @@
+{
+  "id": "haruki-y2k-tanaka-rainfield-collective-lol",
+  "slug": "haruki-y2k-tanaka-rainfield-collective-lol",
+  "continuityId": "kairos-universe",
+  "playerId": "haruki-y2k-tanaka",
+  "organizationId": "rainfield-collective",
+  "teamId": "rainfield-collective-lol",
+  "gameId": "game-league-of-legends",
+  "roleId": "role-jungle",
+  "rosterStatus": "active",
+  "isCaptain": false,
+  "isStarter": true,
+  "joinedDate": "TBD",
+  "leftDate": null,
+  "datePrecision": "unknown",
+  "announcementDate": "TBD",
+  "effectiveDate": "TBD",
+  "endReason": null,
+  "sourceIds": [
+    "source-canon-directive-naoc-2027"
+  ],
+  "canonStatus": "confirmed"
+}

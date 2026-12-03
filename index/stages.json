@@ -22,5 +22,9 @@
   "data/stages/lpl-2027-championship-stage.json",
   "data/stages/lpl-2027-stage-1.json",
   "data/stages/lpl-2027-stage-2.json",
-  "data/stages/lpl-2027-stage-3.json"
+  "data/stages/lpl-2027-stage-3.json",
+  "data/stages/naoc-2027-split-1-playoffs.json",
+  "data/stages/naoc-2027-split-1-regular-season.json",
+  "data/stages/naoc-2027-split-2-playoffs.json",
+  "data/stages/naoc-2027-split-2-regular-season.json"
 ]

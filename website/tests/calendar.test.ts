@@ -13,7 +13,7 @@ let year2027: KairospediaCatalog["competitions"];
 beforeAll(() => {
   catalog = buildCatalog(loadCanonUniverse(), loadPublicationManifest());
   year2027 = catalog.competitions.filter((competition) => (competition.startDate ?? "").startsWith("2027")
-    || (!competition.startDate && competition.id.endsWith("-2027")));
+    || (!competition.startDate && (competition.seasonYear === 2027 || competition.id.endsWith("-2027"))));
 });
 
 describe("2027 competitive calendar", () => {
@@ -80,8 +80,8 @@ describe("2027 competitive calendar", () => {
     expect(demacia?.tier).toBe("postseason-international");
   });
 
-  it("does not automatically register Kairos in any 2027 event except its directed LCS 2027 regional entry", () => {
-    const withoutLcs = year2027.filter((competition) => competition.slug !== "lcs-2027");
+  it("does not automatically register Kairos in any 2027 event except its LCS 2027 regional entry and its CCT invitation", () => {
+    const withoutLcs = year2027.filter((competition) => !["lcs-2027", "cct-north-america-1-2027", "naoc-2027-split-1", "naoc-2027-split-2"].includes(competition.slug));
     expect(withoutLcs.every((competition) => competition.participants.length === 0)).toBe(true);
     expect(withoutLcs.every((competition) => !competition.kairosParticipating)).toBe(true);
     const lcs = year2027.find((competition) => competition.slug === "lcs-2027");

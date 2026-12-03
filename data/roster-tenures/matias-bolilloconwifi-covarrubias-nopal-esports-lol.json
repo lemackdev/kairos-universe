@@ -1,0 +1,23 @@
+{
+  "id": "matias-bolilloconwifi-covarrubias-nopal-esports-lol",
+  "slug": "matias-bolilloconwifi-covarrubias-nopal-esports-lol",
+  "continuityId": "kairos-universe",
+  "playerId": "matias-bolilloconwifi-covarrubias",
+  "organizationId": "nopal-esports",
+  "teamId": "nopal-esports-lol",
+  "gameId": "game-league-of-legends",
+  "roleId": "role-jungle",
+  "rosterStatus": "active",
+  "isCaptain": false,
+  "isStarter": true,
+  "joinedDate": "TBD",
+  "leftDate": null,
+  "datePrecision": "unknown",
+  "announcementDate": "TBD",
+  "effectiveDate": "TBD",
+  "endReason": null,
+  "sourceIds": [
+    "source-canon-directive-naoc-2027"
+  ],
+  "canonStatus": "confirmed"
+}

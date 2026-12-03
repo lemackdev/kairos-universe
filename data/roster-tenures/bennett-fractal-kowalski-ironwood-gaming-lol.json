@@ -1,0 +1,23 @@
+{
+  "id": "bennett-fractal-kowalski-ironwood-gaming-lol",
+  "slug": "bennett-fractal-kowalski-ironwood-gaming-lol",
+  "continuityId": "kairos-universe",
+  "playerId": "bennett-fractal-kowalski",
+  "organizationId": "ironwood-gaming",
+  "teamId": "ironwood-gaming-lol",
+  "gameId": "game-league-of-legends",
+  "roleId": "role-adc",
+  "rosterStatus": "active",
+  "isCaptain": false,
+  "isStarter": true,
+  "joinedDate": "TBD",
+  "leftDate": null,
+  "datePrecision": "unknown",
+  "announcementDate": "TBD",
+  "effectiveDate": "TBD",
+  "endReason": null,
+  "sourceIds": [
+    "source-canon-directive-naoc-2027"
+  ],
+  "canonStatus": "confirmed"
+}

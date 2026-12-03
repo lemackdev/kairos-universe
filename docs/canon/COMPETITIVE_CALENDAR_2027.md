@@ -56,3 +56,12 @@ individual structured records this directive backs.
 - No real-world history or real-world identity claims about the real-world
   organizations whose names are reused here (ESL, PGL, BLAST, StarLadder,
   FISSURE, Riot Games, etc.) inside this fictional alternate continuity.
+
+## North American Open Circuit (undated)
+
+Added by a later author directive ([NAOC_2027.md](NAOC_2027.md)). North
+American Open Circuit 2027 Split 1 and Split 2: League of Legends, Tier 3,
+North America, planned, online regular season, offline LAN playoffs in New
+York City (Split 1) and Portland, Oregon (Split 2). Kairos Academy White
+participates. All dates are TBD, so both appear under "Date TBD". The July
+global break is unchanged.

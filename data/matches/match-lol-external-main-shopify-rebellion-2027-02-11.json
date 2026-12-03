@@ -1,0 +1,140 @@
+{
+  "id": "match-lol-external-main-shopify-rebellion-2027-02-11",
+  "slug": "match-lol-external-main-shopify-rebellion-2027-02-11",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-february-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-main",
+    "opponent-shopify-rebellion"
+  ],
+  "scheduledDate": "2027-02-11",
+  "date": "2027-02-11",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-main",
+  "teamBId": "opponent-shopify-rebellion",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-lol-main",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-134"
+  ],
+  "relatedPlayerIds": [
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_129_134_import/episode_134.txt"
+  ],
+  "sourceIds": [
+    "source-author-directive-2027-02-11-scrims"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Shopify Rebellion",
+    "opponentLeague": "LCS (JRockets, Contractz, Ablazeolive, Mobility, Zyko)",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "kairos-lol-main",
+        "provenance": "narrated-canon",
+        "durationMinutes": 28,
+        "kairosKills": 19,
+        "opponentKills": 8,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Gnar",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 7,
+            "cs": 238,
+            "damageThousands": 18.4,
+            "killParticipation": 53
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Vi",
+            "kills": 4,
+            "deaths": 1,
+            "assists": 10,
+            "cs": 182,
+            "damageThousands": 14.2,
+            "killParticipation": 74
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Orianna",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 265,
+            "damageThousands": 24.8,
+            "killParticipation": 68
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Xayah",
+            "kills": 7,
+            "deaths": 1,
+            "assists": 8,
+            "cs": 281,
+            "damageThousands": 29.6,
+            "killParticipation": 79
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Rakan",
+            "kills": 0,
+            "deaths": 2,
+            "assists": 15,
+            "cs": 29,
+            "damageThousands": 6.4,
+            "killParticipation": 79
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-main",
+        "provenance": "narrated-canon",
+        "durationMinutes": null
+      }
+    ],
+    "opponentDraft": {
+      "JRockets": "Ornn",
+      "Contractz": "Viego",
+      "Ablazeolive": "Ahri",
+      "Mobility": "Kai'Sa",
+      "Zyko": "Nautilus"
+    },
+    "highlightedPlayer": "Aster"
+  },
+  "confirmedFacts": [
+    "Kairos Main beat Shopify Rebellion 2-0 in a private Fearless Draft MD3 on 2027-02-11 (Episode 134 and author directive)."
+  ],
+  "unconfirmedDetails": [
+    "Game 2 length, picks and statistics are not established."
+  ],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing.",
+    "Fearless Draft: champions used in earlier games of the series cannot be picked again by either team."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "series-naoc",
+  "slug": "series-naoc",
+  "continuityId": "kairos-universe",
+  "name": "North American Open Circuit",
+  "gameId": "game-league-of-legends",
+  "organizerId": "TBD",
+  "sourceIds": [
+    "source-canon-directive-naoc-2027"
+  ],
+  "canonStatus": "confirmed",
+  "notes": [
+    "Independently operated; the organizer is TBD and is not Riot Games.",
+    "No automatic promotion or relegation exists among the NAOC, NACL and LCS."
+  ]
+}

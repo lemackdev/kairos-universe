@@ -1,0 +1,41 @@
+{
+  "id": "ironwood-gaming",
+  "slug": "ironwood-gaming",
+  "name": "Ironwood Gaming",
+  "type": "independent-esports-organization",
+  "status": "active",
+  "headquarters": {
+    "city": "Minneapolis",
+    "region": "Minnesota",
+    "country": "United States"
+  },
+  "description": "Ironwood Gaming is built on discipline, strategic preparation and individual development, and aims to be a serious regional talent-development competitor.",
+  "divisions": [
+    {
+      "id": "ironwood-gaming-league-of-legends",
+      "slug": "league-of-legends",
+      "name": "League of Legends",
+      "status": "planned",
+      "teams": [
+        {
+          "id": "ironwood-gaming-lol",
+          "name": "Ironwood Gaming",
+          "purpose": "North American Open Circuit (Tier 3)"
+        }
+      ]
+    }
+  ],
+  "confirmedFacts": [
+    "Ironwood Gaming is a fictional independent esports organization headquartered in Minneapolis, Minnesota, United States.",
+    "Ironwood Gaming is built on discipline, strategic preparation and individual development, and aims to be a serious regional talent-development competitor.",
+    "Ironwood Gaming fields one League of Legends team in the 2027 North American Open Circuit."
+  ],
+  "unconfirmedDetails": [
+    "Founders, owners, coaches, staff, sponsors, investors, salaries, budgets, facilities, founding date and commercial agreements are TBD."
+  ],
+  "canonNotes": [
+    "Created by the North American Open Circuit author directive; no episode depicts the organization.",
+    "A headquarters city does not establish a facility.",
+    "Not operated by Riot Games."
+  ]
+}

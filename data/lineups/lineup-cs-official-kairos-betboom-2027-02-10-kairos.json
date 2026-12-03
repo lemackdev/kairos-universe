@@ -1,0 +1,26 @@
+{
+  "id": "lineup-cs-official-kairos-betboom-2027-02-10-kairos",
+  "slug": "lineup-cs-official-kairos-betboom-2027-02-10-kairos",
+  "continuityId": "kairos-universe",
+  "matchId": "match-cs-official-kairos-betboom-2027-02-10",
+  "teamId": "kairos-cs-main",
+  "playerIds": [
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "zayn-parkinglot-haddad",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan"
+  ],
+  "substitutePlayerIds": [
+    "cameron-mold-ruiz"
+  ],
+  "coachIds": [
+    "lukas-luk-novak"
+  ],
+  "captainPlayerId": "caleb-atlas-mercer",
+  "roleAssignments": {},
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "canonStatus": "confirmed"
+}

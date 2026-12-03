@@ -1,0 +1,121 @@
+{
+  "id": "riot-universities-nacl-restructure",
+  "slug": "riot-universities-nacl-restructure",
+  "continuityId": "kairos-universe",
+  "title": "Restructuring University Participation in the Competitive Ecosystem",
+  "subtitle": "An extraordinary competitive announcement: new rules for university participation take effect with the 2027 season, and TSM, CLG and Complexity enter the NACL.",
+  "publisherId": "riot-games-publisher",
+  "authorIds": [],
+  "byline": "Riot Games",
+  "publicationDate": "2027-02-11",
+  "fictionalWorldDate": "2027-02-11",
+  "articleType": "announcement",
+  "classification": "in-universe-publication",
+  "canonStatus": "confirmed",
+  "publicationStatus": "published",
+  "featured": false,
+  "summary": "Riot Games announces that, from the 2027 season, universities may no longer directly operate teams in the covered official circuits. TSM, CLG and Complexity take the affected NACL places, and affected players remain eligible to compete.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Riot Games is announcing a restructuring of university participation in the competitive ecosystem. From the 2027 season, university institutions will no longer be able to directly operate esports teams in the official circuits covered by the new regulation."
+    },
+    {
+      "type": "heading",
+      "text": "What is changing",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Existing places must be transferred to duly approved independent esports organizations."
+    },
+    {
+      "type": "paragraph",
+      "text": "In the NACL, the change directly affects three participants: Maryville University, the University of Mississippi and Winthrop University. Their competitive places pass to three organizations for the 2027 season."
+    },
+    {
+      "type": "heading",
+      "text": "TSM",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "TSM takes the place previously held by Maryville University, marking its return to the North American League of Legends competitive ecosystem."
+    },
+    {
+      "type": "heading",
+      "text": "CLG",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "CLG takes the place previously held by the University of Mississippi, reactivating the competitive brand in League of Legends."
+    },
+    {
+      "type": "heading",
+      "text": "Complexity",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Complexity takes the place previously held by Winthrop University, entering the NACL as part of the rebuilding of Tier 2."
+    },
+    {
+      "type": "heading",
+      "text": "Players and rosters",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "The incoming organizations receive the sporting places with priority on keeping the existing rosters, and the players of the three university lineups move with them. No player involved is released automatically. Contractual and administrative matters will be resolved during the transition."
+    },
+    {
+      "type": "paragraph",
+      "text": "All affected players remain eligible to compete professionally, regardless of their academic status."
+    },
+    {
+      "type": "heading",
+      "text": "Students and universities",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "The measure does not prevent recreational student activities, nor does it prevent athletes from continuing their studies."
+    }
+  ],
+  "cover": null,
+  "imageCredits": [],
+  "relatedOrganizationIds": [],
+  "relatedTeamIds": [],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "lcs-tier-2-2027"
+  ],
+  "relatedGameIds": [
+    "game-league-of-legends"
+  ],
+  "relatedEpisodeIds": [
+    "episode-134"
+  ],
+  "relatedPublicationIds": [],
+  "sourceIds": [
+    "source-episodes-129-134",
+    "source-author-directive-2027-02-11-scrims"
+  ],
+  "realWorldCitation": null,
+  "rumorAuthorization": null,
+  "corrections": [],
+  "tags": [
+    "league-of-legends",
+    "nacl",
+    "tsm",
+    "clg",
+    "complexity",
+    "universities"
+  ],
+  "notes": [
+    "Rewritten at the author's request in the voice of a Riot Games announcement, with no Kairos references. Facts come from the announcement and its explanation in Episode 134 and from the author directive on player transfers; no quotes, officials or further rules were added."
+  ],
+  "lastUpdated": "2026-12-03"
+}

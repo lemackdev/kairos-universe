@@ -1,6 +1,17 @@
 # Current World State
 
-## Canonical Endpoint: 7 February 2027
+## Canonical Endpoint: 11 February 2027
+
+- **Current episode:** 134, "O Retorno dos Gigantes".
+- **Current narrative date:** 2027-02-11.
+- **Official Kairos matches:** four, all at CCT North America #1: 1-2 Fluxo, 2-0 Imperial, 2-1 BetBoom, 0-2 Ninjas in Pyjamas (quarter-final, 5th-8th, USD 4,000). Zayn debuted as the substitute for Mold against BetBoom. Academy Green and Academy White have no official debut.
+- **North American Open Circuit (author directive, no narrative announcement date; no episode depicts it):** independent Tier 3 circuit, organizer TBD, eight teams including Kairos Academy White, two planned splits with undated fixtures; not started. See [NAOC_2027](../canon/NAOC_2027.md). Earlier statements that Academy White had no competition remain true of their story points.
+- **League:** the LCS debut is on 2027-02-15. Riot ended direct university operation of teams; TSM, CLG and Complexity replace Maryville, Mississippi and Winthrop in the NACL. Private scrims do not affect any ranking.
+- **Arthur Fletcher:** discharged from hospital and back on campus (2027-02-11).
+- **IEM Dallas 2027:** group stage and quarter-finals recorded; semi-finals Vitality x Falcons and paiN x FURIA are unplayed.
+- **CCT North America #1:** MongolZ x NiP is the first semi-final; NRG x PARIVISION and HEROIC x Fluxo are unplayed.
+
+## Previous Endpoint: 7 February 2027
 
 - **Current episode:** 128, "Todos a Bordo".
 - **Current narrative date:** 2027-02-07, the eve of CCT North America #1.

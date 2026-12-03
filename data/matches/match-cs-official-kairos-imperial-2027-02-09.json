@@ -1,0 +1,227 @@
+{
+  "id": "match-cs-official-kairos-imperial-2027-02-09",
+  "slug": "match-cs-official-kairos-imperial-2027-02-09",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "early-february-2027",
+  "competition": "cct-north-america-1-2027",
+  "season": null,
+  "teams": [
+    "kairos-cs-main",
+    "external-cs-team-imperial"
+  ],
+  "scheduledDate": "2027-02-09",
+  "date": "2027-02-09",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-main",
+  "teamBId": "external-cs-team-imperial",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-cs-main",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-131"
+  ],
+  "relatedPlayerIds": [
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "cameron-mold-ruiz",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan"
+  ],
+  "result": {
+    "opponentName": "Imperial",
+    "opponentRoster": "chelo, VINI, decenty, noway, saadzin",
+    "stage": "Group D, round 2",
+    "games": [
+      {
+        "number": 1,
+        "map": "Train",
+        "pickedBy": "Imperial",
+        "kairosRounds": 16,
+        "opponentRounds": 13,
+        "roundsPlayed": 29,
+        "overtime": true,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 26,
+            "deaths": 18,
+            "assists": 4,
+            "adr": 96.0
+          },
+          {
+            "playerId": "cameron-mold-ruiz",
+            "displayName": "Mold",
+            "team": "kairos-cs-main",
+            "kills": 20,
+            "deaths": 20,
+            "assists": 7,
+            "adr": 83.0
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 19,
+            "deaths": 19,
+            "assists": 6,
+            "adr": 82.0
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 18,
+            "deaths": 19,
+            "assists": 8,
+            "adr": 75.0
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 15,
+            "deaths": 17,
+            "assists": 8,
+            "adr": 68.0
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Overpass",
+        "pickedBy": "Kairos Gaming",
+        "kairosRounds": 13,
+        "opponentRounds": 4,
+        "roundsPlayed": 17,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 19,
+            "deaths": 8,
+            "assists": 5,
+            "adr": 114.0
+          },
+          {
+            "playerId": "cameron-mold-ruiz",
+            "displayName": "Mold",
+            "team": "kairos-cs-main",
+            "kills": 14,
+            "deaths": 11,
+            "assists": 4,
+            "adr": 93.0
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 13,
+            "deaths": 9,
+            "assists": 3,
+            "adr": 79.0
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 12,
+            "deaths": 9,
+            "assists": 5,
+            "adr": 76.0
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 10,
+            "deaths": 10,
+            "assists": 6,
+            "adr": 67.0
+          }
+        ]
+      }
+    ],
+    "seriesAggregate": [
+      {
+        "playerId": "owen-glacier-fletcher",
+        "displayName": "Glacier",
+        "team": "kairos-cs-main",
+        "kills": 39,
+        "deaths": 27,
+        "assists": 7,
+        "adr": 89.7
+      },
+      {
+        "playerId": "vincente-flacogomez-galan",
+        "displayName": "FLACOGOMEZ",
+        "team": "kairos-cs-main",
+        "kills": 34,
+        "deaths": 25,
+        "assists": 13,
+        "adr": 85.0
+      },
+      {
+        "playerId": "cameron-mold-ruiz",
+        "displayName": "Mold",
+        "team": "kairos-cs-main",
+        "kills": 34,
+        "deaths": 31,
+        "assists": 11,
+        "adr": 86.7
+      },
+      {
+        "playerId": "emiliano-moteconhuesillo-navarro",
+        "displayName": "MoteConHuesillo",
+        "team": "kairos-cs-main",
+        "kills": 31,
+        "deaths": 28,
+        "assists": 11,
+        "adr": 79.8
+      },
+      {
+        "playerId": "caleb-atlas-mercer",
+        "displayName": "Atlas",
+        "team": "kairos-cs-main",
+        "kills": 28,
+        "deaths": 29,
+        "assists": 14,
+        "adr": 72.0
+      }
+    ]
+  },
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_129_134_import/episode_131.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "canonStatus": "confirmed",
+  "confirmedFacts": [
+    "Kairos Gaming beat Imperial 2-0 on 2027-02-09: Train 16-13 in overtime, Overpass 13-4.",
+    "It was the first official win in Kairos history. Nuke, the decider, was not played."
+  ],
+  "unconfirmedDetails": [
+    "Individual statistics of the opponents are not established; no rating is given."
+  ],
+  "canonNotes": [
+    "Official CCT North America #1 series.",
+    "Zayn contributed an observation about Imperial's man-advantage movement to the preparation."
+  ]
+}

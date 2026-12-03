@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
-import type { ScheduleTeam, ScheduleWeek } from "@/lib/leagueSchedule";
+import type { ScheduledMatch, ScheduleTeam, ScheduleWeek } from "@/lib/leagueSchedule";
 import { formatDate } from "@/lib/formatting/date";
 import styles from "./LeagueResults.module.css";
 
@@ -20,8 +20,17 @@ function TeamName({ team, small = false }: { team: LeagueResultTeam; small?: boo
 }
 
 // Standings, head-to-head grid and weekly schedule. No series has been played, so every record is 0-0.
-export function LeagueResults({ teams, weeks, advancing = 6 }: { teams: LeagueResultTeam[]; weeks: ScheduleWeek[]; advancing?: number }) {
+export function LeagueResults({ teams, weeks, undatedRounds, advancing = 6 }: { teams: LeagueResultTeam[]; weeks: ScheduleWeek[]; undatedRounds?: ScheduledMatch[][]; advancing?: number }) {
   const byKey = new Map(teams.map((team) => [team.key, team]));
+  const matchRow = (match: ScheduledMatch) => {
+    const home = byKey.get(match.home.key) ?? { ...match.home, href: null };
+    const away = byKey.get(match.away.key) ?? { ...match.away, href: null };
+    return <div className={styles.match} key={`${home.key}-${away.key}`}>
+      <span className={styles.side}><TeamName team={home} small /></span>
+      <span className={styles.score}>Bo3</span>
+      <span className={`${styles.side} ${styles.right}`}><TeamName team={away} small /></span>
+    </div>;
+  };
   return <div className={styles.wrap}>
     <div className={styles.top}>
       <div className={styles.panel}>
@@ -50,19 +59,14 @@ export function LeagueResults({ teams, weeks, advancing = 6 }: { teams: LeagueRe
       </div>
     </div>
     <div className={styles.heading}>Match schedule</div>
-    <div className={styles.weeks}>{weeks.map((week) => <div className={styles.week} key={week.number}>
+    <div className={styles.weeks}>{undatedRounds ? undatedRounds.map((matches, index) => <div className={styles.week} key={index}>
+      <div className={styles.weekHead}><strong>Round {index + 1}</strong><span>Date TBD</span></div>
+      {matches.map(matchRow)}
+    </div>) : weeks.map((week) => <div className={styles.week} key={week.number}>
       <div className={styles.weekHead}><strong>Week {week.number}</strong><span>{dayLabel(week.start, "Fri")} – {dayLabel(week.end, "Sun")}</span></div>
       {week.days.map((day) => <div key={day.date}>
         <div className={styles.day} title={formatDate(day.date) ?? undefined}>{dayLabel(day.date, day.weekday)}</div>
-        {day.matches.map((match) => {
-          const home = byKey.get(match.home.key) ?? { ...match.home, href: null };
-          const away = byKey.get(match.away.key) ?? { ...match.away, href: null };
-          return <div className={styles.match} key={`${home.key}-${away.key}`}>
-            <span className={styles.side}><TeamName team={home} small /></span>
-            <span className={styles.score}>Bo3</span>
-            <span className={`${styles.side} ${styles.right}`}><TeamName team={away} small /></span>
-          </div>;
-        })}
+        {day.matches.map(matchRow)}
       </div>)}
     </div>)}</div>
   </div>;

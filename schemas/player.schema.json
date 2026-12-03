@@ -89,6 +89,20 @@
     "city": {
       "$ref": "common.schema.json#/$defs/stringOrTbd"
     },
+    "birthPlace": {
+      "description": "Confirmed place of birth. It is not a residence or hometown claim.",
+      "$ref": "common.schema.json#/$defs/location"
+    },
+    "referenceAge": {
+      "description": "An author-confirmed age at a reference month when the exact birth date is TBD. Never derive a birth date from it.",
+      "type": "object",
+      "required": ["age", "asOf"],
+      "properties": {
+        "age": { "type": "integer", "minimum": 0 },
+        "asOf": { "type": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$" }
+      },
+      "additionalProperties": false
+    },
     "currentResidence": {
       "$ref": "common.schema.json#/$defs/location"
     },

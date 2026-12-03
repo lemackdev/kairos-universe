@@ -3,7 +3,9 @@
   "originType": "fictional",
   "canonStatus": "confirmed",
   "sourceIds": [
-    "source-canon-directive-2027-league-regional-restructuring"
+    "source-canon-directive-2027-league-regional-restructuring",
+    "source-episodes-129-134",
+    "source-author-directive-2027-02-11-scrims"
   ],
   "effectiveDate": "2027-01-01",
   "disclaimer": "Kairos Universe fictional speculation layered on top of the frozen pre-Worlds 2026 real-world-sourced reference scene (external-data/pre-worlds-2026). This records which real-named franchises are represented as active or inactive Kairos Universe 2027 regional participants in this fictional continuity. It is not a report of any real organization's actual current competitive status, and the frozen 2026 reference scene is unmodified by it.",
@@ -318,8 +320,9 @@
           "name": "Dorado Gaming"
         },
         {
-          "teamId": "external-lol-team-maryville-university",
-          "name": "Maryville University"
+          "teamId": "tier2-nacl-tsm",
+          "name": "TSM",
+          "note": "Takes the NACL place and the players of Maryville University from 2027-02-11 (Episode 134); contract details of the transition are not established."
         },
         {
           "teamId": "external-lol-team-nrg",
@@ -332,12 +335,14 @@
           "note": "Sentinels' NACL Tier 2 developmental roster, distinct from the organization's LCS Tier 1 team (external-lol-team-sentinels), which remains separately active in the LCS region above. No historical competitive membership is merged between the two."
         },
         {
-          "teamId": "external-lol-team-university-of-mississippi",
-          "name": "University of Mississippi"
+          "teamId": "tier2-nacl-clg",
+          "name": "CLG",
+          "note": "Takes the NACL place and the players of University of Mississippi from 2027-02-11 (Episode 134); contract details of the transition are not established."
         },
         {
-          "teamId": "external-lol-team-winthrop-university",
-          "name": "Winthrop University"
+          "teamId": "tier2-nacl-complexity",
+          "name": "Complexity",
+          "note": "Takes the NACL place and the players of Winthrop University from 2027-02-11 (Episode 134); contract details of the transition are not established."
         }
       ],
       "inactive": [
@@ -365,6 +370,30 @@
           "effectiveExitDate": "2026-12-31",
           "lastActiveTier1Season": "2026",
           "note": "Not named in the author's confirmed 2027 NACL active roster or explicit departures list; excluded from the active list to keep the region at the confirmed 8 active teams. Flagged for author review."
+        },
+        {
+          "teamId": "external-lol-team-maryville-university",
+          "name": "Maryville University",
+          "effectiveExitDate": "2027-02-11",
+          "lastActiveTier1Season": "2027 NACL (before the first stage)",
+          "successorTeamId": "tier2-nacl-tsm",
+          "note": "Riot Games ended direct university operation of teams in the covered circuits (Episode 134)."
+        },
+        {
+          "teamId": "external-lol-team-university-of-mississippi",
+          "name": "University of Mississippi",
+          "effectiveExitDate": "2027-02-11",
+          "lastActiveTier1Season": "2027 NACL (before the first stage)",
+          "successorTeamId": "tier2-nacl-clg",
+          "note": "Riot Games ended direct university operation of teams in the covered circuits (Episode 134)."
+        },
+        {
+          "teamId": "external-lol-team-winthrop-university",
+          "name": "Winthrop University",
+          "effectiveExitDate": "2027-02-11",
+          "lastActiveTier1Season": "2027 NACL (before the first stage)",
+          "successorTeamId": "tier2-nacl-complexity",
+          "note": "Riot Games ended direct university operation of teams in the covered circuits (Episode 134)."
         }
       ]
     }

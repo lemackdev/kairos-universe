@@ -1,0 +1,284 @@
+{
+  "id": "match-cs-official-kairos-fluxo-2027-02-08",
+  "slug": "match-cs-official-kairos-fluxo-2027-02-08",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "early-february-2027",
+  "competition": "cct-north-america-1-2027",
+  "season": null,
+  "teams": [
+    "kairos-cs-main",
+    "external-cs-team-fluxo"
+  ],
+  "scheduledDate": "2027-02-08",
+  "date": "2027-02-08",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-main",
+  "teamBId": "external-cs-team-fluxo",
+  "bestOf": 3,
+  "teamAScore": 1,
+  "teamBScore": 2,
+  "winnerTeamId": "external-cs-team-fluxo",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-130"
+  ],
+  "relatedPlayerIds": [
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "cameron-mold-ruiz",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan"
+  ],
+  "result": {
+    "opponentName": "Fluxo",
+    "opponentRoster": "exit, dav1deuS, zevy, kye, Ltz",
+    "stage": "Group D, round 1",
+    "games": [
+      {
+        "number": 1,
+        "map": "Cache",
+        "pickedBy": "Fluxo",
+        "kairosRounds": 2,
+        "opponentRounds": 13,
+        "roundsPlayed": 15,
+        "overtime": false,
+        "winnerTeamId": "external-cs-team-fluxo",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 9,
+            "deaths": 13,
+            "assists": 3,
+            "adr": 76.4
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 8,
+            "deaths": 13,
+            "assists": 2,
+            "adr": 63.1
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 7,
+            "deaths": 12,
+            "assists": 1,
+            "adr": 49.8
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 5,
+            "deaths": 14,
+            "assists": 3,
+            "adr": 45.2
+          },
+          {
+            "playerId": "cameron-mold-ruiz",
+            "displayName": "Mold",
+            "team": "kairos-cs-main",
+            "kills": 3,
+            "deaths": 14,
+            "assists": 2,
+            "adr": 32.7
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Overpass",
+        "pickedBy": "Kairos Gaming",
+        "kairosRounds": 13,
+        "opponentRounds": 5,
+        "roundsPlayed": 18,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "cameron-mold-ruiz",
+            "displayName": "Mold",
+            "team": "kairos-cs-main",
+            "kills": 20,
+            "deaths": 11,
+            "assists": 4,
+            "adr": 115.2
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 18,
+            "deaths": 8,
+            "assists": 3,
+            "adr": 100.6
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 15,
+            "deaths": 9,
+            "assists": 6,
+            "adr": 87.4
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 14,
+            "deaths": 9,
+            "assists": 6,
+            "adr": 84.7
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 11,
+            "deaths": 10,
+            "assists": 7,
+            "adr": 72.8
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "map": "Inferno",
+        "pickedBy": "decider",
+        "kairosRounds": 8,
+        "opponentRounds": 13,
+        "roundsPlayed": 21,
+        "overtime": false,
+        "winnerTeamId": "external-cs-team-fluxo",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 16,
+            "deaths": 15,
+            "assists": 4,
+            "adr": 81.6
+          },
+          {
+            "playerId": "cameron-mold-ruiz",
+            "displayName": "Mold",
+            "team": "kairos-cs-main",
+            "kills": 15,
+            "deaths": 18,
+            "assists": 3,
+            "adr": 80.1
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 13,
+            "deaths": 17,
+            "assists": 5,
+            "adr": 74.4
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 13,
+            "deaths": 17,
+            "assists": 5,
+            "adr": 69.3
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 11,
+            "deaths": 17,
+            "assists": 4,
+            "adr": 64.8
+          }
+        ]
+      }
+    ],
+    "seriesAggregate": [
+      {
+        "playerId": "owen-glacier-fletcher",
+        "displayName": "Glacier",
+        "team": "kairos-cs-main",
+        "kills": 41,
+        "deaths": 35,
+        "assists": 8,
+        "adr": 79.1
+      },
+      {
+        "playerId": "cameron-mold-ruiz",
+        "displayName": "Mold",
+        "team": "kairos-cs-main",
+        "kills": 38,
+        "deaths": 43,
+        "assists": 9,
+        "adr": 78.6
+      },
+      {
+        "playerId": "emiliano-moteconhuesillo-navarro",
+        "displayName": "MoteConHuesillo",
+        "team": "kairos-cs-main",
+        "kills": 36,
+        "deaths": 39,
+        "assists": 14,
+        "adr": 78.4
+      },
+      {
+        "playerId": "caleb-atlas-mercer",
+        "displayName": "Atlas",
+        "team": "kairos-cs-main",
+        "kills": 36,
+        "deaths": 39,
+        "assists": 13,
+        "adr": 73.6
+      },
+      {
+        "playerId": "vincente-flacogomez-galan",
+        "displayName": "FLACOGOMEZ",
+        "team": "kairos-cs-main",
+        "kills": 27,
+        "deaths": 41,
+        "assists": 14,
+        "adr": 62.0
+      }
+    ]
+  },
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_129_134_import/episode_130.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "canonStatus": "confirmed",
+  "confirmedFacts": [
+    "Fluxo beat Kairos Gaming 2-1 on 2027-02-08: Cache 13-2, Overpass 5-13, Inferno 13-8 (Fluxo rounds first).",
+    "It was the first official series in Kairos history; Zayn was the registered reserve and played no map."
+  ],
+  "unconfirmedDetails": [
+    "Individual statistics of the opponents are not established; no rating is given."
+  ],
+  "canonNotes": [
+    "Official CCT North America #1 series."
+  ]
+}

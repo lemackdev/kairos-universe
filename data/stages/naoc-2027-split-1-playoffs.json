@@ -1,0 +1,17 @@
+{
+  "id": "naoc-2027-split-1-playoffs",
+  "slug": "naoc-2027-split-1-playoffs",
+  "name": "Playoffs",
+  "continuityId": "kairos-universe",
+  "competitionId": "naoc-2027-split-1",
+  "seasonId": null,
+  "stageType": "stage",
+  "status": "planned",
+  "sourceIds": [
+    "source-canon-directive-naoc-2027"
+  ],
+  "canonStatus": "confirmed",
+  "mode": "lan",
+  "location": "New York City, New York, United States",
+  "teamsCount": 6
+}

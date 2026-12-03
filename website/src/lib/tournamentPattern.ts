@@ -44,3 +44,30 @@ export function buildTbdPattern(teamsCount: number) {
     playoffs: { title: "Playoffs", rounds },
   };
 }
+
+/**
+ * Which team holds each prize slot (slots ordered from 1st place down), from recorded results only.
+ * Group-stage exits fill the bottom slots once every group match is played; a played playoff series
+ * puts its loser in the slots of that round (final: 2nd and the winner 1st, semi-finals: 3rd-4th, and so on).
+ */
+export function prizeSlotTeams(
+  slots: number,
+  eliminatedInGroups: string[][],
+  playoffRounds: Array<Array<{ teamAId: string | null; teamBId: string | null; mapsA?: number | null; mapsB?: number | null }>>,
+): Array<string | null> {
+  const result: Array<string | null> = Array.from({ length: slots }, () => null);
+  // Every group's third place before every group's fourth place.
+  const exits = Array.from({ length: Math.max(0, ...eliminatedInGroups.map((group) => group.length)) }, (_, index) => eliminatedInGroups.flatMap((group) => group[index] ?? [])).flat();
+  exits.forEach((teamId, index) => { const slot = slots - exits.length + index; if (slot >= 0) result[slot] = teamId; });
+  for (const matches of playoffRounds) {
+    let next = matches.length;
+    for (const match of matches) {
+      if (!match.teamAId || !match.teamBId || typeof match.mapsA !== "number" || typeof match.mapsB !== "number" || match.mapsA === match.mapsB) continue;
+      const [winner, loser] = match.mapsA > match.mapsB ? [match.teamAId, match.teamBId] : [match.teamBId, match.teamAId];
+      if (next < slots) result[next] = loser;
+      next += 1;
+      if (matches.length === 1) result[0] = winner;
+    }
+  }
+  return result;
+}

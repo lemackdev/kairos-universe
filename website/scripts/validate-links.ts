@@ -50,11 +50,12 @@ for (const file of walk(sourceRoot)) {
 }
 
 const serialized = JSON.stringify(catalog);
-const publication = readJson<{ enabledTeams: string[] }>(path.join(websiteRoot, "kairospedia-publication.json"));
+const publication = readJson<{ enabledTeams: string[]; enabledOpenCircuitTeams?: string[] }>(path.join(websiteRoot, "kairospedia-publication.json"));
+const publishedTeamIds = [...publication.enabledTeams, ...(publication.enabledOpenCircuitTeams ?? [])];
 const teamFiles = readJson<string[]>(path.join(repositoryRoot, "index/teams.json"));
 for (const file of teamFiles) {
   const team = readJson<{ id: string }>(path.join(repositoryRoot, file));
-  if (!publication.enabledTeams.includes(team.id) && serialized.includes(team.id)) {
+  if (!publishedTeamIds.includes(team.id) && serialized.includes(team.id)) {
     throw new Error(`Hidden canonical entity leaked into catalog: ${team.id}`);
   }
 }

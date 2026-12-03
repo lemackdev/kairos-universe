@@ -5,7 +5,8 @@
   "sourceIds": [
     "source-canon-directive-2027-iem-dallas-invites",
     "source-episodes-115-118",
-    "source-episodes-119-128"
+    "source-episodes-119-128",
+    "source-episodes-129-134"
   ],
   "competitionId": "iem-dallas-2027",
   "competitionSlug": "iem-dallas-2027",
@@ -79,9 +80,8 @@
     }
   ],
   "notEstablished": [
-    "Only the results narrated in Episodes 125-128 (through 2027-02-07) are registered; the other group matches, the standings after them, qualification, playoff seeding, the bracket, the schedule and the prize distribution are not established.",
-    "Round-one matches Vitality x MIBR (Group A) and paiN Gaming x BC.Game (Group C) were played before 2027-02-05 but are not narrated; Episode 126 only implies paiN had one win.",
-    "Where an episode names the winner of a map without its score, the score is left unset and the group table shows round totals only for teams whose played series are all fully scored."
+    "The semi-final results and dates, the grand final, the champion and the prize distribution are not established.",
+    "Times of play are not established."
   ],
   "groupStage": {
     "format": "4 groups of 4",
@@ -126,10 +126,23 @@
             "teamAId": "external-cs-team-team-vitality",
             "teamBId": "external-cs-team-mibr",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
-            "roundsA": null,
-            "roundsB": null
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 26,
+            "roundsB": 9,
+            "date": "2027-02-04",
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 3
+              },
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 6
+              }
+            ]
           },
           {
             "round": 2,
@@ -138,8 +151,8 @@
             "format": "Bo3",
             "mapsA": 0,
             "mapsB": 2,
-            "roundsA": null,
-            "roundsB": null,
+            "roundsA": 20,
+            "roundsB": 26,
             "date": "2027-02-05",
             "maps": [
               {
@@ -149,8 +162,8 @@
               },
               {
                 "map": "Dust II",
-                "scoreA": null,
-                "scoreB": null
+                "scoreA": 11,
+                "scoreB": 13
               }
             ]
           },
@@ -187,20 +200,51 @@
             "teamAId": "external-cs-team-furia",
             "teamBId": "external-cs-team-team-vitality",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
-            "roundsA": null,
-            "roundsB": null
+            "mapsA": 0,
+            "mapsB": 2,
+            "roundsA": 12,
+            "roundsB": 26,
+            "date": "2027-02-08",
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 8,
+                "scoreB": 13
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 4,
+                "scoreB": 13
+              }
+            ]
           },
           {
             "round": 3,
             "teamAId": "external-cs-team-team-liquid",
             "teamBId": "external-cs-team-mibr",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
-            "roundsA": null,
-            "roundsB": null
+            "mapsA": 2,
+            "mapsB": 1,
+            "roundsA": 35,
+            "roundsB": 23,
+            "date": "2027-02-08",
+            "maps": [
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 4
+              },
+              {
+                "map": "Cache",
+                "scoreA": 9,
+                "scoreB": 13
+              },
+              {
+                "map": "Train",
+                "scoreA": 13,
+                "scoreB": 6
+              }
+            ]
           }
         ]
       },
@@ -269,40 +313,102 @@
             "teamAId": "external-cs-team-faze",
             "teamBId": "external-cs-team-falcons",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
-            "roundsA": null,
-            "roundsB": null
+            "mapsA": 0,
+            "mapsB": 2,
+            "roundsA": 10,
+            "roundsB": 26,
+            "date": "2027-02-07",
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 4,
+                "scoreB": 13
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 6,
+                "scoreB": 13
+              }
+            ]
           },
           {
             "round": 2,
             "teamAId": "external-cs-team-natus-vincere",
             "teamBId": "external-cs-team-legacy",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
-            "roundsA": null,
-            "roundsB": null
+            "mapsA": 2,
+            "mapsB": 1,
+            "roundsA": 33,
+            "roundsB": 24,
+            "date": "2027-02-07",
+            "maps": [
+              {
+                "map": "Cache",
+                "scoreA": 7,
+                "scoreB": 13
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 5
+              },
+              {
+                "map": "Train",
+                "scoreA": 13,
+                "scoreB": 6
+              }
+            ]
           },
           {
             "round": 3,
             "teamAId": "external-cs-team-legacy",
             "teamBId": "external-cs-team-falcons",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
-            "roundsA": null,
-            "roundsB": null
+            "mapsA": 1,
+            "mapsB": 2,
+            "roundsA": 23,
+            "roundsB": 30,
+            "date": "2027-02-09",
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 4
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 7,
+                "scoreB": 13
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 3,
+                "scoreB": 13
+              }
+            ]
           },
           {
             "round": 3,
             "teamAId": "external-cs-team-faze",
             "teamBId": "external-cs-team-natus-vincere",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
-            "roundsA": null,
-            "roundsB": null
+            "mapsA": 0,
+            "mapsB": 2,
+            "roundsA": 9,
+            "roundsB": 26,
+            "date": "2027-02-09",
+            "maps": [
+              {
+                "map": "Overpass",
+                "scoreA": 1,
+                "scoreB": 13
+              },
+              {
+                "map": "Train",
+                "scoreA": 8,
+                "scoreB": 13
+              }
+            ]
           }
         ]
       },
@@ -322,19 +428,19 @@
             "format": "Bo3",
             "mapsA": 1,
             "mapsB": 2,
-            "roundsA": null,
-            "roundsB": null,
+            "roundsA": 31,
+            "roundsB": 30,
             "date": "2027-02-04",
             "maps": [
               {
                 "map": "Train",
-                "scoreA": null,
-                "scoreB": null
+                "scoreA": 7,
+                "scoreB": 13
               },
               {
                 "map": "Nuke",
-                "scoreA": null,
-                "scoreB": null
+                "scoreA": 13,
+                "scoreB": 4
               },
               {
                 "map": "Cobblestone",
@@ -348,10 +454,23 @@
             "teamAId": "external-cs-team-pain-gaming",
             "teamBId": "external-cs-team-bc-game",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
-            "roundsA": null,
-            "roundsB": null
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 26,
+            "roundsB": 14,
+            "date": "2027-02-04",
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 5
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 9
+              }
+            ]
           },
           {
             "round": 2,
@@ -360,8 +479,8 @@
             "format": "Bo3",
             "mapsA": 1,
             "mapsB": 2,
-            "roundsA": null,
-            "roundsB": null,
+            "roundsA": 30,
+            "roundsB": 35,
             "date": "2027-02-05",
             "maps": [
               {
@@ -376,8 +495,8 @@
               },
               {
                 "map": "Nuke",
-                "scoreA": null,
-                "scoreB": null
+                "scoreA": 9,
+                "scoreB": 13
               }
             ]
           },
@@ -409,20 +528,51 @@
             "teamAId": "external-cs-team-m80",
             "teamBId": "external-cs-team-pain-gaming",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
-            "roundsA": null,
-            "roundsB": null
+            "mapsA": 1,
+            "mapsB": 2,
+            "roundsA": 32,
+            "roundsB": 36,
+            "date": "2027-02-08",
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 5,
+                "scoreB": 13
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 7
+              },
+              {
+                "map": "Train",
+                "scoreA": 14,
+                "scoreB": 16
+              }
+            ]
           },
           {
             "round": 3,
             "teamAId": "external-cs-team-astralis",
             "teamBId": "external-cs-team-bc-game",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
-            "roundsA": null,
-            "roundsB": null
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 26,
+            "roundsB": 10,
+            "date": "2027-02-08",
+            "maps": [
+              {
+                "map": "Cobblestone",
+                "scoreA": 13,
+                "scoreB": 2
+              },
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 8
+              }
+            ]
           }
         ]
       },
@@ -442,8 +592,8 @@
             "format": "Bo3",
             "mapsA": 2,
             "mapsB": 1,
-            "roundsA": null,
-            "roundsB": null,
+            "roundsA": 35,
+            "roundsB": 34,
             "date": "2027-02-06",
             "maps": [
               {
@@ -458,8 +608,8 @@
               },
               {
                 "map": "Train",
-                "scoreA": null,
-                "scoreB": null
+                "scoreA": 13,
+                "scoreB": 10
               }
             ]
           },
@@ -491,10 +641,23 @@
             "teamAId": "external-cs-team-spirit",
             "teamBId": "external-cs-team-aurora",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
-            "roundsA": null,
-            "roundsB": null
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 26,
+            "roundsB": 11,
+            "date": "2027-02-07",
+            "maps": [
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 3
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 8
+              }
+            ]
           },
           {
             "round": 2,
@@ -524,20 +687,51 @@
             "teamAId": "external-cs-team-mouz",
             "teamBId": "external-cs-team-aurora",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
-            "roundsA": null,
-            "roundsB": null
+            "mapsA": 2,
+            "mapsB": 1,
+            "roundsA": 32,
+            "roundsB": 27,
+            "date": "2027-02-09",
+            "maps": [
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 5
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 6,
+                "scoreB": 13
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 9
+              }
+            ]
           },
           {
             "round": 3,
             "teamAId": "external-cs-team-spirit",
             "teamBId": "external-cs-team-g2-esports",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
-            "roundsA": null,
-            "roundsB": null
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 26,
+            "roundsB": 6,
+            "date": "2027-02-09",
+            "maps": [
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 0
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 6
+              }
+            ]
           }
         ]
       }
@@ -554,20 +748,90 @@
         "name": "Quarter-finals",
         "matches": [
           {
-            "teamAId": null,
-            "teamBId": null
+            "teamAId": "external-cs-team-team-vitality",
+            "teamBId": "external-cs-team-astralis",
+            "mapsA": 2,
+            "mapsB": 0,
+            "date": "2027-02-10",
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 4
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 7
+              }
+            ]
           },
           {
-            "teamAId": null,
-            "teamBId": null
+            "teamAId": "external-cs-team-falcons",
+            "teamBId": "external-cs-team-spirit",
+            "mapsA": 2,
+            "mapsB": 1,
+            "date": "2027-02-11",
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 7
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 7,
+                "scoreB": 13
+              },
+              {
+                "map": "Train",
+                "scoreA": 13,
+                "scoreB": 9
+              }
+            ]
           },
           {
-            "teamAId": null,
-            "teamBId": null
+            "teamAId": "external-cs-team-pain-gaming",
+            "teamBId": "external-cs-team-natus-vincere",
+            "mapsA": 2,
+            "mapsB": 0,
+            "date": "2027-02-11",
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 11
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 4
+              }
+            ]
           },
           {
-            "teamAId": null,
-            "teamBId": null
+            "teamAId": "external-cs-team-mouz",
+            "teamBId": "external-cs-team-furia",
+            "mapsA": 1,
+            "mapsB": 2,
+            "date": "2027-02-10",
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 6
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 3,
+                "scoreB": 13
+              },
+              {
+                "map": "Train",
+                "scoreA": 14,
+                "scoreB": 16
+              }
+            ]
           }
         ],
         "matchFormat": "Bo3"
@@ -576,12 +840,12 @@
         "name": "Semi-finals",
         "matches": [
           {
-            "teamAId": null,
-            "teamBId": null
+            "teamAId": "external-cs-team-team-vitality",
+            "teamBId": "external-cs-team-falcons"
           },
           {
-            "teamAId": null,
-            "teamBId": null
+            "teamAId": "external-cs-team-pain-gaming",
+            "teamBId": "external-cs-team-furia"
           }
         ],
         "matchFormat": "Bo3"

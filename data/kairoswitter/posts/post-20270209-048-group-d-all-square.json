@@ -1,0 +1,28 @@
+{
+  "id": "post-20270209-048",
+  "slug": "group-d-all-square",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "Four teams at 1-1 in Group D. Tomorrow it’s us against BetBoom and Fluxo against Imperial. Win and you’re in.",
+  "postedAt": "2027-02-09T15:16",
+  "timeZone": "PT",
+  "storyDate": "2027-02-09",
+  "episodeIds": [
+    "episode-131"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "cct-north-america-1-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

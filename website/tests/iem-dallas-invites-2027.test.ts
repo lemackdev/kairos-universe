@@ -58,7 +58,7 @@ describe("IEM Dallas 2027 invited teams", () => {
       }
     }
     const played = invites.groupStage!.groups.flatMap((group) => group.matches!.filter((match) => match.mapsA !== null));
-    expect(played).toHaveLength(11);
+    expect(played).toHaveLength(24);
     expect(invites.status).toBe("in-progress");
   });
 
@@ -69,15 +69,14 @@ describe("IEM Dallas 2027 invited teams", () => {
     const mibrFuria = find("mibr", "furia");
     expect([mibrFuria.teamAId, mibrFuria.mapsA, mibrFuria.mapsB, mibrFuria.roundsA, mibrFuria.roundsB]).toEqual(["external-cs-team-mibr", 1, 2, 30, 37]);
     const vitalityLiquid = find("team-vitality", "team-liquid");
-    expect([vitalityLiquid.mapsA, vitalityLiquid.mapsB, vitalityLiquid.roundsA]).toEqual([0, 2, null]);
-    expect(vitalityLiquid.maps![1]).toEqual({ map: "Dust II", scoreA: null, scoreB: null });
+    expect([vitalityLiquid.mapsA, vitalityLiquid.mapsB, vitalityLiquid.roundsA]).toEqual([0, 2, 20]);
+    expect(vitalityLiquid.maps![1]).toEqual({ map: "Dust II", scoreA: 11, scoreB: 13 });
     const mouzG2 = find("mouz", "g2-esports");
     expect([mouzG2.mapsA, mouzG2.mapsB, mouzG2.roundsA, mouzG2.roundsB]).toEqual([0, 2, 7, 26]);
     const groupA = invites.groupStage!.groups[0]!;
     const rows = groupStandings(groupA, (id) => id);
-    expect(rows[0]).toMatchObject({ teamId: "external-cs-team-furia", wins: 2, losses: 0 });
-    expect(rows.find((row) => row.teamId === "external-cs-team-team-liquid")).toMatchObject({ wins: 0, losses: 2, roundsKnown: false });
-    expect(rows.find((row) => row.teamId === "external-cs-team-furia")!.roundsKnown).toBe(true);
+    expect(rows[0]).toMatchObject({ teamId: "external-cs-team-team-vitality", wins: 3, losses: 0 });
+    expect(rows[1]).toMatchObject({ teamId: "external-cs-team-furia", wins: 2, losses: 1, roundsKnown: true });
   });
 
   it("derives standings from entered match results", () => {
@@ -91,11 +90,13 @@ describe("IEM Dallas 2027 invited teams", () => {
     expect(rows[3]).toMatchObject({ wins: 0, losses: 1, roundDiff: -12 });
   });
 
-  it("has an empty single-elimination playoff bracket for the eight advancing teams", () => {
+  it("fills the quarter-finals and semi-final pairings and leaves the grand final open", () => {
     const rounds = invites.playoffs!.rounds;
     expect(rounds.map((round) => [round.name, round.matches.length])).toEqual([["Quarter-finals", 4], ["Semi-finals", 2], ["Grand final", 1]]);
     expect(rounds.map((round) => round.matchFormat)).toEqual(["Bo3", "Bo3", "Bo5"]);
-    for (const match of rounds.flatMap((round) => round.matches)) expect([match.teamAId, match.teamBId]).toEqual([null, null]);
+    for (const match of rounds[0]!.matches) expect(Math.max(match.mapsA!, match.mapsB!)).toBe(2);
+    for (const match of rounds[1]!.matches) expect([match.teamAId !== null, match.mapsA ?? null]).toEqual([true, null]);
+    expect([rounds[2]!.matches[0]!.teamAId, rounds[2]!.matches[0]!.teamBId]).toEqual([null, null]);
   });
 
   it("never states why a team was invited", () => {

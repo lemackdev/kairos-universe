@@ -1251,6 +1251,13 @@ body:has(.wikiGrid) { background: var(--paper-muted); }
   color: var(--ink);
 }
 
+.calendarRowDetail {
+  margin: -0.2rem 0 0.4rem 1.05rem;
+  color: var(--ink-soft);
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+
 .calendarRowLink:hover .calendarRowName {
   text-decoration: underline;
 }

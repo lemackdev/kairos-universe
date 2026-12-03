@@ -1,0 +1,99 @@
+{
+  "id": "episode-130",
+  "slug": "episode-130",
+  "episodeNumber": 130,
+  "title": "O Primeiro Round",
+  "historicalTitle": "O Primeiro Round",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "early-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-08",
+  "datePrecision": "exact",
+  "publicationOrder": 130,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "caleb-atlas-mercer",
+  "divisions": [
+    "Counter-Strike"
+  ],
+  "locations": [
+    "Austin, Texas"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "emily-chen",
+    "arthur-fletcher",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "caleb-atlas-mercer",
+    "cameron-mold-ruiz",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "zayn-parkinglot-haddad",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy"
+  ],
+  "summary": "Monday 2027-02-08 in Austin. Kairos Gaming plays the first official series in its history and loses 1-2 to Fluxo (Cache 2-13, Overpass 13-5, Inferno 8-13). Caleb gives the first official interview; the Academy Green watches from the stands; Imperial beats BetBoom 2-0; Arthur watches from hospital.",
+  "keyEvents": [
+    "10:46 — Adrian tells the five starters to enjoy their first official match; Luk gives the five-minute call.",
+    "11:18 — Cache (Fluxo pick): 11-1 at half time, 13-2 Fluxo.",
+    "12:31 — Overpass (Kairos pick): 9-3 at half time, 13-5 Kairos.",
+    "13:47 — Inferno: 7-5 Fluxo at half time, 13-8 Fluxo.",
+    "15:12 — Caleb gives Kairos Gaming's first official interview.",
+    "16:04 — Imperial 2-0 BetBoom (Nuke 13-9, Train 13-4).",
+    "17:26 — Without a Roof loses 0-2 to Ninjas in Pyjamas.",
+    "20:36 — Arthur calls Owen: he is not disappointed, and wants the next one won.",
+    "23:16 — The Main commits to try to win together the next day."
+  ],
+  "consequences": [
+    "Kairos Gaming is 0-1 in CCT Group D."
+  ],
+  "canonIntroduced": [
+    "First official Kairos match: Fluxo 2-1 Kairos Gaming (2027-02-08).",
+    "Full CCT round-one results."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-129"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "CCT teams and players are real-world references; every result is fictional-canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_129_134_import/episode_130.txt",
+      "locator": "Episódio 130 — O Primeiro Round",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Fluxo beat Kairos Gaming 2-1 on 2027-02-08.",
+    "Zayn was the registered reserve and played no map.",
+    "Imperial beat BetBoom 2-0."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

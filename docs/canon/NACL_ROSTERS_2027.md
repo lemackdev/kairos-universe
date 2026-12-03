@@ -87,3 +87,7 @@ NRG, Maryville University and Winthrop University are closed.
 
 No contract, signing date, salary, rating, result or announcement date is
 established.
+
+## Update 2027-02-11 (Episode 134)
+
+TSM takes over Maryville University, CLG the University of Mississippi and Complexity Winthrop University. By author directive all players transfer; the lineups listed above under the university names are now those of TSM, CLG and Complexity.

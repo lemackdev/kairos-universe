@@ -1,0 +1,16 @@
+{
+  "id": "source-canon-directive-naoc-2027",
+  "slug": "source-canon-directive-naoc-2027",
+  "continuityId": "kairos-universe",
+  "sourceType": "canon-document",
+  "title": "Author directive: North American Open Circuit 2027",
+  "path": "docs/canon/NAOC_2027.md",
+  "locator": "Author-confirmed canon directive",
+  "publicLabel": "Kairos Universe canon directive: North American Open Circuit 2027",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "notes": [
+    "This is a direct author-confirmed canon directive, not sourced from episode prose.",
+    "It establishes no announcement date, results, rankings, statistics, dates or prize pools."
+  ]
+}

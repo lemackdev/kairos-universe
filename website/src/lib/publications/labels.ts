@@ -1,3 +1,4 @@
+import { formatDate } from "@/lib/formatting/date";
 import type {
   ArticleType,
   PublicationClassification,
@@ -57,18 +58,10 @@ export const classificationNotes: Record<PublicationClassification, string> = {
 
 const ISO = /^(\d{4})-(\d{2})-(\d{2})$/;
 
-/** "3 November 2026". Returns the input unchanged for TBD or malformed values. */
+/** dd-mm-yyyy. Returns the input unchanged for malformed values. */
 export function formatLongDate(value: string | null | undefined): string {
-  if (!value) return "Date to be determined";
-  const match = ISO.exec(value);
-  if (!match) return value === "TBD" ? "Date to be determined" : value;
-  const date = new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])));
-  return date.toLocaleDateString("en-GB", {
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-    timeZone: "UTC",
-  });
+  if (!value || value === "TBD") return "Date to be determined";
+  return formatDate(value);
 }
 
 export function formatMonthYear(value: string): string {
@@ -78,15 +71,7 @@ export function formatMonthYear(value: string): string {
   return date.toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
 }
 
-/** "3 Nov 2026" for tight columns. */
+/** dd-mm-yyyy for tight columns. */
 export function formatShortDate(value: string): string {
-  const match = ISO.exec(value);
-  if (!match) return "Undated";
-  const date = new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])));
-  return date.toLocaleDateString("en-GB", {
-    day: "numeric",
-    month: "short",
-    year: "numeric",
-    timeZone: "UTC",
-  });
+  return ISO.test(value) ? formatDate(value) : "Undated";
 }

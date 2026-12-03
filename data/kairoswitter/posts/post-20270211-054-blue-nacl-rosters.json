@@ -1,0 +1,28 @@
+{
+  "id": "post-20270211-054",
+  "slug": "blue-nacl-rosters",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-lol-academy-blue",
+  "text": "Three familiar rosters will wear new colors in the NACL. Maryville’s players move to TSM, Ole Miss’s to CLG, and Winthrop’s to Complexity. See you on the Rift.",
+  "postedAt": "2027-02-11T10:06",
+  "timeZone": "PT",
+  "storyDate": "2027-02-11",
+  "episodeIds": [
+    "episode-134"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-academy-blue"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "lcs-tier-2-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

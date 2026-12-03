@@ -34,6 +34,7 @@ export interface RawOrganization {
   type?: string;
   status: string;
   headquarters?: LocationRecord;
+  description?: string;
   parentOrganization?: {
     id: string;
     name: string;
@@ -103,6 +104,8 @@ export interface RawPlayer {
   nationality: string;
   nationalities?: string[];
   city: string;
+  birthPlace?: LocationRecord;
+  referenceAge?: { age: number; asOf: string };
   currentResidence?: LocationRecord;
   homeTown?: LocationRecord;
   dateOfBirth: string;
@@ -173,6 +176,9 @@ export interface RawCharacter {
 }
 
 export interface RawCompetition {
+  abbreviation?: string;
+  seasonYear?: number;
+  splitNumber?: number;
   id: string;
   slug: string;
   name: string;

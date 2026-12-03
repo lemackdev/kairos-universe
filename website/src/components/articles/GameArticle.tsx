@@ -3,7 +3,7 @@ import { CsRoleIcons } from "@/components/CsRoleIcons";
 import { RoleIcon } from "@/components/RoleIcon";
 
 import { EpisodeReferenceList } from "@/components/EpisodeReferenceList";
-import type { GameView, PlayerView, TeamView } from "@/types/catalog";
+import type { CompetitionView, GameView, PlayerView, TeamView } from "@/types/catalog";
 import { ArticleInfobox, ArticleSection, WikiArticle, WikiTable } from "./WikiArticle";
 
 const sections = [
@@ -15,8 +15,9 @@ const sections = [
   { id: "episodes", title: "Relevant Episodes" },
 ];
 
-export function GameArticle({ game, teams, players, nextMilestone }: {
+export function GameArticle({ game, teams, players, nextMilestone, openCircuit }: {
   game: GameView; teams: TeamView[]; players: PlayerView[]; nextMilestone: string;
+  openCircuit?: { teams: TeamView[]; splits: CompetitionView[] };
 }) {
   const officialMatchCount = teams.reduce((count, team) => count + team.officialMatchCount, 0);
   return <WikiArticle title={game.name} kind="Games" game="Kairos Universe" sections={sections}
@@ -50,6 +51,11 @@ export function GameArticle({ game, teams, players, nextMilestone }: {
         ] }))} />
     </ArticleSection>
     <ArticleSection {...sections[4]!}>
+      {openCircuit && <>
+        <h3>North American Open Circuit (Tier 3)</h3>
+        <ul>{openCircuit.splits.map((split) => <li key={split.id}><Link href={`/wiki/competitions/${split.slug}`}>{split.name}</Link> (planned)</li>)}</ul>
+        <p>{openCircuit.teams.map((team, index) => <span key={team.id}>{index > 0 && ", "}<Link href={`/wiki/teams/${team.slug}`}>{team.name}</Link></span>)}</p>
+      </>}
       <p>Intended competition is not confirmed participation. The next competitive milestone is {nextMilestone}.</p>
       <p>{officialMatchCount === 0 ? "No official matches recorded for the published Kairos teams." : `${officialMatchCount} official team-match records are published.`}</p>
     </ArticleSection>

@@ -4,14 +4,15 @@
   "continuityId": "kairos-universe",
   "name": "CCT North America #1",
   "gameId": "game-counter-strike",
-  "status": "planned",
+  "status": "active",
   "seasonIds": [],
   "sourceIds": [
     "source-canon-directive-2027-competitive-calendar",
-    "source-episodes-115-118"
+    "source-episodes-115-118",
+    "source-episodes-129-134"
   ],
   "canonStatus": "confirmed",
-  "overview": "A 2027 Counter-Strike Tier 2 event with sixteen invited teams, drawn at random into four groups of four. The two best teams of each group advance to a single-elimination playoff bracket. The match schedule and results have not been confirmed yet.",
+  "overview": "A 2027 Counter-Strike Tier 2 LAN in Austin with sixteen invited teams in four groups of four; the two best of each group reach a single-elimination playoff. The group stage ran from 2027-02-08 to 2027-02-10 and the playoffs began on 2027-02-11, when Kairos Gaming went out in the quarter-final against Ninjas in Pyjamas.",
   "format": [
     "16 teams participate",
     "Group stage: 4 groups of 4, drawn at random",
@@ -24,7 +25,7 @@
   "startDate": "2027-02-08",
   "endDate": "2027-02-15",
   "prizePool": "USD 100,000",
-  "participantTeamIds": [],
+  "participantTeamIds": ["kairos-cs-main"],
   "rulesetIds": [
     "counter-strike-global-map-pool"
   ],
@@ -62,7 +63,7 @@
     {
       "place": "5th-8th",
       "prize": "USD 4,000",
-      "teamId": "TBD"
+      "teamId": "kairos-cs-main"
     },
     {
       "place": "5th-8th",

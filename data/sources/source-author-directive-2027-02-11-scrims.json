@@ -1,0 +1,17 @@
+{
+  "id": "source-author-directive-2027-02-11-scrims",
+  "slug": "source-author-directive-2027-02-11-scrims",
+  "continuityId": "kairos-universe",
+  "sourceType": "structured-canon-record",
+  "title": "Author directive: 2027-02-11 League scrims, NACL transfers and Riot article",
+  "path": "data/sources/source-author-directive-2027-02-11-scrims.json",
+  "locator": "Author answers given while Episodes 129-134 were canonized",
+  "publicLabel": "Kairos Universe author directive, February 2027",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "notes": [
+    "Episode 134 gives no score for Kairos Main against Shopify Rebellion; the author supplied it: private Fearless Draft MD3, Main 2-0 Shopify Rebellion, Blue 2-0 Dorado Gaming, White 0-2 Blue Otter, with the Game 1 box score of the Main series (19-8, 28 minutes).",
+    "All players of Maryville University, University of Mississippi and Winthrop University transfer to TSM, CLG and Complexity respectively.",
+    "The Riot Games announcement of Episode 134 is also published as an article on the Publications page."
+  ]
+}

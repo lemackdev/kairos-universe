@@ -32,7 +32,7 @@ describe("Kairoswitter", () => {
 
   it("keeps the images the posts ask for accessible and shows only the ones that exist", () => {
     const requested = readRawPosts().filter(post => post.media);
-    expect(requested).toHaveLength(17);
+    expect(requested).toHaveLength(38);
     for (const post of requested) expect(post.media!.alt.trim().length).toBeGreaterThan(0);
     const shown = catalog.kairoswitter!.posts.filter(post => post.media);
     for (const post of shown) expect(fs.existsSync(path.join(root, "website/public", post.media!.src))).toBe(true);

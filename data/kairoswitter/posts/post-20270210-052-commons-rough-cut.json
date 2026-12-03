@@ -1,0 +1,34 @@
+{
+  "id": "post-20270210-052",
+  "slug": "commons-rough-cut",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "cole-june-mercer",
+  "text": "Kite kept playing while Luma went through his photos and I worked on the cut. I think we just found the music for Seven Days Before.",
+  "postedAt": "2027-02-10T21:22",
+  "timeZone": "PT",
+  "storyDate": "2027-02-10",
+  "episodeIds": [
+    "episode-133"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-academy-white",
+    "kairos-lol-academy-blue"
+  ],
+  "relatedPlayerIds": [
+    "owen-kite-hughes",
+    "ryan-luma-chen"
+  ],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": [],
+  "media": {
+    "src": "/kairoswitter/media/june-music-room-pov.png",
+    "alt": "Over June’s open laptop, Luma holds out his camera to show a sunset photo while Kite plays the digital piano."
+  }
+}

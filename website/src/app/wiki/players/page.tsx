@@ -7,6 +7,8 @@ import { NationalityFlags } from "@/components/NationalityFlags";
 import { PageHeader } from "@/components/PageHeader";
 import { RoleIcon } from "@/components/RoleIcon";
 import { BrandLogo } from "@/components/UniformPanel";
+import { orgEmblem } from "@/components/OrgLogo";
+import { hasPortrait } from "@/components/PlayerPortrait";
 import { getCatalog } from "@/lib/canon/server";
 import styles from "./players.module.css";
 
@@ -26,10 +28,11 @@ function directoryRole(role: string, isCs: boolean) {
 
 export default function PlayersPage() {
   const catalog = getCatalog();
-  const teams = catalog.teams
-    .map((team) => ({ team, players: catalog.players.filter((player) => player.currentTeamId === team.id) }))
+  const allPlayers = [...catalog.players, ...catalog.openCircuit.players];
+  const teams = [...catalog.teams, ...catalog.openCircuit.teams]
+    .map((team) => ({ team, players: allPlayers.filter((player) => player.currentTeamId === team.id) }))
     .filter((entry) => entry.players.length > 0);
-  const total = catalog.players.length;
+  const total = allPlayers.length;
 
   return (
     <>
@@ -37,7 +40,7 @@ export default function PlayersPage() {
       <PageHeader
         eyebrow={`${total} players`}
         title="Players"
-        description="Every published Kairos player, grouped by the roster they play on."
+        description="Kairos players and the North American Open Circuit players, grouped by the roster they play on."
         compact
       />
       {teams.map(({ team, players }) => {
@@ -48,7 +51,7 @@ export default function PlayersPage() {
         return (
           <section className={styles.team} key={team.id} aria-labelledby={`team-${team.id}`}>
             <div className={styles.teamHead}>
-              <span className={styles.teamLogo}><BrandLogo organizationId={team.organizationId} teamId={team.id} width={40} /></span>
+              <span className={styles.teamLogo}>{team.organizationId === "kairos-esports" ? <BrandLogo organizationId={team.organizationId} teamId={team.id} width={40} /> : orgEmblem(team.organizationId, team.name, 40) ?? <strong>{team.shortName.slice(0, 2)}</strong>}</span>
               <div className={styles.teamTitle}>
                 <h2 id={`team-${team.id}`}>{team.name}</h2>
                 <p className={styles.teamMeta}>{team.gameName}{team.headCoachName ? ` \u00B7 Coach ${team.headCoachName}` : ""} &middot; {players.length} players</p>
@@ -59,7 +62,9 @@ export default function PlayersPage() {
               {sorted.map((player) => (
                 <Link className={styles.player} href={`/wiki/players/${player.slug}`} key={player.id}>
                   <span className={styles.photo}>
-                    <Image src={`/portraits/${player.id}.png`} alt="" fill sizes="(max-width: 640px) 45vw, (max-width: 1100px) 30vw, 230px" />
+                    {hasPortrait(player.id)
+                      ? <Image src={`/portraits/${player.id}.png`} alt="" fill sizes="(max-width: 640px) 45vw, (max-width: 1100px) 30vw, 230px" />
+                      : <span className={styles.monogram} aria-hidden="true">{player.nickname.slice(0, 2)}</span>}
                     {player.isCaptain && <span className={styles.captain}>Captain</span>}
                   </span>
                   <span className={styles.info}>

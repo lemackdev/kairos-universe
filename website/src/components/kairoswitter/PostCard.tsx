@@ -1,3 +1,4 @@
+import { formatDate } from "@/lib/formatting/date";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -5,12 +6,9 @@ import type { KairoswitterAccount, KairoswitterPost } from "@/types/kairoswitter
 import { BrandLogo } from "@/components/UniformPanel";
 import styles from "./Kairoswitter.module.css";
 
-const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-
 export function formatPostTime(post: Pick<KairoswitterPost, "postedAt" | "timeZone">) {
   const [date, time] = post.postedAt.split("T");
-  const [year, month, day] = date!.split("-");
-  return `${time} ${post.timeZone} · ${Number(day)} ${months[Number(month) - 1]} ${year}`;
+  return `${time} ${post.timeZone} · ${formatDate(date)}`;
 }
 
 export function Avatar({ account, size = 44 }: { account: KairoswitterAccount; size?: number }) {

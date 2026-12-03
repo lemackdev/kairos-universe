@@ -1,0 +1,30 @@
+{
+  "id": "post-20270210-049",
+  "slug": "nuke-for-quarters",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "WE’RE IN QUARTERS. From a 5-13 loss on Cache to a 16-14 overtime win on Nuke. @p4rking_l0t_zayn had 56 kills across three maps in his pro debut. GG BetBoom.",
+  "postedAt": "2027-02-10T13:24",
+  "timeZone": "PT",
+  "storyDate": "2027-02-10",
+  "episodeIds": [
+    "episode-132"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [
+    "zayn-parkinglot-haddad"
+  ],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "cct-north-america-1-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

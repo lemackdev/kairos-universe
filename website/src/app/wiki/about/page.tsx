@@ -1,3 +1,4 @@
+import { formatDate } from "@/lib/formatting/date";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Link from "next/link";
 import { PageHeader } from "@/components/PageHeader";
@@ -35,7 +36,7 @@ export default function AboutPage() {
           <div className="featureCard">
             <h3>Narrative date</h3>
             <p className="muted">
-              Current profiles resolve against {metadata.currentNarrativeDate},
+              Current profiles resolve against {formatDate(metadata.currentNarrativeDate)},
               the machine-readable Kairos story date.
             </p>
           </div>

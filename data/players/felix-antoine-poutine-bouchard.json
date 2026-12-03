@@ -1,0 +1,65 @@
+{
+  "id": "felix-antoine-poutine-bouchard",
+  "slug": "felix-antoine-poutine-bouchard",
+  "realName": "Félix-Antoine Bouchard",
+  "nickname": "Poutine",
+  "historicalAliases": [],
+  "nationality": "Canadian",
+  "nationalities": [
+    "Canadian"
+  ],
+  "city": "TBD",
+  "birthPlace": {
+    "city": "Trois-Rivières",
+    "region": "Québec",
+    "country": "Canada"
+  },
+  "dateOfBirth": "TBD",
+  "ageAtCurrentStoryDate": 18,
+  "referenceAge": {
+    "age": 18,
+    "asOf": "2027-02"
+  },
+  "game": "League of Legends",
+  "role": "Jungle",
+  "currentTeam": "boreal-gaming-lol",
+  "rosterLevel": "tier-3",
+  "status": "active",
+  "isCaptain": null,
+  "firstAppearance": "TBD",
+  "joinedKairos": "TBD",
+  "contract": null,
+  "personality": "TBD",
+  "playstyle": "TBD",
+  "strengths": [],
+  "weaknesses": [],
+  "inspirations": [],
+  "objectives": [],
+  "insecurities": [],
+  "relationships": [],
+  "careerHistory": [
+    {
+      "organizationId": "boreal-gaming",
+      "teamId": "boreal-gaming-lol",
+      "status": "active",
+      "joinedKairos": "TBD",
+      "firstProfessionalTeam": "TBD"
+    }
+  ],
+  "individualTimeline": [],
+  "statistics": {},
+  "achievements": [],
+  "trivia": [],
+  "confirmedFacts": [
+    "Félix-Antoine Bouchard, known as Poutine, is the Jungle player of Boréal Gaming in the 2027 North American Open Circuit.",
+    "The player is 18 as of February 2027.",
+    "The player was born in Trois-Rivières, Québec, Canada.",
+    "Confirmed nationalities: Canadian."
+  ],
+  "unconfirmedDetails": [
+    "Exact birth date, contract dates, salary, signing date, residence, biography, personality, champion pool, captaincy and first professional appearance are TBD."
+  ],
+  "canonNotes": [
+    "The reference age is confirmed without a birth date; no birth date may be derived from it."
+  ]
+}

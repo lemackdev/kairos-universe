@@ -1,0 +1,30 @@
+{
+  "id": "post-20270209-046",
+  "slug": "first-series-win-imperial",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "First series win. Imperial had us down 4-10 on Train. @KG_FLACOGOMEZ won the 1v2 for overtime, we closed it 16-13, then took Overpass 13-4. GG Imperial.",
+  "postedAt": "2027-02-09T12:35",
+  "timeZone": "PT",
+  "storyDate": "2027-02-09",
+  "episodeIds": [
+    "episode-131"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [
+    "vincente-flacogomez-galan"
+  ],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "cct-north-america-1-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

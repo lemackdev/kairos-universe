@@ -1,0 +1,23 @@
+{
+  "id": "tobin-aisle-mackenzie-rainfield-collective-lol",
+  "slug": "tobin-aisle-mackenzie-rainfield-collective-lol",
+  "continuityId": "kairos-universe",
+  "playerId": "tobin-aisle-mackenzie",
+  "organizationId": "rainfield-collective",
+  "teamId": "rainfield-collective-lol",
+  "gameId": "game-league-of-legends",
+  "roleId": "role-support",
+  "rosterStatus": "active",
+  "isCaptain": false,
+  "isStarter": true,
+  "joinedDate": "TBD",
+  "leftDate": null,
+  "datePrecision": "unknown",
+  "announcementDate": "TBD",
+  "effectiveDate": "TBD",
+  "endReason": null,
+  "sourceIds": [
+    "source-canon-directive-naoc-2027"
+  ],
+  "canonStatus": "confirmed"
+}

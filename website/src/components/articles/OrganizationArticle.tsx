@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ManagementTable } from "@/components/ManagementTable";
 import { SourceList } from "@/components/SourceList";
 import { BrandLogo } from "@/components/UniformPanel";
-import type { OrganizationView, TeamView } from "@/types/catalog";
+import type { CompetitionView, OrganizationView, TeamView } from "@/types/catalog";
 import { ArticleInfobox, ArticleSection, WikiArticle, WikiTable } from "./WikiArticle";
 
 const sections = [
@@ -15,7 +15,7 @@ const sections = [
   { id: "sources", title: "Sources" },
 ];
 
-export function OrganizationArticle({ organization, teams }: { organization: OrganizationView; teams: TeamView[] }) {
+export function OrganizationArticle({ organization, teams, openCircuit }: { organization: OrganizationView; teams: TeamView[]; openCircuit?: { teams: CompetitionView["participants"]; splits: CompetitionView[] } }) {
   const location = organization.headquarters;
   const headquarters = location ? [location.city, location.region, location.country].filter(Boolean).join(", ") : "TBD";
   const information = [
@@ -46,6 +46,7 @@ export function OrganizationArticle({ organization, teams }: { organization: Org
             team.rosterLevel,
           ] }))} />
       )) : <p>No teams published.</p>}
+      {openCircuit?.teams.map((team) => <p key={team.id}><Link href={`/wiki/teams/${team.slug}`}>{team.name}</Link> is the Tier 3 representative in the {openCircuit.splits.map((split, index) => <span key={split.id}>{index > 0 && " and "}<Link href={`/wiki/competitions/${split.slug}`}>{split.name}</Link></span>)}.</p>)}
     </ArticleSection>
     <ArticleSection {...sections[3]!}>
       <ManagementTable staff={organization.management.filter((person) => person.division === "TBD" || person.division === "Executive")} showDivision={false} />

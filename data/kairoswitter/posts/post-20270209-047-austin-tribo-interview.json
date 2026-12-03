@@ -1,0 +1,34 @@
+{
+  "id": "post-20270209-047",
+  "slug": "austin-tribo-interview",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "vincente-flacogomez-galan",
+  "text": "Ganhar aquele 1v2 na Train e levar o jogo pro overtime já teria feito meu dia. Aí acabou o jogo e lá estavam o Liminha e o bt0 com o microfone. Valeu a todo mundo que torceu pela gente. Essa última parte eu fiz questão de falar em português.",
+  "postedAt": "2027-02-09T12:58",
+  "timeZone": "PT",
+  "storyDate": "2027-02-09",
+  "episodeIds": [
+    "episode-131"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "cct-north-america-1-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": [
+    "Episode 131 establishes the post-Imperial interview in English with a Portuguese sign-off. Liminha and bt0 appear in this fictional scene at the author's request."
+  ],
+  "media": {
+    "src": "/kairoswitter/media/austin-tribo-interview.png",
+    "alt": "In the Kairos Universe, Liminha and bt0 interview FLACOGOMEZ in his black and gold Kairos jersey after the Imperial series in Austin."
+  }
+}

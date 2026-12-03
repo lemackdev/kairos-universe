@@ -37,10 +37,11 @@ describe("initial Kairospedia publication", () => {
     expect(fourOhFour?.isCaptain).toBe(false);
   });
 
-  it("publishes private-scrim matches as practice/unofficial only, plus no statistics, external organizations, or hidden teams", () => {
+  it("publishes scrims as practice and only the enabled series as official, plus no statistics, external organizations, or hidden teams", () => {
     expect(catalog.matches.length).toBeGreaterThan(0);
-    expect(catalog.matches.every((match) => match.officialStatus === "practice")).toBe(true);
-    expect(catalog.matches.every((match) => match.affectsStandings === false)).toBe(true);
+    const official = catalog.matches.filter((match) => match.officialStatus === "official");
+    expect(official.map((match) => match.id).sort()).toEqual([...loadPublicationManifest().enabledMatches].sort());
+    expect(catalog.matches.filter((match) => match.officialStatus !== "official").every((match) => match.officialStatus === "practice" && match.affectsStandings === false)).toBe(true);
     expect(catalog.teams[0]?.statistics).toEqual({});
     const serialized = JSON.stringify(catalog);
     expect(serialized).not.toContain("kairos-counter-strike-main");

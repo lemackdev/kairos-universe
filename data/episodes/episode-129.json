@@ -1,0 +1,110 @@
+{
+  "id": "episode-129",
+  "slug": "episode-129",
+  "episodeNumber": 129,
+  "title": "Nove Horas de Diferença",
+  "historicalTitle": "Nove Horas de Diferença",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "early-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-07",
+  "datePrecision": "exact",
+  "publicationOrder": 129,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "daniel-moss-reyes",
+  "divisions": [
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen",
+    "zaqueri-aphromoo-black",
+    "thinkcard-kairos-strategic-coach",
+    "hai-du-lam",
+    "miles-sable-warren",
+    "alex-xpecial-chu"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Sunday 2027-02-07. With Counter-Strike on the way to Austin, the fifteen League players face European teams in private Fearless MD3s: Main loses 0-2 to G2 Esports, Academy Blue beats TLN Pirates 2-1 and Academy White loses 0-2 to G2 NORD. Xpecial arrives at the campus for the first time in person, talks with Moss about captaincy, and Mason and Moss agree how to handle disagreement over risky calls.",
+  "keyEvents": [
+    "8:09 — Aphromoo prepares the Main for G2 Esports (Naak Nako, Rhilech, Caps, Harpoon, Labrov); Game 1 is lost in 26 minutes.",
+    "9:02 — Academy Blue loses Game 1 to TLN Pirates in 29 minutes, wins Game 2 and wins Game 3 from behind.",
+    "9:47 — Academy White loses Game 1 to G2 NORD in 23 minutes and Game 2 in 33 minutes.",
+    "10:34 — The Main loses Game 2 after Mason goes in against Moss's call; Aphromoo tells Moss to act as captain.",
+    "13:04 — Xpecial arrives at the campus, his first in-person day with the players.",
+    "13:42 — Xpecial talks with Moss about leading when the team disagrees.",
+    "15:06 — Mason and Moss agree that whoever sees a risky play must explain why and the other must answer before moving; without time, a rule set by the staff applies.",
+    "16:18 — Kite plays an unfinished piano melody in the music room for Murmur.",
+    "17:32 — The coaches close the day; Aphromoo wants fewer matches and more work on repeated decisions in the eight days before the LCS debut.",
+    "21:06 — Xpecial plans individual sessions with Moss, japalenogrits and Luma and a joint activity for the three supports.",
+    "22:18 — Caps sends Mason a short message about the scrim."
+  ],
+  "consequences": [
+    "Xpecial begins work on campus with the three supports."
+  ],
+  "canonIntroduced": [
+    "Xpecial's first in-person day (2027-02-07).",
+    "Mason and Moss agree a working rule for disputed calls.",
+    "Private scrims: Main 0-2 G2 Esports, Blue 2-1 TLN Pirates, White 0-2 G2 NORD."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-128"
+  ],
+  "continuityNotes": [
+    "Same date as Episode 128: the Counter-Strike department leaves for Austin that day."
+  ],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "G2 Esports, G2 NORD and TLN Pirates players and Xpecial are real-world references; the scrims are fictional-canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_129_134_import/episode_129.txt",
+      "locator": "Episódio 129 — Nove Horas de Diferença",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Xpecial arrived at the Kairos campus on 2027-02-07.",
+    "The LCS debut is on 2027-02-15."
+  ],
+  "unconfirmedDetails": [
+    "Kill scores of the three series; some game lengths."
+  ],
+  "notes": []
+}

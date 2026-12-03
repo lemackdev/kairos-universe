@@ -1,0 +1,23 @@
+{
+  "id": "silas-unpaidreceipt-mbeki-ironwood-gaming-lol",
+  "slug": "silas-unpaidreceipt-mbeki-ironwood-gaming-lol",
+  "continuityId": "kairos-universe",
+  "playerId": "silas-unpaidreceipt-mbeki",
+  "organizationId": "ironwood-gaming",
+  "teamId": "ironwood-gaming-lol",
+  "gameId": "game-league-of-legends",
+  "roleId": "role-jungle",
+  "rosterStatus": "active",
+  "isCaptain": false,
+  "isStarter": true,
+  "joinedDate": "TBD",
+  "leftDate": null,
+  "datePrecision": "unknown",
+  "announcementDate": "TBD",
+  "effectiveDate": "TBD",
+  "endReason": null,
+  "sourceIds": [
+    "source-canon-directive-naoc-2027"
+  ],
+  "canonStatus": "confirmed"
+}

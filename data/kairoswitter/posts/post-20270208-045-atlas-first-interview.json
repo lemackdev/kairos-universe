@@ -1,0 +1,28 @@
+{
+  "id": "post-20270208-045",
+  "slug": "atlas-first-interview",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "caleb-atlas-mercer",
+  "text": "Did my first postmatch interview today. Funny how many rounds on Cache I can replay in my head. Going to try to remember what it felt like to win Overpass, too.",
+  "postedAt": "2027-02-08T19:05",
+  "timeZone": "PT",
+  "storyDate": "2027-02-08",
+  "episodeIds": [
+    "episode-130"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "cct-north-america-1-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

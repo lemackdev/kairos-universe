@@ -14,7 +14,14 @@
     "stageType": { "enum": ["season", "split", "stage", "group", "round", "series"] },
     "status": { "enum": ["draft", "planned", "active", "completed", "cancelled"] },
     "sourceIds": { "$ref": "common.schema.json#/$defs/sourceIdArray" },
-    "canonStatus": { "$ref": "common.schema.json#/$defs/canonStatus" }
+    "canonStatus": { "$ref": "common.schema.json#/$defs/canonStatus" },
+    "mode": { "enum": ["online", "lan", "TBD"] },
+    "location": { "type": ["string", "null"] },
+    "roundRobin": { "enum": ["single", "double"] },
+    "bestOf": { "type": "integer", "minimum": 1 },
+    "draftRule": { "type": "string", "minLength": 1 },
+    "teamsCount": { "type": "integer", "minimum": 2 },
+    "advancingTeams": { "type": "integer", "minimum": 1 }
   },
   "additionalProperties": false
 }

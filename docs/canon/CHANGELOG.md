@@ -1,5 +1,19 @@
 # Canon Changelog
 
+## 0.36.0 - North American Open Circuit
+
+- Author directive, not an episode: the independent Tier 3 North American Open Circuit (NAOC) for 2027; see NAOC_2027.md. The narrative date stays 2027-02-11 and no announcement date is established.
+- Added seven organizations, seven League of Legends teams and 35 players; Kairos Academy White is the eighth team and its competitive destination is now the NAOC.
+- Added series `series-naoc` and two planned splits with undated single round robins; playoffs in New York City and Portland.
+- Website: Tier 3 pages, filters, calendar entries and search; players may have a confirmed reference age without a birth date.
+
+## 0.35.0 - Episodes 129-134
+
+- Canonized Episodes 129-134 (2027-02-07 to 2027-02-11); see EPISODES_129_134_IMPORT.md.
+- First official Kairos matches: CCT North America #1, two wins and two losses, 5th-8th place.
+- TSM, CLG and Complexity replace Maryville, Mississippi and Winthrop in the NACL.
+- Added the Riot Games announcement publication.
+
 ## 0.34.0 - Episodes 119-128
 
 - Canonized Episodes 119-128 from 107-128.pdf (prose archived in archive/episode-sources/kairos_119_128_import/); Episodes 107-118 were verified against the document and left unchanged. See docs/canon/EPISODES_119_128_IMPORT.md.

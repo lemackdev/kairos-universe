@@ -75,8 +75,24 @@ export function sceneTeamToTeamView(team: SceneTeam, scene: ExternalScene, roste
   });
   const departures = sets.flatMap((set) => set.departures.filter((entry) => entry.teamId === team.id).map((entry) => ({ entry, date: set.confirmedBy })));
   const departedIds = new Set(departures.map(({ entry }) => entry.playerId));
-  const activeRoster = roster2027 ? starters2027 : roster.filter((entry) => !departedIds.has(entry.playerId));
-  const formerRoster = roster2027 ? roster.filter((entry) => !starterIds.has(entry.playerId)) : roster.filter((entry) => departedIds.has(entry.playerId));
+  // A disbanded team keeps no active player: its 2027 lineup moved to the successor organization.
+  const exit = worldState?.membership.regions.NACL?.inactive.find((entry) => entry.teamId === team.id && entry.successorTeamId);
+  const successor = exit ? worldState?.membership.regions.NACL?.active.find((entry) => entry.teamId === exit.successorTeamId) : undefined;
+  const moved: RosterEntryView[] = (exit ? sets.find((set) => set.teams.some((entry) => entry.teamId === exit.successorTeamId))?.teams.find((entry) => entry.teamId === exit.successorTeamId)?.starters ?? [] : []).flatMap((starter) => {
+    const added = addedPlayers.get(starter.playerId);
+    const scenePlayer = scene.players.find((p) => p.id === starter.playerId);
+    const slug = added?.slug ?? scenePlayer?.slug;
+    if (!slug) return [];
+    const nationalities = nationalitiesOf(worldState, starter.playerId, team.league, added?.nationality);
+    return [{
+      nationality: nationalities[0] ?? null, nationalities, regionCode: regionCodeOfLeague(worldState, team.league), tenureId: `${team.id}-${starter.playerId}-2027`, playerId: starter.playerId, slug,
+      realName: legalNameOf(worldState, starter.playerId, added?.legalName) ?? "TBD", nickname: scenePlayer?.nickname ?? starter.nickname, role: starter.role, rosterStatus: "former", isCaptain: false, isStarter: false,
+      joinedDate: null, leftDate: exit!.effectiveExitDate, contractEndDate: null, teamId: team.id, teamName: team.name, teamSlug: team.slug,
+    }];
+  });
+  const movedIds = new Set(moved.map((entry) => entry.playerId));
+  const activeRoster = exit ? [] : roster2027 ? starters2027 : roster.filter((entry) => !departedIds.has(entry.playerId));
+  const formerRoster = exit ? [...moved, ...roster.filter((entry) => !movedIds.has(entry.playerId))] : roster2027 ? roster.filter((entry) => !starterIds.has(entry.playerId)) : roster.filter((entry) => departedIds.has(entry.playerId));
   const departureText = (entry: (typeof departures)[number]["entry"]) => entry.reason === "retired" ? `${entry.nickname} is confirmed retired for 2027.`
     : entry.reason === "available-for-market" ? `${entry.nickname} is available for the ${marketLabel(sets, entry.playerId)} market for 2027.`
     : `${entry.nickname} is confirmed with ${entry.destinationTeamName} for 2027.`;
@@ -92,8 +108,8 @@ export function sceneTeamToTeamView(team: SceneTeam, scene: ExternalScene, roste
     gameName: "League of Legends",
     divisionId: team.league,
     rosterLevel: team.league,
-    status: "active",
-    competitiveState: "Real-world reference",
+    status: exit ? "inactive" : "active",
+    competitiveState: exit ? "Disbanded" : "Real-world reference",
     intendedCompetition: team.league,
     currentStoryPeriod: "Pre-Worlds 2026",
     officialDebutPeriod: "Unknown",
@@ -115,6 +131,7 @@ export function sceneTeamToTeamView(team: SceneTeam, scene: ExternalScene, roste
       { id: `${team.id}-observed`, date: event.eventEndDate, text: `Roster observed at ${event.title}.` },
       ...(roster2027 ? [{ id: `${team.id}-2027-lineup`, date: lineupSet!.confirmedBy, text: "2027 starting lineup confirmed." }] : []),
       ...departureEntries,
+      ...(exit ? [{ id: `${team.id}-2027-disbanded`, date: exit.effectiveExitDate, text: `Team disbanded: Riot Games ended direct university operation of esports teams. The NACL place and the players moved to ${successor?.name ?? "the successor organization"}.` }] : []),
       ...pendingEntries.map((entry) => ({ id: `${team.id}-2027-pending-${entry.role}`, date: lineupSet?.confirmedBy ?? null, text: `${entry.nickname} is the author-confirmed 2027 ${entry.role}; player identity profile pending author approval.` })),
     ],
     relatedEpisodes: [],

@@ -1,0 +1,16 @@
+{
+  "id": "source-episodes-129-134",
+  "slug": "source-episodes-129-134",
+  "continuityId": "kairos-universe",
+  "sourceType": "episode",
+  "title": "Episodes 129-134 — author-supplied episode prose",
+  "path": "archive/episode-sources/kairos_129_134_import/",
+  "locator": "Episodes 129 (2027-02-07) through 134 (2027-02-11), extracted from 129-134.pdf into episode_129.txt through episode_134.txt",
+  "publicLabel": "Kairos Universe, Episodes 129-134",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "notes": [
+    "Full episode prose and statistical reports supplied by the author in 129-134.pdf and archived as plain text, one file per episode; each report is kept with the episode it follows. Wrapped lines were rejoined automatically and table cells may be split across lines; wording is unchanged.",
+    "The document also contains drafting notes between episodes 133 and 134 and before the IEM Dallas update; they are archived with the text and are not story events."
+  ]
+}

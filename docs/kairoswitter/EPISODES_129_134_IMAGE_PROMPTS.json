@@ -1,0 +1,50 @@
+{
+  "method": "Built-in image generation",
+  "direction": "Fictional Kairoswitter scenes for Episodes 129 through 134. Character reference paths are relative to the repository root. The linked Dust2 Brasil appearance supplies likeness references for Liminha and bt0.",
+  "images": [
+    {
+      "episodeId": "episode-129",
+      "output": "/kairoswitter/media/commons-car-soccer.png",
+      "references": [],
+      "prompt": "Horizontal casual phone photo from the couch in the residential Kairos Commons, Los Angeles on a Sunday evening. Forced-perspective over-the-lap view. Foreground close focus on a spare third gaming controller being passed between two people's hands, other controllers and someone's drink on a lived-in coffee table. A large television visible in the background clearly showing a videogame with toy-sized soccer cars on turf and an oversized ball, just slightly soft. No recognizable faces or legible text or branded scoreboards. Warm imperfect house lighting, relaxed ordinary moment. No captions, no collage."
+    },
+    {
+      "episodeId": "episode-130",
+      "output": "/kairoswitter/media/austin-first-round.png",
+      "references": [],
+      "prompt": "A candid wide photograph from one end of Kairos Gaming's row at the CCT in Austin, just before their first official series. Five empty competition chairs and monitors recede toward the end of the row. Black and gold accents, event lighting, no identifiable players or legible tactics."
+    },
+    {
+      "episodeId": "episode-131",
+      "output": "/kairoswitter/media/austin-tribo-interview.png",
+      "references": [
+        "https://www.youtube.com/watch?v=od9yBO_Wwmc",
+        "assets/players/portraits-v2/vincente-flacogomez-galan-portrait-v2.png",
+        "assets/uniforms/2027/kairos/black/front.png"
+      ],
+      "prompt": "A candid postmatch media photo at the CCT in Austin after Kairos beat Imperial. Stage Liminha on the left holding the microphone, FLACOGOMEZ speaking in the center, and bt0 listening on the right. Use the joint Dust2 Brasil appearance for the interviewers’ distinct faces, FLACOGOMEZ’s portrait for the player, and the black and gold Kairos main jersey. Keep all three faces readable in one frame."
+    },
+    {
+      "episodeId": "episode-132",
+      "output": "/kairoswitter/media/irvine-watch-party-pov.png",
+      "references": [],
+      "prompt": "Make the actual everyday phone photo that a mom in Irvine, California texted her son Zayn while he was playing his first pro Counter-Strike series in Austin. It is a single landscape 4:3 snapshot taken with her rear phone camera while seated on one end of the family couch on a February afternoon. Her family is caught watching the TV, viewed casually from behind and the side. A relative leans forward on a cushion with an elbow on a knee, another has just flung a hand up toward the screen. Frame as if Mom tried to catch that one gesture before it came down. A little movement in the hand. TV across the lived-in room shows recognizable tournament gameplay, a small first-person game view on an industrial map with subtle broadcast graphics, too far to read a score. Cropped sofa arm, a TV remote and strong daylight spilling in through ordinary blinds. Ordinary smartphone focal depth and automatic exposure. No faces turned toward the phone, no studio light, no staged lineup, no legible text, no mock phone interface or overlays. The image itself is the file the mother sent, not a photo of a phone. Zayn is at the tournament, outside the room."
+    },
+    {
+      "episodeId": "episode-133",
+      "output": "/kairoswitter/media/june-music-room-pov.png",
+      "references": [
+        "website/public/kairoswitter/media/commons-rough-cut.png"
+      ],
+      "prompt": "Rephotograph this same Kairos Commons music room from June's own phone. Reference is for the room, the black digital piano and the identities and clothes of Luma and Kite only; radically change the camera position and blocking. June is the blond editor from the reference; he takes this horizontal snapshot with his right hand from where he sits on the couch, and is entirely behind the lens. His open laptop on his lap cuts into the lower left of frame quite close: the out-of-focus editing timeline is incidental, with no readable text. The reason he lifts the phone is that next to him Luma has suddenly pushed his mirrorless camera across the gap to show June a photo on its rear LCD. Capture that precise spontaneous handoff: one of Luma's hands and a bit of his charcoal sleeve reaching in from the right edge, camera angled toward the lens, Luma's body mostly outside the frame. At the far end Kite keeps playing the black digital piano, caught from the side/back, his fingers in motion. House lamplight, dark windows, a slightly uneven horizon and regular phone depth of field. No full group in view, no posed smiles, no studio sheen, no lettering or overlay. One ordinary 4:3 landscape phone photo, interrupted work at night."
+    },
+    {
+      "episodeId": "episode-134",
+      "output": "/kairoswitter/media/mold-hotel-outtake-pov.png",
+      "references": [
+        "website/public/kairoswitter/media/mold-zayn-hotel-edit.png"
+      ],
+      "prompt": "Make a completely new photo taken BY Cameron (Mold) himself in this modest Austin hotel room after the tournament. Use the reference ONLY to match Zayn's distinctive dark curls, brows and grey hoodie, and maintain room continuity. Capture one specific funny moment: Zayn is sprawled sideways on the unmade bed watching the trip edit on an open laptop. A funny clip catches him midway through burying his laugh in the crook of his sleeve; his eyes are still on the laptop and his free hand is reaching for the space bar to play it back. Shoot as a quick horizontal phone grab from Mold sitting at the foot of the bed, almost at mattress level, with the bedding rising large and a blurred corner of the laptop lid in the very near foreground. Zayn is off center and partly hidden by his sleeve. Mold is the photographer so his face and body stay out of the picture. Unflattering mixed TV spill and hotel lamp, ordinary phone detail and a trace of movement in the cuff. No two-person promotional setup, symmetrical desk, posed smile, clean glamour lighting, subtitles or text. Deliver a single believable phone photo. Preserve the fictional player's identity."
+    }
+  ]
+}

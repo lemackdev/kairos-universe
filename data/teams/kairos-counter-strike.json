@@ -10,12 +10,12 @@
   "game": "Counter-Strike",
   "level": "main",
   "intendedCompetition": "TBD",
-  "status": "training-pre-debut",
+  "status": "active",
   "currentStoryPeriod": {
-    "period": "mid-december-2026",
-    "displayName": "Mid December 2026",
-    "exactDate": "2026-12-18",
-    "exactYear": "2026"
+    "period": "early-february-2027",
+    "displayName": "Early February 2027",
+    "exactDate": "2027-02-11",
+    "exactYear": "2027"
   },
   "officialDebutPeriod": {
     "status": "planned",
@@ -47,16 +47,12 @@
   "prospectPipeline": [],
   "confirmedFacts": [
     "Kairos Counter-Strike is the main Counter-Strike team.",
-    "The team is pre-competitive and training.",
     "Lukas \"Luk\" Novak is the Head Coach.",
     "Caleb \"Atlas\" Mercer is the first signed player, IGL / Rifler, Founding Captain, and only confirmed Counter-Strike captain.",
     "Owen \"Glacier\" Fletcher is signed as the Primary AWPer.",
     "Emiliano \"MoteConHuesillo\" Navarro is signed as a Rifler.",
     "Caleb has authority to participate in future roster construction.",
-    "No official match has been played.",
-    "The official competitive debut is planned for February 2027.",
     "Kairos Academy Green is the division's developmental academy.",
-    "The next competitive milestone is February 2027.",
     "Caleb, Owen, and Emiliano participated in the first internal Counter-Strike scrim.",
     "Internal scrims, communication, trust, decision-making, adaptability, character references, and cultural fit are part of recruitment evaluation.",
     "The Episode 49 scrim was internal and did not constitute an official match.",
@@ -72,7 +68,11 @@
     "Luk remains Head Coach of Kairos Gaming; Trace remains Development Coach.",
     "Kairos Gaming lost 0-2 to M80 in a private MD3 on 2027-02-01 and won and lost one private map each against an independent group on 2027-01-30.",
     "For CCT North America #1 the CCT approved a roster of five starters (Atlas, Glacier, Mold, MoteConHuesillo, FLACOGOMEZ) and the Academy Green player p4rkingl0t (Zayn) as reserve on 2027-02-06.",
-    "Kairos Gaming is in CCT Group D with Fluxo, Imperial and BetBoom; the first series, against Fluxo, is the first official Counter-Strike series in Kairos history (2027-02-08)."
+    "Kairos Gaming is in CCT Group D with Fluxo, Imperial and BetBoom; the first series, against Fluxo, is the first official Counter-Strike series in Kairos history (2027-02-08).",
+    "Kairos Gaming played its first official match on 2027-02-08, a 1-2 loss to Fluxo in CCT North America #1.",
+    "Kairos Gaming won its first official match on 2027-02-09, 2-0 against Imperial, and qualified from CCT Group D on 2027-02-10 by beating BetBoom 2-1.",
+    "Kairos Gaming lost the CCT North America #1 quarter-final 0-2 to Ninjas in Pyjamas on 2027-02-11, finishing 5th-8th with USD 4,000.",
+    "No permanent roster change followed the CCT; Mold remains a starter, subject to his wrist recovery."
   ],
   "unconfirmedDetails": [
     "The intended competition is TBD.",

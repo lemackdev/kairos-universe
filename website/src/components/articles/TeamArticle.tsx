@@ -1,3 +1,4 @@
+import { flagPath } from "@/lib/nationalities";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -30,16 +31,19 @@ function locationWithFlag(location: { city: string; region: string; country: str
   const label = [location.city, location.region, ...(northAmerica.has(location.country) ? [] : [location.country])]
     .filter((part) => part && part !== "TBD").join(", ") || "TBD";
   return <span style={{ display: "inline-flex", alignItems: "center", gap: "0.4rem" }}>
-    {code && <Image src={`/flags/${code}.png`} width={24} height={18} unoptimized alt="" />}
+    {code && <Image src={flagPath(code)} width={24} height={18} unoptimized alt="" />}
     {label}
   </span>;
 }
 
 type TeamOrganization = Pick<OrganizationView, "id" | "slug" | "name" | "headquarters" | "ownerName" | "ownerSlug" | "founded" | "management">;
 
-export function TeamArticle({ team, organization, banner, logo, overview, external, extraFacts, locationInfo }: {
+export function TeamArticle({ team, organization, banner, logo, overview, external, extraFacts, locationInfo, notice, officialResults, schedule }: {
   team: TeamView; organization?: TeamOrganization; banner?: ReactNode; logo?: ReactNode; overview?: ReactNode; external?: boolean;
   extraFacts?: Array<{ label: string; value: ReactNode }>;
+  notice?: string;
+  schedule?: ReactNode;
+  officialResults?: Array<{ key: string; href: string; date: string | null; opponent: string; score: string; outcome: string; stage: string }>;
   locationInfo?: { orgCountry: string; teamCity: string; teamCountry: string; headCoach?: string | null } | null;
 }) {
   const region = northAmerica.has(team.trainingLocation.country) ? "NA" : team.trainingLocation.country;
@@ -63,16 +67,19 @@ export function TeamArticle({ team, organization, banner, logo, overview, extern
     { label: "Founded", value: organization?.founded ?? "TBD" },
   ];
   return <WikiArticle title={team.name} game={team.gameName} kind="Teams" sections={external ? sections.filter((section) => section.id !== "uniform") : sections} banner={banner}
-    infobox={<ArticleInfobox title={team.shortName} monogram={team.shortName.slice(0, 1)} image={logo ?? (organization && <BrandLogo organizationId={organization.id} teamId={team.id} />)} groups={[
+    infobox={<ArticleInfobox notice={notice} title={team.shortName} monogram={team.shortName.slice(0, 1)} image={logo ?? (organization && <BrandLogo organizationId={organization.id} teamId={team.id} />)} groups={[
       { title: "Team Information", rows: facts },
       ...(external ? [] : [{ title: "History", rows: historyFacts }]),
     ]} />}>
-    {overview ?? <p><strong>{team.name}</strong> is the {team.gameName} {team.rosterLevel} roster of {organization?.name ?? "an organization yet to be published"}, a Los Angeles-based esports organization founded by Adrian Vale under parent company Asterion Intelligence. Rather than assembling the roster through a club acquisition, Kairos built it through its own player-development recruitment process, beginning in early 2026. The {team.gameName} division is intended to debut in the {team.intendedCompetition}, and as of {team.currentStoryPeriod} has not yet played an official match.</p>}
+    {overview ?? <p><strong>{team.name}</strong> is the {team.gameName} {team.rosterLevel} roster of {organization?.name ?? "an organization yet to be published"}, a Los Angeles-based esports organization founded by Adrian Vale under parent company Asterion Intelligence. Rather than assembling the roster through a club acquisition, Kairos built it through its own player-development recruitment process, beginning in early 2026. {team.officialMatchCount === 0 ? `The ${team.gameName} division is intended to debut in the ${team.intendedCompetition}, and as of ${team.currentStoryPeriod} has not yet played an official match.` : `As of ${team.currentStoryPeriod} it has played ${team.officialMatchCount} official series.`}</p>}
     <ArticleSection {...sections[0]!}>
       {team.history.length ? team.history.map((fact) => <p key={fact}>{fact}</p>) : <p>No team history is recorded.</p>}
     </ArticleSection>
     <ArticleSection {...sections[1]!}>
       {team.officialMatchCount === 0 && <p>No official matches recorded.</p>}
+      {!!officialResults?.length && <WikiTable caption="Official matches" columns={["Date", "Stage", "Opponent", "Result"]} empty="No official matches recorded."
+        rows={officialResults.map((entry) => ({ key: entry.key, cells: [entry.date ? formatDate(entry.date) : "TBD", entry.stage, entry.opponent, <ArticleLink key="link" href={entry.href}>{`${entry.outcome} ${entry.score}`}</ArticleLink>] }))} />}
+      {schedule}
       <p>Information current to {team.currentStoryPeriod}. Planned participation is subject to confirmation.</p>
       {hasKairosDbProfile("team", team.id) && <p><a href={kairosDbTeamUrl(team.slug)}>Competitive profile on KairosDB</a></p>}
     </ArticleSection>

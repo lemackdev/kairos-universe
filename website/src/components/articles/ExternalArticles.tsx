@@ -59,8 +59,9 @@ export function ExternalPlayerArticle({ player, scene, worldState }: { player: S
   const previousTeam = freeAgent ? scene.teams.find((t) => t.id === freeAgent.previousTeamId) : null;
   const league = assignment?.league ?? scene.teams.find((t) => t.id === tenures[tenures.length - 1]?.teamId)?.league ?? "";
   const nationalities = nationalitiesOf(worldState, player.id, league);
+  const legalName = legalNameOf(worldState, player.id);
   return <WikiArticle title={player.nickname} kind="Players" game="League of Legends" sections={sections} infobox={<ArticleInfobox title={player.nickname} monogram={player.nickname.slice(0, 2)} groups={[
-    { title: "Background Information", rows: [{ label: "Nickname", value: player.nickname }, { label: "Legal name", value: "Unknown" },
+    { title: "Background Information", rows: [{ label: "Nickname", value: player.nickname }, { label: "Legal name", value: legalName ?? "Unknown" },
       { label: "Nationality", value: nationalities.length ? nationalities.join(", ") : "Unknown" }] },
     ...(assignment ? [{ title: "Kairos Universe 2027", rows: [
       { label: "Team", value: <Link href={`/wiki/teams/${assignment.team.teamId.replace(/^external-lol-team-/, "external-")}`}>{assignment.team.name}</Link> },
@@ -83,8 +84,8 @@ export function ExternalPlayerArticle({ player, scene, worldState }: { player: S
       { label: "Effective", value: formatDate(freeAgent.effectiveDate) },
     ] }] : []),
   ]} />}>
-    <ArticleSection id="overview" title="Overview"><p>{player.nickname} appears in the source tournament roster lists below. This page does not assert a current club, age, or full career history.</p></ArticleSection>
-    <ArticleSection id="background-information" title="Background Information"><p>Personal biography, nationality, residence, date of birth, contract details and captaincy have not been researched in this import.</p></ArticleSection>
+    <ArticleSection id="overview" title="Overview"><p>{player.nickname}{legalName ? ` (${legalName})` : ""} appears in the source tournament roster lists below. This page does not assert a current club, age, or full career history.</p></ArticleSection>
+    <ArticleSection id="background-information" title="Background Information"><p>{legalName ? "The legal name comes from the player's Leaguepedia page. Personal biography, residence, date of birth" : "Legal name, personal biography, residence, date of birth"}, contract details and captaincy have not been researched in this import.</p></ArticleSection>
     <ArticleSection id="team-history" title="Team History"><WikiTable caption="Observed tournament memberships, not dated contracts" columns={["Team", "League", "Role", "Listing", "Tournament ended"]} rows={[...tenures.map((tenure) => {
       const team = scene.teams.find((t) => t.id === tenure.teamId)!;
       const superseded = supersededTenures.some((entry) => entry.tenureId === tenure.id);
@@ -131,7 +132,7 @@ export function ExternalOrganizationArticle({ organization, scene, worldState }:
         rows={[...teams.map((team) => ({ key: team.id, cells: [
           <Link key="team" href={`/wiki/teams/${team.slug}`}>{team.name}</Link>, "League of Legends", team.league,
         ] })), ...csTeams.map((team) => ({ key: team.teamId, cells: [
-          <Link key="team" href={`/wiki/teams/${team.slug}`}>{team.name}</Link>, "Counter-Strike 2", "2027 starting five (roster frozen through 2027-05-23)",
+          <Link key="team" href={`/wiki/teams/${team.slug}`}>{team.name}</Link>, "Counter-Strike 2", "2027 starting five (roster frozen through 23-05-2027)",
         ] })), ...academyTeams.map((entry) => ({ key: entry.teamId, cells: [
           <Link key="team" href={`/wiki/teams/${entry.teamId}`}>{entry.name}</Link>, "League of Legends", `${entry.ecosystem} (academy of ${scene.teams.find((team) => team.id === entry.parentTeamId)?.name ?? organization.name})`,
         ] }))]} />
@@ -273,7 +274,7 @@ export function CsPlayerArticle({ player, worldState }: { player: CsPlayer2027; 
     <ArticleSection {...sections[0]!}><p>{player.nickname} ({player.legalName}) is a Counter-Strike 2 player from {player.nationality}{assignment ? <>, in the 2027 starting five of <Link href={`/wiki/teams/${assignment.team.slug}`}>{assignment.team.name}</Link></> : null}. Age, contract and results are not established.</p></ArticleSection>
     <ArticleSection {...sections[1]!}><p>Nickname, full name and nationality come from the author-supplied roster workbook. Birth date, previous teams, achievements and statistics have not been imported.</p></ArticleSection>
     <ArticleSection {...sections[2]!}><WikiTable caption="2027 roster" columns={["Team", "Status", "Joined"]} rows={assignment ? [{ key: "2027", cells: [<Link key="team" href={`/wiki/teams/${assignment.team.slug}`}>{assignment.team.name}</Link>, "2027 starting five", "TBD (no signing date established)"] }] : []} empty="No roster history imported." /></ArticleSection>
-    <ArticleSection {...sections[3]!}><details><summary>Sources</summary><ul><li>Kairos Universe canon directive: Counter-Strike 2 external rosters (HLTV reference snapshot, 2026-11-06).</li></ul></details></ArticleSection>
+    <ArticleSection {...sections[3]!}><details><summary>Sources</summary><ul><li>Kairos Universe canon directive: Counter-Strike 2 external rosters (HLTV reference snapshot, 06-11-2026).</li></ul></details></ArticleSection>
   </WikiArticle>;
 }
 
@@ -286,7 +287,7 @@ export function CsOrganizationArticle({ organization, worldState }: { organizati
     ] }]} />}>
     <ArticleSection {...sections[0]!}><p>{organization.name} is an esports organization with a Counter-Strike 2 division. Headquarters, ownership and staff have not been imported.</p></ArticleSection>
     <ArticleSection {...sections[1]!}><WikiTable caption="Game divisions and teams" columns={["Team", "Game", "Status"]} empty="No teams listed."
-      rows={teams.map((team) => ({ key: team.teamId, cells: [<Link key="team" href={`/wiki/teams/${team.slug}`}>{team.name}</Link>, "Counter-Strike 2", "2027 starting five (roster frozen through 2027-05-23)"] }))} /></ArticleSection>
-    <ArticleSection {...sections[2]!}><details><summary>Sources</summary><ul><li>Kairos Universe canon directive: Counter-Strike 2 external rosters (HLTV reference snapshot, 2026-11-06).</li></ul></details></ArticleSection>
+      rows={teams.map((team) => ({ key: team.teamId, cells: [<Link key="team" href={`/wiki/teams/${team.slug}`}>{team.name}</Link>, "Counter-Strike 2", "2027 starting five (roster frozen through 23-05-2027)"] }))} /></ArticleSection>
+    <ArticleSection {...sections[2]!}><details><summary>Sources</summary><ul><li>Kairos Universe canon directive: Counter-Strike 2 external rosters (HLTV reference snapshot, 06-11-2026).</li></ul></details></ArticleSection>
   </WikiArticle>;
 }

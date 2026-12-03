@@ -1,5 +1,6 @@
 "use client";
 
+import { flagPath } from "@/lib/nationalities";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import Link from "next/link";
@@ -95,7 +96,7 @@ export function NavSearch({ records }: { records: SearchRecord[] }) {
                       : null}
                     <span>
                       <span className="searchResultName">
-                        {record.flagCode && <img className="searchResultFlag" src={`/flags/${record.flagCode}.${record.flagCode === "pr" ? "svg" : "png"}`} alt={record.flagLabel ?? ""} />}
+                        {record.flagCode && <img className="searchResultFlag" src={flagPath(record.flagCode)} alt={record.flagLabel ?? ""} />}
                         <strong>{record.name}</strong>
                       </span>
                       <span className="navSearchResultSubtitle">{record.playingFor ? `Playing for ${record.playingFor}` : record.subtitle}</span>

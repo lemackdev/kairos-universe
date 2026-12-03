@@ -1,0 +1,41 @@
+{
+  "id": "saltline-esports",
+  "slug": "saltline-esports",
+  "name": "Saltline Esports",
+  "type": "independent-esports-organization",
+  "status": "active",
+  "headquarters": {
+    "city": "Miami",
+    "region": "Florida",
+    "country": "United States"
+  },
+  "description": "Saltline Esports is a multicultural project with strong Latin American and Caribbean representation.",
+  "divisions": [
+    {
+      "id": "saltline-esports-league-of-legends",
+      "slug": "league-of-legends",
+      "name": "League of Legends",
+      "status": "planned",
+      "teams": [
+        {
+          "id": "saltline-esports-lol",
+          "name": "Saltline Esports",
+          "purpose": "North American Open Circuit (Tier 3)"
+        }
+      ]
+    }
+  ],
+  "confirmedFacts": [
+    "Saltline Esports is a fictional independent esports organization headquartered in Miami, Florida, United States.",
+    "Saltline Esports is a multicultural project with strong Latin American and Caribbean representation.",
+    "Saltline Esports fields one League of Legends team in the 2027 North American Open Circuit."
+  ],
+  "unconfirmedDetails": [
+    "Founders, owners, coaches, staff, sponsors, investors, salaries, budgets, facilities, founding date and commercial agreements are TBD."
+  ],
+  "canonNotes": [
+    "Created by the North American Open Circuit author directive; no episode depicts the organization.",
+    "A headquarters city does not establish a facility.",
+    "Not operated by Riot Games."
+  ]
+}

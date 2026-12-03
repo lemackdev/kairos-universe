@@ -1,5 +1,6 @@
 "use client";
 
+import { flagPath } from "@/lib/nationalities";
 import { useDeferredValue, useState } from "react";
 import Link from "next/link";
 
@@ -53,7 +54,7 @@ export function SearchResults({ records }: { records: SearchRecord[] }) {
               </span>
               <span>
                 <span className="searchResultName">
-                  {record.flagCode && <img className="searchResultFlag" src={`/flags/${record.flagCode}.${record.flagCode === "pr" ? "svg" : "png"}`} alt={record.flagLabel ?? ""} />}
+                  {record.flagCode && <img className="searchResultFlag" src={flagPath(record.flagCode)} alt={record.flagLabel ?? ""} />}
                   <strong>{record.name}</strong>
                 </span>
                 {record.playingFor && <span className="searchResultPlayingFor">

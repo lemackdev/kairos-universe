@@ -1,0 +1,190 @@
+{
+  "id": "match-lol-external-main-dignitas-2027-02-08",
+  "slug": "match-lol-external-main-dignitas-2027-02-08",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-february-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-main",
+    "opponent-dignitas"
+  ],
+  "scheduledDate": "2027-02-08",
+  "date": "2027-02-08",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-main",
+  "teamBId": "opponent-dignitas",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 1,
+  "winnerTeamId": "kairos-lol-main",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-133"
+  ],
+  "relatedPlayerIds": [
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_129_134_import/episode_133.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Dignitas",
+    "opponentLeague": "LCS (Denathor, KryRa, Palafox, ScaryJerry, Breezy)",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "kairos-lol-main",
+        "provenance": "narrated-canon",
+        "durationMinutes": 30,
+        "kairosKills": 21,
+        "opponentKills": 9,
+        "picks": {
+          "rkN": "Renekton",
+          "Vanta": "Sejuani",
+          "404": "Taliyah",
+          "Aster": "Kai'Sa",
+          "Moss": "Nautilus"
+        },
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Renekton",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 248,
+            "damageThousands": 18.5,
+            "killParticipation": 52
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Sejuani",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 11,
+            "cs": 192,
+            "damageThousands": 13.2,
+            "killParticipation": 71
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Taliyah",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 10,
+            "cs": 276,
+            "damageThousands": 26.9,
+            "killParticipation": 71
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Kai'Sa",
+            "kills": 8,
+            "deaths": 1,
+            "assists": 6,
+            "cs": 292,
+            "damageThousands": 32.4,
+            "killParticipation": 67
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Nautilus",
+            "kills": 1,
+            "deaths": 3,
+            "assists": 15,
+            "cs": 34,
+            "damageThousands": 7.6,
+            "killParticipation": 76
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "opponent-dignitas",
+        "provenance": "narrated-canon",
+        "durationMinutes": 24,
+        "kairosKills": 5,
+        "opponentKills": 20
+      },
+      {
+        "number": 3,
+        "winnerTeamId": "kairos-lol-main",
+        "provenance": "narrated-canon",
+        "durationMinutes": 34,
+        "kairosKills": 18,
+        "opponentKills": 13
+      }
+    ],
+    "seriesTotals": [
+      {
+        "playerId": "noah-rkn-bennett",
+        "displayName": "rkN",
+        "kda": "7/8/17",
+        "damageThousands": 51.5
+      },
+      {
+        "playerId": "ethan-vanta-walker",
+        "displayName": "Vanta",
+        "kda": "9/9/22",
+        "damageThousands": 38.2
+      },
+      {
+        "playerId": "mason-404-brooks",
+        "displayName": "404",
+        "kda": "11/6/20",
+        "damageThousands": 71.9
+      },
+      {
+        "playerId": "liam-aster-oconnor",
+        "displayName": "Aster",
+        "kda": "16/7/14",
+        "damageThousands": 80.9
+      },
+      {
+        "playerId": "daniel-moss-reyes",
+        "displayName": "Moss",
+        "kda": "1/12/33",
+        "damageThousands": 18.3
+      }
+    ],
+    "opponentDraft": {
+      "Denathor": "Gnar",
+      "KryRa": "Vi",
+      "Palafox": "Ahri",
+      "ScaryJerry": "Xayah",
+      "Breezy": "Rakan"
+    },
+    "highlightedPlayer": "Aster"
+  },
+  "confirmedFacts": [
+    "Kairos Main beat Dignitas 2-1 in a private Fearless Draft MD3 on 2027-02-08 (Episode 133).",
+    "In Game 3 Moss asked 404 to wait on a risky engage and was heard."
+  ],
+  "unconfirmedDetails": [
+    "Per-player lines of Games 2 and 3 are not established; only series totals are."
+  ],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing.",
+    "Fearless Draft: champions used in earlier games of the series cannot be picked again by either team."
+  ]
+}

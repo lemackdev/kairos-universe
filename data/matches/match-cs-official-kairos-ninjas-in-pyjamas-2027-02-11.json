@@ -1,0 +1,227 @@
+{
+  "id": "match-cs-official-kairos-ninjas-in-pyjamas-2027-02-11",
+  "slug": "match-cs-official-kairos-ninjas-in-pyjamas-2027-02-11",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "early-february-2027",
+  "competition": "cct-north-america-1-2027",
+  "season": null,
+  "teams": [
+    "kairos-cs-main",
+    "external-cs-team-ninjas-in-pyjamas"
+  ],
+  "scheduledDate": "2027-02-11",
+  "date": "2027-02-11",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-main",
+  "teamBId": "external-cs-team-ninjas-in-pyjamas",
+  "bestOf": 3,
+  "teamAScore": 0,
+  "teamBScore": 2,
+  "winnerTeamId": "external-cs-team-ninjas-in-pyjamas",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-134"
+  ],
+  "relatedPlayerIds": [
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "zayn-parkinglot-haddad",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan"
+  ],
+  "result": {
+    "opponentName": "Ninjas in Pyjamas",
+    "opponentRoster": "stavn, sjuush, Krimbo, adamb, xKacpersky",
+    "stage": "Quarter-final",
+    "games": [
+      {
+        "number": 1,
+        "map": "Dust II",
+        "pickedBy": "Ninjas in Pyjamas",
+        "kairosRounds": 3,
+        "opponentRounds": 13,
+        "roundsPlayed": 16,
+        "overtime": false,
+        "winnerTeamId": "external-cs-team-ninjas-in-pyjamas",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 11,
+            "deaths": 13,
+            "assists": 2,
+            "adr": 78.0
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 8,
+            "deaths": 13,
+            "assists": 3,
+            "adr": 61.0
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 7,
+            "deaths": 14,
+            "assists": 2,
+            "adr": 55.0
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 6,
+            "deaths": 14,
+            "assists": 3,
+            "adr": 50.0
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 5,
+            "deaths": 14,
+            "assists": 2,
+            "adr": 43.0
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Overpass",
+        "pickedBy": "TBD",
+        "kairosRounds": 14,
+        "opponentRounds": 16,
+        "roundsPlayed": 30,
+        "overtime": true,
+        "winnerTeamId": "external-cs-team-ninjas-in-pyjamas",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 24,
+            "deaths": 23,
+            "assists": 5,
+            "adr": 91.0
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 21,
+            "deaths": 23,
+            "assists": 5,
+            "adr": 77.0
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 20,
+            "deaths": 22,
+            "assists": 5,
+            "adr": 79.0
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 19,
+            "deaths": 24,
+            "assists": 8,
+            "adr": 69.0
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 16,
+            "deaths": 22,
+            "assists": 7,
+            "adr": 65.0
+          }
+        ]
+      }
+    ],
+    "seriesAggregate": [
+      {
+        "playerId": "owen-glacier-fletcher",
+        "displayName": "Glacier",
+        "team": "kairos-cs-main",
+        "kills": 35,
+        "deaths": 36,
+        "assists": 7,
+        "adr": 86.5
+      },
+      {
+        "playerId": "zayn-parkinglot-haddad",
+        "displayName": "p4rkingl0t",
+        "team": "kairos-cs-main",
+        "kills": 29,
+        "deaths": 36,
+        "assists": 8,
+        "adr": 71.4
+      },
+      {
+        "playerId": "emiliano-moteconhuesillo-navarro",
+        "displayName": "MoteConHuesillo",
+        "team": "kairos-cs-main",
+        "kills": 27,
+        "deaths": 36,
+        "assists": 7,
+        "adr": 70.7
+      },
+      {
+        "playerId": "caleb-atlas-mercer",
+        "displayName": "Atlas",
+        "team": "kairos-cs-main",
+        "kills": 25,
+        "deaths": 38,
+        "assists": 11,
+        "adr": 62.4
+      },
+      {
+        "playerId": "vincente-flacogomez-galan",
+        "displayName": "FLACOGOMEZ",
+        "team": "kairos-cs-main",
+        "kills": 21,
+        "deaths": 36,
+        "assists": 9,
+        "adr": 57.3
+      }
+    ]
+  },
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_129_134_import/episode_134.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "canonStatus": "confirmed",
+  "confirmedFacts": [
+    "Ninjas in Pyjamas beat Kairos Gaming 2-0 in the quarter-final on 2027-02-11: Dust II 13-3, Overpass 16-14 in overtime. Cobblestone was not played.",
+    "Zayn kept Mold's place. Kairos Gaming finished 5th-8th and earned USD 4,000, with two series won and two lost and five maps won and five lost."
+  ],
+  "unconfirmedDetails": [
+    "Individual statistics of the opponents are not established; no rating is given.",
+    "Who picked Overpass is not stated."
+  ],
+  "canonNotes": [
+    "Official CCT North America #1 series."
+  ]
+}

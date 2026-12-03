@@ -13,6 +13,15 @@
     "kairos-lol-academy-blue",
     "kairos-lol-academy-white"
   ],
+  "enabledOpenCircuitTeams": [
+    "ironwood-gaming-lol",
+    "nopal-esports-lol",
+    "boreal-gaming-lol",
+    "highrise-gaming-lol",
+    "saltline-esports-lol",
+    "rainfield-collective-lol",
+    "sundown-athletic-lol"
+  ],
   "enabledPlayers": [
     "noah-rkn-bennett",
     "ethan-vanta-walker",
@@ -119,6 +128,8 @@
     "lpl-2027",
     "lpl-tier-2-2027",
     "mid-season-invitational-2027",
+    "naoc-2027-split-1",
+    "naoc-2027-split-2",
     "pgl-boston-2027",
     "pgl-chicago-2027",
     "pgl-copenhagen-major-2027",
@@ -137,6 +148,11 @@
     "zotac-cup-masters-cordoba-2027",
     "zotac-cup-masters-curitiba-2027"
   ],
-  "enabledMatches": [],
+  "enabledMatches": [
+    "match-cs-official-kairos-fluxo-2027-02-08",
+    "match-cs-official-kairos-imperial-2027-02-09",
+    "match-cs-official-kairos-betboom-2027-02-10",
+    "match-cs-official-kairos-ninjas-in-pyjamas-2027-02-11"
+  ],
   "enabledTransfers": []
 }

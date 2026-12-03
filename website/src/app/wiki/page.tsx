@@ -1,3 +1,5 @@
+import { openCircuitSplits } from "@/lib/openCircuit";
+import { formatDate } from "@/lib/formatting/date";
 import { Fragment } from "react";
 import Link from "next/link";
 
@@ -6,13 +8,13 @@ import { PostCard } from "@/components/kairoswitter/PostCard";
 import { getCatalog } from "@/lib/canon/server";
 import { competitionLogo } from "@/lib/competitionLogos";
 import { externalLogoDarkPath, externalLogoPath } from "@/lib/externalLogos";
-import { csExternalTeams, csOrganizationSlugOf, csRankingRows, groupStageFor } from "@/lib/external/worldState2027";
+import { csExternalTeams, csOrganizationSlugOf, csRankingRows, groupStageFor, playoffsFor } from "@/lib/external/worldState2027";
 import styles from "./home.module.css";
 
 const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const isIso = (value: string | null): value is string => !!value && /^\d{4}-\d{2}-\d{2}$/.test(value);
-const longDate = (iso: string | null) => (isIso(iso) ? `${Number(iso.slice(8))} ${months[Number(iso.slice(5, 7)) - 1]} ${iso.slice(0, 4)}` : "TBD");
-const shortDate = (iso: string | null) => (isIso(iso) ? `${Number(iso.slice(8))} ${months[Number(iso.slice(5, 7)) - 1]}` : "TBD");
+const longDate = (iso: string | null) => (isIso(iso) ? formatDate(iso) : "TBD");
+const shortDate = (iso: string | null) => (isIso(iso) ? formatDate(iso) : "TBD");
 const dayNumber = (iso: string) => Math.round(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 86_400_000);
 const dateRange = (start: string | null, end: string | null) => (start && end && start !== end ? `${shortDate(start)} – ${shortDate(end)}` : shortDate(start));
 
@@ -57,6 +59,8 @@ export default function WikiHomePage() {
     .filter((competition) => isIso(competition.startDate) && isIso(competition.endDate) && competition.startDate <= today && today <= competition.endDate)
     .sort((a, b) => a.startDate!.localeCompare(b.startDate!));
   const teamView = (teamId: string) => {
+    const kairos = catalog.teams.find((entry) => entry.id === teamId);
+    if (kairos) return { name: kairos.name, href: `/wiki/teams/${kairos.slug}`, logo: null, logoDark: null, brand: { organizationId: kairos.organizationId, teamId: kairos.id } };
     const team = csTeams.find((entry) => entry.teamId === teamId);
     const slug = team && worldState ? csOrganizationSlugOf(worldState, team) : null;
     return { name: team?.name ?? teamId, href: team ? `/wiki/teams/${team.slug}` : null, logo: slug ? externalLogoPath(slug) : null, logoDark: slug ? externalLogoDarkPath(slug) : null };
@@ -64,12 +68,16 @@ export default function WikiHomePage() {
   const liveResults = (slug: string) => {
     const stage = groupStageFor(worldState, slug);
     if (!stage) return [];
-    return stage.groups
-      .flatMap((group) => (group.matches ?? []).filter((match) => match.mapsA !== null && match.mapsB !== null).map((match) => ({ group: group.name.replace("Group ", ""), match })))
+    const knockout = (playoffsFor(worldState, slug)?.rounds ?? []).flatMap((round) => round.matches.flatMap((match) =>
+      match.teamAId && match.teamBId && typeof match.mapsA === "number" && typeof match.mapsB === "number"
+        ? [{ group: round.name === "Quarter-finals" ? "QF" : round.name === "Semi-finals" ? "SF" : "Final", match: { ...match, teamAId: match.teamAId, teamBId: match.teamBId, mapsA: match.mapsA, mapsB: match.mapsB } }]
+        : []));
+    return [...knockout, ...stage.groups
+      .flatMap((group) => (group.matches ?? []).filter((match) => match.mapsA !== null && match.mapsB !== null).map((match) => ({ group: group.name.replace("Group ", ""), match })))]
       .sort((x, y) => (y.match.date ?? "").localeCompare(x.match.date ?? "") || x.group.localeCompare(y.group))
       .slice(0, 6);
   };
-  const logoOf = (view: ReturnType<typeof teamView>) => view.logo ? <picture>{view.logoDark && <source media="(prefers-color-scheme: dark)" srcSet={view.logoDark} />}<img src={view.logo} alt="" /></picture> : <span className={styles.mono}>{view.name.slice(0, 2)}</span>;
+  const logoOf = (view: ReturnType<typeof teamView>) => "brand" in view && view.brand ? <BrandLogo organizationId={view.brand.organizationId} teamId={view.brand.teamId} width={28} /> : view.logo ? <picture>{view.logoDark && <source media="(prefers-color-scheme: dark)" srcSet={view.logoDark} />}<img src={view.logo} alt="" /></picture> : <span className={styles.mono}>{view.name.slice(0, 2)}</span>;
 
   const feed = catalog.kairoswitter;
   const accounts = new Map((feed?.accounts ?? []).map((account) => [account.key, account]));
@@ -158,6 +166,11 @@ export default function WikiHomePage() {
           </div>
         </section>
       </div>
+
+      {openCircuitSplits(catalog).length > 0 && <section className={styles.section} aria-labelledby="naoc">
+        <div className={styles.sectionHead}><h2 id="naoc">North American Open Circuit</h2><Link href="/wiki/world#2027-tier-3">Tier 3 circuit <span aria-hidden="true">&rarr;</span></Link></div>
+        <p>Eight teams, including Kairos Academy White. Not started; dates TBD. {openCircuitSplits(catalog).map((split) => <Fragment key={split.id}><Link href={`/wiki/competitions/${split.slug}`}>Split {split.splitNumber}</Link>{" "}</Fragment>)}</p>
+      </section>}
 
       <section className={styles.section} aria-labelledby="kairos">
         <div className={styles.sectionHead}><h2 id="kairos">Kairos teams</h2><Link href="/wiki/teams">All teams <span aria-hidden="true">&rarr;</span></Link></div>

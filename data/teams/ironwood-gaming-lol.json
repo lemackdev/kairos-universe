@@ -1,0 +1,55 @@
+{
+  "id": "ironwood-gaming-lol",
+  "slug": "ironwood-gaming-lol",
+  "name": "Ironwood Gaming",
+  "shortName": "Ironwood",
+  "organization": {
+    "id": "ironwood-gaming",
+    "name": "Ironwood Gaming"
+  },
+  "game": "League of Legends",
+  "level": "tier-3",
+  "intendedCompetition": "North American Open Circuit",
+  "status": "planned",
+  "currentStoryPeriod": {
+    "period": "early-february-2027",
+    "displayName": "February 2027",
+    "exactDate": "TBD",
+    "exactYear": "2027"
+  },
+  "officialDebutPeriod": {
+    "status": "planned",
+    "month": "TBD",
+    "exactDate": "TBD",
+    "exactYear": "2027"
+  },
+  "roster": [
+    "everett-h3mlock-lindstrom",
+    "silas-unpaidreceipt-mbeki",
+    "august-whitaker",
+    "bennett-fractal-kowalski",
+    "ellis-lowercase-beaumont"
+  ],
+  "coachingStaff": [],
+  "mentors": [],
+  "captain": "TBD",
+  "trainingLocation": {
+    "city": "TBD",
+    "region": "TBD",
+    "country": "TBD"
+  },
+  "competitiveHistory": [],
+  "achievements": [],
+  "statistics": {},
+  "confirmedFacts": [
+    "Ironwood Gaming competes in the 2027 North American Open Circuit, Split 1 and Split 2.",
+    "Ironwood Gaming is built on discipline, strategic preparation and individual development, and aims to be a serious regional talent-development competitor.",
+    "The starting lineup is h3mlock (Top), unpaidreceipt (Jungle), August (Mid), FRACTAL (ADC), LOWERCASE (Support)."
+  ],
+  "unconfirmedDetails": [
+    "Coaching staff, captain, training location, debut date, results and statistics are TBD."
+  ],
+  "canonNotes": [
+    "Tier 3 independent team; membership in a competition is not a completed participation."
+  ]
+}

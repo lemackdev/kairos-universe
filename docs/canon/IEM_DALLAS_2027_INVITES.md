@@ -62,3 +62,7 @@ IEM Dallas 2027 is under way. The group draw above matches the episodes. Results
 | 2027-02-07 | D | MOUZ 2-0 G2 Esports (Dust II 13-2, Inferno 13-5) |
 
 Not narrated: Vitality x MIBR and paiN x BC.Game (round 1), every round-3 match, standings after the group stage, qualification, the playoff bracket and the final prize distribution. Kairos Gaming does not take part. The competition status is `active`.
+
+## Update after Episodes 129-134
+
+All 24 group series are recorded. Quarter-finals: Vitality 2-0 Astralis, Falcons 2-1 Spirit, paiN 2-0 Natus Vincere, FURIA 2-1 MOUZ. Semi-finals Vitality x Falcons and paiN x FURIA are unplayed. This replaces the "not narrated" list above.

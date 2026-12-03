@@ -7,6 +7,7 @@ const known = (value?: string | null) => value && value !== "TBD" ? value : null
 interface RawOrganizer { id: string; name: string }
 interface RawSeries { id: string; name: string }
 interface RawRuleset { id: string; maps?: string[] }
+interface RawStage { id: string; competitionId: string; name: string; mode?: string; location?: string | null; roundRobin?: string; bestOf?: number; draftRule?: string; teamsCount?: number; advancingTeams?: number }
 
 export function buildCompetitionViews(
   universe: CanonUniverse,
@@ -14,6 +15,7 @@ export function buildCompetitionViews(
   teams: TeamView[],
   players: PlayerView[],
   sourceViews: (ids: string[]) => SourceView[],
+  circuitTeams: TeamView[] = [],
 ): CompetitionView[] {
   const records = getCollection<RawCompetition>(universe, "competitions");
   const standings = getCollection<RawStanding>(universe, "standings");
@@ -21,7 +23,9 @@ export function buildCompetitionViews(
   const organizers = getCollection<RawOrganizer>(universe, "organizers");
   const seriesRecords = getCollection<RawSeries>(universe, "competition-series");
   const rulesets = getCollection<RawRuleset>(universe, "rulesets");
-  const byTeam = new Map(teams.map((team) => [team.id, team]));
+  const byTeam = new Map([...teams, ...circuitTeams].map((team) => [team.id, team]));
+  const kairosTeamIds = new Set(teams.map((team) => team.id));
+  const stages = getCollection<RawStage>(universe, "stages");
 
   return publication.enabledCompetitions.map((id) => {
     const record = records.find((entry) => entry.id === id);
@@ -67,7 +71,17 @@ export function buildCompetitionViews(
       inviteDate: known(record.inviteDate ?? null),
       rankingDate: known(record.rankingDate ?? null),
       mapPool,
-      kairosParticipating: participants.length > 0,
+      kairosParticipating: participants.some((participant) => kairosTeamIds.has(participant.id)),
+      abbreviation: record.abbreviation ?? null,
+      seasonYear: record.seasonYear ?? null,
+      splitNumber: record.splitNumber ?? null,
+      seriesId: known(record.seriesId ?? null),
+      stages: stages.filter((stage) => stage.competitionId === id)
+        // Regular season precedes playoffs.
+        .sort((a, b) => Number(a.mode === "lan") - Number(b.mode === "lan"))
+        .map((stage) => ({ id: stage.id, name: stage.name, mode: known(stage.mode), location: stage.location ?? null,
+          roundRobin: stage.roundRobin ?? null, bestOf: stage.bestOf ?? null, draftRule: stage.draftRule ?? null,
+          teamsCount: stage.teamsCount ?? null, advancingTeams: stage.advancingTeams ?? null })),
       relatedEvents: record.seriesId
         ? records.filter((other) => other.seriesId === record.seriesId && other.id !== record.id
             && publication.enabledCompetitions.includes(other.id))

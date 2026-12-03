@@ -42,10 +42,11 @@ export function ArticleSection({ id, title, children }: ArticleSection & { child
   </section>;
 }
 
-export function ArticleInfobox({ title, monogram, groups, image }: {
-  title: string; monogram: string; image?: ReactNode; groups: Array<{ title: string; rows: InfoboxRow[] }>;
+export function ArticleInfobox({ title, monogram, groups, image, notice }: {
+  title: string; monogram: string; image?: ReactNode; notice?: string; groups: Array<{ title: string; rows: InfoboxRow[] }>;
 }) {
   return <div className={styles.infobox}>
+    {notice && <p className={styles.infoboxNotice}>{notice}</p>}
     <h2>{title}</h2>
     {image ? <div className={styles.monogram}>{image}</div> : <div className={styles.monogram} aria-label="No approved image available"><span>{monogram}</span></div>}
     {groups.map((group) => <div key={group.title}>

@@ -1,0 +1,23 @@
+{
+  "id": "august-whitaker-ironwood-gaming-lol",
+  "slug": "august-whitaker-ironwood-gaming-lol",
+  "continuityId": "kairos-universe",
+  "playerId": "august-whitaker",
+  "organizationId": "ironwood-gaming",
+  "teamId": "ironwood-gaming-lol",
+  "gameId": "game-league-of-legends",
+  "roleId": "role-mid",
+  "rosterStatus": "active",
+  "isCaptain": false,
+  "isStarter": true,
+  "joinedDate": "TBD",
+  "leftDate": null,
+  "datePrecision": "unknown",
+  "announcementDate": "TBD",
+  "effectiveDate": "TBD",
+  "endReason": null,
+  "sourceIds": [
+    "source-canon-directive-naoc-2027"
+  ],
+  "canonStatus": "confirmed"
+}

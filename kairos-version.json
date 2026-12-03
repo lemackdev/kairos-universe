@@ -1,23 +1,23 @@
 {
-  "canonVersion": "0.34.0",
+  "canonVersion": "0.36.0",
   "project": "Kairos Universe",
-  "storyEpisode": 128,
+  "storyEpisode": 134,
   "storyStartPeriod": "early-2026",
   "storyPeriod": "early-february-2027",
   "storyYear": 2027,
-  "currentNarrativeDate": "2027-02-07",
+  "currentNarrativeDate": "2027-02-11",
   "nextCompetitiveMilestone": {
     "period": "february-2027",
-    "displayName": "CCT North America #1",
-    "exactDate": "2027-02-08",
-    "dateMeaning": "start of CCT North America #1 in Austin; Kairos Gaming's first series, against Fluxo in Group D, is scheduled for the first day (time not set)"
+    "displayName": "LCS 2027 Stage 1",
+    "exactDate": "2027-02-15",
+    "dateMeaning": "start of League Tier 1 Stage 1, the League of Legends debut of Kairos"
   },
   "websiteImplemented": true,
   "competitiveDatabaseImplemented": true,
-  "currentDocumentationPhase": "episodes-107-128-canonized",
+  "currentDocumentationPhase": "episodes-129-134-canonized",
   "nextPhase": "2027-preseason-competition-preparation",
-  "reconstructedThroughEpisode": 128,
-  "episodeRecordsCreatedThrough": 128,
+  "reconstructedThroughEpisode": 134,
+  "episodeRecordsCreatedThrough": 134,
   "lastValidated": null,
   "notes": [
     "Episodes 1-29 are reconstructed from the immutable historical PDF.",
@@ -28,7 +28,6 @@
     "New Balance signed as official technical apparel partner on 2026-12-04 and was announced on 2026-12-07.",
     "The primary 2027 competitive debut window begins 2027-02-08; no first official match date or opponent is confirmed.",
     "The next planned competitive milestone remains February 2027.",
-    "No official Kairos match has occurred.",
     "The Team Liquid series was a fictional-universe private practice scrim and not an official match.",
     "The Counter-Strike main roster is complete with five signed players.",
     "The Counter-Strike Academy roster is complete; current (not permanent) roles were assigned episode-091 and reconfirmed episode-093 (RAMENSOUP IGL/Rifler, velcroDAWG Entry Rifler, p4rkingl0t Lurker/Rifler, dentalplan Primary AWPer, wrongnumber Anchor/Support Rifler); the captaincy remains TBD.",
@@ -49,7 +48,6 @@
     "The snapshot is frozen until the 2027 midseason review window.",
     "Real-world updates do not automatically alter the Kairos Universe.",
     "External data never overrides fictional Kairos canon.",
-    "No official Kairos match has occurred.",
     "Episode 95 exists only as a minimal placeholder record (no recovered source text); episodes 96-106 are reconstructed from the Episodes 90-106 import package's story text, archived at archive/episode-sources/kairos_90_106_import/.",
     "Effective 2027-01-05 (episode-096/097), the Riot Games in-universe production films all fifteen League players (favorite champion, on-camera trivia, ban-forever round); its footage is published in-universe 2027-01-07 (episode-098). A separate, unfilmed private conversation among the same fifteen players immediately afterward (episode-097) is the source of further personal background later authorized for public Kairospedia display; it must never be attributed to the Riot recording.",
     "Effective 2027-01-08 (episode-098), the Dust2.us in-universe production films all ten Counter-Strike players (favorite map, one-weapon-forever, pre-Kairos background); no real-world outlet publication date is ever confirmed for this footage and must remain null.",
@@ -85,9 +83,13 @@
     "Kairoswitter, the in-universe feed, is added. See docs/kairoswitter/README.md.",
     "Episodes 115-118 are canonized from 107-118.docx (episodes 107-114 verified unchanged); Tarik becomes Head Coach of Kairos Academy Green; four private scrim records are added. See docs/canon/EPISODES_115_118_IMPORT.md.",
     "0.17.0 adds 50 author-approved external Counter-Strike 2 rosters (250 players) frozen through 2027-05-23; Fluxo shares the Fluxo W7M organization.",
-    "Episodes 119-128 (2027-01-30 to 2027-02-07) are canonized; see docs/canon/EPISODES_119_128_IMPORT.md. Episode 128 is the current story episode and the current narrative date is 2027-02-07.",
+    "Episodes 119-128 (2027-01-30 to 2027-02-07) are canonized; see docs/canon/EPISODES_119_128_IMPORT.md.",
     "IEM Dallas 2027 is in progress (started 2027-02-03, ends 2027-02-14); group results are registered only as narrated in Episodes 125-128. Kairos Gaming is not a participant.",
-    "CCT North America #1 starts 2027-02-08 in Austin; the CCT approved six registered players per team and Zayn (Academy Green) is registered as Kairos Gaming's reserve; Kairos Gaming is in Group D with Fluxo, Imperial and BetBoom; no CCT match has been played.",
-    "Xpecial accepted the Support Mentor role on 2027-02-02; Arthur Fletcher has been hospitalised in Los Angeles since 2027-02-03 and is stable."
+    "Before CCT North America #1 (from 2027-02-08 in Austin) the CCT approved six registered players per team and Zayn (Academy Green) is registered as Kairos Gaming's reserve; Kairos Gaming is in Group D with Fluxo, Imperial and BetBoom.",
+    "Xpecial accepted the Support Mentor role on 2027-02-02; Arthur Fletcher has been hospitalised in Los Angeles since 2027-02-03 and is stable.",
+    "Episodes 129-134 (2027-02-07 to 2027-02-11) are canonized; see docs/canon/EPISODES_129_134_IMPORT.md. Episode 134 is the current story episode and the current narrative date is 2027-02-11.",
+    "Kairos Gaming played the first official matches in Kairos history at CCT North America #1: 1-2 Fluxo, 2-0 Imperial, 2-1 BetBoom, 0-2 Ninjas in Pyjamas (quarter-final), finishing 5th-8th. League of Legends has played no official match.",
+    "On 2027-02-11 Riot Games ends direct university operation of esports teams (fictional); TSM, CLG and Complexity take the NACL places and players of Maryville University, University of Mississippi and Winthrop University.",
+    "Arthur Fletcher was discharged on 2027-02-11 and is home on campus, with treatment continuing."
   ]
 }

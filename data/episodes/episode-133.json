@@ -1,0 +1,114 @@
+{
+  "id": "episode-133",
+  "slug": "episode-133",
+  "episodeNumber": 133,
+  "title": "Enquanto Eles Estavam Fora",
+  "historicalTitle": "Enquanto Eles Estavam Fora",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "early-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-10",
+  "datePrecision": "exact",
+  "publicationOrder": 133,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "cole-june-mercer",
+  "divisions": [
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen",
+    "zaqueri-aphromoo-black",
+    "thinkcard-kairos-strategic-coach",
+    "hai-du-lam",
+    "miles-sable-warren",
+    "alex-xpecial-chu",
+    "darshan-kairos-top-mentor",
+    "xmithie-kairos-jungle-mentor",
+    "goldenglue-kairos-mid-mentor",
+    "wildturtle-kairos-adc-mentor",
+    "marcus-kairos-general-manager"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "2027-02-08 to 2027-02-10 on campus. The League teams train while following the CCT: Main beats Dignitas 2-1, Academy Blue loses 0-2 to the NACL Sentinels and Academy White beats the University of Mississippi 2-0. Xpecial starts joint work with the three supports, June proposes the voluntary documentary Seven Days Before, Sable asks Marcus to find competitions for White and Murmur catches up with school work.",
+  "keyEvents": [
+    "2027-02-08 8:14 — Individual mentor sessions; Xpecial begins joint work with Moss, japalenogrits and Luma.",
+    "2027-02-08 10:26 — Main 2-1 Dignitas; in Game 3 Moss's call to wait is heard.",
+    "2027-02-08 14:36 — The campus follows the Fluxo series and records a private good-luck video.",
+    "2027-02-09 7:52 — WildTurtle suggests protecting study hours for Murmur with Hai.",
+    "2027-02-09 10:48 — Academy Blue 0-2 Sentinels.",
+    "2027-02-09 15:17 — June proposes the documentary Seven Days Before; nothing is published without the consent of those filmed.",
+    "2027-02-10 8:23 — White asks for real competition; Sable will talk to Marcus.",
+    "2027-02-10 9:42 — Academy White 2-0 University of Mississippi.",
+    "2027-02-10 12:18 — The campus watches Zayn's series against BetBoom.",
+    "2027-02-10 18:36 — Aphromoo keeps the five starters; Sable formally asks Marcus to look for competitions for White.",
+    "2027-02-10 21:08 — Murmur has caught up on all overdue school work."
+  ],
+  "consequences": [
+    "Seven Days Before is in progress.",
+    "Competition options for White are under study."
+  ],
+  "canonIntroduced": [
+    "Private scrims of 2027-02-08 to 2027-02-10 with statistics.",
+    "June's documentary project Seven Days Before."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-132"
+  ],
+  "continuityNotes": [
+    "The episode covers 2027-02-08 to 2027-02-10; it is dated at its last day.",
+    "The 14:36 campus viewing of the Fluxo defeat on 2027-02-08 does not fit the Austin schedule of Episode 130; see docs/canon/EPISODES_129_134_IMPORT.md."
+  ],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Dignitas, Sentinels and University of Mississippi players and the mentors are real-world references; the scrims are fictional-canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_129_134_import/episode_133.txt",
+      "locator": "Episódio 133 — Enquanto Eles Estavam Fora",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "No permanent League roster change was considered.",
+    "No competition was entered for Academy White."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "lineup-cs-official-kairos-imperial-2027-02-09-kairos",
+  "slug": "lineup-cs-official-kairos-imperial-2027-02-09-kairos",
+  "continuityId": "kairos-universe",
+  "matchId": "match-cs-official-kairos-imperial-2027-02-09",
+  "teamId": "kairos-cs-main",
+  "playerIds": [
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "cameron-mold-ruiz",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan"
+  ],
+  "substitutePlayerIds": [
+    "zayn-parkinglot-haddad"
+  ],
+  "coachIds": [
+    "lukas-luk-novak"
+  ],
+  "captainPlayerId": "caleb-atlas-mercer",
+  "roleAssignments": {},
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "canonStatus": "confirmed"
+}

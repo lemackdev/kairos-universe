@@ -8,6 +8,8 @@ export interface RegionalMembershipTeam {
 export interface RegionalMembershipInactiveTeam extends RegionalMembershipTeam {
   effectiveExitDate: string;
   lastActiveTier1Season: string;
+  /** Set when the team stopped existing and another organization took its place and players. */
+  successorTeamId?: string;
 }
 
 export interface RegionalMembership {
@@ -322,6 +324,15 @@ export interface GroupMatch2027 {
   maps?: Array<{ map: string; scoreA: number | null; scoreB: number | null }>;
 }
 
+export interface PlayoffMatch2027 {
+  teamAId: string | null;
+  teamBId: string | null;
+  mapsA?: number | null;
+  mapsB?: number | null;
+  date?: string | null;
+  maps?: Array<{ map: string; scoreA: number | null; scoreB: number | null }>;
+}
+
 export interface EventInvites2027 {
   continuityId: "kairos-universe";
   originType: "fictional";
@@ -333,7 +344,7 @@ export interface EventInvites2027 {
   expectedTeamCount: number;
   inviteDate: string | null;
   teams: Array<{ teamId: string; name: string }>;
-  playoffs?: { name: string; format: string; participants: string; rounds: Array<{ name: string; matchFormat: string; matches: Array<{ teamAId: string | null; teamBId: string | null }> }> };
+  playoffs?: { name: string; format: string; participants: string; rounds: Array<{ name: string; matchFormat: string; matches: PlayoffMatch2027[] }> };
   groupStage?: { format: string; advancing: number; drawMethod: string; drawSeed?: number; matchFormat?: string; pairings?: string; groups: Array<{ name: string; teamIds: string[]; matches?: GroupMatch2027[] }> };
   notEstablished: string[];
 }

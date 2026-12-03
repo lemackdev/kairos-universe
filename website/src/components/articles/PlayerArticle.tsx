@@ -1,11 +1,11 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { PlayerPortrait } from "@/components/PlayerPortrait";
+import { hasPortrait, PlayerPortrait } from "@/components/PlayerPortrait";
 import { CsRoleIcons } from "@/components/CsRoleIcons";
 import { RoleIcon } from "@/components/RoleIcon";
 import { NationalityFlags } from "@/components/NationalityFlags";
 import { ChampionFavoritesRow } from "@/components/FavoritesRow";
-import type { PlayerView, TeamView } from "@/types/catalog";
+import type { OrganizationView, PlayerView, TeamView } from "@/types/catalog";
 import { EpisodeReferenceList } from "@/components/EpisodeReferenceList";
 import { PlayerTeamHistoryTable } from "@/components/PlayerTeamHistoryTable";
 import { SourceList } from "@/components/SourceList";
@@ -22,17 +22,30 @@ const sections = [
 
 type PublicTriviaEntry = PlayerView["publicTrivia"][number];
 
-export function PlayerArticle({ player, team, narrativeDate }: { player: PlayerView; team?: TeamView; narrativeDate: string }) {
+const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+function referenceAgeLabel(reference: NonNullable<PlayerView["referenceAge"]>): string {
+  const [year, month] = reference.asOf.split("-").map(Number);
+  return `${reference.age} (reference age, ${monthNames[month! - 1]} ${year})`;
+}
+
+export function PlayerArticle({ player, team, organization, narrativeDate }: { player: PlayerView; team?: TeamView; organization?: OrganizationView; narrativeDate: string }) {
+  const birthPlace = player.birthPlace ? [player.birthPlace.city, player.birthPlace.region, player.birthPlace.country].join(", ") : null;
   const background = [
     { label: "Name", value: player.realName },
     { label: "Nationality", value: <NationalityFlags nationality={player.nationality} nationalities={player.nationalities} /> },
     { label: "Date of birth", value: formatDate(player.dateOfBirth) },
-    { label: "Age", value: player.age == null ? "TBD" : `${player.age} (as of ${formatDate(narrativeDate)})` },
-    { label: "City", value: player.city ? player.cityRegion ? `${player.city}, ${player.cityRegion}` : player.city : "TBD" },
+    { label: "Age", value: player.age != null ? `${player.age} (as of ${formatDate(narrativeDate)})` : player.referenceAge ? referenceAgeLabel(player.referenceAge) : "TBD" },
+    birthPlace ? { label: "Birthplace", value: birthPlace }
+      : { label: "City", value: player.city ? player.cityRegion ? `${player.city}, ${player.cityRegion}` : player.city : "TBD" },
   ];
   const competitive = [
     { label: "Game", value: player.gameName },
     { label: "Team", value: team ? <Link href={`/wiki/teams/${team.slug}`}>{team.shortName}</Link> : "TBD" },
+    ...(organization ? [
+      { label: "Organization", value: <Link href={`/wiki/organizations/${organization.slug}`}>{organization.name}</Link> },
+      { label: "Competition", value: <Link href="/wiki/world#2027-tier-3">North American Open Circuit (Tier 3)</Link> },
+    ] : []),
     { label: "Role", value: <span style={{ display: "inline-flex", alignItems: "center", gap: "0.35rem" }}><CsRoleIcons role={player.gameName === "Counter-Strike 2" ? player.role : null} /><RoleIcon role={player.gameName === "League of Legends" ? player.role : ""} />{player.role}</span> },
     ...(player.favoriteChampions.length ? [{ label: "Favorite Champs", value: <ChampionFavoritesRow champions={player.favoriteChampions} /> }] : []),
     ...(player.favoriteMap ? [{ label: "Favorite Map", value: player.favoriteMap }] : []),
@@ -40,7 +53,7 @@ export function PlayerArticle({ player, team, narrativeDate }: { player: PlayerV
     ...(player.historicalAliases.length ? [{ label: "Competitive IDs", value: [player.nickname, ...player.historicalAliases.map((alias) => alias.nickname)].join(", ") }] : []),
   ];
   return <WikiArticle title={player.nickname} game={player.gameName} kind="Players" sections={sections}
-    infobox={<ArticleInfobox title={player.nickname} monogram={player.nickname.length <= 3 ? player.nickname : player.nickname.slice(0, 2)} image={<PlayerPortrait playerId={player.id} />} groups={[
+    infobox={<ArticleInfobox title={player.nickname} monogram={player.nickname.length <= 3 ? player.nickname : player.nickname.slice(0, 2)} image={hasPortrait(player.id) ? <PlayerPortrait playerId={player.id} /> : undefined} groups={[
       { title: "Background Information", rows: background }, { title: "Competitive", rows: competitive },
     ]} />}>
     <ArticleSection {...sections[0]!}>

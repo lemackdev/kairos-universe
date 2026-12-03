@@ -515,7 +515,7 @@ describe("archive filtering", () => {
 
 describe("formatting", () => {
   it("formats in-universe dates without timezone drift", () => {
-    expect(formatLongDate("2026-11-03")).toBe("3 November 2026");
+    expect(formatLongDate("2026-11-03")).toBe("03-11-2026");
     expect(formatLongDate("TBD")).toBe("Date to be determined");
   });
 });

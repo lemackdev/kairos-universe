@@ -1,0 +1,23 @@
+{
+  "id": "everett-h3mlock-lindstrom-ironwood-gaming-lol",
+  "slug": "everett-h3mlock-lindstrom-ironwood-gaming-lol",
+  "continuityId": "kairos-universe",
+  "playerId": "everett-h3mlock-lindstrom",
+  "organizationId": "ironwood-gaming",
+  "teamId": "ironwood-gaming-lol",
+  "gameId": "game-league-of-legends",
+  "roleId": "role-top",
+  "rosterStatus": "active",
+  "isCaptain": false,
+  "isStarter": true,
+  "joinedDate": "TBD",
+  "leftDate": null,
+  "datePrecision": "unknown",
+  "announcementDate": "TBD",
+  "effectiveDate": "TBD",
+  "endReason": null,
+  "sourceIds": [
+    "source-canon-directive-naoc-2027"
+  ],
+  "canonStatus": "confirmed"
+}

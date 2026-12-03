@@ -1,0 +1,55 @@
+{
+  "id": "sundown-athletic-lol",
+  "slug": "sundown-athletic-lol",
+  "name": "Sundown Athletic",
+  "shortName": "Sundown",
+  "organization": {
+    "id": "sundown-athletic",
+    "name": "Sundown Athletic"
+  },
+  "game": "League of Legends",
+  "level": "tier-3",
+  "intendedCompetition": "North American Open Circuit",
+  "status": "planned",
+  "currentStoryPeriod": {
+    "period": "early-february-2027",
+    "displayName": "February 2027",
+    "exactDate": "TBD",
+    "exactYear": "2027"
+  },
+  "officialDebutPeriod": {
+    "status": "planned",
+    "month": "TBD",
+    "exactDate": "TBD",
+    "exactYear": "2027"
+  },
+  "roster": [
+    "holden-kiln-prescott",
+    "joaquin-d3scalzo-escalante",
+    "thierren-coyote-yazzie",
+    "luciano-chicle-paredes",
+    "gideon-abq-hensley"
+  ],
+  "coachingStaff": [],
+  "mentors": [],
+  "captain": "TBD",
+  "trainingLocation": {
+    "city": "TBD",
+    "region": "TBD",
+    "country": "TBD"
+  },
+  "competitiveHistory": [],
+  "achievements": [],
+  "statistics": {},
+  "confirmedFacts": [
+    "Sundown Athletic competes in the 2027 North American Open Circuit, Split 1 and Split 2.",
+    "Sundown Athletic draws talent from the southwestern United States and northern Mexico and has a bilingual identity.",
+    "The starting lineup is Kiln (Top), d3scalzo (Jungle), coyote (Mid), chicle (ADC), ABQ (Support)."
+  ],
+  "unconfirmedDetails": [
+    "Coaching staff, captain, training location, debut date, results and statistics are TBD."
+  ],
+  "canonNotes": [
+    "Tier 3 independent team; membership in a competition is not a completed participation."
+  ]
+}

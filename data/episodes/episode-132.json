@@ -1,0 +1,100 @@
+{
+  "id": "episode-132",
+  "slug": "episode-132",
+  "episodeNumber": 132,
+  "title": "A Oportunidade",
+  "historicalTitle": "A Oportunidade",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "early-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-10",
+  "datePrecision": "exact",
+  "publicationOrder": 132,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "zayn-parkinglot-haddad",
+  "divisions": [
+    "Counter-Strike"
+  ],
+  "locations": [
+    "Austin, Texas"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "emily-chen",
+    "marcus-kairos-general-manager",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "caleb-atlas-mercer",
+    "cameron-mold-ruiz",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "zayn-parkinglot-haddad",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy"
+  ],
+  "summary": "Wednesday 2027-02-10. Mold sits out with pain in his right wrist and Zayn, 16, makes his professional debut as the approved substitute. Kairos Gaming beats BetBoom 2-1 (Cache 5-13, Overpass 13-6, Nuke 16-14 in overtime) and qualifies for the playoffs; Zayn leads with 56 kills. Mold records informal interviews and shows a talent in front of the camera. Vitality and FURIA reach the IEM Dallas semi-finals.",
+  "keyEvents": [
+    "7:38 — Mold's right wrist hurts; the health staff advises against repetitive effort that day, with no conclusive diagnosis.",
+    "8:24 — Luk tells Zayn he will play the whole series; the CCT approves the substitution before it starts.",
+    "11:34 — Cache: 5-13.",
+    "12:38 — Overpass: 13-6; Zayn has 18 kills.",
+    "13:41 — Nuke: 16-14 in overtime; Kairos Gaming qualifies.",
+    "17:26 — Mold records informal interviews; Emily asks whether he would present videos.",
+    "21:18 — Adrian and Luk agree no permanent roster change."
+  ],
+  "consequences": [
+    "Kairos Gaming advances to the CCT quarter-finals."
+  ],
+  "canonIntroduced": [
+    "Zayn's professional debut.",
+    "Full CCT round-three results and final group standings.",
+    "IEM Dallas bracket and quarter-finals of 2027-02-10."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-131"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "CCT and IEM teams and players are real-world references; every result is fictional-canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_129_134_import/episode_132.txt",
+      "locator": "Episódio 132 — A Oportunidade",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Kairos Gaming beat BetBoom 2-1 on 2027-02-10 and qualified from Group D with Fluxo.",
+    "Without a Roof was eliminated.",
+    "Vitality 2-0 Astralis; FURIA 2-1 MOUZ."
+  ],
+  "unconfirmedDetails": [
+    "Diagnosis of Mold's wrist."
+  ],
+  "notes": []
+}

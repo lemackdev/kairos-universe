@@ -1,0 +1,30 @@
+{
+  "id": "post-20270207-042",
+  "slug": "commons-car-soccer",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "mason-404-brooks",
+  "text": "Handed @KG_Moss a controller and told him I was bad at car soccer too. I appreciate @KG_Aster stepping in to explain that I’m actually worse.",
+  "postedAt": "2027-02-07T19:47",
+  "timeZone": "PT",
+  "storyDate": "2027-02-07",
+  "episodeIds": [
+    "episode-129"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": [],
+  "media": {
+    "src": "/kairoswitter/media/commons-car-soccer.png",
+    "alt": "A spare controller changes hands on the Commons couch during a game of car soccer."
+  }
+}

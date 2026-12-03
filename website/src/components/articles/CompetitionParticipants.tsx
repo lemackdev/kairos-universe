@@ -1,5 +1,6 @@
 "use client";
 
+import { flagPath } from "@/lib/nationalities";
 import { useState, type ReactNode } from "react";
 import Link from "next/link";
 import { CsRoleIcons } from "@/components/CsRoleIcons";
@@ -58,7 +59,7 @@ export function CompetitionParticipants({ caption, teams, empty, columns = 4 }: 
         </div>}
         {showRosters && <div className={styles.roster}>
           {team.roster.length ? team.roster.map((player, index) => <div className={styles.player} key={`${player.name}-${index}`}>
-            {player.flagCode && <img className={styles.flag} src={`/flags/${player.flagCode}.${player.flagCode === "pr" ? "svg" : "png"}`} alt={player.nationality ?? ""} title={player.nationality ?? undefined} />}
+            {player.flagCode && <img className={styles.flag} src={flagPath(player.flagCode)} alt={player.nationality ?? ""} title={player.nationality ?? undefined} />}
             {player.href ? <Link className={styles.playerName} href={player.href}>{player.name}</Link> : <span className={styles.playerName}>{player.name}</span>}
             {player.role && (/igl|awper|rifler/i.test(player.role)
               ? <CsRoleIcons role={player.role} size={16} />

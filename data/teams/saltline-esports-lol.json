@@ -1,0 +1,55 @@
+{
+  "id": "saltline-esports-lol",
+  "slug": "saltline-esports-lol",
+  "name": "Saltline Esports",
+  "shortName": "Saltline",
+  "organization": {
+    "id": "saltline-esports",
+    "name": "Saltline Esports"
+  },
+  "game": "League of Legends",
+  "level": "tier-3",
+  "intendedCompetition": "North American Open Circuit",
+  "status": "planned",
+  "currentStoryPeriod": {
+    "period": "early-february-2027",
+    "displayName": "February 2027",
+    "exactDate": "TBD",
+    "exactYear": "2027"
+  },
+  "officialDebutPeriod": {
+    "status": "planned",
+    "month": "TBD",
+    "exactDate": "TBD",
+    "exactYear": "2027"
+  },
+  "roster": [
+    "adrian-aguacero-betancourt",
+    "josiah-pulp-campbell",
+    "elian-sinw1fi-de-leon",
+    "dante-jellyfish-moretti",
+    "thiago-boricua-figueroa"
+  ],
+  "coachingStaff": [],
+  "mentors": [],
+  "captain": "TBD",
+  "trainingLocation": {
+    "city": "TBD",
+    "region": "TBD",
+    "country": "TBD"
+  },
+  "competitiveHistory": [],
+  "achievements": [],
+  "statistics": {},
+  "confirmedFacts": [
+    "Saltline Esports competes in the 2027 North American Open Circuit, Split 1 and Split 2.",
+    "Saltline Esports is a multicultural project with strong Latin American and Caribbean representation.",
+    "The starting lineup is aguacero (Top), Pulp (Jungle), sinw1fi (Mid), jellyfish (ADC), BORICUA (Support)."
+  ],
+  "unconfirmedDetails": [
+    "Coaching staff, captain, training location, debut date, results and statistics are TBD."
+  ],
+  "canonNotes": [
+    "Tier 3 independent team; membership in a competition is not a completed participation."
+  ]
+}

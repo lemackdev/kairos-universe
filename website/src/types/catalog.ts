@@ -8,6 +8,8 @@ export interface PublicationManifest {
   enabledGames: string[];
   enabledOrganizations: string[];
   enabledTeams: string[];
+  /** Independent Tier 3 teams (canon records outside the Kairos publication scope). */
+  enabledOpenCircuitTeams?: string[];
   enabledPlayers: string[];
   enabledStaff: string[];
   enabledCompetitions: string[];
@@ -117,6 +119,7 @@ export interface OrganizationView {
   continuityId: "kairos-universe";
   status: string;
   headquarters: LocationRecord | null;
+  description?: string | null;
   ownerName: string | null;
   ownerSlug: string | null;
   founded: string | null;
@@ -175,6 +178,8 @@ export interface PlayerView {
   cityRegion: string | null;
   dateOfBirth: string | null;
   age: number | null;
+  referenceAge: { age: number; asOf: string } | null;
+  birthPlace: LocationRecord | null;
   gameId: string;
   gameName: string;
   role: string;
@@ -227,6 +232,18 @@ export interface TournamentResultView {
   date: string | null;
 }
 
+export interface CompetitionStageView {
+  id: string;
+  name: string;
+  mode: string | null;
+  location: string | null;
+  roundRobin: string | null;
+  bestOf: number | null;
+  draftRule: string | null;
+  teamsCount: number | null;
+  advancingTeams: number | null;
+}
+
 export interface CompetitionView {
   id: string;
   slug: string;
@@ -256,6 +273,11 @@ export interface CompetitionView {
   rankingDate: string | null;
   mapPool: string[];
   kairosParticipating: boolean;
+  abbreviation: string | null;
+  seasonYear: number | null;
+  splitNumber: number | null;
+  seriesId: string | null;
+  stages: CompetitionStageView[];
   relatedEvents: Array<{ name: string; slug: string }>;
 }
 
@@ -327,6 +349,7 @@ export interface CatalogMetadata {
 }
 
 export interface KairospediaCatalog {
+  openCircuit: { organizations: OrganizationView[]; teams: TeamView[]; players: PlayerView[] };
   externalScene?: import("./external-scene").ExternalScene;
   worldState2027?: import("./world-state-2027").WorldState2027;
   publications?: import("./publications").PublicationCatalog;

@@ -37,7 +37,7 @@ describe("encyclopedia article templates", () => {
     const player = catalog.players.find((entry) => entry.nickname === "404")!;
     const html = renderToStaticMarkup(createElement(PlayerArticle, { player, team: catalog.teams[0], narrativeDate: catalog.metadata.currentNarrativeDate }));
     checkSections(html, ["overview", "background-information", "team-history", "trivia", "individual-awards", "tournament-results"]);
-    expect(html).toContain("19 (as of 07/02/2027)");
+    expect(html).toContain("19 (as of 11-02-2027)");
     expect(html).toContain("No confirmed individual awards recorded.");
     expect(html).toContain("No confirmed tournament results recorded.");
     expect(html).toContain("No official matches recorded.");
@@ -74,6 +74,7 @@ describe("encyclopedia article templates", () => {
       startDate: null, endDate: null, prizePool: null, prizes: [], participants: [], results: [], awards: [], sources: [],
       organizerName: null, seriesName: null, tier: null, region: null, teamsCount: null, eventType: null,
       inviteDate: null, rankingDate: null, mapPool: [], kairosParticipating: false, relatedEvents: [],
+      abbreviation: null, seasonYear: null, splitNumber: null, seriesId: null, stages: [],
     };
     const html = renderToStaticMarkup(createElement(TournamentArticle, { tournament }));
     checkSections(html, ["overview", "prize-pool", "participants", "results", "mvps"]);
@@ -88,7 +89,7 @@ describe("encyclopedia article templates", () => {
     expect(catalog.routes).not.toContain("/wiki/competitions/test-cup");
     expect(catalog.teams.map((team) => team.id)).toEqual(loadPublicationManifest().enabledTeams);
     expect(catalog.players.every((player) => player.tournamentResults.length === 0 && player.awards.length === 0)).toBe(true);
-    expect(catalog.competitions.filter((competition) => competition.slug !== "lcs-2027").every((competition) => !competition.kairosParticipating)).toBe(true);
+    expect(catalog.competitions.filter((competition) => !["lcs-2027", "cct-north-america-1-2027", "naoc-2027-split-1", "naoc-2027-split-2"].includes(competition.slug)).every((competition) => !competition.kairosParticipating)).toBe(true);
   });
 
   it("rejects tournaments with unpublished participants, unconfirmed status or reversed dates", () => {

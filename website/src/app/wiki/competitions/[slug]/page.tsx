@@ -1,9 +1,12 @@
 import { notFound } from "next/navigation";
+import { orgEmblem } from "@/components/OrgLogo";
+import { roundRobinRounds } from "@/lib/leagueSchedule";
+import { OPEN_CIRCUIT_SERIES } from "@/lib/openCircuit";
 import { TournamentArticle } from "@/components/articles/TournamentArticle";
 import { getCatalog } from "@/lib/canon/server";
-import { csExternalTeams, csOrganizationSlugOf, csRoleOf, fieldCaptionFor, findTier2Team, groupStageFor, groupStandings, playoffsFor, nationalitiesOf, regionCodeOfLeague, regionalCompetitionSlugs, regionalFieldFor, rosterLeague, rosterSets } from "@/lib/external/worldState2027";
+import { csExternalTeams, csOrganizationSlugOf, csRankingRows, csRoleOf, fieldCaptionFor, findTier2Team, groupStageFor, groupStandings, playoffsFor, nationalitiesOf, regionCodeOfLeague, regionalCompetitionSlugs, regionalFieldFor, rosterLeague, rosterSets } from "@/lib/external/worldState2027";
 import { buildLeagueSchedule } from "@/lib/leagueSchedule";
-import { buildTbdPattern, patternTeamCounts, quarterFinalSeedPairs, seedAdvancingTeams } from "@/lib/tournamentPattern";
+import { buildTbdPattern, patternTeamCounts, prizeSlotTeams, quarterFinalSeedPairs, seedAdvancingTeams } from "@/lib/tournamentPattern";
 import { externalLogoPath } from "@/lib/externalLogos";
 import { BrandLogo } from "@/components/UniformPanel";
 import { competitionLogo } from "@/lib/competitionLogos";
@@ -53,7 +56,7 @@ export default async function TournamentPage({ params }: { params: Promise<{ slu
       return { name: starter.nickname, href: playerSlug ? `/wiki/players/${playerSlug}` : null, nationality, flagCode: flag?.code ?? null, role: starter.role };
     });
 
-    const canonTeam = catalog.teams.find((team) => team.id === teamId);
+    const canonTeam = [...catalog.teams, ...catalog.openCircuit.teams].find((team) => team.id === teamId);
     if (canonTeam) return canonTeam.roster.filter((player) => player.rosterStatus === "active").map((player) => {
       const nationality = player.nationality ?? player.nationalities?.[0] ?? null;
       const flag = nationality ? flagCountryFor(nationality) : undefined;
@@ -92,6 +95,19 @@ export default async function TournamentPage({ params }: { params: Promise<{ slu
     return { key: `${team.teamId}-${index}`, name: team.name, href, logo: logo ?? regionalExternalLogo, logoTone, roster: rosterFor(team.teamId) };
   });
   const participantRosters = Object.fromEntries(tournament.participants.map((team) => [team.id, rosterFor(team.id)]));
+  // The Open Circuit uses the regional-league layout; its field comes from canon participants and nothing is dated yet.
+  if (tournament.seriesId === OPEN_CIRCUIT_SERIES) {
+    const circuitField: CompetitionParticipant[] = tournament.participants.map((team) => {
+      const kairos = catalog.teams.find((entry) => entry.id === team.id);
+      return { key: team.id, name: team.name, href: `/wiki/teams/${team.slug}`, roster: rosterFor(team.id),
+        logo: kairos ? <BrandLogo organizationId={kairos.organizationId} teamId={kairos.id} width={56} />
+          : orgEmblem(catalog.openCircuit.teams.find((entry) => entry.id === team.id)!.organizationId, team.name) };
+    });
+    const teams = circuitField.map((team) => ({ key: team.key, name: team.name, href: team.href, logo: team.logo }));
+    return <TournamentArticle tournament={tournament} regionalField2027={circuitField} fieldCaption="Participants (2027)"
+      leagueResults={{ teams, weeks: [], undatedRounds: roundRobinRounds(teams.map(({ key, name }) => ({ key, name }))) }}
+      logo={competitionLogo(slug, tournament.name)} />;
+  }
   const isLeague = slug in regionalCompetitionSlugs;
   const leagueResults = isLeague && regionalField2027?.length && tournament.startDate && tournament.endDate ? (() => {
     const blackouts = catalog.competitions
@@ -116,6 +132,7 @@ export default async function TournamentPage({ params }: { params: Promise<{ slu
     };
   })() : undefined;
   const bracket = playoffsFor(worldState, slug);
+  const worldRank = new Map(tournament.gameName === "Counter-Strike" ? csRankingRows(worldState).map((row) => [row.teamId, row.position]) : []);
   const nameOf = (teamId: string) => regionalField2027?.[(field ?? []).findIndex((entry) => entry.teamId === teamId)]?.name ?? teamId;
   // 16-team rule: once every group match is played, the eight advancing teams are seeded from the group results and the quarter-finals are 1-8, 4-5, 2-7, 3-6.
   const sixteenTeamStage = drawn !== null && drawn.groups.length === 4;
@@ -129,17 +146,26 @@ export default async function TournamentPage({ params }: { params: Promise<{ slu
       const slot = (teamId: string | null) => {
         if (!teamId) return null;
         const team = regionalField2027[(field ?? []).findIndex((entry) => entry.teamId === teamId)]!;
-        return { key: team.key, name: team.name, href: team.href, logo: team.logo };
+        return { key: team.key, name: team.name, href: team.href, logo: team.logo, rank: worldRank.get(teamId) ?? null };
       };
+      const score = { mapsA: match.mapsA ?? null, mapsB: match.mapsB ?? null, maps: match.maps, date: match.date ?? null };
       if (roundIndex === 0 && sixteenTeamStage) {
         const [seedA, seedB] = quarterFinalSeedPairs[matchIndex]!;
-        return { teamA: slot(match.teamAId ?? seedOrder?.[seedA - 1] ?? null), teamB: slot(match.teamBId ?? seedOrder?.[seedB - 1] ?? null), seedA, seedB };
+        return { teamA: slot(match.teamAId ?? seedOrder?.[seedA - 1] ?? null), teamB: slot(match.teamBId ?? seedOrder?.[seedB - 1] ?? null), seedA, seedB, ...score };
       }
-      return { teamA: slot(match.teamAId), teamB: slot(match.teamBId) };
+      return { teamA: slot(match.teamAId), teamB: slot(match.teamBId), ...score };
     }) })),
   } : undefined;
+  const prizeTeams = drawn && regionalField2027 && tournament.prizes.length > 0 ? prizeSlotTeams(
+    tournament.prizes.length,
+    groupsComplete ? drawn.groups.map((group) => groupStandings(group, nameOf).slice(drawn.advancing).map((row) => row.teamId)) : [],
+    bracket?.rounds.map((round) => round.matches) ?? [],
+  ).map((teamId) => {
+    const team = teamId ? regionalField2027[(field ?? []).findIndex((entry) => entry.teamId === teamId)] : undefined;
+    return team ? { name: team.name, href: team.href, logo: team.logo } : null;
+  }) : undefined;
   const tbdPattern = !drawn && tournament.gameName === "Counter-Strike" && tournament.teamsCount !== null && (patternTeamCounts as readonly number[]).includes(tournament.teamsCount) ? buildTbdPattern(tournament.teamsCount) : null;
-  return <TournamentArticle playoffs={playoffs ?? tbdPattern?.playoffs} groupStage={groupStage ?? tbdPattern?.groupStage} leagueResults={leagueResults} tournament={tournament} regionalField2027={regionalField2027} participantRosters={participantRosters} fieldCaption={fieldCaptionFor(worldState, slug)} logo={competitionLogo(slug, tournament.name)} />;
+  return <TournamentArticle prizeTeams={prizeTeams} playoffs={playoffs ?? tbdPattern?.playoffs} groupStage={groupStage ?? tbdPattern?.groupStage} leagueResults={leagueResults} tournament={tournament} regionalField2027={regionalField2027} participantRosters={participantRosters} fieldCaption={fieldCaptionFor(worldState, slug)} logo={competitionLogo(slug, tournament.name)} />;
 }
 
 

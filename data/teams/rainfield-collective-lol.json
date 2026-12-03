@@ -1,0 +1,55 @@
+{
+  "id": "rainfield-collective-lol",
+  "slug": "rainfield-collective-lol",
+  "name": "Rainfield Collective",
+  "shortName": "Rainfield",
+  "organization": {
+    "id": "rainfield-collective",
+    "name": "Rainfield Collective"
+  },
+  "game": "League of Legends",
+  "level": "tier-3",
+  "intendedCompetition": "North American Open Circuit",
+  "status": "planned",
+  "currentStoryPeriod": {
+    "period": "early-february-2027",
+    "displayName": "February 2027",
+    "exactDate": "TBD",
+    "exactYear": "2027"
+  },
+  "officialDebutPeriod": {
+    "status": "planned",
+    "month": "TBD",
+    "exactDate": "TBD",
+    "exactYear": "2027"
+  },
+  "roster": [
+    "callum-fray-fraser",
+    "haruki-y2k-tanaka",
+    "nikhil-fernnotfound-sandhu",
+    "jasper-sea12-nguyen",
+    "tobin-aisle-mackenzie"
+  ],
+  "coachingStaff": [],
+  "mentors": [],
+  "captain": "TBD",
+  "trainingLocation": {
+    "city": "TBD",
+    "region": "TBD",
+    "country": "TBD"
+  },
+  "competitiveHistory": [],
+  "achievements": [],
+  "statistics": {},
+  "confirmedFacts": [
+    "Rainfield Collective competes in the 2027 North American Open Circuit, Split 1 and Split 2.",
+    "Rainfield Collective focuses on technology, performance analytics and technical development.",
+    "The starting lineup is fray (Top), Y2K (Jungle), fernnotfound (Mid), SEA12 (ADC), aisle (Support)."
+  ],
+  "unconfirmedDetails": [
+    "Coaching staff, captain, training location, debut date, results and statistics are TBD."
+  ],
+  "canonNotes": [
+    "Tier 3 independent team; membership in a competition is not a completed participation."
+  ]
+}

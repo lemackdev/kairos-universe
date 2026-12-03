@@ -1,3 +1,4 @@
+import { formatDate } from "@/lib/formatting/date";
 import Link from "next/link";
 
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -221,7 +222,7 @@ export function ArticleView({
               </h2>
               <p>
                 {article.realWorldCitation.title}, {article.realWorldCitation.publisherName}
-                {article.realWorldCitation.date ? `, ${article.realWorldCitation.date}` : ""}.
+                {article.realWorldCitation.date ? `, ${formatDate(article.realWorldCitation.date)}` : ""}.
               </p>
               {article.realWorldCitation.url ? (
                 <p>

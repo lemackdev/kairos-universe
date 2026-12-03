@@ -1,0 +1,23 @@
+{
+  "id": "joaquin-d3scalzo-escalante-sundown-athletic-lol",
+  "slug": "joaquin-d3scalzo-escalante-sundown-athletic-lol",
+  "continuityId": "kairos-universe",
+  "playerId": "joaquin-d3scalzo-escalante",
+  "organizationId": "sundown-athletic",
+  "teamId": "sundown-athletic-lol",
+  "gameId": "game-league-of-legends",
+  "roleId": "role-jungle",
+  "rosterStatus": "active",
+  "isCaptain": false,
+  "isStarter": true,
+  "joinedDate": "TBD",
+  "leftDate": null,
+  "datePrecision": "unknown",
+  "announcementDate": "TBD",
+  "effectiveDate": "TBD",
+  "endReason": null,
+  "sourceIds": [
+    "source-canon-directive-naoc-2027"
+  ],
+  "canonStatus": "confirmed"
+}

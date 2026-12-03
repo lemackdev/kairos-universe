@@ -9,7 +9,7 @@
   },
   "game": "League of Legends",
   "level": "academy-white",
-  "intendedCompetition": "U19 development",
+  "intendedCompetition": "North American Open Circuit",
   "status": "active-training-pre-debut",
   "currentStoryPeriod": {
     "period": "mid-december-2026",
@@ -47,6 +47,7 @@
   "statistics": {},
   "confirmedFacts": [
     "Academy White is a U19 development roster.",
+    "Academy White competes in the 2027 North American Open Circuit (Tier 3), Split 1 and Split 2, as the Kairos Tier 3 representative; its developmental purpose is unchanged.",
     "The five-player roster is active and training.",
     "The League division previously completed a Korean bootcamp and returned to Los Angeles.",
     "Academy White has not played an official match.",
@@ -65,7 +66,9 @@
     "The December Phase Two plan is established in Episode 75.",
     "Academy White will continue fundamentals, communication, and adaptation during Phase Two.",
     "On 2027-01-29 Academy White plays five private scrims against independent teams on off-pool champions, winning one and losing four; practice only.",
-    "Private results: Academy White 2-1 University of Mississippi (2027-02-01), 2-1 Academy Blue (2027-02-04), 0-2 Maryville University (2027-02-06)."
+    "Private results: Academy White 2-1 University of Mississippi (2027-02-01), 2-1 Academy Blue (2027-02-04), 0-2 Maryville University (2027-02-06).",
+    "Private scrims of February 2027: White 0-2 G2 NORD (02-07), 2-0 University of Mississippi (02-10) and 0-2 Blue Otter (02-11).",
+    "On 2027-02-10 Sable asked Marcus to look for competitions suited to White; none has been entered."
   ],
   "unconfirmedDetails": [
     "Player cities, nationalities, personalities, and playstyles remain TBD.",
@@ -76,6 +79,7 @@
     "Contracts, salaries, future results, rankings, and statistics are TBD."
   ],
   "canonNotes": [
+    "The North American Open Circuit entry comes from an author directive; no episode depicts it and it does not advance the narrative date.",
     "Vex's and June's roles are source-backed and do not rely on roster-order inference.",
     "U19 development is a roster purpose, not an official match result.",
     "Academy White exists for real player development and progression.",

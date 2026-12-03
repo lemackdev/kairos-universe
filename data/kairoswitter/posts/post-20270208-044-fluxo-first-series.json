@@ -1,0 +1,28 @@
+{
+  "id": "post-20270208-044",
+  "slug": "fluxo-first-series",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "Fluxo take our opener 2-1. After losing Cache 2-13, we took Overpass 13-5 for our first official map win. Inferno went to Fluxo, 13-8. GG and see you tomorrow, Imperial.",
+  "postedAt": "2027-02-08T12:48",
+  "timeZone": "PT",
+  "storyDate": "2027-02-08",
+  "episodeIds": [
+    "episode-130"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "cct-north-america-1-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

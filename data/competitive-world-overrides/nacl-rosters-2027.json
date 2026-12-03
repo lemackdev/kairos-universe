@@ -4,7 +4,9 @@
   "canonStatus": "confirmed",
   "league": "NACL",
   "sourceIds": [
-    "source-canon-directive-2027-nacl-rosters"
+    "source-canon-directive-2027-nacl-rosters",
+    "source-episodes-129-134",
+    "source-author-directive-2027-02-11-scrims"
   ],
   "confirmedBy": null,
   "confirmedPeriod": "2027 season reconstruction; no exact collective announcement date has been approved",
@@ -148,8 +150,8 @@
       ]
     },
     {
-      "teamId": "external-lol-team-maryville-university",
-      "name": "Maryville University",
+      "teamId": "tier2-nacl-tsm",
+      "name": "TSM",
       "starters": [
         {
           "role": "top",
@@ -289,8 +291,8 @@
       ]
     },
     {
-      "teamId": "external-lol-team-university-of-mississippi",
-      "name": "University of Mississippi",
+      "teamId": "tier2-nacl-clg",
+      "name": "CLG",
       "starters": [
         {
           "role": "top",
@@ -338,8 +340,8 @@
       ]
     },
     {
-      "teamId": "external-lol-team-winthrop-university",
-      "name": "Winthrop University",
+      "teamId": "tier2-nacl-complexity",
+      "name": "Complexity",
       "starters": [
         {
           "role": "top",

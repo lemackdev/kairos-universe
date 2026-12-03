@@ -1,0 +1,101 @@
+{
+  "id": "match-lol-external-blue-tln-pirates-2027-02-07",
+  "slug": "match-lol-external-blue-tln-pirates-2027-02-07",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-february-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-blue",
+    "opponent-tln-pirates"
+  ],
+  "scheduledDate": "2027-02-07",
+  "date": "2027-02-07",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-blue",
+  "teamBId": "opponent-tln-pirates",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 1,
+  "winnerTeamId": "kairos-lol-academy-blue",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-129"
+  ],
+  "relatedPlayerIds": [
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_129_134_import/episode_129.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "TLN Pirates",
+    "opponentLeague": "EMEA Masters (Boda, Zicssi, Guli, Scorth, Tockimo)",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "opponent-tln-pirates",
+        "provenance": "narrated-canon",
+        "durationMinutes": 29,
+        "picks": {
+          "SullCon": "Gragas",
+          "xNox": "Sejuani",
+          "Kite": "Taliyah",
+          "Murmur": "Ashe",
+          "japalenogrits": "Alistar"
+        }
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-academy-blue",
+        "provenance": "narrated-canon",
+        "durationMinutes": null,
+        "picks": {
+          "SullCon": "Jax",
+          "xNox": "Viego",
+          "Kite": "Sylas",
+          "Murmur": "Kai'Sa",
+          "japalenogrits": "Nautilus"
+        }
+      },
+      {
+        "number": 3,
+        "winnerTeamId": "kairos-lol-academy-blue",
+        "provenance": "narrated-canon",
+        "durationMinutes": null,
+        "picks": {
+          "SullCon": "Sion",
+          "xNox": "Ivern",
+          "Kite": "Hwei",
+          "Murmur": "Ezreal",
+          "japalenogrits": "Rakan"
+        }
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Kairos Academy Blue beat TLN Pirates 2-1 after losing Game 1 in a private Fearless Draft MD3 on 2027-02-07 (Episode 129)."
+  ],
+  "unconfirmedDetails": [
+    "Individual statistics are not established.",
+    "The lengths of Games 2 and 3 are not stated exactly."
+  ],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing.",
+    "Fearless Draft: champions used in earlier games of the series cannot be picked again by either team."
+  ]
+}

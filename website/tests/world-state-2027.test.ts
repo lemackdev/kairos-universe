@@ -67,7 +67,7 @@ describe("2027 League regional restructuring", () => {
   it("NACL 2027 has exactly the confirmed 8 active teams, using existing records with no duplicates", () => {
     const nacl = catalog.worldState2027!.membership.regions.NACL!;
     const names = nacl.active.map((t) => t.name).sort();
-    expect(names).toEqual(["Blue Otter", "Dorado Gaming", "Kairos Academy Blue", "Maryville University", "NRG", "Sentinels", "University of Mississippi", "Winthrop University"].sort());
+    expect(names).toEqual(["Blue Otter", "Dorado Gaming", "Kairos Academy Blue", "TSM", "NRG", "Sentinels", "CLG", "Complexity"].sort());
     const blue = nacl.active.find((t) => t.name === "Kairos Academy Blue")!;
     expect(blue.teamId).toBe("kairos-lol-academy-blue");
     expect(catalog.teams.filter((t) => t.id === "kairos-lol-academy-blue")).toHaveLength(1);
@@ -148,7 +148,7 @@ describe("2027 League regional restructuring", () => {
     const knownPlayerIds = new Set(scene.players.map((p) => p.id));
     for (const region of Object.values(catalog.worldState2027!.membership.regions)) {
       for (const team of [...region.active, ...region.inactive]) {
-        const known = knownTeamIds.has(team.teamId) || (team.parentTeamId !== undefined && knownTeamIds.has(team.parentTeamId));
+        const known = knownTeamIds.has(team.teamId) || (team.parentTeamId !== undefined && knownTeamIds.has(team.parentTeamId)) || team.teamId.startsWith("tier2-");
         expect(known).toBe(true);
       }
     }
@@ -254,7 +254,7 @@ describe("2027 League Tier 2 regional ecosystems", () => {
 
   it("every Tier 2 team is reachable by findTier2Team and listAllTier2Teams agree on the total", () => {
     const all = listAllTier2Teams(catalog.worldState2027);
-    expect(all).toHaveLength(41);
+    expect(all).toHaveLength(44);
     for (const team of all) {
       const found = findTier2Team(catalog.worldState2027, team.teamId);
       expect(found?.name).toBe(team.name);

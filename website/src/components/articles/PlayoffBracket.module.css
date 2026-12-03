@@ -10,9 +10,11 @@ details:not([open]) > .head .chevron { transform: rotate(45deg); margin: -3px 2p
 .roundName { cursor: pointer; text-align: center; font-size: 12px; font-weight: 700; margin-bottom: 10px; color: color-mix(in srgb, currentColor 70%, transparent); }
 .column { display: grid; }
 .match { position: relative; align-self: center; display: flex; align-items: center; }
-.box { width: 100%; border: 1px solid color-mix(in srgb, currentColor 22%, transparent); background: color-mix(in srgb, currentColor 7%, transparent); }
+.box { position: relative; width: 100%; border: 1px solid color-mix(in srgb, currentColor 22%, transparent); background: color-mix(in srgb, currentColor 7%, transparent); }
 .slot { display: flex; align-items: center; gap: 8px; height: 28px; padding: 0 8px; font-size: 12px; }
 .slot + .slot { border-top: 1px solid color-mix(in srgb, currentColor 22%, transparent); }
+.score { margin-left: auto; padding-left: 6px; font-variant-numeric: tabular-nums; }
+.lost { opacity: 0.55; }
 .tbd { color: color-mix(in srgb, currentColor 45%, transparent); }
 .mark { width: 18px; height: 18px; display: inline-grid; place-items: center; font-weight: 800; font-size: 15px; }
 .logo { width: 20px; height: 20px; padding: 1px; box-sizing: border-box; background: #fff; border-radius: 3px; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; overflow: hidden; }
@@ -25,3 +27,7 @@ details:not([open]) > .head .chevron { transform: rotate(45deg); margin: -3px 2p
 .scroll { display: flex; }
 .bracket { margin: 0 auto; }
 .bo { display: block; font-size: 10px; font-weight: 600; margin-top: 1px; color: color-mix(in srgb, currentColor 50%, transparent); }
+/* team links stay clickable above the match-details button */
+.slot a { position: relative; z-index: 2; }
+.lost { opacity: 1; }
+.lost > * { opacity: 0.55; }

@@ -1,0 +1,32 @@
+{
+  "id": "post-20270208-043",
+  "slug": "austin-first-round",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "Five chairs in Austin. In a few minutes we get to sit down and play the first official series in Kairos Gaming history. First up is Fluxo.",
+  "postedAt": "2027-02-08T08:42",
+  "timeZone": "PT",
+  "storyDate": "2027-02-08",
+  "episodeIds": [
+    "episode-130"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "cct-north-america-1-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": [],
+  "media": {
+    "src": "/kairoswitter/media/austin-first-round.png",
+    "alt": "Five competition stations stand ready for Kairos Gaming’s first official series in Austin."
+  }
+}

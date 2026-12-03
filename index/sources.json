@@ -1,4 +1,5 @@
 [
+  "data/sources/source-author-directive-2027-02-11-scrims.json",
   "data/sources/source-canon-directive-2027-cct-north-america-1-invites.json",
   "data/sources/source-canon-directive-2027-circuito-desafiante-rosters.json",
   "data/sources/source-canon-directive-2027-competitive-calendar.json",
@@ -26,6 +27,7 @@
   "data/sources/source-canon-directive-2027-team-locations.json",
   "data/sources/source-canon-directive-2027-tier-2-3-events.json",
   "data/sources/source-canon-directive-cs-map-pool.json",
+  "data/sources/source-canon-directive-naoc-2027.json",
   "data/sources/source-document-league-mentors.json",
   "data/sources/source-document-league-relationships.json",
   "data/sources/source-document-league-staff.json",
@@ -39,6 +41,7 @@
   "data/sources/source-episodes-107-114.json",
   "data/sources/source-episodes-115-118.json",
   "data/sources/source-episodes-119-128.json",
+  "data/sources/source-episodes-129-134.json",
   "data/sources/source-kairos-version.json",
   "data/sources/source-organization-kairos-esports.json",
   "data/sources/source-player-benjamin-vex-carter.json",

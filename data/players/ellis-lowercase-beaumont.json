@@ -1,0 +1,66 @@
+{
+  "id": "ellis-lowercase-beaumont",
+  "slug": "ellis-lowercase-beaumont",
+  "realName": "Ellis Beaumont",
+  "nickname": "LOWERCASE",
+  "historicalAliases": [],
+  "nationality": "American",
+  "nationalities": [
+    "American",
+    "Canadian"
+  ],
+  "city": "TBD",
+  "birthPlace": {
+    "city": "Fargo",
+    "region": "North Dakota",
+    "country": "United States"
+  },
+  "dateOfBirth": "TBD",
+  "ageAtCurrentStoryDate": 18,
+  "referenceAge": {
+    "age": 18,
+    "asOf": "2027-02"
+  },
+  "game": "League of Legends",
+  "role": "Support",
+  "currentTeam": "ironwood-gaming-lol",
+  "rosterLevel": "tier-3",
+  "status": "active",
+  "isCaptain": null,
+  "firstAppearance": "TBD",
+  "joinedKairos": "TBD",
+  "contract": null,
+  "personality": "TBD",
+  "playstyle": "TBD",
+  "strengths": [],
+  "weaknesses": [],
+  "inspirations": [],
+  "objectives": [],
+  "insecurities": [],
+  "relationships": [],
+  "careerHistory": [
+    {
+      "organizationId": "ironwood-gaming",
+      "teamId": "ironwood-gaming-lol",
+      "status": "active",
+      "joinedKairos": "TBD",
+      "firstProfessionalTeam": "TBD"
+    }
+  ],
+  "individualTimeline": [],
+  "statistics": {},
+  "achievements": [],
+  "trivia": [],
+  "confirmedFacts": [
+    "Ellis Beaumont, known as LOWERCASE, is the Support player of Ironwood Gaming in the 2027 North American Open Circuit.",
+    "The player is 18 as of February 2027.",
+    "The player was born in Fargo, North Dakota, United States.",
+    "Confirmed nationalities: American, Canadian."
+  ],
+  "unconfirmedDetails": [
+    "Exact birth date, contract dates, salary, signing date, residence, biography, personality, champion pool, captaincy and first professional appearance are TBD."
+  ],
+  "canonNotes": [
+    "The reference age is confirmed without a birth date; no birth date may be derived from it."
+  ]
+}

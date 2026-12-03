@@ -1,0 +1,28 @@
+{
+  "id": "post-20270211-055",
+  "slug": "nip-quarterfinal",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "NiP take the quarterfinal 2-0. We lost Dust II 3-13 and took Overpass to overtime before it ended 14-16. That’s 5th–8th at our first CCT. Thanks to everyone who watched all four series with us.",
+  "postedAt": "2027-02-11T12:04",
+  "timeZone": "PT",
+  "storyDate": "2027-02-11",
+  "episodeIds": [
+    "episode-134"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "cct-north-america-1-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

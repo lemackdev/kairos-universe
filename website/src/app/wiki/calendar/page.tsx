@@ -8,7 +8,7 @@ export const metadata = { title: "Competitive Calendar" };
 export default function CalendarPage() {
   const { competitions } = getCatalog();
   const year2027 = competitions.filter((competition) => (competition.startDate ?? "").startsWith("2027")
-    || (!competition.startDate && competition.id.endsWith("-2027")));
+    || (!competition.startDate && (competition.seasonYear === 2027 || competition.id.endsWith("-2027"))));
 
   return <>
     <Breadcrumbs items={[{ label: "Kairospedia", href: "/wiki" }, { label: "Calendar" }]} />

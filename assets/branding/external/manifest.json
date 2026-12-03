@@ -830,6 +830,85 @@
       "file": "external-without-a-roof.svg",
       "wikiPage": "https://www.hltv.org/team/6914",
       "sourceUrl": "https://img-cdn.hltv.org/teamlogo (HLTV team page logo, fetched 2026-11-11)"
+    },
+    {
+      "slug": "external-tsm",
+      "name": "TSM",
+      "file": "external-tsm.png",
+      "wikiPage": "https://commons.wikimedia.org/wiki/File:TSM_Logo.svg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TSM_Logo.svg (500px PNG rendering, fetched 2026-12-03)",
+      "darkFile": "external-tsm-dark.png"
+    },
+    {
+      "slug": "external-clg",
+      "name": "CLG",
+      "file": "external-clg.png",
+      "wikiPage": "https://commons.wikimedia.org/wiki/File:Counter_Logic_Gaming_logo.svg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Counter_Logic_Gaming_logo.svg (500px PNG rendering, fetched 2026-12-03)"
+    },
+    {
+      "slug": "external-complexity",
+      "name": "Complexity",
+      "file": "external-complexity.png",
+      "wikiPage": "https://commons.wikimedia.org/wiki/File:Complexity_2025.png",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Complexity_2025.png/500px-Complexity_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "darkFile": "external-complexity-dark.png"
+    },
+    {
+      "slug": "sundown-athletic",
+      "name": "Sundown Athletic",
+      "file": "naoc-sundown-athletic.png",
+      "wikiPage": "docs/canon/NAOC_2027.md",
+      "sourceUrl": "Author-supplied artwork; emblem cut out without the wordmark",
+      "darkFile": "naoc-sundown-athletic-dark.png"
+    },
+    {
+      "slug": "rainfield-collective",
+      "name": "Rainfield Collective",
+      "file": "naoc-rainfield-collective.png",
+      "wikiPage": "docs/canon/NAOC_2027.md",
+      "sourceUrl": "Author-supplied artwork; emblem cut out without the wordmark",
+      "darkFile": "naoc-rainfield-collective-dark.png"
+    },
+    {
+      "slug": "saltline-esports",
+      "name": "Saltline Esports",
+      "file": "naoc-saltline-esports.png",
+      "wikiPage": "docs/canon/NAOC_2027.md",
+      "sourceUrl": "Author-supplied artwork; emblem cut out without the wordmark",
+      "darkFile": "naoc-saltline-esports-dark.png"
+    },
+    {
+      "slug": "highrise-gaming",
+      "name": "Highrise Gaming",
+      "file": "naoc-highrise-gaming.png",
+      "wikiPage": "docs/canon/NAOC_2027.md",
+      "sourceUrl": "Author-supplied artwork; emblem cut out without the wordmark",
+      "darkFile": "naoc-highrise-gaming-dark.png"
+    },
+    {
+      "slug": "boreal-gaming",
+      "name": "Boréal Gaming",
+      "file": "naoc-boreal-gaming.png",
+      "wikiPage": "docs/canon/NAOC_2027.md",
+      "sourceUrl": "Author-supplied artwork; emblem cut out without the wordmark",
+      "darkFile": "naoc-boreal-gaming-dark.png"
+    },
+    {
+      "slug": "nopal-esports",
+      "name": "Nopal Esports",
+      "file": "naoc-nopal-esports.png",
+      "wikiPage": "docs/canon/NAOC_2027.md",
+      "sourceUrl": "Author-supplied artwork; emblem cut out without the wordmark",
+      "darkFile": "naoc-nopal-esports-dark.png"
+    },
+    {
+      "slug": "ironwood-gaming",
+      "name": "Ironwood Gaming",
+      "file": "naoc-ironwood-gaming.png",
+      "wikiPage": "docs/canon/NAOC_2027.md",
+      "sourceUrl": "Author-supplied artwork; emblem cut out without the wordmark",
+      "darkFile": "naoc-ironwood-gaming-dark.png"
     }
   ]
 }

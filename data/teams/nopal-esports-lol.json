@@ -1,0 +1,55 @@
+{
+  "id": "nopal-esports-lol",
+  "slug": "nopal-esports-lol",
+  "name": "Nopal Esports",
+  "shortName": "Nopal",
+  "organization": {
+    "id": "nopal-esports",
+    "name": "Nopal Esports"
+  },
+  "game": "League of Legends",
+  "level": "tier-3",
+  "intendedCompetition": "North American Open Circuit",
+  "status": "planned",
+  "currentStoryPeriod": {
+    "period": "early-february-2027",
+    "displayName": "February 2027",
+    "exactDate": "TBD",
+    "exactYear": "2027"
+  },
+  "officialDebutPeriod": {
+    "status": "planned",
+    "month": "TBD",
+    "exactDate": "TBD",
+    "exactYear": "2027"
+  },
+  "roster": [
+    "santiago-regio-elizondo",
+    "matias-bolilloconwifi-covarrubias",
+    "gael-ax0l-villasenor",
+    "iker-montemayor",
+    "rodrigo-banqueta-armenta"
+  ],
+  "coachingStaff": [],
+  "mentors": [],
+  "captain": "TBD",
+  "trainingLocation": {
+    "city": "TBD",
+    "region": "TBD",
+    "country": "TBD"
+  },
+  "competitiveHistory": [],
+  "achievements": [],
+  "statistics": {},
+  "confirmedFacts": [
+    "Nopal Esports competes in the 2027 North American Open Circuit, Split 1 and Split 2.",
+    "Nopal Esports is dedicated exclusively to Mexican talent: it fields an all-Mexican lineup that communicates in Spanish.",
+    "The starting lineup is Regio (Top), bolilloconwifi (Jungle), ax0l (Mid), IKER (ADC), banqueta (Support)."
+  ],
+  "unconfirmedDetails": [
+    "Coaching staff, captain, training location, debut date, results and statistics are TBD."
+  ],
+  "canonNotes": [
+    "Tier 3 independent team; membership in a competition is not a completed participation."
+  ]
+}

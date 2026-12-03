@@ -28,7 +28,7 @@ export default function CsWorldRankingPage() {
     return { href: team ? `/wiki/teams/${team.slug}` : null, logo, nicknames: (team?.starters ?? []).map((starter) => players.get(starter.playerId)?.nickname ?? starter.nickname) };
   };
   return <article className={styles.page}><Breadcrumbs items={[{ label: "Kairospedia", href: "/wiki" }, { label: "Rankings" }, { label: "Counter-Strike" }]} />
-    <PageHeader eyebrow="Counter-Strike 2" title="World ranking" description="Every Counter-Strike team of the Kairos Universe, in the order of the HLTV world ranking of 9 November 2026." compact />
+    <PageHeader eyebrow="Counter-Strike 2" title="World ranking" description="Every Counter-Strike team of the Kairos Universe, in the order of the HLTV world ranking of 09-11-2026." compact />
     <ol className={styles.list}>
       {rows.map((row) => {
         const { href, logo, nicknames } = view(row.teamId);

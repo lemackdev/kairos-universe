@@ -1,0 +1,21 @@
+{
+  "id": "naoc-2027-split-1-regular-season",
+  "slug": "naoc-2027-split-1-regular-season",
+  "name": "Regular Season",
+  "continuityId": "kairos-universe",
+  "competitionId": "naoc-2027-split-1",
+  "seasonId": null,
+  "stageType": "stage",
+  "status": "planned",
+  "sourceIds": [
+    "source-canon-directive-naoc-2027"
+  ],
+  "canonStatus": "confirmed",
+  "mode": "online",
+  "location": null,
+  "roundRobin": "single",
+  "bestOf": 3,
+  "draftRule": "Fearless Draft",
+  "teamsCount": 8,
+  "advancingTeams": 6
+}

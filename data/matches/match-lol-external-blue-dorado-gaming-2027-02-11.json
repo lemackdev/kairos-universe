@@ -1,0 +1,74 @@
+{
+  "id": "match-lol-external-blue-dorado-gaming-2027-02-11",
+  "slug": "match-lol-external-blue-dorado-gaming-2027-02-11",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-february-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-blue",
+    "opponent-dorado-gaming"
+  ],
+  "scheduledDate": "2027-02-11",
+  "date": "2027-02-11",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-blue",
+  "teamBId": "opponent-dorado-gaming",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-lol-academy-blue",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-134"
+  ],
+  "relatedPlayerIds": [
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_129_134_import/episode_134.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Dorado Gaming",
+    "opponentLeague": "NACL (Philip, Nordik, Young, Array, Spirax)",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "kairos-lol-academy-blue",
+        "provenance": "narrated-canon",
+        "durationMinutes": null
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-academy-blue",
+        "provenance": "narrated-canon",
+        "durationMinutes": null
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Kairos Academy Blue beat Dorado Gaming 2-0 in a private Fearless Draft MD3 on 2027-02-11 (Episode 134 and author directive)."
+  ],
+  "unconfirmedDetails": [
+    "Individual statistics are not established.",
+    "Game lengths and picks are not established."
+  ],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing.",
+    "Fearless Draft: champions used in earlier games of the series cannot be picked again by either team."
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "match-lol-external-white-g2-nord-2027-02-07",
+  "slug": "match-lol-external-white-g2-nord-2027-02-07",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-february-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-white",
+    "opponent-g2-nord"
+  ],
+  "scheduledDate": "2027-02-07",
+  "date": "2027-02-07",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-white",
+  "teamBId": "opponent-g2-nord",
+  "bestOf": 3,
+  "teamAScore": 0,
+  "teamBScore": 2,
+  "winnerTeamId": "opponent-g2-nord",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-129"
+  ],
+  "relatedPlayerIds": [
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_129_134_import/episode_129.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "G2 NORD",
+    "opponentLeague": "EMEA Masters (Spooder, Densi, Mrozku, Ruep, B Butcher)",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "opponent-g2-nord",
+        "provenance": "narrated-canon",
+        "durationMinutes": 23
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "opponent-g2-nord",
+        "provenance": "narrated-canon",
+        "durationMinutes": 33,
+        "picks": {
+          "Pebble": "Kennen",
+          "vexemite": "Wukong",
+          "0bit": "Azir",
+          "June": "Xayah",
+          "Luma": "Rakan"
+        }
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "G2 NORD beat Kairos Academy White 2-0 in a private Fearless Draft MD3 on 2027-02-07 (Episode 129)."
+  ],
+  "unconfirmedDetails": [
+    "Individual statistics are not established.",
+    "Kairos picks of Game 1 are not stated."
+  ],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing.",
+    "Fearless Draft: champions used in earlier games of the series cannot be picked again by either team."
+  ]
+}

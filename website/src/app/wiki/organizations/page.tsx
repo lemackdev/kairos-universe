@@ -1,9 +1,9 @@
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { EntityCard } from "@/components/EntityCard";
+import { orgEmblem } from "@/components/OrgLogo";
 import { PageHeader } from "@/components/PageHeader";
 import { BrandLogo } from "@/components/UniformPanel";
 import { getCatalog } from "@/lib/canon/server";
-import { externalLogoPath } from "@/lib/externalLogos";
 import { csExternalTeams, csOrganizationSlugOf } from "@/lib/external/worldState2027";
 
 export const metadata = { title: "Organizations" };
@@ -26,6 +26,9 @@ export default function OrganizationsPage() {
     entries.set(organization.id, { id: organization.id, name: organization.name, slug: organization.slug, games: new Set(catalog.teams.filter((team) => team.organizationId === organization.id).map((team) => team.gameName)), teams: organization.teamIds.length, kairos: true });
   }
   for (const organization of catalog.externalScene?.organizations ?? []) {
+    entries.set(organization.id, { id: organization.id, name: organization.name, slug: organization.slug, games: new Set(["League of Legends"]), teams: organization.teamIds.length, kairos: false });
+  }
+  for (const organization of catalog.openCircuit.organizations) {
     entries.set(organization.id, { id: organization.id, name: organization.name, slug: organization.slug, games: new Set(["League of Legends"]), teams: organization.teamIds.length, kairos: false });
   }
   const csOrganizations = new Map((worldState?.csExternalRosters.organizations ?? []).map((organization) => [organization.organizationId, organization]));
@@ -55,7 +58,7 @@ export default function OrganizationsPage() {
       <section className="contentSection">
         <div className="entityGrid">
           {list.map((organization) => {
-            const logo = organization.kairos ? <BrandLogo organizationId={organization.id} width={36} /> : externalLogoPath(organization.slug) ? <img src={externalLogoPath(organization.slug)!} alt="" /> : undefined;
+            const logo = organization.kairos ? <BrandLogo organizationId={organization.id} width={36} /> : orgEmblem(organization.slug, organization.name);
             return (
               <EntityCard
                 key={organization.id}

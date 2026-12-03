@@ -1,0 +1,55 @@
+{
+  "id": "boreal-gaming-lol",
+  "slug": "boreal-gaming-lol",
+  "name": "Boréal Gaming",
+  "shortName": "Boréal",
+  "organization": {
+    "id": "boreal-gaming",
+    "name": "Boréal Gaming"
+  },
+  "game": "League of Legends",
+  "level": "tier-3",
+  "intendedCompetition": "North American Open Circuit",
+  "status": "planned",
+  "currentStoryPeriod": {
+    "period": "early-february-2027",
+    "displayName": "February 2027",
+    "exactDate": "TBD",
+    "exactYear": "2027"
+  },
+  "officialDebutPeriod": {
+    "status": "planned",
+    "month": "TBD",
+    "exactDate": "TBD",
+    "exactYear": "2027"
+  },
+  "roster": [
+    "emile-fr0id-gagnon",
+    "felix-antoine-poutine-bouchard",
+    "mathis-cestpasgrave-desrosiers",
+    "olivier-sirop-laframboise",
+    "remi-habz-charbonneau"
+  ],
+  "coachingStaff": [],
+  "mentors": [],
+  "captain": "TBD",
+  "trainingLocation": {
+    "city": "TBD",
+    "region": "TBD",
+    "country": "TBD"
+  },
+  "competitiveHistory": [],
+  "achievements": [],
+  "statistics": {},
+  "confirmedFacts": [
+    "Boréal Gaming competes in the 2027 North American Open Circuit, Split 1 and Split 2.",
+    "Boréal Gaming is a French-Canadian project: all five players come from the province of Québec and communicate in French.",
+    "The starting lineup is fr0id (Top), Poutine (Jungle), cestpasgrave (Mid), sirop (ADC), HABZ (Support)."
+  ],
+  "unconfirmedDetails": [
+    "Coaching staff, captain, training location, debut date, results and statistics are TBD."
+  ],
+  "canonNotes": [
+    "Tier 3 independent team; membership in a competition is not a completed participation."
+  ]
+}

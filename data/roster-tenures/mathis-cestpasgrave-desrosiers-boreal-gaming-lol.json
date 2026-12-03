@@ -1,0 +1,23 @@
+{
+  "id": "mathis-cestpasgrave-desrosiers-boreal-gaming-lol",
+  "slug": "mathis-cestpasgrave-desrosiers-boreal-gaming-lol",
+  "continuityId": "kairos-universe",
+  "playerId": "mathis-cestpasgrave-desrosiers",
+  "organizationId": "boreal-gaming",
+  "teamId": "boreal-gaming-lol",
+  "gameId": "game-league-of-legends",
+  "roleId": "role-mid",
+  "rosterStatus": "active",
+  "isCaptain": false,
+  "isStarter": true,
+  "joinedDate": "TBD",
+  "leftDate": null,
+  "datePrecision": "unknown",
+  "announcementDate": "TBD",
+  "effectiveDate": "TBD",
+  "endReason": null,
+  "sourceIds": [
+    "source-canon-directive-naoc-2027"
+  ],
+  "canonStatus": "confirmed"
+}

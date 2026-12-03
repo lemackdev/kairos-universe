@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 36" role="img" aria-label="Jamaica">
+  <path fill="#009b3a" d="M0 0h48v36H0z"/>
+  <path fill="#000" d="M0 0 24 18 0 36zm48 0L24 18l24 18z"/>
+  <path stroke="#fed100" stroke-width="6" d="M0 0 48 36M48 0 0 36"/>
+</svg>

@@ -82,3 +82,5 @@ details:not([open]) > .roundLabel .chevron { transform: rotate(-45deg); }
 .maps li { display: grid; grid-template-columns: 1fr minmax(7em, auto) 1fr; padding: 4px 8px; text-align: center; background: var(--article-panel); font-variant-numeric: tabular-nums; }
 .maps li + li { border-top: 1px solid var(--article-line); }
 .mapWinner { color: #82c99c; font-weight: 700; }
+.placeholder, .maps li.placeholder { visibility: hidden; }
+.maps li > span { white-space: nowrap; }

@@ -1,0 +1,41 @@
+{
+  "id": "sundown-athletic",
+  "slug": "sundown-athletic",
+  "name": "Sundown Athletic",
+  "type": "independent-esports-organization",
+  "status": "active",
+  "headquarters": {
+    "city": "Phoenix",
+    "region": "Arizona",
+    "country": "United States"
+  },
+  "description": "Sundown Athletic draws talent from the southwestern United States and northern Mexico and has a bilingual identity.",
+  "divisions": [
+    {
+      "id": "sundown-athletic-league-of-legends",
+      "slug": "league-of-legends",
+      "name": "League of Legends",
+      "status": "planned",
+      "teams": [
+        {
+          "id": "sundown-athletic-lol",
+          "name": "Sundown Athletic",
+          "purpose": "North American Open Circuit (Tier 3)"
+        }
+      ]
+    }
+  ],
+  "confirmedFacts": [
+    "Sundown Athletic is a fictional independent esports organization headquartered in Phoenix, Arizona, United States.",
+    "Sundown Athletic draws talent from the southwestern United States and northern Mexico and has a bilingual identity.",
+    "Sundown Athletic fields one League of Legends team in the 2027 North American Open Circuit."
+  ],
+  "unconfirmedDetails": [
+    "Founders, owners, coaches, staff, sponsors, investors, salaries, budgets, facilities, founding date and commercial agreements are TBD."
+  ],
+  "canonNotes": [
+    "Created by the North American Open Circuit author directive; no episode depicts the organization.",
+    "A headquarters city does not establish a facility.",
+    "Not operated by Riot Games."
+  ]
+}

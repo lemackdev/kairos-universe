@@ -22,12 +22,12 @@ export function fieldCaptionFor(worldState: WorldState2027 | undefined, competit
   return worldState?.eventInvites.some((entry) => entry.competitionSlug === competitionSlug) ? "Invited teams (2027)" : "Participants (2027)";
 }
 
-export interface GroupStandingRow { teamId: string; wins: number; losses: number; maps: number; roundsWon: number; roundsLost: number; roundDiff: number; roundsKnown: boolean }
+export interface GroupStandingRow { teamId: string; wins: number; losses: number; maps: number; mapDiff: number; roundsWon: number; roundsLost: number; roundDiff: number; roundsKnown: boolean }
 
 // Wins and losses count played Bo3 matches. Rounds are summed only when an episode states every map score of the series;
 // roundsKnown is false for a team with a played series whose round totals are not established.
 export function groupStandings(group: { teamIds: string[]; matches?: GroupMatch2027[] }, nameOf: (teamId: string) => string): GroupStandingRow[] {
-  const rows = new Map<string, GroupStandingRow>(group.teamIds.map((teamId) => [teamId, { teamId, wins: 0, losses: 0, maps: 0, roundsWon: 0, roundsLost: 0, roundDiff: 0, roundsKnown: true }]));
+  const rows = new Map<string, GroupStandingRow>(group.teamIds.map((teamId) => [teamId, { teamId, wins: 0, losses: 0, maps: 0, mapDiff: 0, roundsWon: 0, roundsLost: 0, roundDiff: 0, roundsKnown: true }]));
   let played = 0;
   for (const match of group.matches ?? []) {
     if (match.mapsA === null || match.mapsB === null) continue;
@@ -35,6 +35,8 @@ export function groupStandings(group: { teamIds: string[]; matches?: GroupMatch2
     const a = rows.get(match.teamAId)!;
     const b = rows.get(match.teamBId)!;
     if (match.mapsA > match.mapsB) { a.wins += 1; b.losses += 1; } else { b.wins += 1; a.losses += 1; }
+    a.mapDiff += match.mapsA - match.mapsB;
+    b.mapDiff += match.mapsB - match.mapsA;
     a.maps += match.mapsA + match.mapsB;
     b.maps += match.mapsA + match.mapsB;
     if (match.roundsA !== null && match.roundsB !== null) {
@@ -48,7 +50,7 @@ export function groupStandings(group: { teamIds: string[]; matches?: GroupMatch2
   for (const row of rows.values()) row.roundDiff = row.roundsWon - row.roundsLost;
   const list = [...rows.values()];
   const byName = (x: GroupStandingRow, y: GroupStandingRow) => nameOf(x.teamId).localeCompare(nameOf(y.teamId), "en", { sensitivity: "base" });
-  return played === 0 ? list.sort(byName) : list.sort((x, y) => y.wins - x.wins || y.roundDiff - x.roundDiff || byName(x, y));
+  return played === 0 ? list.sort(byName) : list.sort((x, y) => y.wins - x.wins || y.mapDiff - x.mapDiff || y.roundDiff - x.roundDiff || byName(x, y));
 }
 
 export function playoffsFor(worldState: WorldState2027 | undefined, competitionSlug: string) {
@@ -180,13 +182,13 @@ export function listAllTier2Teams(worldState: WorldState2027 | undefined): Tier2
   return teams;
 }
 
-export function findRegionalStatus(worldState: WorldState2027 | undefined, teamId: string): { league: string; active: boolean; note?: string; effectiveExitDate?: string } | null {
+export function findRegionalStatus(worldState: WorldState2027 | undefined, teamId: string): { league: string; active: boolean; note?: string; effectiveExitDate?: string; successorTeamId?: string } | null {
   if (!worldState) return null;
   for (const [league, region] of Object.entries(worldState.membership.regions)) {
     const active = region.active.find((team) => team.teamId === teamId);
     if (active) return { league, active: true, note: active.note };
     const inactive = region.inactive.find((team) => team.teamId === teamId);
-    if (inactive) return { league, active: false, effectiveExitDate: inactive.effectiveExitDate };
+    if (inactive) return { league, active: false, effectiveExitDate: inactive.effectiveExitDate, successorTeamId: inactive.successorTeamId };
   }
   return null;
 }

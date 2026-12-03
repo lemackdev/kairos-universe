@@ -296,6 +296,67 @@ function LolSeriesDetail({ catalog, games }: { catalog: ReturnType<typeof getCat
   );
 }
 
+type OfficialCsPlayer = { playerId: string; displayName: string; kills: number; deaths: number; assists: number; adr: number };
+type OfficialCsGame = { number: number; map: string; pickedBy: string; kairosRounds: number; opponentRounds: number; overtime: boolean; players: OfficialCsPlayer[] };
+
+function OfficialCsTable({ catalog, caption, players }: { catalog: ReturnType<typeof getCatalog>; caption: string; players: OfficialCsPlayer[] }) {
+  return <div className="tableWrap">
+    <table className="dataTable">
+      <caption className="srOnly">{caption}</caption>
+      <thead><tr><th scope="col">Player</th><th scope="col">K</th><th scope="col">D</th><th scope="col">A</th><th scope="col">+/-</th><th scope="col">ADR</th></tr></thead>
+      <tbody>{players.map((p) => <tr key={p.playerId}>
+        <td data-label="Player"><PlayerCell catalog={catalog} playerId={p.playerId} displayName={p.displayName} /></td>
+        <td data-label="K">{p.kills}</td><td data-label="D">{p.deaths}</td><td data-label="A">{p.assists}</td>
+        <td data-label="+/-">{p.kills - p.deaths > 0 ? `+${p.kills - p.deaths}` : p.kills - p.deaths}</td>
+        <td data-label="ADR">{p.adr.toFixed(1)}</td>
+      </tr>)}</tbody>
+    </table>
+  </div>;
+}
+
+function OfficialCsDetail({ catalog, opponent, games, aggregate }: { catalog: ReturnType<typeof getCatalog>; opponent: string; games: OfficialCsGame[]; aggregate: OfficialCsPlayer[] }) {
+  return <>
+    {games.map((g) => <section className="contentSection" id={`game-${g.number}`} key={g.number}>
+      <h2 className="sectionKicker">Map {g.number} &middot; {g.map} &middot; Kairos {g.kairosRounds}&ndash;{g.opponentRounds} {opponent}{g.overtime ? " (overtime)" : ""}</h2>
+      <p className="muted">{g.pickedBy === "decider" ? "Deciding map" : g.pickedBy === "TBD" ? "Map pick not stated" : `${g.pickedBy} pick`}</p>
+      <OfficialCsTable catalog={catalog} caption={`Map ${g.number} Kairos statistics`} players={g.players} />
+    </section>)}
+    <section className="contentSection" id="series-aggregate">
+      <h2 className="sectionKicker">Kairos series totals</h2>
+      <OfficialCsTable catalog={catalog} caption="Kairos series totals" players={aggregate} />
+    </section>
+  </>;
+}
+
+type ScrimLine = { playerId: string; displayName: string; champion: string; kills: number; deaths: number; assists: number; cs: number; damageThousands: number; killParticipation: number };
+type ScrimGame = { number: number; winnerTeamId: string; durationMinutes?: number | null; kairosKills?: number; opponentKills?: number; picks?: Record<string, string>; playerLines?: ScrimLine[] };
+type ScrimTotal = { playerId: string; displayName: string; kda: string; damageThousands: number };
+
+function ScrimSeriesDetail({ catalog, kairosId, opponent, games, totals }: { catalog: ReturnType<typeof getCatalog>; kairosId: string; opponent: string; games: ScrimGame[]; totals?: ScrimTotal[] }) {
+  return <>
+    {games.map((g) => <section className="contentSection" id={`game-${g.number}`} key={g.number}>
+      <h2 className="sectionKicker">Game {g.number} &middot; {g.winnerTeamId === kairosId ? "Kairos win" : `${opponent} win`}{typeof g.kairosKills === "number" ? ` \u00b7 ${g.kairosKills}\u2013${g.opponentKills}` : ""}{g.durationMinutes ? ` \u00b7 ${g.durationMinutes} min` : ""}</h2>
+      {g.playerLines ? <div className="tableWrap"><table className="dataTable">
+        <caption className="srOnly">Game {g.number} Kairos statistics</caption>
+        <thead><tr><th scope="col">Player</th><th scope="col">Champion</th><th scope="col">K/D/A</th><th scope="col">CS</th><th scope="col">Damage</th><th scope="col">KP</th></tr></thead>
+        <tbody>{g.playerLines.map((p) => <tr key={p.playerId}>
+          <td data-label="Player"><PlayerCell catalog={catalog} playerId={p.playerId} displayName={p.displayName} /></td>
+          <td data-label="Champion">{p.champion}</td><td data-label="K/D/A">{p.kills}/{p.deaths}/{p.assists}</td><td data-label="CS">{p.cs}</td>
+          <td data-label="Damage">{p.damageThousands.toFixed(1)}k</td><td data-label="KP">{p.killParticipation}%</td>
+        </tr>)}</tbody>
+      </table></div> : <p className="muted">{g.picks ? Object.entries(g.picks).map(([name, champion]) => `${name}: ${champion}`).join(" \u00b7 ") : "No game details recorded."}</p>}
+    </section>)}
+    {totals && <section className="contentSection" id="series-totals">
+      <h2 className="sectionKicker">Kairos series totals</h2>
+      <div className="tableWrap"><table className="dataTable">
+        <caption className="srOnly">Kairos series totals</caption>
+        <thead><tr><th scope="col">Player</th><th scope="col">K/D/A</th><th scope="col">Total damage</th></tr></thead>
+        <tbody>{totals.map((p) => <tr key={p.playerId}><td data-label="Player"><PlayerCell catalog={catalog} playerId={p.playerId} displayName={p.displayName} /></td><td data-label="K/D/A">{p.kda}</td><td data-label="Total damage">{p.damageThousands.toFixed(1)}k</td></tr>)}</tbody>
+      </table></div>
+    </section>}
+  </>;
+}
+
 export default async function MatchDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const catalog = getCatalog();
@@ -304,7 +365,9 @@ export default async function MatchDetailPage({ params }: { params: Promise<{ sl
 
   const result = match.result as Record<string, unknown> | null;
   const games = (result?.games as unknown[] | undefined) ?? [];
-  const isCs = match.game === "Counter-Strike" && games.length > 0 && games[0] && "players" in (games[0] as object);
+  const isOfficialCs = match.game === "Counter-Strike" && games.length > 0 && "kairosRounds" in (games[0] as object);
+  const isScrimSheet = match.game === "League of Legends" && games.some((game) => "playerLines" in (game as object) || "kairosKills" in (game as object));
+  const isCs = !isOfficialCs && match.game === "Counter-Strike" && games.length > 0 && games[0] && "players" in (games[0] as object);
   const isLol = match.game === "League of Legends" && games.length > 0 && games[0] && "sides" in (games[0] as object);
 
   return (
@@ -317,7 +380,7 @@ export default async function MatchDetailPage({ params }: { params: Promise<{ sl
       <PageHeader
         eyebrow={`${match.game} · ${match.matchType.replaceAll("-", " ")}`}
         title={`${match.teamAName} vs ${match.teamBName}`}
-        description={`${match.date ? formatDate(match.date) : match.scheduledDate ? `Scheduled: ${match.scheduledDate}` : "Date unknown"}${match.bestOf ? ` · Best of ${match.bestOf}` : ""}${typeof match.teamAScore === "number" ? ` · Final: ${match.teamAScore}–${match.teamBScore}` : ""}`}
+        description={`${match.date ? formatDate(match.date) : match.scheduledDate ? `Scheduled: ${formatDate(match.scheduledDate)}` : "Date unknown"}${match.bestOf ? ` · Best of ${match.bestOf}` : ""}${typeof match.teamAScore === "number" ? ` · Final: ${match.teamAScore}–${match.teamBScore}` : ""}`}
         badges={<>
           <ProvenanceBadge provenance={match.provenance} />
           <span className="badge badgeStatus">{match.officialStatus}</span>
@@ -348,6 +411,8 @@ export default async function MatchDetailPage({ params }: { params: Promise<{ sl
         )}
       </section>
 
+      {isOfficialCs && <OfficialCsDetail catalog={catalog} opponent={match.teamBName} games={games as OfficialCsGame[]} aggregate={result!.seriesAggregate as OfficialCsPlayer[]} />}
+      {isScrimSheet && <ScrimSeriesDetail catalog={catalog} kairosId={match.teamAId} opponent={match.teamBName} games={games as ScrimGame[]} totals={result!.seriesTotals as ScrimTotal[] | undefined} />}
       {isCs && (
         <CsSeriesDetail
           catalog={catalog}
@@ -356,7 +421,7 @@ export default async function MatchDetailPage({ params }: { params: Promise<{ sl
         />
       )}
       {isLol && <LolSeriesDetail catalog={catalog} games={games as LolGame[]} />}
-      {!isCs && !isLol && (
+      {!isCs && !isLol && !isOfficialCs && !isScrimSheet && (
         <section className="contentSection">
           <h2 className="sectionKicker">Status</h2>
           <p>

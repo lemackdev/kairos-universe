@@ -1,0 +1,285 @@
+{
+  "id": "match-cs-official-kairos-betboom-2027-02-10",
+  "slug": "match-cs-official-kairos-betboom-2027-02-10",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "early-february-2027",
+  "competition": "cct-north-america-1-2027",
+  "season": null,
+  "teams": [
+    "kairos-cs-main",
+    "external-cs-team-betboom"
+  ],
+  "scheduledDate": "2027-02-10",
+  "date": "2027-02-10",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-main",
+  "teamBId": "external-cs-team-betboom",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 1,
+  "winnerTeamId": "kairos-cs-main",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-132"
+  ],
+  "relatedPlayerIds": [
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "zayn-parkinglot-haddad",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan"
+  ],
+  "result": {
+    "opponentName": "BetBoom",
+    "opponentRoster": "Boombl4, zorte, S1ren, d1Ledez, Magnojez",
+    "stage": "Group D, round 3",
+    "games": [
+      {
+        "number": 1,
+        "map": "Cache",
+        "pickedBy": "BetBoom",
+        "kairosRounds": 5,
+        "opponentRounds": 13,
+        "roundsPlayed": 18,
+        "overtime": false,
+        "winnerTeamId": "external-cs-team-betboom",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 12,
+            "deaths": 14,
+            "assists": 2,
+            "adr": 72.0
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 11,
+            "deaths": 13,
+            "assists": 3,
+            "adr": 76.0
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 10,
+            "deaths": 15,
+            "assists": 4,
+            "adr": 64.0
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 8,
+            "deaths": 16,
+            "assists": 3,
+            "adr": 54.0
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 6,
+            "deaths": 15,
+            "assists": 4,
+            "adr": 48.0
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Overpass",
+        "pickedBy": "Kairos Gaming",
+        "kairosRounds": 13,
+        "opponentRounds": 6,
+        "roundsPlayed": 19,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 18,
+            "deaths": 9,
+            "assists": 4,
+            "adr": 101.0
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 17,
+            "deaths": 9,
+            "assists": 3,
+            "adr": 92.0
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 16,
+            "deaths": 12,
+            "assists": 5,
+            "adr": 97.0
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 15,
+            "deaths": 10,
+            "assists": 7,
+            "adr": 86.0
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 12,
+            "deaths": 10,
+            "assists": 6,
+            "adr": 72.0
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "map": "Nuke",
+        "pickedBy": "decider",
+        "kairosRounds": 16,
+        "opponentRounds": 14,
+        "roundsPlayed": 30,
+        "overtime": true,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 27,
+            "deaths": 20,
+            "assists": 7,
+            "adr": 99.0
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 25,
+            "deaths": 19,
+            "assists": 4,
+            "adr": 89.0
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 22,
+            "deaths": 24,
+            "assists": 6,
+            "adr": 83.0
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 20,
+            "deaths": 22,
+            "assists": 8,
+            "adr": 75.0
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 19,
+            "deaths": 20,
+            "assists": 8,
+            "adr": 72.0
+          }
+        ]
+      }
+    ],
+    "seriesAggregate": [
+      {
+        "playerId": "zayn-parkinglot-haddad",
+        "displayName": "p4rkingl0t",
+        "team": "kairos-cs-main",
+        "kills": 56,
+        "deaths": 42,
+        "assists": 14,
+        "adr": 93.4
+      },
+      {
+        "playerId": "owen-glacier-fletcher",
+        "displayName": "Glacier",
+        "team": "kairos-cs-main",
+        "kills": 54,
+        "deaths": 42,
+        "assists": 9,
+        "adr": 85.3
+      },
+      {
+        "playerId": "emiliano-moteconhuesillo-navarro",
+        "displayName": "MoteConHuesillo",
+        "team": "kairos-cs-main",
+        "kills": 46,
+        "deaths": 52,
+        "assists": 14,
+        "adr": 79.2
+      },
+      {
+        "playerId": "caleb-atlas-mercer",
+        "displayName": "Atlas",
+        "team": "kairos-cs-main",
+        "kills": 45,
+        "deaths": 47,
+        "assists": 19,
+        "adr": 75.2
+      },
+      {
+        "playerId": "vincente-flacogomez-galan",
+        "displayName": "FLACOGOMEZ",
+        "team": "kairos-cs-main",
+        "kills": 37,
+        "deaths": 45,
+        "assists": 18,
+        "adr": 65.6
+      }
+    ]
+  },
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_129_134_import/episode_132.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "canonStatus": "confirmed",
+  "confirmedFacts": [
+    "Kairos Gaming beat BetBoom 2-1 on 2027-02-10: Cache 5-13, Overpass 13-6, Nuke 16-14 in overtime, and qualified for the playoffs.",
+    "Zayn, 16, made his professional debut as the approved substitute for Mold, who sat out the series with right-wrist discomfort; he led the series with 56 kills and 93.4 ADR."
+  ],
+  "unconfirmedDetails": [
+    "Individual statistics of the opponents are not established; no rating is given.",
+    "No diagnosis of Mold's wrist is established."
+  ],
+  "canonNotes": [
+    "Official CCT North America #1 series."
+  ]
+}

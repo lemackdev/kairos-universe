@@ -1,0 +1,33 @@
+{
+  "id": "post-20270210-050",
+  "slug": "zayn-calls-irvine",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "zayn-parkinglot-haddad",
+  "text": "My mom sent me a picture of everybody watching in Irvine. Found a quiet spot and called home. I think that’s when it hit me that I’d actually played.",
+  "postedAt": "2027-02-10T14:01",
+  "timeZone": "PT",
+  "storyDate": "2027-02-10",
+  "episodeIds": [
+    "episode-132"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main",
+    "kairos-cs-academy"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "cct-north-america-1-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": [],
+  "media": {
+    "src": "/kairoswitter/media/irvine-watch-party-pov.png",
+    "alt": "From his mom’s spot on the couch in Irvine, one of Zayn’s relatives throws a hand up as the family watches his match on TV."
+  }
+}

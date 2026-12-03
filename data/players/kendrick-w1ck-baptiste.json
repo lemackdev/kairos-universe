@@ -1,0 +1,66 @@
+{
+  "id": "kendrick-w1ck-baptiste",
+  "slug": "kendrick-w1ck-baptiste",
+  "realName": "Kendrick Baptiste",
+  "nickname": "w1ck",
+  "historicalAliases": [],
+  "nationality": "American",
+  "nationalities": [
+    "American",
+    "Haitian"
+  ],
+  "city": "TBD",
+  "birthPlace": {
+    "city": "Indianapolis",
+    "region": "Indiana",
+    "country": "United States"
+  },
+  "dateOfBirth": "TBD",
+  "ageAtCurrentStoryDate": 16,
+  "referenceAge": {
+    "age": 16,
+    "asOf": "2027-02"
+  },
+  "game": "League of Legends",
+  "role": "Jungle",
+  "currentTeam": "highrise-gaming-lol",
+  "rosterLevel": "tier-3",
+  "status": "active",
+  "isCaptain": null,
+  "firstAppearance": "TBD",
+  "joinedKairos": "TBD",
+  "contract": null,
+  "personality": "TBD",
+  "playstyle": "TBD",
+  "strengths": [],
+  "weaknesses": [],
+  "inspirations": [],
+  "objectives": [],
+  "insecurities": [],
+  "relationships": [],
+  "careerHistory": [
+    {
+      "organizationId": "highrise-gaming",
+      "teamId": "highrise-gaming-lol",
+      "status": "active",
+      "joinedKairos": "TBD",
+      "firstProfessionalTeam": "TBD"
+    }
+  ],
+  "individualTimeline": [],
+  "statistics": {},
+  "achievements": [],
+  "trivia": [],
+  "confirmedFacts": [
+    "Kendrick Baptiste, known as w1ck, is the Jungle player of Highrise Gaming in the 2027 North American Open Circuit.",
+    "The player is 16 as of February 2027.",
+    "The player was born in Indianapolis, Indiana, United States.",
+    "Confirmed nationalities: American, Haitian."
+  ],
+  "unconfirmedDetails": [
+    "Exact birth date, contract dates, salary, signing date, residence, biography, personality, champion pool, captaincy and first professional appearance are TBD."
+  ],
+  "canonNotes": [
+    "The reference age is confirmed without a birth date; no birth date may be derived from it."
+  ]
+}

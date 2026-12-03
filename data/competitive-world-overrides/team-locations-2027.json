@@ -3,7 +3,9 @@
   "originType": "real-world-reference",
   "canonStatus": "confirmed",
   "sourceIds": [
-    "source-canon-directive-2027-team-locations"
+    "source-canon-directive-2027-team-locations",
+    "source-episodes-129-134",
+    "source-author-directive-2027-02-11-scrims"
   ],
   "notes": [
     "Org Location is the country of the organization (Leaguepedia 2026-08-03 snapshot for League of Legends; HLTV for Counter-Strike). Team Location is the country where the team is based, shown as that country's capital where no city is established."
@@ -483,6 +485,18 @@
     "tier2-ldl-we-academy": {
       "orgCountry": "China",
       "teamCountry": "China"
+    },
+    "tier2-nacl-tsm": {
+      "orgCountry": "United States",
+      "teamCountry": "United States"
+    },
+    "tier2-nacl-clg": {
+      "orgCountry": "United States",
+      "teamCountry": "United States"
+    },
+    "tier2-nacl-complexity": {
+      "orgCountry": "United States",
+      "teamCountry": "United States"
     }
   },
   "cs": {

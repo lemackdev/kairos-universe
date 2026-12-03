@@ -23,5 +23,10 @@
     "id": "roster-level-prospect",
     "name": "Prospect",
     "value": "prospect"
+  },
+  {
+    "id": "roster-level-tier-3",
+    "name": "Tier 3",
+    "value": "tier-3"
   }
 ]

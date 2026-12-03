@@ -1,0 +1,74 @@
+{
+  "id": "match-lol-external-white-blue-otter-2027-02-11",
+  "slug": "match-lol-external-white-blue-otter-2027-02-11",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-february-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-white",
+    "opponent-blue-otter"
+  ],
+  "scheduledDate": "2027-02-11",
+  "date": "2027-02-11",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-white",
+  "teamBId": "opponent-blue-otter",
+  "bestOf": 3,
+  "teamAScore": 0,
+  "teamBScore": 2,
+  "winnerTeamId": "opponent-blue-otter",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-134"
+  ],
+  "relatedPlayerIds": [
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_129_134_import/episode_134.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Blue Otter",
+    "opponentLeague": "NACL (Dcoy, Niles, Retrozing, Hub, Tubs)",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "opponent-blue-otter",
+        "provenance": "narrated-canon",
+        "durationMinutes": null
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "opponent-blue-otter",
+        "provenance": "narrated-canon",
+        "durationMinutes": null
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Blue Otter beat Kairos Academy White 2-0 in a private Fearless Draft MD3 on 2027-02-11 (Episode 134 and author directive)."
+  ],
+  "unconfirmedDetails": [
+    "Individual statistics are not established.",
+    "Game lengths and picks are not established."
+  ],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing.",
+    "Fearless Draft: champions used in earlier games of the series cannot be picked again by either team."
+  ]
+}

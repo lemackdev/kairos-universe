@@ -1,3 +1,4 @@
+import { formatDatesInProse } from "@/lib/formatting/date";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -59,7 +60,9 @@ for (const market of rosterSets2027.flatMap((set) => set.marketAvailability ?? [
 }
 for (const region of Object.values(worldState2027.membership.regions)) {
   for (const team of [...region.active, ...region.inactive]) {
-    const known = knownTeamIds.has(team.teamId) || (team.parentTeamId !== undefined && knownTeamIds.has(team.parentTeamId));
+    const known = knownTeamIds.has(team.teamId) || (team.parentTeamId !== undefined && knownTeamIds.has(team.parentTeamId))
+      // Tier 2 organizations without a real-world reference page are published from this membership list.
+      || team.teamId.startsWith("tier2-");
     if (!known) throw new Error(`2027 regional membership references unknown team: ${team.teamId}`);
   }
 }
@@ -102,6 +105,8 @@ catalog.kairoswitter = buildKairoswitterCatalog(universe, catalog);
 const kairoswitterRouteList = kairoswitterRoutes(catalog.kairoswitter);
 if (kairoswitterRouteList.some((route) => catalog.routes.includes(route))) throw new Error("Kairoswitter route collides with existing route");
 catalog.routes.push(...kairoswitterRouteList);
+// Prose written in the records keeps ISO dates; readers see the dd-mm-yyyy standard.
+formatDatesInProse(catalog);
 writeJson(path.join(generatedRoot, "catalog.json"), catalog);
 writeJson(path.join(generatedRoot, "route-manifest.json"), catalog.routes);
 

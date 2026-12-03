@@ -1,0 +1,41 @@
+{
+  "id": "highrise-gaming",
+  "slug": "highrise-gaming",
+  "name": "Highrise Gaming",
+  "type": "independent-esports-organization",
+  "status": "active",
+  "headquarters": {
+    "city": "Chicago",
+    "region": "Illinois",
+    "country": "United States"
+  },
+  "description": "Highrise Gaming centres on competitive aggression, player development and recognizable esports personalities.",
+  "divisions": [
+    {
+      "id": "highrise-gaming-league-of-legends",
+      "slug": "league-of-legends",
+      "name": "League of Legends",
+      "status": "planned",
+      "teams": [
+        {
+          "id": "highrise-gaming-lol",
+          "name": "Highrise Gaming",
+          "purpose": "North American Open Circuit (Tier 3)"
+        }
+      ]
+    }
+  ],
+  "confirmedFacts": [
+    "Highrise Gaming is a fictional independent esports organization headquartered in Chicago, Illinois, United States.",
+    "Highrise Gaming centres on competitive aggression, player development and recognizable esports personalities.",
+    "Highrise Gaming fields one League of Legends team in the 2027 North American Open Circuit."
+  ],
+  "unconfirmedDetails": [
+    "Founders, owners, coaches, staff, sponsors, investors, salaries, budgets, facilities, founding date and commercial agreements are TBD."
+  ],
+  "canonNotes": [
+    "Created by the North American Open Circuit author directive; no episode depicts the organization.",
+    "A headquarters city does not establish a facility.",
+    "Not operated by Riot Games."
+  ]
+}

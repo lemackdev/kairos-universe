@@ -1,0 +1,41 @@
+{
+  "id": "rainfield-collective",
+  "slug": "rainfield-collective",
+  "name": "Rainfield Collective",
+  "type": "independent-esports-organization",
+  "status": "active",
+  "headquarters": {
+    "city": "Vancouver",
+    "region": "British Columbia",
+    "country": "Canada"
+  },
+  "description": "Rainfield Collective focuses on technology, performance analytics and technical development.",
+  "divisions": [
+    {
+      "id": "rainfield-collective-league-of-legends",
+      "slug": "league-of-legends",
+      "name": "League of Legends",
+      "status": "planned",
+      "teams": [
+        {
+          "id": "rainfield-collective-lol",
+          "name": "Rainfield Collective",
+          "purpose": "North American Open Circuit (Tier 3)"
+        }
+      ]
+    }
+  ],
+  "confirmedFacts": [
+    "Rainfield Collective is a fictional independent esports organization headquartered in Vancouver, British Columbia, Canada.",
+    "Rainfield Collective focuses on technology, performance analytics and technical development.",
+    "Rainfield Collective fields one League of Legends team in the 2027 North American Open Circuit."
+  ],
+  "unconfirmedDetails": [
+    "Founders, owners, coaches, staff, sponsors, investors, salaries, budgets, facilities, founding date and commercial agreements are TBD."
+  ],
+  "canonNotes": [
+    "Created by the North American Open Circuit author directive; no episode depicts the organization.",
+    "A headquarters city does not establish a facility.",
+    "Not operated by Riot Games."
+  ]
+}

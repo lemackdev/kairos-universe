@@ -33,6 +33,7 @@
 .monogram { display: grid; place-items: center; min-height: 156px; background: radial-gradient(ellipse at center, color-mix(in srgb, var(--gold) 12%, transparent), transparent 70%); }
 .monogram span { display: grid; place-items: center; width: 88px; height: 96px; border: 1px solid var(--gold); color: var(--gold); font: 36px var(--font-display); background: color-mix(in srgb, var(--article-bg) 80%, transparent); padding-top: 6px; }
 .infobox h3 { background: var(--article-bar); color: #f2f5f7; text-align: center; font-size: 12px; padding: 5px 8px; }
+.infoboxNotice { margin: 0; padding: 8px 10px; text-align: center; color: #fff; background: #7a0425; font-size: 15px; font-weight: 700; }
 .infobox dl { margin: 0; padding: 7px 9px; }
 .infobox dl > div { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 8px; padding: 4px 0; font-size: 12px; line-height: 1.4; }
 .infobox dt { font-weight: 600; }

@@ -1,5 +1,6 @@
 "use client";
 
+import { flagPath } from "@/lib/nationalities";
 import { useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -58,7 +59,7 @@ export function RealWorldTeamsTable({ teams }: { teams: SceneTeam[] }) {
           <td data-label="League">{team.league}</td>
           <td data-label="Region">
             <span style={{ display: "inline-flex", alignItems: "center", gap: "0.4rem" }}>
-              {flag && <Image src={`/flags/${flag.code}.png`} width={24} height={18} unoptimized alt="" title={flag.label} />}
+              {flag && <Image src={flagPath(flag.code)} width={24} height={18} unoptimized alt="" title={flag.label} />}
               {team.region}
             </span>
           </td>

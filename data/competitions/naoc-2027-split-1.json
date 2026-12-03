@@ -1,0 +1,55 @@
+{
+  "id": "naoc-2027-split-1",
+  "slug": "naoc-2027-split-1",
+  "continuityId": "kairos-universe",
+  "name": "North American Open Circuit 2027 — Split 1",
+  "abbreviation": "NAOC",
+  "gameId": "game-league-of-legends",
+  "status": "planned",
+  "seasonIds": [],
+  "seasonYear": 2027,
+  "splitNumber": 1,
+  "sourceIds": [
+    "source-canon-directive-naoc-2027"
+  ],
+  "canonStatus": "confirmed",
+  "overview": "Split 1 of the 2027 North American Open Circuit, an independent Tier 3 League of Legends circuit with eight teams. The regular season is played online; the playoffs are an offline LAN in New York City, New York, United States.",
+  "format": [
+    "8 teams, 40 starters",
+    "Online regular season: single round robin",
+    "7 series per team, 28 series per split",
+    "All series are best of three with Fearless Draft",
+    "Top six teams advance to playoffs",
+    "Offline LAN playoffs in New York City, New York, United States",
+    "Playoff bracket, seeding, elimination format, dates, venue and prize distribution: TBD"
+  ],
+  "organizer": "Independent organizer — TBD",
+  "organizerId": "TBD",
+  "location": "Online regular season; LAN playoffs in New York City, New York, United States",
+  "startDate": "TBD",
+  "endDate": "TBD",
+  "prizePool": null,
+  "participantTeamIds": [
+    "kairos-lol-academy-white",
+    "ironwood-gaming-lol",
+    "nopal-esports-lol",
+    "boreal-gaming-lol",
+    "highrise-gaming-lol",
+    "saltline-esports-lol",
+    "rainfield-collective-lol",
+    "sundown-athletic-lol"
+  ],
+  "rulesetIds": [],
+  "seriesId": "series-naoc",
+  "tier": "tier-3",
+  "region": "north-america",
+  "teamsCount": 8,
+  "eventType": "hybrid",
+  "inviteDate": null,
+  "rankingDate": null,
+  "parentCompetitionId": null,
+  "relatedCompetitionIds": [
+    "naoc-2027-split-2"
+  ],
+  "prizeDistribution": []
+}

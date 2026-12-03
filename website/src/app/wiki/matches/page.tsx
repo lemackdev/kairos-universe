@@ -58,7 +58,7 @@ export default async function MatchesPage({
       <PageHeader
         eyebrow="Match center"
         title="Matches"
-        description="Private scrims, internal training blocks, and external practice series across Kairos's five rosters. Every box score is labeled by provenance: narrated story canon, an author-approved retrospective reconstruction, a proposed opponent draft, or unknown. None of these affect any official standing."
+        description="Official series, private scrims, internal training blocks and external practice across Kairos's five rosters. Every box score is labeled by provenance: narrated story canon, an author-approved retrospective reconstruction, a proposed opponent draft, or unknown. Only official series affect standings."
         compact
       />
 
@@ -126,7 +126,7 @@ export default async function MatchesPage({
             <tbody>
               {filtered.map((m) => (
                 <tr key={m.id}>
-                  <td data-label="Date">{m.date ? formatDate(m.date) : m.scheduledDate ? `Scheduled: ${m.scheduledDate}` : "TBD"}</td>
+                  <td data-label="Date">{m.date ? formatDate(m.date) : m.scheduledDate ? `Scheduled: ${formatDate(m.scheduledDate)}` : "TBD"}</td>
                   <td data-label="Game">{m.game}</td>
                   <td data-label="Matchup">
                     <Link href={`/wiki/matches/${m.slug}`}>{m.teamAName} vs {m.teamBName}</Link>

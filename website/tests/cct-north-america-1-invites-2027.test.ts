@@ -50,7 +50,10 @@ describe("CCT North America #1 2027 invited teams", () => {
     for (const group of stage.groups) {
       expect(group.matches).toHaveLength(6);
       for (const round of [1, 2, 3]) expect(group.matches!.filter((match) => match.round === round)).toHaveLength(2);
-      for (const match of group.matches!) expect([match.format, match.mapsA, match.mapsB]).toEqual(["Bo3", null, null]);
+      for (const match of group.matches!) {
+        expect(match.format).toBe("Bo3");
+        expect(Math.max(match.mapsA!, match.mapsB!)).toBe(2);
+      }
     }
     expect(cct.playoffs!.rounds.map((round) => [round.name, round.matches.length, round.matchFormat])).toEqual([["Quarter-finals", 4, "Bo3"], ["Semi-finals", 2, "Bo3"], ["Grand final", 1, "Bo5"]]);
   });

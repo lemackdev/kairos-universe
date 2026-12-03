@@ -6,8 +6,10 @@ import { ArticleInfobox, ArticleLink, ArticleSection, Facts, WikiArticle, WikiTa
 import { CompetitionParticipants, type CompetitionParticipant, type CompetitionRosterPlayer } from "./CompetitionParticipants";
 import { formatDate } from "@/lib/formatting/date";
 import { LeagueResults, type LeagueResultTeam } from "./LeagueResults";
-import type { ScheduleWeek } from "@/lib/leagueSchedule";
-import { PrizeCards } from "./PrizeCards";
+import type { ScheduledMatch, ScheduleWeek } from "@/lib/leagueSchedule";
+import { MapPool } from "./MapPool";
+import { OPEN_CIRCUIT_SERIES, stageSummary } from "@/lib/openCircuit";
+import { PrizeCards, type PrizeTeam } from "./PrizeCards";
 import { PlayoffBracket, type BracketRound } from "./PlayoffBracket";
 import { GroupMatches, GroupStage, type GroupStageMatch, type GroupStageTeam } from "./GroupStage";
 
@@ -27,9 +29,17 @@ const tierLabels: Record<string, string> = {
   "postseason-international": "Postseason International",
 };
 
-export function TournamentArticle({ tournament, regionalField2027, participantRosters, fieldCaption = "Participants (2027)", logo, leagueResults, groupStage, playoffs }: { playoffs?: { title: string; rounds: BracketRound[] }; groupStage?: { format: string; advancing: number; groups: Array<{ name: string; teams: GroupStageTeam[]; matches: GroupStageMatch[] }> }; leagueResults?: { teams: LeagueResultTeam[]; weeks: ScheduleWeek[] }; tournament: CompetitionView; regionalField2027?: CompetitionParticipant[]; participantRosters?: Record<string, CompetitionRosterPlayer[]>; fieldCaption?: string; logo?: ReactNode }) {
+export function TournamentArticle({ prizeTeams, tournament, regionalField2027, participantRosters, fieldCaption = "Participants (2027)", logo, leagueResults, groupStage, playoffs }: { prizeTeams?: Array<PrizeTeam | null>; playoffs?: { title: string; rounds: BracketRound[] }; groupStage?: { format: string; advancing: number; groups: Array<{ name: string; teams: GroupStageTeam[]; matches: GroupStageMatch[] }> }; leagueResults?: { teams: LeagueResultTeam[]; weeks: ScheduleWeek[]; undatedRounds?: ScheduledMatch[][] }; tournament: CompetitionView; regionalField2027?: CompetitionParticipant[]; participantRosters?: Record<string, CompetitionRosterPlayer[]>; fieldCaption?: string; logo?: ReactNode }) {
   const tierLabel = tournament.tier ? tierLabels[tournament.tier] ?? tournament.tier : null;
+  const openCircuit = tournament.seriesId === OPEN_CIRCUIT_SERIES;
   const information = [
+    ...(openCircuit ? [
+      { label: "Abbreviation", value: tournament.abbreviation },
+      { label: "Season / split", value: `${tournament.seasonYear}, Split ${tournament.splitNumber}` },
+      { label: "Status", value: "Planned (not started)" },
+      { label: "Regular season", value: "Online" },
+      { label: "Playoffs", value: `LAN, ${stageSummary(tournament).playoffCity}` },
+    ] : []),
     { label: "Game", value: tournament.gameName },
     { label: "Organizer", value: tournament.organizerName ?? tournament.organizer },
     ...(tournament.seriesName ? [{ label: "Series", value: tournament.seriesName }] : []),
@@ -53,8 +63,8 @@ export function TournamentArticle({ tournament, regionalField2027, participantRo
     </ArticleSection>
     <ArticleSection {...sections[1]!}>
       <p>Total prize pool: <strong>{tournament.prizePool ?? "TBD"}</strong></p>
-      {tournament.prizes.length > 0 && tournament.prizes.every((prize) => prize.teamName === null)
-        ? <PrizeCards prizes={tournament.prizes} />
+      {tournament.prizes.length > 0 && (tournament.gameName === "Counter-Strike" || tournament.prizes.every((prize) => prize.teamName === null))
+        ? <PrizeCards prizes={tournament.prizes} teams={prizeTeams} />
         : <WikiTable caption="Prize distribution" columns={["Place", "Prize", "Team"]} empty="No confirmed prize distribution recorded."
           rows={tournament.prizes.map((prize, index) => ({ key: String(index), cells: [prize.place, prize.prize, prize.teamName] }))} />}
     </ArticleSection>
@@ -68,7 +78,8 @@ export function TournamentArticle({ tournament, regionalField2027, participantRo
     <ArticleSection {...sections[3]!}>
       {groupStage && <GroupMatches title="Group stage matches" groups={groupStage.groups} />}
       {playoffs && <PlayoffBracket title={playoffs.title} rounds={playoffs.rounds} />}
-      {leagueResults && <LeagueResults teams={leagueResults.teams} weeks={leagueResults.weeks} />}
+      {leagueResults && <LeagueResults teams={leagueResults.teams} weeks={leagueResults.weeks} undatedRounds={leagueResults.undatedRounds} />}
+      {openCircuit && <p>Not started: round order and all dates are TBD. The top six advance to an offline LAN in {stageSummary(tournament).playoffCity}; bracket, seeding, elimination format, venue and prize distribution are TBD.</p>}
       {(tournament.results.length > 0 || !(groupStage || playoffs || leagueResults)) && <WikiTable caption="Tournament results" columns={["Place", "Team", "Date"]} empty="No confirmed results recorded."
         rows={tournament.results.map((result) => ({ key: result.id, cells: [result.place,
           <ArticleLink key="team" href={result.teamSlug ? `/wiki/teams/${result.teamSlug}` : null}>{result.teamName}</ArticleLink>, formatDate(result.date)] }))} />}
@@ -81,9 +92,11 @@ export function TournamentArticle({ tournament, regionalField2027, participantRo
     <ArticleSection {...sections[5]!}>
       {tournament.gameName === "Counter-Strike"
         ? (tournament.mapPool.length
-          ? <><p>Map pool (global, permanent, non-rotating):</p><ul>{tournament.mapPool.map((map) => <li key={map}>{map}</li>)}</ul></>
+          ? <><h3>Map pool</h3><p>Global, permanent and non-rotating.</p><MapPool maps={tournament.mapPool} /></>
           : <p>Map pool not yet recorded.</p>)
-        : <p>Patch: TBD. Fearless draft, side selection, and ruleset details are not yet recorded.</p>}
+        : openCircuit
+          ? <p>All series are best of three with Fearless Draft. Patch, side selection and further ruleset details are TBD.</p>
+          : <p>Patch: TBD. Fearless draft, side selection, and ruleset details are not yet recorded.</p>}
     </ArticleSection>
     <ArticleSection {...sections[6]!}>
       {tournament.relatedEvents.length

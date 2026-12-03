@@ -1,0 +1,99 @@
+{
+  "id": "episode-131",
+  "slug": "episode-131",
+  "episodeNumber": 131,
+  "title": "A Primeira Vitória",
+  "historicalTitle": "A Primeira Vitória",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "early-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-09",
+  "datePrecision": "exact",
+  "publicationOrder": 131,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "owen-glacier-fletcher",
+  "divisions": [
+    "Counter-Strike"
+  ],
+  "locations": [
+    "Austin, Texas"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "emily-chen",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "caleb-atlas-mercer",
+    "cameron-mold-ruiz",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "zayn-parkinglot-haddad",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy"
+  ],
+  "summary": "Tuesday 2027-02-09. Arthur is improving. Kairos Gaming beats Imperial 2-0 (Train 16-13 in overtime, Overpass 13-4), the first official win in its history, helped by an observation from Zayn. BetBoom beats Fluxo, leaving all four Group D teams at 1-1. IEM Dallas ends its group stage. Nolan asks Tarik to train individually with Glacier.",
+  "keyEvents": [
+    "7:24 — Arthur reports good exam results and a possible discharge in the coming days.",
+    "8:36 — Zayn shows an Imperial movement he noted; it enters the Main's preparation.",
+    "11:42 — Train: Kairos comes back from 4-10 and wins 16-13 in overtime.",
+    "13:32 — Overpass: 10-2 at half time, 13-4 Kairos.",
+    "16:48 — BetBoom 2-0 Fluxo leaves Group D tied at one win and one loss.",
+    "18:12 — The Academy Green reviews the end of the IEM Dallas group stage.",
+    "20:46 — Nolan asks Tarik about training individually with Owen.",
+    "22:37 — Luk presents BetBoom: the next day's winner reaches the playoffs."
+  ],
+  "consequences": [
+    "Kairos Gaming and BetBoom play for a playoff place; Fluxo and Imperial play for the other."
+  ],
+  "canonIntroduced": [
+    "First official Kairos win: 2-0 over Imperial.",
+    "Full CCT round-two results.",
+    "Complete IEM Dallas group stage and its eight playoff teams."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-130"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "CCT and IEM teams and players are real-world references; every result is fictional-canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_129_134_import/episode_131.txt",
+      "locator": "Episódio 131 — A Primeira Vitória",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Kairos Gaming beat Imperial 2-0 on 2027-02-09.",
+    "paiN Gaming, MOUZ, Falcons and Vitality finished the IEM Dallas groups unbeaten."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

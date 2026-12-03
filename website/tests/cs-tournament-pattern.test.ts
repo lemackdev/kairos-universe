@@ -11,14 +11,15 @@ const competitions = fs.readdirSync(path.join(root, "data/competitions")).filter
 const prizeNumber = (text: string) => Number(text.replace(/[^\d]/g, ""));
 
 describe("Counter-Strike tournament page pattern", () => {
-  it("gives every non-Major tournament 16 teams (Tier 1 and Tier 2) or 8 teams (Tier 3) with a calculated, fully TBD prize split", () => {
+  it("gives every non-Major tournament 16 teams (Tier 1 and Tier 2) or 8 teams (Tier 3) with a calculated prize split that names only narrated recipients", () => {
     const pattern = competitions.filter((record) => record.tier !== "major");
     expect(pattern).toHaveLength(47);
     for (const record of pattern) {
       const expected = record.tier === "tier-3" ? 8 : 16;
       expect(record.teamsCount, record.slug).toBe(expected);
       expect(record.prizeDistribution, record.slug).toHaveLength(expected);
-      expect(record.prizeDistribution.every((prize: { teamId: string }) => prize.teamId === "TBD"), record.slug).toBe(true);
+      expect(record.prizeDistribution.filter((prize: { teamId: string }) => prize.teamId !== "TBD").map((prize: { teamId: string }) => prize.teamId), record.slug)
+        .toEqual(record.slug === "cct-north-america-1-2027" ? ["kairos-cs-main"] : []);
       const total = record.prizeDistribution.reduce((sum: number, prize: { prize: string }) => sum + prizeNumber(prize.prize), 0);
       expect(total, record.slug).toBe(prizeNumber(record.prizePool));
       expect(record.format.join(" "), record.slug).toMatch(/best of five/);

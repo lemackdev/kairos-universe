@@ -1,0 +1,174 @@
+{
+  "id": "match-lol-external-white-university-of-mississippi-2027-02-10",
+  "slug": "match-lol-external-white-university-of-mississippi-2027-02-10",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-february-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-white",
+    "opponent-university-of-mississippi"
+  ],
+  "scheduledDate": "2027-02-10",
+  "date": "2027-02-10",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-white",
+  "teamBId": "opponent-university-of-mississippi",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-lol-academy-white",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-133"
+  ],
+  "relatedPlayerIds": [
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_129_134_import/episode_133.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "University of Mississippi",
+    "opponentLeague": "NACL (Fiji, Munchy, Perry, Sushee, Aeon Crystal)",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "kairos-lol-academy-white",
+        "provenance": "narrated-canon",
+        "durationMinutes": 27,
+        "kairosKills": 19,
+        "opponentKills": 9,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Ornn",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 7,
+            "cs": 219,
+            "damageThousands": 15.4,
+            "killParticipation": 53
+          },
+          {
+            "playerId": "benjamin-vex-carter",
+            "displayName": "vexemite",
+            "champion": "Viego",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 8,
+            "cs": 188,
+            "damageThousands": 21.3,
+            "killParticipation": 68
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Viktor",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 10,
+            "cs": 256,
+            "damageThousands": 25.8,
+            "killParticipation": 74
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Jhin",
+            "kills": 6,
+            "deaths": 1,
+            "assists": 7,
+            "cs": 263,
+            "damageThousands": 27.4,
+            "killParticipation": 68
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Bard",
+            "kills": 1,
+            "deaths": 3,
+            "assists": 13,
+            "cs": 28,
+            "damageThousands": 8.2,
+            "killParticipation": 74
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-academy-white",
+        "provenance": "narrated-canon",
+        "durationMinutes": 35,
+        "kairosKills": 15,
+        "opponentKills": 13
+      }
+    ],
+    "seriesTotals": [
+      {
+        "playerId": "isaac-pebble-young",
+        "displayName": "Pebble",
+        "kda": "5/4/14",
+        "damageThousands": 38.5
+      },
+      {
+        "playerId": "benjamin-vex-carter",
+        "displayName": "vexemite",
+        "kda": "8/3/16",
+        "damageThousands": 36.9
+      },
+      {
+        "playerId": "nathan-0bit-hall",
+        "displayName": "0bit",
+        "kda": "9/4/15",
+        "damageThousands": 61.6
+      },
+      {
+        "playerId": "cole-june-mercer",
+        "displayName": "June",
+        "kda": "11/4/13",
+        "damageThousands": 59.8
+      },
+      {
+        "playerId": "ryan-luma-chen",
+        "displayName": "Luma",
+        "kda": "1/7/25",
+        "damageThousands": 13.8
+      }
+    ],
+    "opponentDraft": {
+      "Fiji": "Gnar",
+      "Munchy": "Jarvan IV",
+      "Perry": "Ahri",
+      "Sushee": "Miss Fortune",
+      "Aeon Crystal": "Leona"
+    },
+    "highlightedPlayer": "vexemite"
+  },
+  "confirmedFacts": [
+    "Kairos Academy White beat the University of Mississippi 2-0 in a private Fearless Draft MD3 on 2027-02-10 (Episode 133)."
+  ],
+  "unconfirmedDetails": [
+    "Per-player lines of Game 2 are not established; only series totals are."
+  ],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing.",
+    "Fearless Draft: champions used in earlier games of the series cannot be picked again by either team."
+  ]
+}

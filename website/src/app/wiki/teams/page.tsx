@@ -1,5 +1,8 @@
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { EntityCard } from "@/components/EntityCard";
+import { orgEmblem } from "@/components/OrgLogo";
+import { TeamTierFilter } from "@/components/TeamTierFilter";
+import { openCircuitTeams } from "@/lib/openCircuit";
 import { PageHeader } from "@/components/PageHeader";
 import { getCatalog } from "@/lib/canon/server";
 import { BrandLogo } from "@/components/UniformPanel";
@@ -42,6 +45,21 @@ export default function TeamsPage() {
         description="A team is a game-specific competitive unit. It is never treated as interchangeable with its parent organization."
         compact
       />
+      <TeamTierFilter tier3={<section className="contentSection" id="tier-3">
+        <h2 className="sectionKicker">League of Legends &mdash; Tier 3 (North American Open Circuit 2027)</h2>
+        <p>Eight teams in North America. See <a href="/wiki/world#2027-tier-3">the competitive world</a> for the circuit.</p>
+        <div className="entityGrid">
+          {openCircuitTeams(catalog).map((team) => <EntityCard
+            key={team.id}
+            href={`/wiki/teams/${team.slug}`}
+            kicker="League of Legends / North America"
+            title={team.name}
+            description={team.id === "kairos-lol-academy-white" ? "Kairos representative" : "Independent organization"}
+            meta="Tier 3"
+            image={team.organizationId === "kairos-esports" ? <BrandLogo organizationId={team.organizationId} teamId={team.id} width={36} /> : orgEmblem(team.organizationId, team.name, 36)}
+          />)}
+        </div>
+      </section>}>
       {games.map((gameName) => (
         <section className="contentSection" key={gameName}>
           <h2 className="sectionKicker">{gameName}</h2>
@@ -62,7 +80,7 @@ export default function TeamsPage() {
       ))}
       {csTeams.length > 0 && <section className="contentSection">
         <h2 className="sectionKicker">Counter-Strike 2 &mdash; External teams (2027)</h2>
-        <p>{csTeams.length} author-approved starting fives, based on a historical HLTV reference snapshot and frozen through 2027-05-23. See <a href="/wiki/world">the competitive world</a> for scope and limitations.</p>
+        <p>{csTeams.length} author-approved starting fives, based on a historical HLTV reference snapshot and frozen through 23-05-2027. See <a href="/wiki/world">the competitive world</a> for scope and limitations.</p>
         <div className="entityGrid">
           {csTeams.map((team) => <EntityCard
             key={team.teamId}
@@ -88,6 +106,7 @@ export default function TeamsPage() {
           />)}
         </div>)}
       </section>}
+      </TeamTierFilter>
     </>
   );
 }

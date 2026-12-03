@@ -73,6 +73,15 @@ export function buildCatalog(
     match.officialStatus === "official" && publication.enabledMatches.includes(String(match.id)));
   const lineups = universe.collections.lineups ?? [];
 
+  // Independent Tier 3 teams are first-class canon records published beside, never inside, the Kairos scope.
+  const circuitTeamIds = publication.enabledOpenCircuitTeams ?? [];
+  const circuitTeamRecords = circuitTeamIds.map((id) => {
+    const team = teams.get(id);
+    if (!team) throw new Error(`Published Open Circuit team missing: ${id}`);
+    return team;
+  });
+  const publishedTeamIds = new Set([...publication.enabledTeams, ...circuitTeamIds]);
+
   const episodeView = (episode: RawEpisode): EpisodeView => ({
     id: episode.id,
     number: episode.episodeNumber,
@@ -129,9 +138,9 @@ export function buildCatalog(
         : null,
     ),
     teamId: tenure.teamId,
-    teamName: publication.enabledTeams.includes(tenure.teamId)
+    teamName: publishedTeamIds.has(tenure.teamId)
       ? teams.get(tenure.teamId)?.name ?? "Unknown" : "Unpublished team",
-    teamSlug: publication.enabledTeams.includes(tenure.teamId)
+    teamSlug: publishedTeamIds.has(tenure.teamId)
       ? teams.get(tenure.teamId)?.slug ?? null : null,
   });
 
@@ -171,7 +180,8 @@ export function buildCatalog(
     };
   };
 
-  const teamViews: TeamView[] = enabledTeamRecords.map((team) => {
+  const toTeamView = (team: RawTeam): TeamView => {
+    const independent = circuitTeamIds.includes(team.id);
     const activeTenures = getActiveRoster(rosterTenures, team.id, narrativeDate);
     const teamRoster = activeTenures
       .map((tenure) => {
@@ -192,7 +202,7 @@ export function buildCatalog(
     const teamStaff = getTeamStaffAtDate(
       staffTenures,
       team.id,
-      divisionId,
+      independent ? "TBD" : divisionId,
       narrativeDate,
     )
       .filter((tenure) => publication.enabledStaff.includes(tenure.personId))
@@ -283,7 +293,7 @@ export function buildCatalog(
       competitiveState: team.status.replaceAll("-", " "),
       intendedCompetition: team.intendedCompetition,
       currentStoryPeriod: team.currentStoryPeriod.displayName,
-      officialDebutPeriod: `${team.officialDebutPeriod.month} ${team.officialDebutPeriod.exactYear}`,
+      officialDebutPeriod: [team.officialDebutPeriod.month, team.officialDebutPeriod.exactYear].filter((part) => part !== "TBD").join(" ") || "TBD",
       captainPlayerId: team.captain as string,
       headCoachName: teamStaff.find((entry) => /head coach/i.test(entry.title))?.nickname ??
         teamStaff.find((entry) => /head coach/i.test(entry.title))?.realName ?? null,
@@ -301,21 +311,24 @@ export function buildCatalog(
       mentors,
       formerStaff,
       formerStaffIds: [...formerStaffIds],
-      transactions,
+      transactions: independent ? [] : transactions,
       relatedEpisodes,
       sources: sourceViews([
         ...rosterTenures.filter((tenure) => tenure.teamId === team.id).flatMap((tenure) => tenure.sourceIds),
-        ...staffTenures.filter((tenure) => tenure.teamId === team.id || tenure.divisionId === divisionId).flatMap((tenure) => tenure.sourceIds),
-        "source-kairos-version",
+        ...staffTenures.filter((tenure) => tenure.teamId === team.id || (!independent && tenure.divisionId === divisionId)).flatMap((tenure) => tenure.sourceIds),
+        ...(independent ? [] : ["source-kairos-version"]),
       ]),
       achievements: team.achievements,
       statistics: team.statistics,
     };
-  });
+  };
 
-  const teamViewById = byId(teamViews);
+  const teamViews = enabledTeamRecords.map(toTeamView);
+  const circuitTeamViews = circuitTeamRecords.map(toTeamView);
 
-  const playerViews: PlayerView[] = publication.enabledPlayers.map((id) => {
+  const teamViewById = byId([...teamViews, ...circuitTeamViews]);
+
+  const toPlayerView = (id: string): PlayerView => {
     const player = players.get(id);
     if (!player) throw new Error(`Published player missing: ${id}`);
     const currentTeam = teamViewById.get(player.currentTeam as string);
@@ -328,7 +341,7 @@ export function buildCatalog(
       .map(episodeView);
     const first = episodes.find((episode) => episode.id === player.firstAppearance);
     const history = getPlayerTeamHistory(rosterTenures, player.id).filter(
-      (tenure) => publication.enabledTeams.includes(tenure.teamId),
+      (tenure) => publishedTeamIds.has(tenure.teamId),
     ).map(
       (tenure) => rosterEntry(tenure, player),
     );
@@ -349,6 +362,8 @@ export function buildCatalog(
       cityRegion: unknownToNull(player.homeTown?.region ?? player.currentResidence?.region ?? null),
       dateOfBirth: exactOrNull(player.dateOfBirth),
       age: calculateAge(player.dateOfBirth, narrativeDate),
+      referenceAge: player.referenceAge ?? null,
+      birthPlace: player.birthPlace ?? null,
       gameId: gameIdByName[player.game] ?? "TBD",
       gameName: player.game,
       role: player.role,
@@ -388,10 +403,13 @@ export function buildCatalog(
         lineup.matchId === match.id && Array.isArray(lineup.playerIds) && lineup.playerIds.includes(player.id))).length,
       mentor: mentorForPlayer(player),
       statistics: player.statistics,
-      sources: sourceViews([...sourceIds, "source-kairos-version"]),
+      sources: sourceViews([...sourceIds, ...(circuitTeamIds.includes(currentTeam.id) ? [] : ["source-kairos-version"])]),
       canonNotes: player.canonNotes,
     };
-  });
+  };
+
+  const playerViews = publication.enabledPlayers.map(toPlayerView);
+  const circuitPlayerViews = circuitTeamViews.flatMap((team) => team.roster.map((entry) => toPlayerView(entry.playerId)));
 
   const staffViews: StaffView[] = publication.enabledStaff.map((id) => {
     const person = staff.get(id);
@@ -499,6 +517,21 @@ export function buildCatalog(
       };
     });
 
+  const circuitOrganizationViews: OrganizationView[] = [...new Set(circuitTeamViews.map((team) => team.organizationId))].map((id) => {
+    const organization = organizations.get(id);
+    if (!organization) throw new Error(`Open Circuit organization missing: ${id}`);
+    const owned = circuitTeamViews.filter((team) => team.organizationId === id);
+    return {
+      id, slug: organization.slug, name: organization.name,
+      shortName: organization.name.replace(/\s+(Esports|Gaming)$/, ""),
+      originType: "fictional", continuityId: "kairos-universe", status: organization.status,
+      headquarters: organization.headquarters ?? null, description: organization.description ?? null,
+      ownerName: null, ownerSlug: null, founded: null,
+      teamIds: owned.map((team) => team.id), management: [], philosophy: [], longTermGoals: [],
+      sources: sourceViews(rosterTenures.filter((tenure) => tenure.organizationId === id).flatMap((tenure) => tenure.sourceIds)),
+    };
+  });
+
   const leagueEpisodes = episodes
     .filter(
       (episode) =>
@@ -578,13 +611,13 @@ export function buildCatalog(
     };
   }).sort((a, b) => (b.date ?? b.scheduledDate ?? "").localeCompare(a.date ?? a.scheduledDate ?? ""));
 
-  const competitionViews = buildCompetitionViews(universe, publication, teamViews, playerViews, sourceViews);
+  const competitionViews = buildCompetitionViews(universe, publication, teamViews, playerViews, sourceViews, circuitTeamViews);
   for (const player of playerViews) {
     // Only match-specific lineups establish participation, never the current roster.
     for (const competition of competitionViews) {
       const playedTeamIds = new Set(lineups.filter((lineup) =>
         Array.isArray(lineup.playerIds) && lineup.playerIds.includes(player.id) &&
-        officialMatches.some((match) => match.id === lineup.matchId && match.competitionId === competition.id),
+        officialMatches.some((match) => match.id === lineup.matchId && (match.competitionId ?? match.competition) === competition.id),
       ).map((lineup) => lineup.teamId));
       player.tournamentResults.push(...competition.results.filter((result) =>
         teamViews.some((team) => team.slug === result.teamSlug && playedTeamIds.has(team.id))));
@@ -614,6 +647,9 @@ export function buildCatalog(
     ...playerViews.map((player) => `/wiki/players/${player.slug}`),
     ...staffViews.map((person) => `/wiki/staff/${person.slug}`),
     ...competitionViews.map((competition) => `/wiki/competitions/${competition.slug}`),
+    ...circuitOrganizationViews.map((organization) => `/wiki/organizations/${organization.slug}`),
+    ...circuitTeamViews.map((team) => `/wiki/teams/${team.slug}`),
+    ...circuitPlayerViews.map((player) => `/wiki/players/${player.slug}`),
     ...matchViews.map((match) => `/wiki/matches/${match.slug}`),
   ];
 
@@ -635,6 +671,7 @@ export function buildCatalog(
     players: playerViews,
     staff: staffViews,
     competitions: competitionViews,
+    openCircuit: { organizations: circuitOrganizationViews, teams: circuitTeamViews, players: circuitPlayerViews },
     matches: matchViews,
     transfers: [],
     routes: [...new Set(routes)].sort((a, b) => a.localeCompare(b)),

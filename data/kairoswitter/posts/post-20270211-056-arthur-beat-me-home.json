@@ -1,0 +1,28 @@
+{
+  "id": "post-20270211-056",
+  "slug": "arthur-beat-me-home",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "owen-glacier-fletcher",
+  "text": "Grandpa called after the game. Took me a second to recognize the room behind him. He’s already home on campus. Can’t wait to get back tomorrow and have dinner together.",
+  "postedAt": "2027-02-11T12:43",
+  "timeZone": "PT",
+  "storyDate": "2027-02-11",
+  "episodeIds": [
+    "episode-134"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "cct-north-america-1-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

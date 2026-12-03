@@ -1,0 +1,29 @@
+{
+  "id": "post-20270210-051",
+  "slug": "mold-hotel-mic",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "cameron-mold-ruiz",
+  "text": "Got @velcroDAWG to describe overtime on camera. Then I asked @wrong_number_who to do his impression of @tarik watching the game. Good luck to whoever has to hold the camera steady for that.",
+  "postedAt": "2027-02-10T16:03",
+  "timeZone": "PT",
+  "storyDate": "2027-02-10",
+  "episodeIds": [
+    "episode-132"
+  ],
+  "sourceIds": [
+    "source-episodes-129-134"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-academy",
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "cct-north-america-1-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

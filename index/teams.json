@@ -1,7 +1,14 @@
 [
+  "data/teams/boreal-gaming-lol.json",
+  "data/teams/highrise-gaming-lol.json",
+  "data/teams/ironwood-gaming-lol.json",
   "data/teams/kairos-academy-blue.json",
   "data/teams/kairos-academy-white.json",
   "data/teams/kairos-counter-strike-academy.json",
   "data/teams/kairos-counter-strike.json",
-  "data/teams/kairos-league-of-legends.json"
+  "data/teams/kairos-league-of-legends.json",
+  "data/teams/nopal-esports-lol.json",
+  "data/teams/rainfield-collective-lol.json",
+  "data/teams/saltline-esports-lol.json",
+  "data/teams/sundown-athletic-lol.json"
 ]

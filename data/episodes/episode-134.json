@@ -1,0 +1,132 @@
+{
+  "id": "episode-134",
+  "slug": "episode-134",
+  "episodeNumber": 134,
+  "title": "O Retorno dos Gigantes",
+  "historicalTitle": "O Retorno dos Gigantes",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "early-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-11",
+  "datePrecision": "exact",
+  "publicationOrder": 134,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "cameron-mold-ruiz",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Austin, Texas",
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "emily-chen",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "caleb-atlas-mercer",
+    "cameron-mold-ruiz",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "zayn-parkinglot-haddad",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen",
+    "zaqueri-aphromoo-black",
+    "hai-du-lam",
+    "miles-sable-warren",
+    "alex-xpecial-chu"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Thursday 2027-02-11. Riot Games bars universities from operating esports teams in the covered official circuits: TSM, CLG and Complexity take the NACL places of Maryville University, University of Mississippi and Winthrop University. Kairos Gaming loses its CCT quarter-final 0-2 to Ninjas in Pyjamas and finishes 5th-8th. Arthur is discharged and is home on campus. Mold agrees to make a vlog.",
+  "keyEvents": [
+    "7:42 — Mold's wrist is better but Zayn keeps the place; the CCT publishes the playoff bracket.",
+    "8:16 — Riot Games' extraordinary announcement reaches the NACL organizations.",
+    "8:47 — TSM replaces Maryville University, CLG replaces University of Mississippi and Complexity replaces Winthrop University.",
+    "11:32 — Kairos Gaming loses Dust II 3-13 and Overpass 14-16 to Ninjas in Pyjamas and is eliminated.",
+    "13:26 — Private scrims: Main 2-0 Shopify Rebellion, Blue 2-0 Dorado Gaming, White 0-2 Blue Otter (series scores by author directive).",
+    "14:08 — Arthur, discharged that morning, calls Owen from his residence on campus.",
+    "16:42 — Emily invites Mold to make a vlog about the first competition.",
+    "19:18 — Adrian asks to follow the contract situation of the fifteen university players.",
+    "21:43 — The delegation will fly home the next day; Zayn returns to Academy Green, available for future Main opportunities; Mold remains a starter, subject to his wrist."
+  ],
+  "consequences": [
+    "TSM, CLG and Complexity enter the NACL.",
+    "Kairos Gaming's first competition ends with USD 4,000.",
+    "The League of Legends debut is four days away."
+  ],
+  "canonIntroduced": [
+    "Riot Games ends direct university operation of teams in the covered circuits (fictional).",
+    "TSM, CLG and Complexity replace the three universities in the NACL.",
+    "Arthur Fletcher is discharged."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-133"
+  ],
+  "continuityNotes": [
+    "The fifteen university players transfer to the new organizations (author directive); contract details of the transition are not established."
+  ],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Riot Games, TSM, CLG, Complexity, the universities and every external player are real-world references; the announcement and all results are fictional-canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_129_134_import/episode_134.txt",
+      "locator": "Episódio 134 — O Retorno dos Gigantes",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Ninjas in Pyjamas beat Kairos Gaming 2-0 in the CCT quarter-final.",
+    "Arthur Fletcher left hospital on 2027-02-11 and still has treatment ahead.",
+    "The NACL keeps eight teams."
+  ],
+  "unconfirmedDetails": [
+    "Contract terms of the NACL transition.",
+    "The Kairos Main game-two statistics against Shopify Rebellion."
+  ],
+  "notes": []
+}

@@ -1,6 +1,10 @@
 import Image from "next/image";
 import { readPublishedPortraits } from "../../../shared/branding";
 
+export function hasPortrait(playerId: string): boolean {
+  return readPublishedPortraits().some((portrait) => portrait.playerId === playerId);
+}
+
 export function PlayerPortrait({ playerId }: { playerId: string }) {
   const portrait = readPublishedPortraits().find(p => p.playerId === playerId);
   if (!portrait) return null;

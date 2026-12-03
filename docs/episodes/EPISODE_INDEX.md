@@ -133,3 +133,7 @@ create another record.
 ## Episodes 119-128
 
 Episodes 119 through 128 (2027-01-30 to 2027-02-07) are canonized from `107-128.pdf`; prose in `archive/episode-sources/kairos_119_128_import/`, source [source-episodes-119-128](../../data/sources/source-episodes-119-128.json). See the [import report](../canon/EPISODES_119_128_IMPORT.md).
+
+## Episodes 129-134
+
+Episodes 129 through 134 (2027-02-07 to 2027-02-11) are canonized from `129-134.pdf`; prose in `archive/episode-sources/kairos_129_134_import/`, source [source-episodes-129-134](../../data/sources/source-episodes-129-134.json). See the [import report](../canon/EPISODES_129_134_IMPORT.md).

@@ -40,19 +40,21 @@ describe("branding and Counter-Strike publication", () => {
       expect(JSON.stringify(filtered)).toContain(teamId);
     }
   });
-  it("publishes five signed CS players, exactly one captain, and no official results", () => {
+  it("publishes five signed CS players, exactly one captain, and the CCT official series", () => {
     const catalog = buildCatalog(loadCanonUniverse(), loadPublicationManifest());
     const team = catalog.teams.find(t => t.id === "kairos-cs-main")!;
     const players = catalog.players.filter(p => p.currentTeamId === team.id);
     expect(players).toHaveLength(5);
     expect(team.roster).toHaveLength(5);
     expect(players.filter(p => p.isCaptain).map(p => p.id)).toEqual(["caleb-atlas-mercer"]);
-    expect(players.every(p => p.status === "signed" && p.officialMatchCount === 0 && Object.keys(p.statistics).length === 0)).toBe(true);
+    expect(players.every(p => p.status === "signed" && Object.keys(p.statistics).length === 0)).toBe(true);
     expect(players.find(p => p.nickname === "FLACOGOMEZ")?.age).toBe(17);
     expect(team.roster.find(p => p.nickname === "MoteConHuesillo")?.nationalities).toEqual(["Mexican", "Chilean"]);
     expect(team.staff.map(s => s.staffId)).toContain("lukas-luk-novak");
     const html = renderToStaticMarkup(createElement(TeamArticle, { team, organization: catalog.organizations[0] }));
-    expect(html).toContain("No official matches recorded.");
+    expect(team.officialMatchCount).toBe(4);
+    expect(players.find(p => p.nickname === "Atlas")?.officialMatchCount).toBe(4);
+    expect(html).not.toContain("No official matches recorded.");
     expect(html).toContain("2027 Uniform");
     for (const player of players) {
       expect(catalog.routes).toContain(`/wiki/players/${player.slug}`);

@@ -1,3 +1,4 @@
+import { formatDate } from "@/lib/formatting/date";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import styles from "./GroupStage.module.css";
@@ -66,6 +67,13 @@ export function GroupStage({ groups, format, advancing }: { groups: Array<{ name
 }
 
 export function GroupMatches({ groups, title }: { groups: Array<{ name: string; matches: GroupStageMatch[] }>; title?: string }) {
+  // Every card reserves the same date line and map rows, so matches stay aligned across groups
+  // even when one series ends in two maps and its neighbour goes to three.
+  const matches = groups.flatMap((group) => group.matches);
+  const showDates = matches.some((match) => match.date);
+  const mapRows = matches.some((match) => match.maps?.length)
+    ? Math.max(...matches.map((match) => Math.max(Number(match.format.replace(/\D/g, "")) || 0, match.maps?.length ?? 0)))
+    : 0;
   const body = <div className={styles.wrap}>
     <div className={styles.grid}>
       {groups.map((group) => <details className={styles.block} key={group.name} open aria-label={`${group.name} matches`}>
@@ -78,13 +86,15 @@ export function GroupMatches({ groups, title }: { groups: Array<{ name: string; 
               <span className={`${styles.side} ${played && match.mapsA! > match.mapsB! ? styles.won : ""}`}><TeamCell team={match.teamA} /></span>
               <span className={styles.score}>{played ? `${match.mapsA} : ${match.mapsB}` : "x"}</span>
               <span className={`${styles.side} ${styles.right} ${played && match.mapsB! > match.mapsA! ? styles.won : ""}`}><TeamCell team={match.teamB} /></span>
-              {match.date && <time className={styles.detail} dateTime={match.date}>{match.date}</time>}
-              {!!match.maps?.length && <ol className={styles.maps} aria-label={`Maps for ${match.teamA.name} versus ${match.teamB.name}`}>
-                {match.maps.map(({ map, scoreA, scoreB }, index) => <li key={index}>
+              {match.date && <time className={styles.detail} dateTime={match.date}>{formatDate(match.date)}</time>}
+              {!match.date && showDates && <span className={`${styles.detail} ${styles.placeholder}`} aria-hidden="true">TBD</span>}
+              {mapRows > 0 && <ol className={styles.maps} aria-label={`Maps for ${match.teamA.name} versus ${match.teamB.name}`}>
+                {(match.maps ?? []).map(({ map, scoreA, scoreB }, index) => <li key={index}>
                   <span className={scoreA !== null && scoreB !== null && scoreA > scoreB ? styles.mapWinner : undefined} aria-label={`${match.teamA.name}: ${scoreA ?? "unreported"}`}>{scoreA ?? "–"}</span>
                   <span>{map}</span>
                   <span className={scoreA !== null && scoreB !== null && scoreB > scoreA ? styles.mapWinner : undefined} aria-label={`${match.teamB.name}: ${scoreB ?? "unreported"}`}>{scoreB ?? "–"}</span>
                 </li>)}
+                {Array.from({ length: mapRows - (match.maps?.length ?? 0) }, (_, index) => <li key={`empty-${index}`} className={styles.placeholder} aria-hidden="true"><span>&ndash;</span><span>&ndash;</span><span>&ndash;</span></li>)}
               </ol>}
             </div>;
           })}

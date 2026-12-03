@@ -1,0 +1,65 @@
+{
+  "id": "thiago-boricua-figueroa",
+  "slug": "thiago-boricua-figueroa",
+  "realName": "Thiago Figueroa Méndez",
+  "nickname": "BORICUA",
+  "historicalAliases": [],
+  "nationality": "American",
+  "nationalities": [
+    "American"
+  ],
+  "city": "TBD",
+  "birthPlace": {
+    "city": "San Juan",
+    "region": "Puerto Rico",
+    "country": "United States"
+  },
+  "dateOfBirth": "TBD",
+  "ageAtCurrentStoryDate": 18,
+  "referenceAge": {
+    "age": 18,
+    "asOf": "2027-02"
+  },
+  "game": "League of Legends",
+  "role": "Support",
+  "currentTeam": "saltline-esports-lol",
+  "rosterLevel": "tier-3",
+  "status": "active",
+  "isCaptain": null,
+  "firstAppearance": "TBD",
+  "joinedKairos": "TBD",
+  "contract": null,
+  "personality": "TBD",
+  "playstyle": "TBD",
+  "strengths": [],
+  "weaknesses": [],
+  "inspirations": [],
+  "objectives": [],
+  "insecurities": [],
+  "relationships": [],
+  "careerHistory": [
+    {
+      "organizationId": "saltline-esports",
+      "teamId": "saltline-esports-lol",
+      "status": "active",
+      "joinedKairos": "TBD",
+      "firstProfessionalTeam": "TBD"
+    }
+  ],
+  "individualTimeline": [],
+  "statistics": {},
+  "achievements": [],
+  "trivia": [],
+  "confirmedFacts": [
+    "Thiago Figueroa Méndez, known as BORICUA, is the Support player of Saltline Esports in the 2027 North American Open Circuit.",
+    "The player is 18 as of February 2027.",
+    "The player was born in San Juan, Puerto Rico, United States.",
+    "Confirmed nationalities: American."
+  ],
+  "unconfirmedDetails": [
+    "Exact birth date, contract dates, salary, signing date, residence, biography, personality, champion pool, captaincy and first professional appearance are TBD."
+  ],
+  "canonNotes": [
+    "The reference age is confirmed without a birth date; no birth date may be derived from it."
+  ]
+}

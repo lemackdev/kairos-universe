@@ -81,6 +81,7 @@ export function validateCanonUniverse(
   validateDates(universe);
   validateEpisodes(universe);
   validateRosterInvariants(universe);
+  validateOpenCircuit(universe);
 
   if (publication) {
     validatePublication(universe, publication);
@@ -448,6 +449,27 @@ function validateRosterInvariants(universe: CanonUniverse): void {
   );
 }
 
+// Every split of the North American Open Circuit fields complete, non-overlapping five-role lineups.
+function validateOpenCircuit(universe: CanonUniverse): void {
+  const tenures = getCollection<RosterTenure>(universe, "roster-tenures");
+  const teams = byId(getCollection<RawTeam>(universe, "teams"));
+  const splits = (universe.collections.competitions ?? []).filter((record) => record.seriesId === "series-naoc");
+  for (const split of splits) {
+    const participants = split.participantTeamIds as string[];
+    assert(participants.length === split.teamsCount && new Set(participants).size === participants.length,
+      `${String(split.id)} participant count does not match teamsCount.`);
+    const starters: string[] = [];
+    for (const teamId of participants) {
+      assert(teams.get(teamId)?.game === "League of Legends", `${String(split.id)} participant is not a League of Legends team: ${teamId}`);
+      const active = tenures.filter((tenure) => tenure.teamId === teamId && tenure.rosterStatus === "active" && tenure.isStarter);
+      assert(active.length === 5 && new Set(active.map((tenure) => tenure.roleId)).size === 5,
+        `${teamId} needs exactly one active starter per role.`);
+      starters.push(...active.map((tenure) => tenure.playerId));
+    }
+    assert(new Set(starters).size === starters.length, `${String(split.id)} lists a starter on two teams.`);
+  }
+}
+
 export function validatePublication(
   universe: CanonUniverse,
   manifest: PublicationManifest,
@@ -473,7 +495,7 @@ export function validatePublication(
         available.add(record.id);
       }
     }
-    const enabled = manifest[manifestKey];
+    const enabled = (manifest[manifestKey] ?? []) as string[];
     assert(
       new Set(enabled).size === enabled.length,
       `${manifestKey} contains duplicates.`,
@@ -502,11 +524,16 @@ export function validatePublication(
   const publishedTeams = getCollection<RawTeam>(universe, "teams").filter(team => manifest.enabledTeams.includes(team.id));
   const expectedPlayers = new Set(publishedTeams.flatMap(team => team.roster));
   assert(manifest.enabledPlayers.every(id => expectedPlayers.has(id)), "Publication can only contain players from its published teams' rosters.");
-  assert(
-    manifest.enabledMatches.length === 0 &&
-      manifest.enabledTransfers.length === 0,
-    "Initial publication cannot expose matches or transfers.",
-  );
+  const matchById = new Map(getCollection<{ id: string; matchType?: string; officialStatus?: string; visibility?: string }>(universe, "matches").map((match) => [match.id, match]));
+  assert(manifest.enabledMatches.every((id) => {
+    const match = matchById.get(id);
+    return match?.matchType === "official-match" && match.officialStatus === "official" && match.visibility === "public";
+  }), "Publication can only enable public official matches.");
+  assert(manifest.enabledTransfers.length === 0, "Publication cannot expose transfers.");
+  const circuit = manifest.enabledOpenCircuitTeams ?? [];
+  const allTeams = byId(getCollection<RawTeam>(universe, "teams"));
+  assert(new Set(circuit).size === circuit.length, "enabledOpenCircuitTeams contains duplicates.");
+  assert(circuit.every((id) => allTeams.get(id)?.level === "tier-3"), "Open Circuit publication can only contain independent Tier 3 teams.");
 }
 
 function formatAjvErrors(errors: ErrorObject[] | null | undefined): string {

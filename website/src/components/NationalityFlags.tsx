@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { flagCountryFor } from "@/lib/nationalities";
+import { flagCountryFor, flagPath } from "@/lib/nationalities";
 
 export function NationalityFlags({ nationality, nationalities, compact = false }: {
   nationality?: string | null; nationalities?: string[]; compact?: boolean;
@@ -11,7 +11,7 @@ export function NationalityFlags({ nationality, nationalities, compact = false }
     {values.map((value) => {
       const country = flagCountryFor(value);
       return <span key={value} style={{ display: "inline-flex", gap: "0.3rem", alignItems: "center" }}>
-        {country && <Image src={`/flags/${country.code}.${country.code === "pr" ? "svg" : "png"}`} width={24} height={18} unoptimized alt={country.country} title={value} />}
+        {country && <Image src={flagPath(country.code)} width={24} height={18} unoptimized alt={country.country} title={value} />}
         {(!compact || !country) && <span>{value}</span>}
       </span>;
     })}

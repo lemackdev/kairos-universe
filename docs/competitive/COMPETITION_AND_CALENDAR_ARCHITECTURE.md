@@ -151,3 +151,17 @@ real-world esports figures (Pobelter, Doublelift, Goldenglue, WildTurtle,
 etc.) in fictional roles. No real-world tournament history, results, or
 organizational identity is implied or asserted; each organizer record notes
 this explicitly.
+
+## Independent Tier 3 circuits
+
+The North American Open Circuit uses canon collections directly
+(`organizations`, `teams`, `players`, `roster-tenures`, `competition-series`,
+`competitions`, `stages`), not overlays. `enabledOpenCircuitTeams` in the
+publication manifest publishes the teams into `catalog.openCircuit`, so the
+Kairos publication scope is unchanged. Stages hold the format (mode,
+location, round robin, best-of, draft rule, advancing teams). Split pages use the
+regional-league layout (participant grid, standings, head-to-head and
+schedule); zero standings and undated round robin rounds are derived at render
+time from the participant list; match records are created only when a series is played.
+Players with a confirmed age and unknown birth date use `referenceAge` and
+`birthPlace`; no birth date is derived.

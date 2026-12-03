@@ -1,8 +1,9 @@
 import logos from "../../../assets/branding/competitions/manifest.json";
 
-const files = new Map(logos.logos.map((logo) => [logo.slug, logo.file]));
+const logosBySlug = new Map(logos.logos.map((logo) => [logo.slug, logo]));
 
 const prefixes: Array<[string, string]> = [
+  ["naoc-2027-", "naoc-2027"],
   ["lck-challengers-", "lck"], ["lck-", "lck"], ["lcp-challengers-", "lcp"], ["lcp-", "lcp"],
   ["lcs-", "lcs"], ["nacl-", "lcs"], ["lec-", "lec"], ["emea-masters-", "lec"],
   ["lpl-", "lpl"], ["ldl-", "lpl"], ["cblol-", "cblol"], ["circuito-desafiante-", "cblol"],
@@ -18,6 +19,6 @@ const prefixes: Array<[string, string]> = [
 
 export function competitionLogo(slug: string, name: string) {
   const key = prefixes.find(([prefix]) => slug.startsWith(prefix))?.[1];
-  const file = key ? files.get(key) : undefined;
-  return file ? <img src={`/branding/competitions/${file}`} alt={`${name} logo`} style={{ maxWidth: "100%", maxHeight: "100%", objectFit: "contain" }} /> : undefined;
+  const logo = key ? logosBySlug.get(key) : undefined;
+  return logo ? <img src={`/branding/competitions/${logo.file}`} alt={`${name} logo`} data-surface={logo.surface} style={{ maxWidth: "100%", maxHeight: "100%", objectFit: "contain" }} /> : undefined;
 }

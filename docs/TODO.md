@@ -6,7 +6,7 @@
 
 ## Deferred
 
-- NAOC: organizer, dates, playoff bracket and seeding, venues, prize pools and distribution, coaches and staff of the seven new teams, player birth dates, and portraits are TBD (docs/canon/NAOC_2027.md).
+- NAOC: organizer, matchup order, playoff bracket and seeding, venues, prize pools and distribution, coaches and staff of the seven new teams, player birth dates, and portraits are TBD (docs/canon/NAOC_2027.md).
 - League of Legends head coaches for the external teams (the author postponed it).
 - Counter-Strike org location and head coach for BC.Game and OG (HLTV gave no usable country).
 - Fill the TBD teams of the Counter-Strike tournaments as they are confirmed; the two Majors still have no format.

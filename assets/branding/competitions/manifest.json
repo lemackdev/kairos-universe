@@ -1,6 +1,13 @@
 {
   "logos": [
     {
+      "slug": "naoc-2027",
+      "file": "naoc-2027.png",
+      "surface": "light",
+      "credit": "Original Kairos Universe artwork for the 2027 North American Open Circuit, created with built-in image generation.",
+      "designBrief": "A monarch butterfly taking flight above the NAOC 2027 wordmark. Use broad, curved orange wings, dark plum edges and ivory markings on a transparent background."
+    },
+    {
       "slug": "lck",
       "file": "lck.svg",
       "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/League_of_Legends_Champions_Korea_logo.svg",

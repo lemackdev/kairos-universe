@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ExternalSources } from "@/components/articles/ExternalArticles";
 import { WikiTable } from "@/components/articles/WikiArticle";
 import { formatDate } from "@/lib/formatting/date";
-import { openCircuitSplits, openCircuitTeams, OPEN_CIRCUIT_NAME, stageSummary } from "@/lib/openCircuit";
+import { formatWindow, openCircuitSplits, openCircuitTeams, OPEN_CIRCUIT_NAME, stageSummary } from "@/lib/openCircuit";
 
 export const metadata = { title: "The competitive world" };
 export default function WorldPage() {
@@ -72,7 +72,7 @@ export default function WorldPage() {
           <h3>Tier 3 &mdash; {OPEN_CIRCUIT_NAME} (NAOC)</h3>
           <p>North American hierarchy: <a href="#2027-lcs">LCS</a> (Tier 1), <a href="#2027-nacl">NACL</a> (Tier 2), NAOC (Tier 3). These are distinct ecosystems with no automatic promotion or relegation.</p>
           <p>{openCircuitTeams(catalog).length} teams and {openCircuitTeams(catalog).reduce((sum, team) => sum + team.roster.length, 0)} starters across {openCircuitSplits(catalog).length} planned splits. Independently operated, not by Riot Games; the organizer is TBD. Online regular season: single round robin, best of three, Fearless Draft, top six to offline LAN playoffs.</p>
-          <ul>{openCircuitSplits(catalog).map((split) => <li key={split.id}><Link href={`/wiki/competitions/${split.slug}`}>{split.name}</Link> &mdash; playoffs in {stageSummary(split).playoffCity}; dates TBD</li>)}</ul>
+          <ul>{openCircuitSplits(catalog).map((split) => <li key={split.id}><Link href={`/wiki/competitions/${split.slug}`}>{split.name}</Link> &mdash; regular season {formatWindow(stageSummary(split).regular)}; playoffs in {stageSummary(split).playoffCity}, {formatWindow(stageSummary(split).playoffs)}</li>)}</ul>
           <WikiTable caption="NAOC 2027 teams" columns={["Team", "Starting lineup"]} rows={openCircuitTeams(catalog).map((team) => ({
             key: team.id, cells: [<Link key="team" href={`/wiki/teams/${team.slug}`}>{team.name}</Link>,
               <span key="roster">{team.roster.map((player, index) => <span key={player.playerId}>{index > 0 && ", "}<Link href={`/wiki/players/${player.slug}`}>{player.nickname}</Link></span>)}</span>],

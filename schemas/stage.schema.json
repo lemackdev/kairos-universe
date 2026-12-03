@@ -21,6 +21,8 @@
     "bestOf": { "type": "integer", "minimum": 1 },
     "draftRule": { "type": "string", "minLength": 1 },
     "teamsCount": { "type": "integer", "minimum": 2 },
+    "startDate": {"$ref": "common.schema.json#/$defs/dateOrTbdOrNull"},
+    "endDate": {"$ref": "common.schema.json#/$defs/dateOrTbdOrNull"},
     "advancingTeams": { "type": "integer", "minimum": 1 }
   },
   "additionalProperties": false

@@ -17,5 +17,7 @@
   "bestOf": 3,
   "draftRule": "Fearless Draft",
   "teamsCount": 8,
-  "advancingTeams": 6
+  "advancingTeams": 6,
+  "startDate": "2027-04-03",
+  "endDate": "2027-05-16"
 }

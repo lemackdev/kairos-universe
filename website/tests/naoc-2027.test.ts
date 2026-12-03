@@ -9,7 +9,7 @@ import { NationalityFlags } from "@/components/NationalityFlags";
 import { getCollection, loadCanonUniverse, loadPublicationManifest } from "@/lib/canon/loader";
 import { externalLogoDarkPath, externalLogoPath } from "@/lib/externalLogos";
 import { buildCatalog } from "@/lib/catalog/build";
-import { openCircuitSplits, openCircuitTeams, roundRobinPairings, stageSummary } from "@/lib/openCircuit";
+import { openCircuitSplits, openCircuitTeams, roundRobinPairings, roundWeekends, stageSummary } from "@/lib/openCircuit";
 import { buildSearchRecords } from "@/lib/search/build";
 import { searchRecords } from "@/lib/search/search";
 import CompetitionPage from "@/app/wiki/competitions/[slug]/page";
@@ -95,7 +95,7 @@ describe("North American Open Circuit 2027", () => {
     expect(openCircuitSplits(catalog)).toHaveLength(2);
     expect(one!.participants.map((team) => team.id)).toEqual(two!.participants.map((team) => team.id));
     for (const split of [one!, two!]) {
-      expect([split.gameName, split.tier, split.status, split.eventType, split.startDate, split.endDate, split.prizePool]).toEqual(["League of Legends", "tier-3", "planned", "hybrid", null, null, null]);
+      expect([split.gameName, split.tier, split.status, split.eventType, split.startDate, split.endDate, split.prizePool]).toEqual(["League of Legends", "tier-3", "planned", "hybrid", split.splitNumber === 1 ? "2027-04-03" : "2027-08-07", split.splitNumber === 1 ? "2027-06-13" : "2027-10-10", null]);
       expect([split.results, split.awards, split.prizes]).toEqual([[], [], []]);
       const [regular, playoffs] = split.stages;
       expect([regular!.mode, regular!.roundRobin, regular!.bestOf, regular!.draftRule, regular!.advancingTeams]).toEqual(["online", "single", 3, "Fearless Draft", 6]);
@@ -104,13 +104,19 @@ describe("North American Open Circuit 2027", () => {
       expect(new Set(pairings.map((pair) => [...pair].sort().join("/"))).size).toBe(28);
     }
     expect(stageSummary(one!).playoffCity).toContain("New York City");
+    expect([stageSummary(one!).playoffs, stageSummary(two!).playoffs]).toEqual([{ start: "2027-06-11", end: "2027-06-13" }, { start: "2027-10-08", end: "2027-10-10" }]);
+    for (const split of [one!, two!]) {
+      const weekends = roundWeekends(split);
+      expect(weekends).toHaveLength(7);
+      expect(weekends.at(-1)!.end).toBe(stageSummary(split).regular!.end);
+    }
     expect(stageSummary(two!).playoffCity).toContain("Portland, Oregon");
     expect(catalog.matches.filter((match) => /naoc/.test(JSON.stringify(match)))).toEqual([]);
   });
 
-  it("shows both splits as undated on the calendar", () => {
+  it("shows both splits with their dates on the calendar", () => {
     const html = renderToStaticMarkup(createElement(CalendarView, { competitions: openCircuitSplits(catalog) }));
-    expect(html).toContain("Date TBD");
+    expect(html).not.toContain("Date TBD");
     expect(html).toContain("Academy White participating");
     expect(html).toContain("LAN playoffs in Portland");
   });
@@ -132,7 +138,10 @@ describe("North American Open Circuit 2027", () => {
   it("renders every circuit page", async () => {
     for (const split of openCircuitSplits(catalog)) {
       const html = await render(CompetitionPage, split.slug);
-      for (const text of ["Regular season standings", "Head to head", "Match schedule", "Show Rosters", "Round 7", "Date TBD", "Not started"]) expect(html).toContain(text);
+      expect(html).toContain('src="/branding/competitions/naoc-2027.png"');
+      for (const text of ["Regular season standings", "Head to head", "Match schedule", "Show Rosters", "Round 7", "Not started"]) expect(html).toContain(text);
+      expect(html).toContain(split.splitNumber === 1 ? "15-05-2027" : "18-09-2027");
+      expect(html).not.toContain("Date TBD");
       expect(html).not.toContain("Round 8");
       expect(html.match(/>Bo3</g)).toHaveLength(28);
       expect(html).toContain("Independent organizer");

@@ -1,5 +1,9 @@
 # Canon Changelog
 
+## 0.36.2 - North American Open Circuit dates
+
+- Author approval, not narration: Split 1 runs online 2027-04-03 to 2027-05-16 with New York City playoffs 2027-06-11 to 2027-06-13; Split 2 runs online 2027-08-07 to 2027-09-19 with Portland playoffs 2027-10-08 to 2027-10-10. One round each weekend; matchup order stays unconfirmed. See NAOC_2027.md.
+
 ## 0.36.1 - Counter-Strike scoreboards
 
 - Author authorization, not narration: simulated opponent kills, deaths, assists and ADR for the four official Kairos CS2 series (`opponentPlayers` in the match records, `opponentStatsProvenance: author-authorized-simulation`). Opponent kills and deaths mirror the narrated Kairos box score per map. Map scores and Kairos figures are unchanged.

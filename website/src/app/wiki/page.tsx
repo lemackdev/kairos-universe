@@ -1,4 +1,3 @@
-import { openCircuitSplits } from "@/lib/openCircuit";
 import { formatDate } from "@/lib/formatting/date";
 import { Fragment } from "react";
 import Link from "next/link";
@@ -166,11 +165,6 @@ export default function WikiHomePage() {
           </div>
         </section>
       </div>
-
-      {openCircuitSplits(catalog).length > 0 && <section className={styles.section} aria-labelledby="naoc">
-        <div className={styles.sectionHead}><h2 id="naoc">North American Open Circuit</h2><Link href="/wiki/world#2027-tier-3">Tier 3 circuit <span aria-hidden="true">&rarr;</span></Link></div>
-        <p>Eight teams, including Kairos Academy White. Not started; dates TBD. {openCircuitSplits(catalog).map((split) => <Fragment key={split.id}><Link href={`/wiki/competitions/${split.slug}`}>Split {split.splitNumber}</Link>{" "}</Fragment>)}</p>
-      </section>}
 
       <section className={styles.section} aria-labelledby="kairos">
         <div className={styles.sectionHead}><h2 id="kairos">Kairos teams</h2><Link href="/wiki/teams">All teams <span aria-hidden="true">&rarr;</span></Link></div>

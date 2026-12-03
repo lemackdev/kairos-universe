@@ -13,5 +13,7 @@
   "canonStatus": "confirmed",
   "mode": "lan",
   "location": "New York City, New York, United States",
-  "teamsCount": 6
+  "teamsCount": 6,
+  "startDate": "2027-06-11",
+  "endDate": "2027-06-13"
 }

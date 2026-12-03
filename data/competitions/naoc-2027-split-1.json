@@ -21,13 +21,15 @@
     "All series are best of three with Fearless Draft",
     "Top six teams advance to playoffs",
     "Offline LAN playoffs in New York City, New York, United States",
-    "Playoff bracket, seeding, elimination format, dates, venue and prize distribution: TBD"
+    "Regular season: 03-04-2027 to 16-05-2027, one round each weekend",
+    "Playoffs: 11-06-2027 to 13-06-2027",
+    "Playoff bracket, seeding, elimination format, venue and prize distribution: TBD"
   ],
   "organizer": "Independent organizer — TBD",
   "organizerId": "TBD",
   "location": "Online regular season; LAN playoffs in New York City, New York, United States",
-  "startDate": "TBD",
-  "endDate": "TBD",
+  "startDate": "2027-04-03",
+  "endDate": "2027-06-13",
   "prizePool": null,
   "participantTeamIds": [
     "kairos-lol-academy-white",

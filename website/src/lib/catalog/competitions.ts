@@ -7,7 +7,7 @@ const known = (value?: string | null) => value && value !== "TBD" ? value : null
 interface RawOrganizer { id: string; name: string }
 interface RawSeries { id: string; name: string }
 interface RawRuleset { id: string; maps?: string[] }
-interface RawStage { id: string; competitionId: string; name: string; mode?: string; location?: string | null; roundRobin?: string; bestOf?: number; draftRule?: string; teamsCount?: number; advancingTeams?: number }
+interface RawStage { id: string; competitionId: string; name: string; mode?: string; location?: string | null; roundRobin?: string; startDate?: string; endDate?: string; bestOf?: number; draftRule?: string; teamsCount?: number; advancingTeams?: number }
 
 export function buildCompetitionViews(
   universe: CanonUniverse,
@@ -79,7 +79,7 @@ export function buildCompetitionViews(
       stages: stages.filter((stage) => stage.competitionId === id)
         // Regular season precedes playoffs.
         .sort((a, b) => Number(a.mode === "lan") - Number(b.mode === "lan"))
-        .map((stage) => ({ id: stage.id, name: stage.name, mode: known(stage.mode), location: stage.location ?? null,
+        .map((stage) => ({ id: stage.id, name: stage.name, mode: known(stage.mode), location: stage.location ?? null, startDate: known(stage.startDate), endDate: known(stage.endDate),
           roundRobin: stage.roundRobin ?? null, bestOf: stage.bestOf ?? null, draftRule: stage.draftRule ?? null,
           teamsCount: stage.teamsCount ?? null, advancingTeams: stage.advancingTeams ?? null })),
       relatedEvents: record.seriesId

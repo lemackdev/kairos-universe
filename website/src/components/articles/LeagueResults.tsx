@@ -20,7 +20,7 @@ function TeamName({ team, small = false }: { team: LeagueResultTeam; small?: boo
 }
 
 // Standings, head-to-head grid and weekly schedule. No series has been played, so every record is 0-0.
-export function LeagueResults({ teams, weeks, undatedRounds, advancing = 6 }: { teams: LeagueResultTeam[]; weeks: ScheduleWeek[]; undatedRounds?: ScheduledMatch[][]; advancing?: number }) {
+export function LeagueResults({ teams, weeks, undatedRounds, roundLabels, advancing = 6 }: { teams: LeagueResultTeam[]; weeks: ScheduleWeek[]; undatedRounds?: ScheduledMatch[][]; roundLabels?: string[]; advancing?: number }) {
   const byKey = new Map(teams.map((team) => [team.key, team]));
   const matchRow = (match: ScheduledMatch) => {
     const home = byKey.get(match.home.key) ?? { ...match.home, href: null };
@@ -60,7 +60,7 @@ export function LeagueResults({ teams, weeks, undatedRounds, advancing = 6 }: { 
     </div>
     <div className={styles.heading}>Match schedule</div>
     <div className={styles.weeks}>{undatedRounds ? undatedRounds.map((matches, index) => <div className={styles.week} key={index}>
-      <div className={styles.weekHead}><strong>Round {index + 1}</strong><span>Date TBD</span></div>
+      <div className={styles.weekHead}><strong>Round {index + 1}</strong><span>{roundLabels?.[index] ?? "Date TBD"}</span></div>
       {matches.map(matchRow)}
     </div>) : weeks.map((week) => <div className={styles.week} key={week.number}>
       <div className={styles.weekHead}><strong>Week {week.number}</strong><span>{dayLabel(week.start, "Fri")} – {dayLabel(week.end, "Sun")}</span></div>

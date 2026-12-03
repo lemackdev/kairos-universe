@@ -13,5 +13,7 @@
   "canonStatus": "confirmed",
   "mode": "lan",
   "location": "Portland, Oregon, United States",
-  "teamsCount": 6
+  "teamsCount": 6,
+  "startDate": "2027-10-08",
+  "endDate": "2027-10-10"
 }

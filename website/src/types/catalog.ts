@@ -238,6 +238,8 @@ export interface CompetitionStageView {
   mode: string | null;
   location: string | null;
   roundRobin: string | null;
+  startDate: string | null;
+  endDate: string | null;
   bestOf: number | null;
   draftRule: string | null;
   teamsCount: number | null;

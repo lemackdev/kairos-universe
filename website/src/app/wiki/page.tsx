@@ -7,7 +7,7 @@ import { PostCard } from "@/components/kairoswitter/PostCard";
 import { getCatalog } from "@/lib/canon/server";
 import { competitionLogo } from "@/lib/competitionLogos";
 import { externalLogoDarkPath, externalLogoPath } from "@/lib/externalLogos";
-import { csExternalTeams, csOrganizationSlugOf, csRankingRows, groupStageFor, playoffsFor } from "@/lib/external/worldState2027";
+import { csExternalTeams, csOrganizationSlugOf, csRankingRows, groupStageFor, playoffsFor, regionalFieldFor } from "@/lib/external/worldState2027";
 import styles from "./home.module.css";
 
 const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -31,7 +31,12 @@ export default function WikiHomePage() {
   const today = catalog.metadata.currentNarrativeDate;
   const worldState = catalog.worldState2027;
 
-  const upcoming = catalog.competitions
+  // The front page lists only events a Kairos team attends, including leagues whose field is kept in the world-state overlay.
+  const kairosTeamIds = new Set(catalog.teams.map((team) => team.id));
+  const attended = catalog.competitions.filter((competition) => competition.kairosParticipating
+    || (regionalFieldFor(worldState, competition.slug) ?? []).some((team) => kairosTeamIds.has(team.teamId)));
+
+  const upcoming = attended
     .filter((competition) => isIso(competition.startDate) && competition.startDate >= today)
     .sort((a, b) => a.startDate!.localeCompare(b.startDate!) || a.name.localeCompare(b.name))
     .slice(0, 4);
@@ -54,7 +59,7 @@ export default function WikiHomePage() {
   const ranking = [...topTen, ...kairosRows];
 
   // Events under way today, with the group results narrated so far (newest first).
-  const liveEvents = catalog.competitions
+  const liveEvents = attended
     .filter((competition) => isIso(competition.startDate) && isIso(competition.endDate) && competition.startDate <= today && today <= competition.endDate)
     .sort((a, b) => a.startDate!.localeCompare(b.startDate!));
   const teamView = (teamId: string) => {

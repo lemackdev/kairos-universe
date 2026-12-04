@@ -1,6 +1,17 @@
 # Current World State
 
-## Canonical Endpoint: 11 February 2027
+## Canonical Endpoint: 17 February 2027
+
+- **Current episode:** 140, "Do Outro Lado da Tela".
+- **Current narrative date:** 2027-02-17.
+- **Counter-Strike:** the starting five is Atlas, Glacier, MoteConHuesillo, p4rkingl0t and FLACOGOMEZ; Mold is a substitute recovering from wrist surgery (four to six months at first estimate). Academy Green is RAMENSOUP, velcroDAWG, dentalplan, wrongnumber and Rimfrost. Kairos Gaming is 41st in the world, Academy Green 52nd.
+- **Next events:** Elisa Masters Boston (2027-02-24 to 2027-03-02), invitation accepted; the sixth-player request is unanswered. BLAST Toronto starts 2027-02-18 without Kairos.
+- **Results elsewhere:** FURIA won IEM Dallas (3-1 Vitality); The MongolZ won CCT North America #1 (3-1 PARIVISION).
+- **League:** the LCS season opened on 2027-02-15; Kairos debuts against Cloud9 on Friday 2027-02-19. Academy Blue opens against Complexity. No official League match has been played.
+- **North American Open Circuit:** presented 2027-02-14; operated by ESL FACEIT Group with Red Bull, Logitech G, Secretlab and AT&T; USD 50,000 per split; Academy White in both splits; not started. See [NAOC_2027](../canon/NAOC_2027.md).
+- **Campus:** Arthur is cleared for light outdoor activity and is looking at a community garden site (not approved). Mold is developing a recovery documentary and a weekly show pilot.
+
+## Previous Endpoint: 11 February 2027
 
 - **Current episode:** 134, "O Retorno dos Gigantes".
 - **Current narrative date:** 2027-02-11.

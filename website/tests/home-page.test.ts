@@ -15,6 +15,7 @@ describe("wiki front page", () => {
   it("lists only events a Kairos team attends", () => {
     const html = renderToStaticMarkup(createElement(WikiHomePage));
     const linked = new Set([...html.matchAll(/href="\/wiki\/competitions\/([a-z0-9-]+)"/g)].map((match) => match[1]!));
-    expect([...linked].sort()).toEqual(["cct-north-america-1-2027", "lcs-2027", "lcs-tier-2-2027", "naoc-2027-split-1", "naoc-2027-split-2"]);
+    expect([...linked].sort()).toEqual([
+      "elisa-masters-boston-2027", "lcs-2027", "lcs-tier-2-2027", "naoc-2027-split-1", "naoc-2027-split-2"]);
   });
 });

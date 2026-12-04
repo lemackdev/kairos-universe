@@ -340,7 +340,7 @@ export interface EventInvites2027 {
   sourceIds: string[];
   competitionId: string;
   competitionSlug: string;
-  status: "invited" | "in-progress";
+  status: "invited" | "in-progress" | "completed";
   expectedTeamCount: number;
   inviteDate: string | null;
   teams: Array<{ teamId: string; name: string }>;

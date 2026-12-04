@@ -44,8 +44,9 @@ describe("branding and Counter-Strike publication", () => {
     const catalog = buildCatalog(loadCanonUniverse(), loadPublicationManifest());
     const team = catalog.teams.find(t => t.id === "kairos-cs-main")!;
     const players = catalog.players.filter(p => p.currentTeamId === team.id);
-    expect(players).toHaveLength(5);
-    expect(team.roster).toHaveLength(5);
+    expect(players).toHaveLength(6);
+    expect(team.roster.filter(entry => entry.isStarter)).toHaveLength(5);
+    expect(team.roster.filter(entry => !entry.isStarter).map(entry => entry.playerId)).toEqual(["cameron-mold-ruiz"]);
     expect(players.filter(p => p.isCaptain).map(p => p.id)).toEqual(["caleb-atlas-mercer"]);
     expect(players.every(p => p.status === "signed" && Object.keys(p.statistics).length === 0)).toBe(true);
     expect(players.find(p => p.nickname === "FLACOGOMEZ")?.age).toBe(17);
@@ -71,7 +72,8 @@ describe("branding and Counter-Strike publication", () => {
       const catalog = buildCatalog(loadCanonUniverse(), loadPublicationManifest());
       const players = catalog.players.filter(p => p.currentTeamId === teamId);
       expect(players).toHaveLength(5);
-      expect(portraits.filter(p => players.some(player => player.id === p.playerId))).toHaveLength(5);
+      // Rimfrost joined on 2027-02-14 and has no approved portrait yet.
+      expect(portraits.filter(p => players.some(player => player.id === p.playerId))).toHaveLength(teamId === "kairos-cs-academy" ? 4 : 5);
     }
     expect(portraits.every(p => p.width >= 1000 && p.height >= 1000)).toBe(true);
   });
@@ -81,7 +83,7 @@ describe("branding and Counter-Strike publication", () => {
       const team = catalog.teams.find(t => t.id === teamId)!;
       const players = catalog.players.filter(p => p.currentTeamId === team.id);
       expect(players).toHaveLength(5);
-      for (const player of players) {
+      for (const player of players.filter(p => p.id !== "eirik-rimfrost-hakonsen")) {
         const page = renderToStaticMarkup(createElement(PlayerArticle, { player, team, narrativeDate: catalog.metadata.currentNarrativeDate }));
         expect(page).toContain(`${player.id}.png`);
         expect(page).toContain(jersey);
@@ -91,9 +93,10 @@ describe("branding and Counter-Strike publication", () => {
   it("publishes one canon-ordered lineup image on every Kairos team article", () => {
     const catalog = buildCatalog(loadCanonUniverse(), loadPublicationManifest());
     const lineups = readPublishedTeamLineups();
-    expect(lineups).toHaveLength(5);
-    expect(new Set(lineups.map(lineup => lineup.sha256)).size).toBe(5);
-    for (const team of catalog.teams) {
+    // Both Counter-Strike photos show the fives from before 2027-02-14, so they are no longer published.
+    expect(lineups).toHaveLength(3);
+    expect(new Set(lineups.map(lineup => lineup.sha256)).size).toBe(3);
+    for (const team of catalog.teams.filter(t => !t.id.startsWith("kairos-cs-"))) {
       const lineup = lineups.find(item => item.teamId === team.id);
       expect(lineup).toBeDefined();
       expect(lineup?.playerIds).toHaveLength(5);

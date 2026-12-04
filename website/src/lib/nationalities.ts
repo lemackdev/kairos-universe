@@ -1,5 +1,6 @@
 export const nationalityCountries: Record<string, { code: string; country: string }> = {
   American: { code: "us", country: "United States" },
+  Norwegian: { code: "no", country: "Norway" },
   Canadian: { code: "ca", country: "Canada" },
   Mexican: { code: "mx", country: "Mexico" },
   Chilean: { code: "cl", country: "Chile" },

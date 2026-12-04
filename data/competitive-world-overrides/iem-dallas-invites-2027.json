@@ -6,11 +6,12 @@
     "source-canon-directive-2027-iem-dallas-invites",
     "source-episodes-115-118",
     "source-episodes-119-128",
-    "source-episodes-129-134"
+    "source-episodes-129-134",
+    "source-episodes-135-140"
   ],
   "competitionId": "iem-dallas-2027",
   "competitionSlug": "iem-dallas-2027",
-  "status": "in-progress",
+  "status": "completed",
   "expectedTeamCount": 16,
   "inviteDate": "2027-01-28",
   "teams": [
@@ -80,7 +81,6 @@
     }
   ],
   "notEstablished": [
-    "The semi-final results and dates, the grand final, the champion and the prize distribution are not established.",
     "Times of play are not established."
   ],
   "groupStage": {
@@ -841,11 +841,51 @@
         "matches": [
           {
             "teamAId": "external-cs-team-team-vitality",
-            "teamBId": "external-cs-team-falcons"
+            "teamBId": "external-cs-team-falcons",
+            "mapsA": 2,
+            "mapsB": 1,
+            "date": "2027-02-12",
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 5
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 11,
+                "scoreB": 13
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 16,
+                "scoreB": 14
+              }
+            ]
           },
           {
             "teamAId": "external-cs-team-pain-gaming",
-            "teamBId": "external-cs-team-furia"
+            "teamBId": "external-cs-team-furia",
+            "mapsA": 1,
+            "mapsB": 2,
+            "date": "2027-02-12",
+            "maps": [
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 7
+              },
+              {
+                "map": "Train",
+                "scoreA": 5,
+                "scoreB": 13
+              },
+              {
+                "map": "Cache",
+                "scoreA": 9,
+                "scoreB": 13
+              }
+            ]
           }
         ],
         "matchFormat": "Bo3"
@@ -854,8 +894,33 @@
         "name": "Grand final",
         "matches": [
           {
-            "teamAId": null,
-            "teamBId": null
+            "teamAId": "external-cs-team-furia",
+            "teamBId": "external-cs-team-team-vitality",
+            "mapsA": 3,
+            "mapsB": 1,
+            "date": "2027-02-14",
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 8
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 7,
+                "scoreB": 13
+              },
+              {
+                "map": "Train",
+                "scoreA": 13,
+                "scoreB": 11
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 5
+              }
+            ]
           }
         ],
         "matchFormat": "Bo5"

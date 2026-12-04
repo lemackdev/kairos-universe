@@ -4,17 +4,18 @@
   "continuityId": "kairos-universe",
   "name": "IEM Dallas 2027",
   "gameId": "game-counter-strike",
-  "status": "active",
+  "status": "completed",
   "seasonIds": [],
   "sourceIds": [
     "source-canon-directive-2027-competitive-calendar",
     "source-canon-directive-2027-iem-dallas-invites",
     "source-episodes-115-118",
     "source-episodes-119-128",
-    "source-episodes-129-134"
+    "source-episodes-129-134",
+    "source-episodes-135-140"
   ],
   "canonStatus": "confirmed",
-  "overview": "A 2027 Counter-Strike event in Dallas with sixteen invited teams. The group stage ended on 2027-02-09 with Vitality, Falcons, paiN Gaming and MOUZ unbeaten; FURIA, NAVI, Astralis and Spirit also advanced. Vitality, Falcons, paiN Gaming and FURIA won their quarter-finals.",
+  "overview": "A 2027 Counter-Strike Premier event in Dallas with sixteen invited teams. FURIA won the title, beating Vitality 3-1 in the grand final on 2027-02-14; Falcons and paiN Gaming finished 3rd-4th. KSCERATO of FURIA was the event MVP.",
   "format": [
     "16 teams participate",
     "Group stage: 4 groups of 4, drawn at random",

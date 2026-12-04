@@ -12,9 +12,9 @@
   "intendedCompetition": "TBD",
   "status": "active",
   "currentStoryPeriod": {
-    "period": "early-february-2027",
-    "displayName": "Early February 2027",
-    "exactDate": "2027-02-11",
+    "period": "mid-february-2027",
+    "displayName": "Mid February 2027",
+    "exactDate": "2027-02-17",
     "exactYear": "2027"
   },
   "officialDebutPeriod": {
@@ -27,8 +27,9 @@
     "caleb-atlas-mercer",
     "owen-glacier-fletcher",
     "emiliano-moteconhuesillo-navarro",
-    "cameron-mold-ruiz",
-    "vincente-flacogomez-galan"
+    "zayn-parkinglot-haddad",
+    "vincente-flacogomez-galan",
+    "cameron-mold-ruiz"
   ],
   "coachingStaff": [
     "lukas-luk-novak",
@@ -60,8 +61,6 @@
     "The signed roster contains Atlas, Glacier, MoteConHuesillo, Mold, and FLACOGOMEZ.",
     "Cameron “Mold” Ruiz is the signed Entry.",
     "Vincente “FLACOGOMEZ” Galán is the signed Support / Anchor.",
-    "The five-player main roster is complete as of 2026-11-16.",
-    "The current narrative date is 2026-12-18.",
     "The completed roster plays its first external private practice series against Team Liquid on 2026-11-20.",
     "The Team Liquid series is non-official, non-public, non-ranking, and non-tournament.",
     "Kairos Gaming is invited to CCT North America #1 (Austin, 2027-02-08 to 2027-02-15), its first confirmed Counter-Strike event (announced 2027-01-28, 17:31 PT); it is not among the IEM Dallas 2027 invitees.",
@@ -72,7 +71,11 @@
     "Kairos Gaming played its first official match on 2027-02-08, a 1-2 loss to Fluxo in CCT North America #1.",
     "Kairos Gaming won its first official match on 2027-02-09, 2-0 against Imperial, and qualified from CCT Group D on 2027-02-10 by beating BetBoom 2-1.",
     "Kairos Gaming lost the CCT North America #1 quarter-final 0-2 to Ninjas in Pyjamas on 2027-02-11, finishing 5th-8th with USD 4,000.",
-    "No permanent roster change followed the CCT; Mold remains a starter, subject to his wrist recovery."
+    "No permanent roster change followed the CCT; Mold remains a starter, subject to his wrist recovery.",
+    "Since 2027-02-14 the starting five is Atlas (IGL, Captain), Glacier (AWPer), MoteConHuesillo (Entry / Rifler), p4rkingl0t (Lurker / Rifler) and FLACOGOMEZ (Anchor / Support).",
+    "Mold is a substitute on medical leave after right-wrist surgery on 2027-02-14 and remains under contract.",
+    "Kairos Gaming accepted a direct invitation to Elisa Masters Boston (2027-02-24 to 2027-03-02) on 2027-02-16.",
+    "Kairos Gaming is 41st in the world ranking of 2027-02-17, up from 51st."
   ],
   "unconfirmedDetails": [
     "The intended competition is TBD.",
@@ -84,7 +87,6 @@
   "canonNotes": [
     "A planned February 2027 debut is not an official match or confirmed competition entry.",
     "Caleb Mercer fulfilled the requirement that the first signing be the IGL.",
-    "All five current main-roster players are signed.",
     "Atlas remains Founding Captain and the only confirmed Counter-Strike captain.",
     "The private Team Liquid practice series must never enter official match history, career statistics, rankings, or achievements."
   ]

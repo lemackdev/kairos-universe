@@ -1,0 +1,125 @@
+{
+  "continuityId": "kairos-universe",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "competitionId": "blast-toronto-2027",
+  "competitionSlug": "blast-toronto-2027",
+  "status": "invited",
+  "expectedTeamCount": 16,
+  "inviteDate": null,
+  "teams": [
+    {
+      "teamId": "external-cs-team-furia",
+      "name": "FURIA"
+    },
+    {
+      "teamId": "external-cs-team-team-vitality",
+      "name": "Team Vitality"
+    },
+    {
+      "teamId": "external-cs-team-mouz",
+      "name": "MOUZ"
+    },
+    {
+      "teamId": "external-cs-team-falcons",
+      "name": "Falcons"
+    },
+    {
+      "teamId": "external-cs-team-the-mongolz",
+      "name": "The MongolZ"
+    },
+    {
+      "teamId": "external-cs-team-spirit",
+      "name": "Spirit"
+    },
+    {
+      "teamId": "external-cs-team-natus-vincere",
+      "name": "Natus Vincere"
+    },
+    {
+      "teamId": "external-cs-team-parivision",
+      "name": "PARIVISION"
+    },
+    {
+      "teamId": "external-cs-team-aurora",
+      "name": "Aurora"
+    },
+    {
+      "teamId": "external-cs-team-g2-esports",
+      "name": "G2 Esports"
+    },
+    {
+      "teamId": "external-cs-team-ninjas-in-pyjamas",
+      "name": "Ninjas in Pyjamas"
+    },
+    {
+      "teamId": "external-cs-team-heroic",
+      "name": "HEROIC"
+    },
+    {
+      "teamId": "external-cs-team-pain-gaming",
+      "name": "paiN Gaming"
+    },
+    {
+      "teamId": "external-cs-team-team-liquid",
+      "name": "Team Liquid"
+    },
+    {
+      "teamId": "external-cs-team-m80",
+      "name": "M80"
+    },
+    {
+      "teamId": "external-cs-team-nrg",
+      "name": "NRG"
+    }
+  ],
+  "groupStage": {
+    "format": "4 groups of 4",
+    "advancing": 2,
+    "drawMethod": "As published in Episode 140",
+    "groups": [
+      {
+        "name": "Group A",
+        "teamIds": [
+          "external-cs-team-furia",
+          "external-cs-team-natus-vincere",
+          "external-cs-team-aurora",
+          "external-cs-team-nrg"
+        ]
+      },
+      {
+        "name": "Group B",
+        "teamIds": [
+          "external-cs-team-team-vitality",
+          "external-cs-team-the-mongolz",
+          "external-cs-team-g2-esports",
+          "external-cs-team-m80"
+        ]
+      },
+      {
+        "name": "Group C",
+        "teamIds": [
+          "external-cs-team-mouz",
+          "external-cs-team-spirit",
+          "external-cs-team-ninjas-in-pyjamas",
+          "external-cs-team-team-liquid"
+        ]
+      },
+      {
+        "name": "Group D",
+        "teamIds": [
+          "external-cs-team-falcons",
+          "external-cs-team-parivision",
+          "external-cs-team-heroic",
+          "external-cs-team-pain-gaming"
+        ]
+      }
+    ]
+  },
+  "notEstablished": [
+    "Matches, schedule, results and the invitation date are not established."
+  ]
+}

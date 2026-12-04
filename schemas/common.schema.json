@@ -38,10 +38,19 @@
       "description": "An ISO 8601 calendar date, the literal TBD, or null."
     },
     "datePrecision": {
-      "enum": ["exact", "month", "year", "relative", "unknown"]
+      "enum": [
+        "exact",
+        "month",
+        "year",
+        "relative",
+        "unknown"
+      ]
     },
     "originType": {
-      "enum": ["fictional", "real-world-reference"]
+      "enum": [
+        "fictional",
+        "real-world-reference"
+      ]
     },
     "stringArray": {
       "type": "array",
@@ -76,7 +85,11 @@
       "type": "object"
     },
     "knownGame": {
-      "enum": ["Counter-Strike", "League of Legends", "TBD"],
+      "enum": [
+        "Counter-Strike",
+        "League of Legends",
+        "TBD"
+      ],
       "description": "A game currently represented in shared game data."
     },
     "knownRole": {
@@ -90,7 +103,7 @@
         "Entry",
         "Entry Rifler",
         "Anchor / Support Rifler",
-        "Lurker / Rifler",
+        "Lurker / Rifler", "Flex Rifler",
         "Founder and CEO",
         "General Manager",
         "Head Coach",
@@ -140,11 +153,24 @@
       "description": "A status currently represented in shared status data."
     },
     "knownRosterLevel": {
-      "enum": ["academy", "academy-blue", "academy-white", "main", "prospect", "tier-3"],
+      "enum": [
+        "academy",
+        "academy-blue",
+        "academy-white",
+        "main",
+        "prospect",
+        "tier-3"
+      ],
       "description": "A roster level currently represented in shared data."
     },
     "knownCompetitionOrPurpose": {
-      "enum": ["LCS", "NACL", "North American Open Circuit", "U19 development", "TBD"],
+      "enum": [
+        "LCS",
+        "NACL",
+        "North American Open Circuit",
+        "U19 development",
+        "TBD"
+      ],
       "description": "A current competition destination or explicitly documented development purpose."
     },
     "nonNegativeIntegerOrTbd": {
@@ -173,7 +199,10 @@
     },
     "organizationReference": {
       "type": "object",
-      "required": ["id", "name"],
+      "required": [
+        "id",
+        "name"
+      ],
       "properties": {
         "id": {
           "$ref": "common.schema.json#/$defs/stableId"
@@ -187,7 +216,11 @@
     },
     "location": {
       "type": "object",
-      "required": ["city", "region", "country"],
+      "required": [
+        "city",
+        "region",
+        "country"
+      ],
       "properties": {
         "city": {
           "$ref": "common.schema.json#/$defs/stringOrTbd"
@@ -203,7 +236,12 @@
     },
     "storyPeriod": {
       "type": "object",
-      "required": ["period", "displayName", "exactDate", "exactYear"],
+      "required": [
+        "period",
+        "displayName",
+        "exactDate",
+        "exactYear"
+      ],
       "properties": {
         "period": {
           "enum": [
@@ -215,9 +253,10 @@
             "early-december-2026",
             "mid-december-2026",
             "early-january-2027",
-        "late-january-2027",
-        "early-february-2027",
-            "TBD"
+            "late-january-2027",
+            "early-february-2027",
+            "TBD",
+            "mid-february-2027"
           ]
         },
         "displayName": {
@@ -234,10 +273,18 @@
     },
     "plannedPeriod": {
       "type": "object",
-      "required": ["status", "month", "exactDate", "exactYear"],
+      "required": [
+        "status",
+        "month",
+        "exactDate",
+        "exactYear"
+      ],
       "properties": {
         "status": {
-          "enum": ["planned", "TBD"]
+          "enum": [
+            "planned",
+            "TBD"
+          ]
         },
         "month": {
           "$ref": "common.schema.json#/$defs/stringOrTbd"
@@ -253,7 +300,11 @@
     },
     "relationship": {
       "type": "object",
-      "required": ["subjectId", "type", "status"],
+      "required": [
+        "subjectId",
+        "type",
+        "status"
+      ],
       "properties": {
         "subjectId": {
           "$ref": "common.schema.json#/$defs/stableId"
@@ -294,18 +345,28 @@
             "teammates",
             "twin-brother",
             "grandfather",
+            "mother",
             "medical-provider"
           ]
         },
         "status": {
-          "enum": ["confirmed", "TBD"]
+          "enum": [
+            "confirmed",
+            "TBD"
+          ]
         }
       },
       "additionalProperties": false
     },
     "contract": {
       "type": "object",
-      "required": ["status", "signedDate", "startDate", "endDate", "salary"],
+      "required": [
+        "status",
+        "signedDate",
+        "startDate",
+        "endDate",
+        "salary"
+      ],
       "properties": {
         "status": {
           "$ref": "common.schema.json#/$defs/stringOrTbd"

@@ -6,11 +6,12 @@
     "source-canon-directive-2027-cct-north-america-1-invites",
     "source-episodes-115-118",
     "source-episodes-119-128",
-    "source-episodes-129-134"
+    "source-episodes-129-134",
+    "source-episodes-135-140"
   ],
   "competitionId": "cct-north-america-1-2027",
   "competitionSlug": "cct-north-america-1-2027",
-  "status": "in-progress",
+  "status": "completed",
   "expectedTeamCount": 16,
   "inviteDate": "2027-01-28",
   "teams": [
@@ -80,8 +81,7 @@
     }
   ],
   "notEstablished": [
-    "The NRG x PARIVISION and HEROIC x Fluxo quarter-finals (2027-02-12), the second semi-final, both semi-final results, the grand final, the champion and times of play are not established.",
-    "Group standings are ordered provisionally by wins, map difference and round difference; playoff seeding rules are not stated."
+    "Times of play of the later playoff series are not established."
   ],
   "groupStage": {
     "format": "4 groups of 4",
@@ -784,12 +784,50 @@
           {
             "teamAId": "external-cs-team-nrg",
             "teamBId": "external-cs-team-parivision",
-            "date": "2027-02-12"
+            "mapsA": 1,
+            "mapsB": 2,
+            "date": "2027-02-12",
+            "maps": [
+              {
+                "map": "Train",
+                "scoreA": 13,
+                "scoreB": 8
+              },
+              {
+                "map": "Cache",
+                "scoreA": 4,
+                "scoreB": 13
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 7,
+                "scoreB": 13
+              }
+            ]
           },
           {
             "teamAId": "external-cs-team-heroic",
             "teamBId": "external-cs-team-fluxo",
-            "date": "2027-02-12"
+            "mapsA": 2,
+            "mapsB": 1,
+            "date": "2027-02-12",
+            "maps": [
+              {
+                "map": "Overpass",
+                "scoreA": 9,
+                "scoreB": 13
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 5
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 6
+              }
+            ]
           }
         ]
       },
@@ -799,11 +837,51 @@
         "matches": [
           {
             "teamAId": "external-cs-team-the-mongolz",
-            "teamBId": "external-cs-team-ninjas-in-pyjamas"
+            "teamBId": "external-cs-team-ninjas-in-pyjamas",
+            "mapsA": 2,
+            "mapsB": 1,
+            "date": "2027-02-13",
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 4
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 9,
+                "scoreB": 13
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 8
+              }
+            ]
           },
           {
-            "teamAId": null,
-            "teamBId": null
+            "teamAId": "external-cs-team-parivision",
+            "teamBId": "external-cs-team-heroic",
+            "mapsA": 2,
+            "mapsB": 1,
+            "date": "2027-02-13",
+            "maps": [
+              {
+                "map": "Train",
+                "scoreA": 13,
+                "scoreB": 11
+              },
+              {
+                "map": "Cache",
+                "scoreA": 5,
+                "scoreB": 13
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 7
+              }
+            ]
           }
         ]
       },
@@ -812,8 +890,33 @@
         "matchFormat": "Bo5",
         "matches": [
           {
-            "teamAId": null,
-            "teamBId": null
+            "teamAId": "external-cs-team-the-mongolz",
+            "teamBId": "external-cs-team-parivision",
+            "mapsA": 3,
+            "mapsB": 1,
+            "date": "2027-02-15",
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 5
+              },
+              {
+                "map": "Train",
+                "scoreA": 8,
+                "scoreB": 13
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 16,
+                "scoreB": 13
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 9
+              }
+            ]
           }
         ]
       }

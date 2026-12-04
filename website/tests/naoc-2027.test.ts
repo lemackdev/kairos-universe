@@ -95,8 +95,9 @@ describe("North American Open Circuit 2027", () => {
     expect(openCircuitSplits(catalog)).toHaveLength(2);
     expect(one!.participants.map((team) => team.id)).toEqual(two!.participants.map((team) => team.id));
     for (const split of [one!, two!]) {
-      expect([split.gameName, split.tier, split.status, split.eventType, split.startDate, split.endDate, split.prizePool]).toEqual(["League of Legends", "tier-3", "planned", "hybrid", split.splitNumber === 1 ? "2027-04-03" : "2027-08-07", split.splitNumber === 1 ? "2027-06-13" : "2027-10-10", null]);
-      expect([split.results, split.awards, split.prizes]).toEqual([[], [], []]);
+      expect([split.gameName, split.tier, split.status, split.eventType, split.startDate, split.endDate, split.prizePool]).toEqual(["League of Legends", "tier-3", "planned", "hybrid", split.splitNumber === 1 ? "2027-04-03" : "2027-08-07", split.splitNumber === 1 ? "2027-06-13" : "2027-10-10", "USD 50,000"]);
+      expect([split.results, split.awards, split.prizes.length]).toEqual([[], [], 5]);
+      expect(split.sponsors.map((sponsor) => sponsor.name)).toEqual(["Red Bull", "Logitech G", "Secretlab", "AT&T"]);
       const [regular, playoffs] = split.stages;
       expect([regular!.mode, regular!.roundRobin, regular!.bestOf, regular!.draftRule, regular!.advancingTeams]).toEqual(["online", "single", 3, "Fearless Draft", 6]);
       expect([playoffs!.mode, playoffs!.teamsCount]).toEqual(["lan", 6]);
@@ -111,7 +112,7 @@ describe("North American Open Circuit 2027", () => {
       expect(weekends.at(-1)!.end).toBe(stageSummary(split).regular!.end);
     }
     expect(stageSummary(two!).playoffCity).toContain("Portland, Oregon");
-    expect(catalog.matches.filter((match) => /naoc/.test(JSON.stringify(match)))).toEqual([]);
+    expect(catalog.matches.filter((match) => /naoc-2027/.test(JSON.stringify(match)))).toEqual([]);
   });
 
   it("shows both splits with their dates on the calendar", () => {
@@ -144,7 +145,8 @@ describe("North American Open Circuit 2027", () => {
       expect(html).not.toContain("Date TBD");
       expect(html).not.toContain("Round 8");
       expect(html.match(/>Bo3</g)).toHaveLength(28);
-      expect(html).toContain("Independent organizer");
+      expect(html).toContain("ESL FACEIT Group");
+      expect(html).toContain("Secretlab");
       expect(html).toContain("Fearless Draft");
     }
     for (const organization of catalog.openCircuit.organizations) expect(await render(OrganizationPage, organization.slug)).toContain("starting lineup");

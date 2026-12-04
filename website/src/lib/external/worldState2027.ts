@@ -121,7 +121,7 @@ export function loadWorldState2027(): WorldState2027 {
   validateCsFreeze(csRosterFreeze);
   validateCsExternalRosters(csExternalRosters, csRosterFreeze);
   validateCsWorldRanking(csWorldRanking, csExternalRosters);
-  const eventInvites = ["iem-dallas-invites-2027.json", "cct-north-america-1-invites-2027.json"].map((file) => read<EventInvites2027>(file));
+  const eventInvites = ["iem-dallas-invites-2027.json", "cct-north-america-1-invites-2027.json", "blast-toronto-invites-2027.json"].map((file) => read<EventInvites2027>(file));
   for (const invites of eventInvites) validateEventInvites(invites, csExternalRosters);
   const seenPlayers = new Set<string>();
   for (const player of freeAgents.players) {

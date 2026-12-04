@@ -7,18 +7,19 @@
   "teamId": "kairos-cs-academy",
   "gameId": "game-counter-strike",
   "roleId": "role-lurker-rifler",
-  "rosterStatus": "active",
+  "rosterStatus": "inactive",
   "isCaptain": false,
-  "isStarter": true,
+  "isStarter": false,
   "joinedDate": "2026-11-21",
-  "leftDate": null,
+  "leftDate": "2027-02-14",
   "datePrecision": "exact",
   "announcementDate": "TBD",
   "effectiveDate": "2026-11-21",
-  "endReason": null,
+  "endReason": "Promoted permanently to Kairos Gaming",
   "sourceIds": [
     "source-player-zayn-parkinglot-haddad",
-    "source-team-kairos-cs-academy"
+    "source-team-kairos-cs-academy",
+    "source-episodes-135-140"
   ],
   "canonStatus": "confirmed"
 }

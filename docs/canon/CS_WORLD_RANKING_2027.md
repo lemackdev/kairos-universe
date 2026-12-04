@@ -8,11 +8,15 @@
 
 - The ranking is maintained by hand. Each entry holds a team id, its HLTV world-ranking position and the position it held in the previous ranking.
 - Only the Counter-Strike teams of the repository are listed, so the ranking runs from 1 to 52.
-- The change column shows a plain dash for every team. No points or previous positions are recorded.
-- Kairos Gaming (51) and Kairos Academy Green (52) are listed after the last external team at the author's request; they have no HLTV position.
+- The change column shows the movement from the previous position. No points are recorded.
+- The Kairos teams have no HLTV position.
 - Rosters shown on the page are the frozen 2027 starting fives.
 
 ## Current snapshot
+
+Ranking of 2027-02-17 (Episode 140). Kairos Gaming 41st (from 51st) and Academy Green 52nd are narrated. All other movement is authored by author answer from the IEM Dallas and CCT North America #1 results: playoff teams climb, higher-ranked early exits drop, idle teams can be passed.
+
+## Opening snapshot
 
 HLTV world ranking of 2026-11-09 (https://www.hltv.org/ranking/teams/2026/november/9): all 50 external repository teams are ranked, from MOUZ (#1) to LAG (#111). Previous positions come from HLTV's change column.
 

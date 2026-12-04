@@ -1,0 +1,23 @@
+{
+  "id": "eirik-rimfrost-hakonsen-kairos-cs-academy",
+  "slug": "eirik-rimfrost-hakonsen-kairos-cs-academy",
+  "continuityId": "kairos-universe",
+  "playerId": "eirik-rimfrost-hakonsen",
+  "organizationId": "kairos-esports",
+  "teamId": "kairos-cs-academy",
+  "gameId": "game-counter-strike",
+  "roleId": "role-flex-rifler",
+  "rosterStatus": "active",
+  "isCaptain": false,
+  "isStarter": true,
+  "joinedDate": "2027-02-14",
+  "leftDate": null,
+  "datePrecision": "exact",
+  "announcementDate": "TBD",
+  "effectiveDate": "2027-02-14",
+  "endReason": null,
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "canonStatus": "confirmed"
+}

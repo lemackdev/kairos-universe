@@ -1,0 +1,289 @@
+{
+  "id": "match-lol-internal-academy-white-blue-2027-02-14",
+  "slug": "match-lol-internal-academy-white-blue-2027-02-14",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "mid-february-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-white",
+    "kairos-lol-academy-blue"
+  ],
+  "scheduledDate": "2027-02-14",
+  "date": "2027-02-14",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-white",
+  "teamBId": "kairos-lol-academy-blue",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-lol-academy-white",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-137"
+  ],
+  "relatedPlayerIds": [
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_135_140_import/episode_137.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Kairos Academy Blue (internal)",
+    "opponentLeague": "Kairos internal",
+    "opponentRosterStatus": "Kairos roster",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "kairos-lol-academy-white",
+        "provenance": "narrated-canon",
+        "durationMinutes": 35,
+        "kairosKills": 19,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Gragas",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 9,
+            "cs": 282,
+            "damageThousands": 22.3
+          },
+          {
+            "playerId": "benjamin-vex-carter",
+            "displayName": "vexemite",
+            "champion": "Viego",
+            "kills": 4,
+            "deaths": 4,
+            "assists": 10,
+            "cs": 215,
+            "damageThousands": 18.9
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Viktor",
+            "kills": 6,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 324,
+            "damageThousands": 37.4
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Jinx",
+            "kills": 5,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 340,
+            "damageThousands": 31.8
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Bard",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 14,
+            "cs": 34,
+            "damageThousands": 8.2
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": "connor-mako-sullivan",
+            "displayName": "SullCon",
+            "champion": "Jax",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 7,
+            "cs": 292,
+            "damageThousands": 24.8
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Wukong",
+            "kills": 4,
+            "deaths": 4,
+            "assists": 8,
+            "cs": 211,
+            "damageThousands": 19.4
+          },
+          {
+            "playerId": "owen-kite-hughes",
+            "displayName": "Kite",
+            "champion": "Azir",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 8,
+            "cs": 315,
+            "damageThousands": 28.2
+          },
+          {
+            "playerId": "tyler-murmur-grant",
+            "displayName": "Murmur",
+            "champion": "Xayah",
+            "kills": 6,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 332,
+            "damageThousands": 34.5
+          },
+          {
+            "playerId": "lucas-grit-foster",
+            "displayName": "japalenogrits",
+            "champion": "Rakan",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 13,
+            "cs": 37,
+            "damageThousands": 6.7
+          }
+        ],
+        "opponentKills": 16
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-academy-white",
+        "provenance": "narrated-canon",
+        "durationMinutes": 32,
+        "kairosKills": 15,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Kennen",
+            "kills": 2,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 267,
+            "damageThousands": 24.2
+          },
+          {
+            "playerId": "benjamin-vex-carter",
+            "displayName": "vexemite",
+            "champion": "Ivern",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 203,
+            "damageThousands": 13.8
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Taliyah",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 7,
+            "cs": 307,
+            "damageThousands": 32.5
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Ezreal",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 6,
+            "cs": 324,
+            "damageThousands": 30.6
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Braum",
+            "kills": 0,
+            "deaths": 3,
+            "assists": 13,
+            "cs": 31,
+            "damageThousands": 5.4
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": "connor-mako-sullivan",
+            "displayName": "SullCon",
+            "champion": "Gnar",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 255,
+            "damageThousands": 18.9
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Vi",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 185,
+            "damageThousands": 14.7
+          },
+          {
+            "playerId": "owen-kite-hughes",
+            "displayName": "Kite",
+            "champion": "Orianna",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 6,
+            "cs": 292,
+            "damageThousands": 24.5
+          },
+          {
+            "playerId": "tyler-murmur-grant",
+            "displayName": "Murmur",
+            "champion": "Kai'Sa",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 4,
+            "cs": 303,
+            "damageThousands": 26.4
+          },
+          {
+            "playerId": "lucas-grit-foster",
+            "displayName": "japalenogrits",
+            "champion": "Nautilus",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 8,
+            "cs": 32,
+            "damageThousands": 5.2
+          }
+        ],
+        "opponentKills": 10
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Academy White beat Academy Blue 2-0; 0bit neutralized Kite in both games."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing.",
+    "Fearless Draft: champions used in earlier games of the series cannot be picked again by either team."
+  ]
+}

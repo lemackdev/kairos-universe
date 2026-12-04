@@ -1,0 +1,26 @@
+{
+  "id": "post-20270217-069",
+  "slug": "brunost",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "eirik-rimfrost-hakonsen",
+  "text": "it's cheese. brown cheese. I'm not poisoning anyone.",
+  "postedAt": "2027-02-17T09:20",
+  "timeZone": "PT",
+  "storyDate": "2027-02-17",
+  "episodeIds": [
+    "episode-140"
+  ],
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-academy"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

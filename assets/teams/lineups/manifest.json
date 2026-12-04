@@ -36,6 +36,7 @@
     },
     {
       "teamId": "kairos-cs-main",
+      "supersededDate": "2027-02-14",
       "file": "assets/teams/lineups/kairos-cs-main.png",
       "width": 2048,
       "height": 768,
@@ -44,6 +45,7 @@
     },
     {
       "teamId": "kairos-cs-academy",
+      "supersededDate": "2027-02-14",
       "file": "assets/teams/lineups/kairos-cs-academy.png",
       "width": 1774,
       "height": 887,

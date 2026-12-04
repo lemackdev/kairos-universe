@@ -39,10 +39,10 @@ describe("episodes 129-134", () => {
     const cct = read("data/competitive-world-overrides/cct-north-america-1-invites-2027.json");
     const exits = cct.groupStage.groups.map((group: Parameters<typeof groupStandings>[0]) => groupStandings(group, (id) => id).slice(2).map((row) => row.teamId));
     const slots = prizeSlotTeams(16, exits, cct.playoffs.rounds.map((round: { matches: Parameters<typeof prizeSlotTeams>[2][number] }) => round.matches));
-    expect(slots.slice(0, 4)).toEqual([null, null, null, null]);
-    expect(slots.slice(4, 8)).toEqual(["external-cs-team-wildcard", "kairos-cs-main", null, null]);
-    expect(slots.slice(8).every(Boolean)).toBe(true);
-    expect(new Set(slots.filter(Boolean)).size).toBe(10);
+    expect(slots.slice(0, 2)).toEqual(["external-cs-team-the-mongolz", "external-cs-team-parivision"]);
+    expect(slots.slice(4, 8)).toEqual(["external-cs-team-wildcard", "kairos-cs-main", "external-cs-team-nrg", "external-cs-team-fluxo"]);
+    expect(slots.every(Boolean)).toBe(true);
+    expect(new Set(slots).size).toBe(16);
   });
 
   it("shows every recorded legal name on the external player page", () => {

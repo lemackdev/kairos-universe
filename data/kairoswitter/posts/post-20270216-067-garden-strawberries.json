@@ -1,0 +1,26 @@
+{
+  "id": "post-20270216-067",
+  "slug": "garden-strawberries",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "owen-glacier-fletcher",
+  "text": "found my grandpa arguing about soil. he says pointing at dirt is not working. Rimfrost voted strawberries.",
+  "postedAt": "2027-02-16T22:05",
+  "timeZone": "PT",
+  "storyDate": "2027-02-16",
+  "episodeIds": [
+    "episode-139"
+  ],
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "relatedTeamIds": [],
+  "relatedPlayerIds": [
+    "eirik-rimfrost-hakonsen"
+  ],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

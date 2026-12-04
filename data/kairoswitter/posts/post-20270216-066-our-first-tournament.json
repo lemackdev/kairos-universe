@@ -1,0 +1,28 @@
+{
+  "id": "post-20270216-066",
+  "slug": "our-first-tournament",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "Our First Tournament is out: twelve minutes of Austin, from the airport to the last day. Produced with Mold, his first credit with us.",
+  "postedAt": "2027-02-16T21:20",
+  "timeZone": "PT",
+  "storyDate": "2027-02-16",
+  "episodeIds": [
+    "episode-139"
+  ],
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [
+    "cameron-mold-ruiz"
+  ],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

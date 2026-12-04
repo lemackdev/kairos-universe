@@ -1,0 +1,103 @@
+{
+  "id": "eirik-rimfrost-hakonsen",
+  "slug": "eirik-rimfrost-hakonsen",
+  "realName": "Eirik Håkonsen",
+  "nickname": "Rimfrost",
+  "historicalAliases": [],
+  "nationality": "American",
+  "nationalities": [
+    "American",
+    "Norwegian"
+  ],
+  "city": "Bellingham",
+  "homeTown": {
+    "city": "Bellingham",
+    "region": "Washington",
+    "country": "United States"
+  },
+  "currentResidence": {
+    "city": "Los Angeles",
+    "region": "California",
+    "country": "United States"
+  },
+  "dateOfBirth": "2010-05-23",
+  "ageAtCurrentStoryDate": 16,
+  "game": "Counter-Strike",
+  "role": "Flex Rifler",
+  "currentTeam": "kairos-cs-academy",
+  "rosterLevel": "academy",
+  "status": "active-training-pre-debut",
+  "isCaptain": false,
+  "firstAppearance": "episode-136",
+  "joinedKairos": "Approved 2027-02-13; on campus 2027-02-14",
+  "contract": {
+    "status": "signed",
+    "signedDate": "TBD",
+    "startDate": "TBD",
+    "endDate": "TBD",
+    "salary": "TBD"
+  },
+  "background": [
+    "American and Norwegian player from Bellingham, Washington.",
+    "Spent part of his childhood holidays in Norway, where he began playing Counter-Strike on an uncle's old computer, with his cousins."
+  ],
+  "personality": "Reserved outside the server, communicative during matches.",
+  "playstyle": "Flex rifler who switches between offensive and defensive duties; secondary AWPer.",
+  "strengths": [
+    "Game reading.",
+    "Spray control.",
+    "Versatility.",
+    "Secondary AWP experience."
+  ],
+  "weaknesses": [],
+  "inspirations": [],
+  "objectives": [
+    "Develop within the Kairos Academy Green."
+  ],
+  "insecurities": [],
+  "relationships": [
+    {
+      "subjectId": "tarik-kairos-cs-academy-head-coach",
+      "type": "coach",
+      "status": "confirmed"
+    },
+    {
+      "subjectId": "ethan-trace-miller",
+      "type": "development-coach",
+      "status": "confirmed"
+    }
+  ],
+  "careerHistory": [],
+  "individualTimeline": [
+    "Episode 136 (2027-02-13): One of three remote tryout candidates for the sixth Academy Green place; approved after Tarik and Trace agree.",
+    "Episode 137 (2027-02-14): Arrives on campus with his mother, Ingrid; joins the Academy Green five directly because Zayn is promoted to the Main.",
+    "Episode 138 (2027-02-15): First training day with Academy Green.",
+    "Episode 139 (2027-02-16): Clashes briefly with dentalplan over AWP advice; they make up the same day.",
+    "Episode 140 (2027-02-17): Receives his New Balance kit and has his first photo session."
+  ],
+  "statistics": {},
+  "achievements": [],
+  "trivia": [
+    "Rimfrost means frost in Norwegian.",
+    "Follows the Norwegian football club Rosenborg because of his father."
+  ],
+  "currentState": [
+    "Active Kairos Academy Green player.",
+    "Pre-debut.",
+    "Current role: Flex Rifler, secondary AWPer."
+  ],
+  "confirmedFacts": [
+    "Eirik Håkonsen, nickname Rimfrost, is a 16-year-old American and Norwegian Counter-Strike player from Bellingham, Washington.",
+    "He speaks English and Norwegian.",
+    "His date of birth is 2010-05-23.",
+    "He joins Kairos Academy Green on 2027-02-14 as a starting player."
+  ],
+  "unconfirmedDetails": [
+    "Contract terms are TBD.",
+    "Previous teams are TBD."
+  ],
+  "canonNotes": [
+    "Episode 136 prints the birth date 19/08/2010, which is Zayn's; by author answer the dates must not overlap, so 2010-05-23 is used and the archived prose is unchanged.",
+    "He was hired for rifle versatility, not to contest the primary AWP position."
+  ]
+}

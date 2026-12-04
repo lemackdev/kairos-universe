@@ -137,3 +137,16 @@ Episodes 119 through 128 (2027-01-30 to 2027-02-07) are canonized from `107-128.
 ## Episodes 129-134
 
 Episodes 129 through 134 (2027-02-07 to 2027-02-11) are canonized from `129-134.pdf`; prose in `archive/episode-sources/kairos_129_134_import/`, source [source-episodes-129-134](../../data/sources/source-episodes-129-134.json). See the [import report](../canon/EPISODES_129_134_IMPORT.md).
+
+## Episodes 135-140
+
+Episodes 135 through 140 (2027-02-12 to 2027-02-17) are canonized from `129-140.pdf`; prose in `archive/episode-sources/kairos_135_140_import/`, source [source-episodes-135-140](../../data/sources/source-episodes-135-140.json). See [EPISODES_135_140_IMPORT](../canon/EPISODES_135_140_IMPORT.md).
+
+| Episode | Date | Title |
+| --- | --- | --- |
+| 135 | 2027-02-12 | Um Novo Começo |
+| 136 | 2027-02-13 | Sangue Novo |
+| 137 | 2027-02-14 | O Preço de uma Oportunidade |
+| 138 | 2027-02-15 | A Semana que Importa |
+| 139 | 2027-02-16 | Antes das Luzes |
+| 140 | 2027-02-17 | Do Outro Lado da Tela |

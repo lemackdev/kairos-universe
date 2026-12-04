@@ -1,0 +1,29 @@
+{
+  "id": "post-20270214-061",
+  "slug": "naoc-both-splits",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-lol-academy-white",
+  "text": "It's official: the North American Open Circuit is here, and Academy White is in for both splits. New York first. Portland after.",
+  "postedAt": "2027-02-14T13:20",
+  "timeZone": "PT",
+  "storyDate": "2027-02-14",
+  "episodeIds": [
+    "episode-137"
+  ],
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-academy-white"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "naoc-2027-split-1",
+    "naoc-2027-split-2"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

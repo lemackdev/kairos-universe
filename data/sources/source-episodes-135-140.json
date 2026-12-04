@@ -1,0 +1,17 @@
+{
+  "id": "source-episodes-135-140",
+  "slug": "source-episodes-135-140",
+  "continuityId": "kairos-universe",
+  "sourceType": "episode",
+  "title": "Episodes 135-140 — author-supplied episode prose",
+  "path": "archive/episode-sources/kairos_135_140_import/",
+  "locator": "Episodes 135 (2027-02-12) through 140 (2027-02-17), extracted from 129-140.pdf into episode_135.txt through episode_140.txt",
+  "publicLabel": "Kairos Universe, Episodes 135-140",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "notes": [
+    "Full episode prose and statistical reports supplied by the author in 129-140.pdf and archived as extracted plain text, one file per episode; each report is kept with the episode it follows. Table cells may be split across lines.",
+    "Episodes 129-134 in the same PDF are word-for-word identical to the earlier 129-134.pdf import and were not re-imported.",
+    "Episode 140 appears twice in the PDF with identical wording; both copies are archived."
+  ]
+}

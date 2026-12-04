@@ -1,0 +1,17 @@
+{
+  "id": "esl-faceit-group",
+  "slug": "esl-faceit-group",
+  "continuityId": "kairos-universe",
+  "name": "ESL FACEIT Group",
+  "gameIds": [
+    "game-league-of-legends"
+  ],
+  "originType": "real-world-reference",
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "canonStatus": "confirmed",
+  "notes": [
+    "Real-world company name reused in the fictional Kairos Universe as the operator of the North American Open Circuit. No real-world commercial relationship is implied."
+  ]
+}

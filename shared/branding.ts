@@ -107,6 +107,8 @@ export function readPublishedPortraits(appRoot = process.cwd()): PlayerPortraitA
 
 export interface TeamLineupAsset {
   teamId: string; file: string; width: number; height: number; sha256: string; playerIds: string[];
+  /** Set when the roster changed after the photo; the photo is kept on file but not published. */
+  supersededDate?: string;
 }
 
 export function readPublishedTeamLineups(appRoot = process.cwd()): TeamLineupAsset[] {

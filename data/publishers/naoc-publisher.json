@@ -1,0 +1,22 @@
+{
+  "id": "naoc-publisher",
+  "slug": "naoc-publisher",
+  "continuityId": "kairos-universe",
+  "name": "North American Open Circuit",
+  "shortName": "NAOC",
+  "category": "league-communications",
+  "description": "Competition communications of the North American Open Circuit.",
+  "originType": "fictional",
+  "realWorldEntity": null,
+  "coverageDisclosure": "Internal provenance: fictional circuit announcement built from Episodes 135 and 137.",
+  "organizationId": null,
+  "homepage": null,
+  "logoPath": null,
+  "canonStatus": "confirmed",
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "notes": [
+    "Used for the 2027-02-14 presentation of the circuit."
+  ]
+}

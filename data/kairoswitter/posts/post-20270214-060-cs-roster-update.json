@@ -1,0 +1,29 @@
+{
+  "id": "post-20270214-060",
+  "slug": "cs-roster-update",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "Roster update: Mold is on medical leave and remains part of Kairos. p4rkingl0t is now a permanent starter: Atlas, Glacier, MoteConHuesillo, p4rkingl0t, FLACOGOMEZ. Get well, Cameron.",
+  "postedAt": "2027-02-14T11:15",
+  "timeZone": "PT",
+  "storyDate": "2027-02-14",
+  "episodeIds": [
+    "episode-137"
+  ],
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [
+    "cameron-mold-ruiz",
+    "zayn-parkinglot-haddad"
+  ],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

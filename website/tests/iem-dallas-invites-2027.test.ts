@@ -31,7 +31,7 @@ describe("IEM Dallas 2027 invited teams", () => {
     expect(fieldCaptionFor(worldState, "iem-dallas-2027")).toBe("Invited teams (2027)");
     expect(fieldCaptionFor(worldState, "lck-2027")).toBe("Participants (2027)");
     expect(invites.inviteDate).toBe("2027-01-28");
-    expect(invites.notEstablished.join(" ")).toMatch(/results/);
+    expect(invites.notEstablished.join(" ")).toMatch(/Times of play/);
     expect(invites.notEstablished.join(" ")).toMatch(/not established/);
   });
 
@@ -59,7 +59,7 @@ describe("IEM Dallas 2027 invited teams", () => {
     }
     const played = invites.groupStage!.groups.flatMap((group) => group.matches!.filter((match) => match.mapsA !== null));
     expect(played).toHaveLength(24);
-    expect(invites.status).toBe("in-progress");
+    expect(invites.status).toBe("completed");
   });
 
   it("registers the narrated group results of Episodes 125-128 in the overlay's orientation", () => {
@@ -90,13 +90,13 @@ describe("IEM Dallas 2027 invited teams", () => {
     expect(rows[3]).toMatchObject({ wins: 0, losses: 1, roundDiff: -12 });
   });
 
-  it("fills the quarter-finals and semi-final pairings and leaves the grand final open", () => {
+  it("fills the quarter-finals and semi-final pairings and records FURIA's grand final win", () => {
     const rounds = invites.playoffs!.rounds;
     expect(rounds.map((round) => [round.name, round.matches.length])).toEqual([["Quarter-finals", 4], ["Semi-finals", 2], ["Grand final", 1]]);
     expect(rounds.map((round) => round.matchFormat)).toEqual(["Bo3", "Bo3", "Bo5"]);
     for (const match of rounds[0]!.matches) expect(Math.max(match.mapsA!, match.mapsB!)).toBe(2);
-    for (const match of rounds[1]!.matches) expect([match.teamAId !== null, match.mapsA ?? null]).toEqual([true, null]);
-    expect([rounds[2]!.matches[0]!.teamAId, rounds[2]!.matches[0]!.teamBId]).toEqual([null, null]);
+    expect(rounds[1]!.matches.map((match) => [match.mapsA, match.mapsB])).toEqual([[2, 1], [1, 2]]);
+    expect(rounds[2]!.matches[0]).toMatchObject({ teamAId: "external-cs-team-furia", teamBId: "external-cs-team-team-vitality", mapsA: 3, mapsB: 1 });
   });
 
   it("never states why a team was invited", () => {

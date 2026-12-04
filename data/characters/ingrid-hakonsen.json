@@ -1,0 +1,42 @@
+{
+  "id": "ingrid-hakonsen",
+  "slug": "ingrid-hakonsen",
+  "fullName": "Ingrid Håkonsen",
+  "commonName": "Ingrid",
+  "nationality": "TBD",
+  "baseLocation": {
+    "city": "TBD",
+    "region": "Washington",
+    "country": "United States"
+  },
+  "occupations": [],
+  "narrativeRoles": [],
+  "firstAppearance": {
+    "episodeId": "episode-137",
+    "episodeNumber": 137,
+    "historicalTitle": "O Preço de uma Oportunidade"
+  },
+  "lifeStatus": "alive",
+  "status": "active",
+  "canonStatus": "confirmed",
+  "publicProfile": "Eirik Håkonsen's mother.",
+  "personality": [],
+  "visualTraits": [],
+  "philosophy": [],
+  "relationships": [
+    {
+      "subjectId": "eirik-rimfrost-hakonsen",
+      "type": "mother",
+      "status": "confirmed"
+    }
+  ],
+  "individualTimeline": [
+    "Episode 137 (2027-02-14): Brings Eirik to the Kairos campus.",
+    "Episode 140 (2027-02-17): Settles his school arrangements with Marcus and hosts an off-campus dinner; will return to Washington in the following days."
+  ],
+  "confirmedFacts": [
+    "Ingrid Håkonsen is Eirik Håkonsen's mother and lives with the family in Washington."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": []
+}

@@ -217,6 +217,10 @@
     {
       "key": "organization:kairos-esports",
       "handle": "KairosGaming"
+    },
+    {
+      "key": "player:eirik-rimfrost-hakonsen",
+      "handle": "Rimfrost"
     }
   ]
 }

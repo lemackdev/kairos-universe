@@ -47,6 +47,7 @@ export function TournamentArticle({ prizeTeams, tournament, regionalField2027, p
     infobox={<ArticleInfobox title={tournament.name} monogram={tournament.name.slice(0, 1)} image={logo} groups={[
       { title: "Tournament Information", rows: information },
       { title: "Prize Pool", rows: [{ label: "Total", value: tournament.prizePool }] },
+      ...(tournament.sponsors.length ? [{ title: "Sponsors", rows: tournament.sponsors.map((sponsor) => ({ label: sponsor.role, value: sponsor.name })) }] : []),
     ]} />}>
     <ArticleSection {...sections[0]!}>
       {tournament.kairosParticipating && <p><strong>KAIROS PARTICIPATING</strong></p>}
@@ -72,7 +73,7 @@ export function TournamentArticle({ prizeTeams, tournament, regionalField2027, p
       {groupStage && <GroupMatches title="Group stage matches" groups={groupStage.groups} />}
       {playoffs && <PlayoffBracket title={playoffs.title} rounds={playoffs.rounds} />}
       {leagueResults && <LeagueResults teams={leagueResults.teams} weeks={leagueResults.weeks} undatedRounds={leagueResults.undatedRounds} roundLabels={leagueResults.roundLabels} />}
-      {openCircuit && <p>Not started: one round each weekend, {formatWindow(stageSummary(tournament).regular)}; the matchup order is not confirmed. The top six advance to an offline LAN in {stageSummary(tournament).playoffCity}, {formatWindow(stageSummary(tournament).playoffs)}; bracket, seeding, elimination format, venue and prize distribution are TBD.</p>}
+      {openCircuit && <p>Not started: one round each weekend, {formatWindow(stageSummary(tournament).regular)}; the matchup order is not confirmed. The top six advance to an offline LAN in {stageSummary(tournament).playoffCity}, {formatWindow(stageSummary(tournament).playoffs)}; bracket, seeding, elimination format and venue are TBD.</p>}
       {(tournament.results.length > 0 || !(groupStage || playoffs || leagueResults)) && <WikiTable caption="Tournament results" columns={["Place", "Team", "Date"]} empty="No confirmed results recorded."
         rows={tournament.results.map((result) => ({ key: result.id, cells: [result.place,
           <ArticleLink key="team" href={result.teamSlug ? `/wiki/teams/${result.teamSlug}` : null}>{result.teamName}</ArticleLink>, formatDate(result.date)] }))} />}

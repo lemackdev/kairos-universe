@@ -81,7 +81,7 @@ describe("2027 competitive calendar", () => {
   });
 
   it("does not automatically register Kairos in any 2027 event except its LCS 2027 regional entry and its CCT invitation", () => {
-    const withoutLcs = year2027.filter((competition) => !["lcs-2027", "cct-north-america-1-2027", "naoc-2027-split-1", "naoc-2027-split-2"].includes(competition.slug));
+    const withoutLcs = year2027.filter((competition) => !["lcs-2027", "cct-north-america-1-2027", "elisa-masters-boston-2027", "naoc-2027-split-1", "naoc-2027-split-2"].includes(competition.slug));
     expect(withoutLcs.every((competition) => competition.participants.length === 0)).toBe(true);
     expect(withoutLcs.every((competition) => !competition.kairosParticipating)).toBe(true);
     const lcs = year2027.find((competition) => competition.slug === "lcs-2027");

@@ -1,0 +1,117 @@
+{
+  "id": "episode-136",
+  "slug": "episode-136",
+  "episodeNumber": 136,
+  "title": "Sangue Novo",
+  "historicalTitle": "Sangue Novo",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-13",
+  "datePrecision": "exact",
+  "publicationOrder": 136,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "cameron-mold-ruiz",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "emily-chen",
+    "marcus-kairos-general-manager",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "zaqueri-aphromoo-black",
+    "cameron-mold-ruiz",
+    "eirik-rimfrost-hakonsen",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [
+    "eirik-rimfrost-hakonsen"
+  ],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Saturday 2027-02-13. Kairos Gaming beats M80 2-1 in a private series with Zayn in Mold's seat. Rimfrost wins the Academy Green sixth-player tryout over Pogo and detour. The League Main beats FlyQuest 2-1, Blue beats White 2-1, and Mold learns he needs an MRI.",
+  "keyEvents": [
+    "9:30 — Scrim: Kairos Gaming 2-1 M80 (Overpass 13-6, Cache 7-13, Nuke 16-12 OT).",
+    "13:15 — Tryouts: Wesley \"Pogo\" Granger, Lucien \"detour\" Moreau and Eirik \"Rimfrost\" Håkonsen; Rimfrost is approved.",
+    "14:20 — Scrims: Main 2-1 FlyQuest; Blue 2-1 White.",
+    "20:43 — Mold is told he needs an MRI.",
+    "CCT semi-finals: The MongolZ 2-1 Ninjas in Pyjamas, PARIVISION 2-1 HEROIC."
+  ],
+  "consequences": [
+    "Academy Green approves a sixth player.",
+    "The CCT final is The MongolZ against PARIVISION on 2027-02-15."
+  ],
+  "canonIntroduced": [
+    "Eirik \"Rimfrost\" Håkonsen."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-135"
+  ],
+  "continuityNotes": [
+    "The prose places the LCS debut two days away; by author answer the LCS opens on 2027-02-15 and Kairos debuts on 2027-02-19.",
+    "The prose gives Rimfrost the birth date 19/08/2010, which is Zayn's; canon uses 2010-05-23 by author answer."
+  ],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_135_140_import/episode_136.txt",
+      "locator": "Episódio 136 — Sangue Novo",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Rimfrost is approved for Kairos Academy Green on 2027-02-13."
+  ],
+  "unconfirmedDetails": [
+    "Statistics of the Blue-White series.",
+    "The length of game three against FlyQuest."
+  ],
+  "notes": []
+}

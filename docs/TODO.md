@@ -6,12 +6,15 @@
 
 ## Deferred
 
-- NAOC: organizer, matchup order, playoff bracket and seeding, venues, prize pools and distribution, coaches and staff of the seven new teams, player birth dates, and portraits are TBD (docs/canon/NAOC_2027.md).
+- Portrait for Rimfrost, and new group photos for Kairos Gaming and Academy Green (the old ones are marked superseded and hidden).
+- Review the Episode 135-140 points listed in docs/canon/EPISODES_135_140_IMPORT.md.
+- BLAST Toronto results, the Elisa Masters Boston field and whether Kairos may register a sixth player there.
+- Images for the Episode 135-140 Kairoswitter posts were not requested.
+- NAOC: matchup order, playoff bracket and seeding, venues, coaches and staff of the seven new teams, player birth dates, and portraits are TBD (docs/canon/NAOC_2027.md).
 - League of Legends head coaches for the external teams (the author postponed it).
 - Counter-Strike org location and head coach for BC.Game and OG (HLTV gave no usable country).
 - Fill the TBD teams of the Counter-Strike tournaments as they are confirmed; the two Majors still have no format.
-- Enter the remaining IEM Dallas and CCT North America #1 playoff results as the next episodes narrate them.
 - Review the Episode 129-134 continuity points listed in docs/canon/EPISODES_129_134_IMPORT.md.
 - Main x Shopify Rebellion Game 2 statistics are not established.
 - Kairoswitter posts for Episodes 129-134.
-- Home page `Then` list: decide whether Kairos events (the LCS debut on 2027-02-15) should take priority over other events on the same date.
+- Home page `Then` list: decide whether Kairos events (the LCS debut on 2027-02-19) should take priority over other events on the same date.

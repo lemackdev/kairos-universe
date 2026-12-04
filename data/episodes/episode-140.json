@@ -1,0 +1,119 @@
+{
+  "id": "episode-140",
+  "slug": "episode-140",
+  "episodeNumber": 140,
+  "title": "Do Outro Lado da Tela",
+  "historicalTitle": "Do Outro Lado da Tela",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-17",
+  "datePrecision": "exact",
+  "publicationOrder": 140,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "cameron-mold-ruiz",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "emily-chen",
+    "marcus-kairos-general-manager",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "zaqueri-aphromoo-black",
+    "hai-du-lam",
+    "miles-sable-warren",
+    "alex-xpecial-chu",
+    "ingrid-hakonsen",
+    "cameron-mold-ruiz",
+    "eirik-rimfrost-hakonsen",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "ethan-vanta-walker",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen",
+    "santiago-regio-elizondo",
+    "matias-bolilloconwifi-covarrubias",
+    "gael-ax0l-villasenor",
+    "iker-montemayor",
+    "rodrigo-banqueta-armenta"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white",
+    "nopal-esports-lol"
+  ],
+  "summary": "Wednesday 2027-02-17. Kairos Gaming rises to 41st in the world ranking. BLAST Toronto publishes its sixteen teams without Kairos. Rimfrost gets his kit and photo session. Academy White loses 1-2 to Nopal Esports. Mold pitches a weekly show, and Moss learns his mother will attend the LCS debut but his father cannot.",
+  "keyEvents": [
+    "8:34 — Ranking: Kairos 41st (from 51st); Academy Green 52nd.",
+    "9:47 — BLAST Toronto publishes its sixteen invitees.",
+    "11:22 — Rimfrost's New Balance kit and photo session.",
+    "13:18 — Scrim: Academy White 1-2 Nopal Esports.",
+    "18:16 — Ingrid hosts Academy Green members for dinner.",
+    "20:38 — Mold pitches a weekly Counter-Strike show.",
+    "22:14 — Moss's mother confirms she will attend the debut."
+  ],
+  "consequences": [
+    "Mold prepares a pilot on BLAST Toronto with Atlas and Glacier as first guests.",
+    "White and Nopal agree another scrim the following week."
+  ],
+  "canonIntroduced": [
+    "BLAST Toronto field and groups."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-139"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_135_140_import/episode_140.txt",
+      "locator": "Episódio 140 — Do Outro Lado da Tela",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Kairos Gaming is 41st in the world on 2027-02-17."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

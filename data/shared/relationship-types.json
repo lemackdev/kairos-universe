@@ -173,5 +173,10 @@
     "id": "relationship-type-twin-brother",
     "name": "Twin brother",
     "value": "twin-brother"
+  },
+  {
+    "id": "relationship-type-mother",
+    "name": "Mother",
+    "value": "mother"
   }
 ]

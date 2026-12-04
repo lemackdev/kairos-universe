@@ -1,0 +1,106 @@
+{
+  "id": "naoc-2027-presentation",
+  "slug": "naoc-2027-presentation",
+  "continuityId": "kairos-universe",
+  "title": "Introducing the North American Open Circuit",
+  "subtitle": "A new Tier 3 League of Legends circuit, operated by ESL FACEIT Group, with eight teams and USD 100,000 across two splits in 2027.",
+  "publisherId": "naoc-publisher",
+  "authorIds": [],
+  "byline": "North American Open Circuit",
+  "publicationDate": "2027-02-14",
+  "fictionalWorldDate": "2027-02-14",
+  "articleType": "announcement",
+  "classification": "in-universe-publication",
+  "canonStatus": "confirmed",
+  "publicationStatus": "published",
+  "featured": false,
+  "summary": "The North American Open Circuit is presented with seven founding organizations, Kairos Academy White as its eighth team, ESL FACEIT Group as operator, four commercial partners and a USD 100,000 season prize pool.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "The North American Open Circuit was presented today in a joint broadcast with representatives of its seven founding organizations."
+    },
+    {
+      "type": "heading",
+      "text": "Why a new circuit",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "The founding organizations began talking months ago about the fragility of the North American scene, and the departure of the universities accelerated those conversations. The aim is more teams, more competition and, above all, more opportunities for young players who are not yet ready for the NACL, and to make developing North American players commercially sustainable."
+    },
+    {
+      "type": "paragraph",
+      "text": "The circuit does not set out to compete with Riot Games. It is meant to complement that ecosystem."
+    },
+    {
+      "type": "heading",
+      "text": "Teams",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Eight teams take part: Ironwood Gaming, Nopal Esports, Boreal Gaming, Highrise Gaming, Saltline Esports, Rainfield Collective, Sundown Athletic and Kairos Academy White."
+    },
+    {
+      "type": "heading",
+      "text": "Operation and partners",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ESL FACEIT Group is responsible for organization, production and competitive operation. The official sponsors are Red Bull (Energy Partner), Logitech G (Gaming Peripherals Partner), Secretlab (Gaming Chair Partner) and AT&T (Connectivity Partner)."
+    },
+    {
+      "type": "heading",
+      "text": "Calendar",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Split 1 begins on the first weekend of April, with an online regular season from 03-04-2027 to 16-05-2027 and LAN playoffs in New York City from 11-06-2027 to 13-06-2027. Split 2 runs online from 07-08-2027 to 19-09-2027, with LAN playoffs in Portland from 08-10-2027 to 10-10-2027."
+    },
+    {
+      "type": "heading",
+      "text": "Prize money",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "The season carries USD 100,000: USD 50,000 per split, distributed the same way in both. Per team: 1st USD 20,000; 2nd USD 10,000; 3rd-4th USD 5,000; 5th-6th USD 3,000; 7th-8th USD 2,000."
+    }
+  ],
+  "cover": null,
+  "imageCredits": [],
+  "relatedOrganizationIds": [],
+  "relatedTeamIds": [],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "naoc-2027-split-1",
+    "naoc-2027-split-2"
+  ],
+  "relatedGameIds": [
+    "game-league-of-legends"
+  ],
+  "relatedEpisodeIds": [
+    "episode-135",
+    "episode-137"
+  ],
+  "relatedPublicationIds": [],
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "realWorldCitation": null,
+  "rumorAuthorization": null,
+  "corrections": [],
+  "tags": [
+    "league-of-legends",
+    "naoc",
+    "tier-3"
+  ],
+  "notes": [
+    "Written at the author's request strictly from Episodes 135 and 137; no quotes, officials or further rules were added. Team names and split dates come from the recorded NAOC canon."
+  ],
+  "lastUpdated": "2026-12-04"
+}

@@ -148,5 +148,10 @@
     "id": "role-support-mentor",
     "name": "Support Mentor",
     "value": "Support Mentor"
+  },
+  {
+    "id": "role-flex-rifler",
+    "name": "Flex Rifler",
+    "value": "Lurker / Rifler"
   }
 ]

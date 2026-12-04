@@ -26,6 +26,8 @@ export type LolGame = {
   knownEvents?: string[];
   sides?: Side[];
   playerLines?: ScrimLine[];
+  /** Opponent box score on a scrim sheet, where the source gives one. */
+  opponentLines?: (Omit<ScrimLine, "playerId"> & { playerId: string | null })[];
   kairosKills?: number;
   opponentKills?: number;
   picks?: Record<string, string>;
@@ -57,7 +59,7 @@ function roleNode(role: string | null | undefined) {
 /** Resolves a recorded player by id or nickname; unknown opponents keep the recorded name only. */
 function identity(catalog: KairospediaCatalog, playerId: string | null, displayName: string, role?: string): Identity {
   const nick = displayName.toLowerCase();
-  const canon = catalog.players.find((player) => player.id === playerId || player.nickname.toLowerCase() === nick);
+  const canon = [...catalog.players, ...catalog.openCircuit.players].find((player) => player.id === playerId || player.nickname.toLowerCase() === nick);
   if (canon) {
     return { key: canon.id, nickname: canon.nickname, ...splitName(canon.realName, canon.nickname), href: `/wiki/players/${canon.slug}`, flag: flagFor(canon.nationality), role: roleNode(role ?? canon.role) };
   }
@@ -77,6 +79,11 @@ function identity(catalog: KairospediaCatalog, playerId: string | null, displayN
 function team(catalog: KairospediaCatalog, teamId: string, name: string) {
   const canon = catalog.teams.find((entry) => entry.id === teamId);
   if (canon) return { name, href: `/wiki/teams/${canon.slug}`, logo: <BrandLogo organizationId={canon.organizationId} teamId={canon.id} width={28} /> };
+  const circuit = catalog.openCircuit.teams.find((entry) => entry.id === teamId);
+  if (circuit) {
+    const organization = catalog.openCircuit.organizations.find((entry) => entry.id === circuit.organizationId);
+    return { name, href: `/wiki/teams/${circuit.slug}`, logo: organization ? orgEmblem(organization.slug, name, 28) ?? null : null };
+  }
   const scene = catalog.externalScene?.teams.find((entry) => entry.name === name && entry.gameId.includes("league"))
     ?? catalog.externalScene?.teams.find((entry) => entry.name === name);
   if (scene) {
@@ -152,7 +159,7 @@ function sideViews(catalog: KairospediaCatalog, ids: string[], names: string[], 
   ];
 }
 
-/** Scrim sheets: Kairos box score with damage; opponents have a recorded draft but no statistics. */
+/** Scrim sheets: Kairos box score with damage; opponents carry statistics only where recorded, otherwise just their draft. */
 function scrimViews(catalog: KairospediaCatalog, match: MatchView, games: LolGame[]): LolBoardView[] {
   const draft = (match.result?.opponentDraft as Record<string, string> | undefined) ?? {};
   const totals = match.result?.seriesTotals as ScrimTotal[] | undefined;
@@ -163,6 +170,20 @@ function scrimViews(catalog: KairospediaCatalog, match: MatchView, games: LolGam
     ...(game.playerLines?.filter((line) => line.playerId === playerId).map((line) => line.champion) ?? []),
     ...(game.playerLines ? [] : [game.picks?.[displayName] ?? ""]),
   ]);
+  const opponentRow = (line: NonNullable<LolGame["opponentLines"]>[number]): LolBoardRow => ({ ...identity(catalog, line.playerId, line.displayName), champions: champions([line.champion]), kills: line.kills, deaths: line.deaths, assists: line.assists, cs: line.cs, amount: damage(line.damageThousands) });
+  const theirGames = games.filter((game) => game.opponentLines);
+  const theirSeries: LolBoardRow[] = (theirGames[0]?.opponentLines ?? []).map((entry) => {
+    const lines = theirGames.flatMap((game) => game.opponentLines!.filter((line) => line.displayName === entry.displayName));
+    return {
+      ...identity(catalog, entry.playerId, entry.displayName),
+      champions: champions(lines.map((line) => line.champion)),
+      kills: sum(lines.map((line) => line.kills)),
+      deaths: sum(lines.map((line) => line.deaths)),
+      assists: sum(lines.map((line) => line.assists)),
+      cs: sum(lines.map((line) => line.cs)),
+      amount: damage(sum(lines.map((line) => line.damageThousands))),
+    };
+  });
   const roster = totals ?? detailed[0]?.playerLines ?? [];
   const series: LolBoardRow[] = roster.map((entry) => {
     const lines = detailed.flatMap((game) => game.playerLines!.filter((line) => line.playerId === entry.playerId));
@@ -180,14 +201,14 @@ function scrimViews(catalog: KairospediaCatalog, match: MatchView, games: LolGam
   });
   const allSummary = totals ? `Recorded series totals, ${games.length} games` : `Totals cover the recorded box score only (${detailed.map((game) => `Game ${game.number}`).join(", ")})`;
   return [
-    { key: "all", label: "All games", summary: allSummary, details: null, teams: [series, opponents(draft)] },
+    { key: "all", label: "All games", summary: allSummary, details: null, teams: [series, theirSeries.length ? theirSeries : opponents(draft)] },
     ...games.map((game) => {
       const won = game.winnerTeamId === match.teamAId ? match.teamAName : match.teamBName;
       const score = typeof game.kairosKills === "number" ? `Kills ${game.kairosKills}–${game.opponentKills}` : null;
       const kairos = game.playerLines
         ? game.playerLines.map((line) => ({ ...identity(catalog, line.playerId, line.displayName), champions: champions([line.champion]), kills: line.kills, deaths: line.deaths, assists: line.assists, cs: line.cs, amount: damage(line.damageThousands) }))
         : Object.entries(game.picks ?? {}).map(([name, champion]) => ({ ...identity(catalog, null, name), ...noStats, champions: champions([champion]) }));
-      const theirs = opponents(game.playerLines ? draft : game.opponentPicks ?? {});
+      const theirs = game.opponentLines ? game.opponentLines.map(opponentRow) : opponents(game.opponentPicks ?? (game.playerLines ? draft : {}));
       const nothing = !game.playerLines && !kairos.length && !theirs.length;
       return {
         key: `game-${game.number}`,
@@ -204,7 +225,7 @@ export function LolMatchStats({ catalog, match, games }: { catalog: KairospediaC
   const ids = [match.teamAId, match.teamBId];
   const names = [match.teamAName, match.teamBName];
   const twoSided = games.some((game) => game.sides);
-  const note = twoSided ? undefined : "Opponent statistics are not recorded; only their champion picks are shown.";
+  const note = twoSided || games.some((game) => game.opponentLines) ? undefined : "Opponent statistics are not recorded; only their champion picks are shown.";
   return (
     <LolScoreboard
       teams={ids.map((id, index) => team(catalog, id, names[index]!))}

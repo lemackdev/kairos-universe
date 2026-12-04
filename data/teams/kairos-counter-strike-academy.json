@@ -12,9 +12,9 @@
   "intendedCompetition": "TBD",
   "status": "training-pre-debut",
   "currentStoryPeriod": {
-    "period": "early-january-2027",
-    "displayName": "Early January 2027",
-    "exactDate": "2027-01-04",
+    "period": "mid-february-2027",
+    "displayName": "Mid February 2027",
+    "exactDate": "2027-02-17",
     "exactYear": "2027"
   },
   "officialDebutPeriod": {
@@ -26,9 +26,9 @@
   "roster": [
     "evan-soupcrime-nakamura",
     "milo-velcrodog-radovic",
-    "zayn-parkinglot-haddad",
     "nolan-dentalplan-hart",
-    "reid-wrongnumber-hart"
+    "reid-wrongnumber-hart",
+    "eirik-rimfrost-hakonsen"
   ],
   "coachingStaff": [
     "ethan-trace-miller",
@@ -54,8 +54,6 @@
     "Main-team players do not participate in Academy scouting or recruitment.",
     "Academy scouting is handled by management, scouting staff, analysts, and canonically confirmed Academy coaching staff.",
     "The next competitive milestone is February 2027.",
-    "The Academy roster currently contains RAMENSOUP (formerly soupcrime), velcroDAWG (formerly velcrodog), p4rkingl0t (formerly parkinglot), dentalplan, and wrongnumber; the three renames became current 2027-01-04.",
-    "All five players are American minors living in California.",
     "All five are 15 or 16 years old at selection.",
     "No exact Academy player date of birth is confirmed.",
     "As of episode-091/episode-093, current roles are: RAMENSOUP IGL / Rifler, velcroDAWG Entry Rifler, p4rkingl0t Lurker / Rifler, dentalplan Primary AWPer, wrongnumber Anchor / Support Rifler. These are current, not necessarily permanent, assignments.",
@@ -68,7 +66,10 @@
     "Tarik's Academy Green split its first private scrims on 2027-01-30 (Overpass 11-13, Cobblestone 13-10) and beat Chalkline 2-1 on 2027-02-01.",
     "p4rkingl0t (Zayn) remains an Academy Green player while registered as reserve of Kairos Gaming for CCT North America #1; Adrian plans six Academy Green players (five play), announced to no one yet.",
     "All five Academy Green players travelled to Austin on 2027-02-07 (Zayn registered, the other four accredited guests).",
-    "The Academy Green attended CCT North America #1 in Austin; p4rkingl0t played two series for Kairos Gaming as substitute (2027-02-10 and 2027-02-11) and returned to the Academy."
+    "The Academy Green attended CCT North America #1 in Austin; p4rkingl0t played two series for Kairos Gaming as substitute (2027-02-10 and 2027-02-11) and returned to the Academy.",
+    "Since 2027-02-14 the Academy Green five is RAMENSOUP, velcroDAWG, dentalplan, wrongnumber and Rimfrost; p4rkingl0t was promoted to Kairos Gaming.",
+    "RAMENSOUP keeps the in-game calls; Rimfrost is a Flex Rifler and secondary AWPer.",
+    "Academy Green is 52nd in the world ranking of 2027-02-17 and has played no official match."
   ],
   "unconfirmedDetails": [
     "The intended competition is TBD.",

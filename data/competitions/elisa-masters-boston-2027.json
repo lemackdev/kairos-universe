@@ -7,10 +7,11 @@
   "status": "planned",
   "seasonIds": [],
   "sourceIds": [
-    "source-canon-directive-2027-competitive-calendar"
+    "source-canon-directive-2027-competitive-calendar",
+    "source-episodes-135-140"
   ],
   "canonStatus": "confirmed",
-  "overview": "A 2027 Counter-Strike Tier 2 event. No participants, qualification, or results have been confirmed yet.",
+  "overview": "A 2027 Counter-Strike Tier 2 LAN in Boston. Kairos Gaming received a direct invitation and accepted it on 2027-02-16; the rest of the field is not yet established.",
   "format": [
     "16 teams participate",
     "Group stage: 4 groups of 4",
@@ -23,7 +24,9 @@
   "startDate": "2027-02-24",
   "endDate": "2027-03-02",
   "prizePool": "USD 100,000",
-  "participantTeamIds": [],
+  "participantTeamIds": [
+    "kairos-cs-main"
+  ],
   "rulesetIds": [
     "counter-strike-global-map-pool"
   ],
@@ -33,7 +36,7 @@
   "region": "north-america",
   "teamsCount": 16,
   "eventType": "lan",
-  "inviteDate": null,
+  "inviteDate": "2027-02-16",
   "rankingDate": null,
   "parentCompetitionId": null,
   "relatedCompetitionIds": [],

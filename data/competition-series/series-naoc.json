@@ -4,13 +4,35 @@
   "continuityId": "kairos-universe",
   "name": "North American Open Circuit",
   "gameId": "game-league-of-legends",
-  "organizerId": "TBD",
+  "organizerId": "esl-faceit-group",
   "sourceIds": [
-    "source-canon-directive-naoc-2027"
+    "source-canon-directive-naoc-2027",
+    "source-episodes-135-140"
   ],
   "canonStatus": "confirmed",
   "notes": [
-    "Independently operated; the organizer is TBD and is not Riot Games.",
+    "Operated by ESL FACEIT Group, which organizes, produces and runs the competition; it is not Riot Games.",
+    "Presented on 2027-02-14 with representatives of the seven founding organizations; it complements rather than competes with the Riot ecosystem.",
+    "Season prize money is USD 100,000: USD 50,000 per split.",
+    "The commercial partnerships are fictional and exclusive to the Kairos Universe.",
     "No automatic promotion or relegation exists among the NAOC, NACL and LCS."
+  ],
+  "sponsors": [
+    {
+      "name": "Red Bull",
+      "role": "Energy Partner"
+    },
+    {
+      "name": "Logitech G",
+      "role": "Gaming Peripherals Partner"
+    },
+    {
+      "name": "Secretlab",
+      "role": "Gaming Chair Partner"
+    },
+    {
+      "name": "AT&T",
+      "role": "Connectivity Partner"
+    }
   ]
 }

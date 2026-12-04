@@ -1,23 +1,23 @@
 {
-  "canonVersion": "0.36.2",
+  "canonVersion": "0.37.0",
   "project": "Kairos Universe",
-  "storyEpisode": 134,
+  "storyEpisode": 140,
   "storyStartPeriod": "early-2026",
-  "storyPeriod": "early-february-2027",
+  "storyPeriod": "mid-february-2027",
   "storyYear": 2027,
-  "currentNarrativeDate": "2027-02-11",
+  "currentNarrativeDate": "2027-02-17",
   "nextCompetitiveMilestone": {
     "period": "february-2027",
-    "displayName": "LCS 2027 Stage 1",
-    "exactDate": "2027-02-15",
-    "dateMeaning": "start of League Tier 1 Stage 1, the League of Legends debut of Kairos"
+    "displayName": "Kairos LCS debut",
+    "exactDate": "2027-02-19",
+    "dateMeaning": "first LCS series of the season: Kairos Gaming against Cloud9"
   },
   "websiteImplemented": true,
   "competitiveDatabaseImplemented": true,
-  "currentDocumentationPhase": "episodes-129-134-canonized",
+  "currentDocumentationPhase": "episodes-135-140-canonized",
   "nextPhase": "2027-preseason-competition-preparation",
-  "reconstructedThroughEpisode": 134,
-  "episodeRecordsCreatedThrough": 134,
+  "reconstructedThroughEpisode": 140,
+  "episodeRecordsCreatedThrough": 140,
   "lastValidated": null,
   "notes": [
     "Episodes 1-29 are reconstructed from the immutable historical PDF.",
@@ -87,9 +87,12 @@
     "IEM Dallas 2027 is in progress (started 2027-02-03, ends 2027-02-14); group results are registered only as narrated in Episodes 125-128. Kairos Gaming is not a participant.",
     "Before CCT North America #1 (from 2027-02-08 in Austin) the CCT approved six registered players per team and Zayn (Academy Green) is registered as Kairos Gaming's reserve; Kairos Gaming is in Group D with Fluxo, Imperial and BetBoom.",
     "Xpecial accepted the Support Mentor role on 2027-02-02; Arthur Fletcher has been hospitalised in Los Angeles since 2027-02-03 and is stable.",
-    "Episodes 129-134 (2027-02-07 to 2027-02-11) are canonized; see docs/canon/EPISODES_129_134_IMPORT.md. Episode 134 is the current story episode and the current narrative date is 2027-02-11.",
+    "Episodes 129-134 (2027-02-07 to 2027-02-11) are canonized; see docs/canon/EPISODES_129_134_IMPORT.md.",
     "Kairos Gaming played the first official matches in Kairos history at CCT North America #1: 1-2 Fluxo, 2-0 Imperial, 2-1 BetBoom, 0-2 Ninjas in Pyjamas (quarter-final), finishing 5th-8th. League of Legends has played no official match.",
     "On 2027-02-11 Riot Games ends direct university operation of esports teams (fictional); TSM, CLG and Complexity take the NACL places and players of Maryville University, University of Mississippi and Winthrop University.",
-    "Arthur Fletcher was discharged on 2027-02-11 and is home on campus, with treatment continuing."
+    "Arthur Fletcher was discharged on 2027-02-11 and is home on campus, with treatment continuing.",
+    "Episodes 135-140 (2027-02-12 to 2027-02-17) are canonized; see docs/canon/EPISODES_135_140_IMPORT.md. Episode 140 is the current story episode and the current narrative date is 2027-02-17.",
+    "FURIA won IEM Dallas 2027 and The MongolZ won CCT North America #1; Kairos Gaming is 41st in the 2027-02-17 world ranking.",
+    "On 2027-02-14 Zayn became a permanent Kairos Gaming starter, Mold moved to substitute after wrist surgery and Rimfrost joined Academy Green."
   ]
 }

@@ -14,7 +14,16 @@
     "organizerId": { "$ref": "common.schema.json#/$defs/nullableIdOrTbd" },
     "sourceIds": { "$ref": "common.schema.json#/$defs/sourceIdArray" },
     "canonStatus": { "$ref": "common.schema.json#/$defs/canonStatus" },
-    "notes": { "$ref": "common.schema.json#/$defs/stringArray" }
+    "notes": { "$ref": "common.schema.json#/$defs/stringArray" },
+    "sponsors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "role"],
+        "properties": { "name": { "type": "string", "minLength": 1 }, "role": { "type": "string", "minLength": 1 } },
+        "additionalProperties": false
+      }
+    }
   },
   "additionalProperties": false
 }

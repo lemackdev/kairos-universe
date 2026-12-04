@@ -1,0 +1,28 @@
+{
+  "id": "post-20270215-064",
+  "slug": "ping-pong",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "ryan-luma-chen",
+  "text": "nobody scheduled anything. we ended up with a doubles bracket and Aphromoo and I won it. complaints about his paddle can be filed elsewhere.",
+  "postedAt": "2027-02-15T22:10",
+  "timeZone": "PT",
+  "storyDate": "2027-02-15",
+  "episodeIds": [
+    "episode-138"
+  ],
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "relatedTeamIds": [],
+  "relatedPlayerIds": [
+    "mason-404-brooks"
+  ],
+  "relatedStaffIds": [
+    "zaqueri-aphromoo-black"
+  ],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

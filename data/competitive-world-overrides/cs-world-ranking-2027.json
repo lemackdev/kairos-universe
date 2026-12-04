@@ -3,376 +3,379 @@
   "originType": "real-world-reference",
   "canonStatus": "confirmed",
   "sourceIds": [
-    "source-canon-directive-2027-cs-world-ranking"
+    "source-canon-directive-2027-cs-world-ranking",
+    "source-episodes-135-140",
+    "source-author-directive-2027-02-17-import"
   ],
   "game": "Counter-Strike 2",
-  "rankingLabel": "Order of the HLTV world ranking, 2026-11-09",
+  "rankingLabel": "Kairos Universe world ranking, 2027-02-17",
   "notes": [
-    "Positions are 1 to 52: the 50 external teams keep the order of the HLTV world ranking of 2026-11-09 (hltvPosition is the original HLTV position), followed by the two Kairos Counter-Strike teams.",
-    "previousPosition is null; the page does not show a change column value."
+    "Update of 2027-02-17 (Episode 140), after IEM Dallas and CCT North America #1. Kairos Gaming (41st, from 51st) and Academy Green (52nd) are narrated.",
+    "All other movement is authored by author answer from those two events: playoff teams climb, higher-ranked teams eliminated early lose places, and idle teams can be passed.",
+    "previousPosition is the position before this update; hltvPosition is the original HLTV position of 2026-11-09."
   ],
   "entries": [
     {
-      "teamId": "external-cs-team-mouz",
-      "name": "MOUZ",
-      "position": 1,
-      "previousPosition": null,
-      "hltvPosition": 1
-    },
-    {
       "teamId": "external-cs-team-furia",
       "name": "FURIA",
-      "position": 2,
-      "previousPosition": null,
+      "position": 1,
+      "previousPosition": 2,
       "hltvPosition": 2
     },
     {
       "teamId": "external-cs-team-team-vitality",
       "name": "Team Vitality",
-      "position": 3,
-      "previousPosition": null,
+      "position": 2,
+      "previousPosition": 3,
       "hltvPosition": 3
+    },
+    {
+      "teamId": "external-cs-team-mouz",
+      "name": "MOUZ",
+      "position": 3,
+      "previousPosition": 1,
+      "hltvPosition": 1
     },
     {
       "teamId": "external-cs-team-spirit",
       "name": "Spirit",
       "position": 4,
-      "previousPosition": null,
+      "previousPosition": 4,
       "hltvPosition": 4
-    },
-    {
-      "teamId": "external-cs-team-aurora",
-      "name": "Aurora",
-      "position": 5,
-      "previousPosition": null,
-      "hltvPosition": 5
     },
     {
       "teamId": "external-cs-team-falcons",
       "name": "Falcons",
-      "position": 6,
-      "previousPosition": null,
+      "position": 5,
+      "previousPosition": 6,
       "hltvPosition": 6
     },
     {
-      "teamId": "external-cs-team-betboom",
-      "name": "BetBoom",
+      "teamId": "external-cs-team-the-mongolz",
+      "name": "The MongolZ",
+      "position": 6,
+      "previousPosition": 10,
+      "hltvPosition": 10
+    },
+    {
+      "teamId": "external-cs-team-aurora",
+      "name": "Aurora",
       "position": 7,
-      "previousPosition": null,
-      "hltvPosition": 7
+      "previousPosition": 5,
+      "hltvPosition": 5
     },
     {
       "teamId": "external-cs-team-natus-vincere",
       "name": "Natus Vincere",
       "position": 8,
-      "previousPosition": null,
+      "previousPosition": 8,
       "hltvPosition": 8
     },
     {
       "teamId": "external-cs-team-fut",
       "name": "FUT",
       "position": 9,
-      "previousPosition": null,
+      "previousPosition": 9,
       "hltvPosition": 9
     },
     {
-      "teamId": "external-cs-team-the-mongolz",
-      "name": "The MongolZ",
+      "teamId": "external-cs-team-parivision",
+      "name": "PARIVISION",
       "position": 10,
-      "previousPosition": null,
-      "hltvPosition": 10
+      "previousPosition": 13,
+      "hltvPosition": 13
     },
     {
       "teamId": "external-cs-team-nemiga",
       "name": "Nemiga",
       "position": 11,
-      "previousPosition": null,
+      "previousPosition": 11,
       "hltvPosition": 11
+    },
+    {
+      "teamId": "external-cs-team-betboom",
+      "name": "BetBoom",
+      "position": 12,
+      "previousPosition": 7,
+      "hltvPosition": 7
     },
     {
       "teamId": "external-cs-team-g2-esports",
       "name": "G2 Esports",
-      "position": 12,
-      "previousPosition": null,
-      "hltvPosition": 12
-    },
-    {
-      "teamId": "external-cs-team-parivision",
-      "name": "PARIVISION",
       "position": 13,
-      "previousPosition": null,
-      "hltvPosition": 13
-    },
-    {
-      "teamId": "external-cs-team-legacy",
-      "name": "Legacy",
-      "position": 14,
-      "previousPosition": null,
-      "hltvPosition": 14
+      "previousPosition": 12,
+      "hltvPosition": 12
     },
     {
       "teamId": "external-cs-team-1win",
       "name": "1win",
-      "position": 15,
-      "previousPosition": null,
+      "position": 14,
+      "previousPosition": 15,
       "hltvPosition": 15
+    },
+    {
+      "teamId": "external-cs-team-legacy",
+      "name": "Legacy",
+      "position": 15,
+      "previousPosition": 14,
+      "hltvPosition": 14
+    },
+    {
+      "teamId": "external-cs-team-ninjas-in-pyjamas",
+      "name": "Ninjas in Pyjamas",
+      "position": 16,
+      "previousPosition": 20,
+      "hltvPosition": 22
+    },
+    {
+      "teamId": "external-cs-team-astralis",
+      "name": "Astralis",
+      "position": 17,
+      "previousPosition": 19,
+      "hltvPosition": 20
+    },
+    {
+      "teamId": "external-cs-team-heroic",
+      "name": "HEROIC",
+      "position": 18,
+      "previousPosition": 23,
+      "hltvPosition": 25
     },
     {
       "teamId": "external-cs-team-mibr",
       "name": "MIBR",
-      "position": 16,
-      "previousPosition": null,
+      "position": 19,
+      "previousPosition": 16,
       "hltvPosition": 16
     },
     {
       "teamId": "external-cs-team-team-liquid",
       "name": "Team Liquid",
-      "position": 17,
-      "previousPosition": null,
+      "position": 20,
+      "previousPosition": 17,
       "hltvPosition": 17
     },
     {
       "teamId": "external-cs-team-faze",
       "name": "FaZe",
-      "position": 18,
-      "previousPosition": null,
+      "position": 21,
+      "previousPosition": 18,
       "hltvPosition": 18
-    },
-    {
-      "teamId": "external-cs-team-astralis",
-      "name": "Astralis",
-      "position": 19,
-      "previousPosition": null,
-      "hltvPosition": 20
-    },
-    {
-      "teamId": "external-cs-team-ninjas-in-pyjamas",
-      "name": "Ninjas in Pyjamas",
-      "position": 20,
-      "previousPosition": null,
-      "hltvPosition": 22
     },
     {
       "teamId": "external-cs-team-eternal-fire",
       "name": "Eternal Fire",
-      "position": 21,
-      "previousPosition": null,
+      "position": 22,
+      "previousPosition": 21,
       "hltvPosition": 23
     },
     {
       "teamId": "external-cs-team-m80",
       "name": "M80",
-      "position": 22,
-      "previousPosition": null,
-      "hltvPosition": 24
-    },
-    {
-      "teamId": "external-cs-team-heroic",
-      "name": "HEROIC",
       "position": 23,
-      "previousPosition": null,
-      "hltvPosition": 25
+      "previousPosition": 22,
+      "hltvPosition": 24
     },
     {
       "teamId": "external-cs-team-gamerlegion",
       "name": "GamerLegion",
       "position": 24,
-      "previousPosition": null,
+      "previousPosition": 24,
       "hltvPosition": 26
+    },
+    {
+      "teamId": "external-cs-team-pain-gaming",
+      "name": "paiN Gaming",
+      "position": 25,
+      "previousPosition": 36,
+      "hltvPosition": 41
     },
     {
       "teamId": "external-cs-team-fnatic",
       "name": "Fnatic",
-      "position": 25,
-      "previousPosition": null,
-      "hltvPosition": 27
-    },
-    {
-      "teamId": "external-cs-team-envy",
-      "name": "Envy",
       "position": 26,
-      "previousPosition": null,
-      "hltvPosition": 28
+      "previousPosition": 25,
+      "hltvPosition": 27
     },
     {
       "teamId": "external-cs-team-tyloo",
       "name": "TYLOO",
       "position": 27,
-      "previousPosition": null,
+      "previousPosition": 27,
       "hltvPosition": 30
-    },
-    {
-      "teamId": "external-cs-team-big",
-      "name": "BIG",
-      "position": 28,
-      "previousPosition": null,
-      "hltvPosition": 32
-    },
-    {
-      "teamId": "external-cs-team-100-thieves",
-      "name": "100 Thieves",
-      "position": 29,
-      "previousPosition": null,
-      "hltvPosition": 33
-    },
-    {
-      "teamId": "external-cs-team-luminosity",
-      "name": "Luminosity",
-      "position": 30,
-      "previousPosition": null,
-      "hltvPosition": 34
-    },
-    {
-      "teamId": "external-cs-team-dendele",
-      "name": "DENDELE",
-      "position": 31,
-      "previousPosition": null,
-      "hltvPosition": 35
     },
     {
       "teamId": "external-cs-team-nrg",
       "name": "NRG",
-      "position": 32,
-      "previousPosition": null,
+      "position": 28,
+      "previousPosition": 32,
       "hltvPosition": 36
+    },
+    {
+      "teamId": "external-cs-team-envy",
+      "name": "Envy",
+      "position": 29,
+      "previousPosition": 26,
+      "hltvPosition": 28
+    },
+    {
+      "teamId": "external-cs-team-big",
+      "name": "BIG",
+      "position": 30,
+      "previousPosition": 28,
+      "hltvPosition": 32
+    },
+    {
+      "teamId": "external-cs-team-luminosity",
+      "name": "Luminosity",
+      "position": 31,
+      "previousPosition": 30,
+      "hltvPosition": 34
+    },
+    {
+      "teamId": "external-cs-team-100-thieves",
+      "name": "100 Thieves",
+      "position": 32,
+      "previousPosition": 29,
+      "hltvPosition": 33
+    },
+    {
+      "teamId": "external-cs-team-dendele",
+      "name": "DENDELE",
+      "position": 33,
+      "previousPosition": 31,
+      "hltvPosition": 35
     },
     {
       "teamId": "external-cs-team-jijiehao",
       "name": "JiJieHao",
-      "position": 33,
-      "previousPosition": null,
+      "position": 34,
+      "previousPosition": 33,
       "hltvPosition": 38
+    },
+    {
+      "teamId": "external-cs-team-wildcard",
+      "name": "Wildcard",
+      "position": 35,
+      "previousPosition": 37,
+      "hltvPosition": 43
     },
     {
       "teamId": "external-cs-team-alliance",
       "name": "Alliance",
-      "position": 34,
-      "previousPosition": null,
+      "position": 36,
+      "previousPosition": 34,
       "hltvPosition": 39
     },
     {
       "teamId": "external-cs-team-sinners",
       "name": "SINNERS",
-      "position": 35,
-      "previousPosition": null,
-      "hltvPosition": 40
-    },
-    {
-      "teamId": "external-cs-team-pain-gaming",
-      "name": "paiN Gaming",
-      "position": 36,
-      "previousPosition": null,
-      "hltvPosition": 41
-    },
-    {
-      "teamId": "external-cs-team-wildcard",
-      "name": "Wildcard",
       "position": 37,
-      "previousPosition": null,
-      "hltvPosition": 43
+      "previousPosition": 35,
+      "hltvPosition": 40
     },
     {
       "teamId": "external-cs-team-bc-game",
       "name": "BC.Game",
       "position": 38,
-      "previousPosition": null,
+      "previousPosition": 38,
       "hltvPosition": 47
     },
     {
       "teamId": "external-cs-team-imperial",
       "name": "Imperial",
       "position": 39,
-      "previousPosition": null,
+      "previousPosition": 39,
       "hltvPosition": 48
     },
     {
       "teamId": "external-cs-team-bestia",
       "name": "BESTIA",
       "position": 40,
-      "previousPosition": null,
+      "previousPosition": 40,
       "hltvPosition": 57
+    },
+    {
+      "teamId": "kairos-cs-main",
+      "name": "Kairos Gaming",
+      "position": 41,
+      "previousPosition": 51
     },
     {
       "teamId": "external-cs-team-eyeballers",
       "name": "EYEBALLERS",
-      "position": 41,
-      "previousPosition": null,
+      "position": 42,
+      "previousPosition": 41,
       "hltvPosition": 59
+    },
+    {
+      "teamId": "external-cs-team-fluxo",
+      "name": "Fluxo",
+      "position": 43,
+      "previousPosition": 46,
+      "hltvPosition": 66
     },
     {
       "teamId": "external-cs-team-flyquest",
       "name": "FlyQuest",
-      "position": 42,
-      "previousPosition": null,
+      "position": 44,
+      "previousPosition": 42,
       "hltvPosition": 60
     },
     {
       "teamId": "external-cs-team-chinggis-warriors",
       "name": "Chinggis Warriors",
-      "position": 43,
-      "previousPosition": null,
+      "position": 45,
+      "previousPosition": 43,
       "hltvPosition": 62
     },
     {
       "teamId": "external-cs-team-saw",
       "name": "SAW",
-      "position": 44,
-      "previousPosition": null,
+      "position": 46,
+      "previousPosition": 44,
       "hltvPosition": 64
     },
     {
       "teamId": "external-cs-team-metizport",
       "name": "Metizport",
-      "position": 45,
-      "previousPosition": null,
-      "hltvPosition": 65
-    },
-    {
-      "teamId": "external-cs-team-fluxo",
-      "name": "Fluxo",
-      "position": 46,
-      "previousPosition": null,
-      "hltvPosition": 66
-    },
-    {
-      "teamId": "external-cs-team-without-a-roof",
-      "name": "Without a Roof",
       "position": 47,
-      "previousPosition": null,
-      "hltvPosition": 83
+      "previousPosition": 45,
+      "hltvPosition": 65
     },
     {
       "teamId": "external-cs-team-marsborne",
       "name": "Marsborne",
       "position": 48,
-      "previousPosition": null,
+      "previousPosition": 48,
       "hltvPosition": 92
+    },
+    {
+      "teamId": "external-cs-team-without-a-roof",
+      "name": "Without a Roof",
+      "position": 49,
+      "previousPosition": 47,
+      "hltvPosition": 83
     },
     {
       "teamId": "external-cs-team-og",
       "name": "OG",
-      "position": 49,
-      "previousPosition": null,
+      "position": 50,
+      "previousPosition": 49,
       "hltvPosition": 97
     },
     {
       "teamId": "external-cs-team-lag",
       "name": "LAG",
-      "position": 50,
-      "previousPosition": null,
-      "hltvPosition": 111
-    },
-    {
-      "teamId": "kairos-cs-main",
-      "name": "Kairos Gaming",
       "position": 51,
-      "previousPosition": null
+      "previousPosition": 50,
+      "hltvPosition": 111
     },
     {
       "teamId": "kairos-cs-academy",
       "name": "Kairos Academy Green",
       "position": 52,
-      "previousPosition": null
+      "previousPosition": 52
     }
   ]
 }

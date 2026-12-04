@@ -4,12 +4,13 @@
   "continuityId": "kairos-universe",
   "name": "NACL 2027",
   "gameId": "game-league-of-legends",
-  "status": "planned",
+  "status": "active",
   "seasonIds": [],
   "sourceIds": [
     "source-canon-directive-2027-competitive-calendar",
     "source-canon-directive-2027-league-regional-restructuring",
-    "source-canon-directive-2027-nacl-ldl-tier-2-formalization"
+    "source-canon-directive-2027-nacl-ldl-tier-2-formalization",
+    "source-episodes-135-140"
   ],
   "canonStatus": "confirmed",
   "overview": "NACL 2027 is an eight-team League of Legends competition in Los Angeles and the Tier 2 counterpart to the LCS. Teams play a best-of-three single round robin, with the six highest finishers moving on to playoffs.",
@@ -17,7 +18,8 @@
     "8 teams participate",
     "Single Round Robin",
     "All matches are best of three",
-    "Top six teams advance to Playoffs"
+    "Top six teams advance to Playoffs",
+    "Season opens 15-02-2027; first series on Friday 19-02-2027"
   ],
   "organizer": null,
   "location": "Los Angeles, California, USA",

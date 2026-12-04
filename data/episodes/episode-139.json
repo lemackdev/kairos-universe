@@ -1,0 +1,119 @@
+{
+  "id": "episode-139",
+  "slug": "episode-139",
+  "episodeNumber": 139,
+  "title": "Antes das Luzes",
+  "historicalTitle": "Antes das Luzes",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-16",
+  "datePrecision": "exact",
+  "publicationOrder": 139,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "cameron-mold-ruiz",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "emily-chen",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "lukas-luk-novak",
+    "tarik-kairos-cs-academy-head-coach",
+    "zaqueri-aphromoo-black",
+    "hai-du-lam",
+    "miles-sable-warren",
+    "darshan-kairos-top-mentor",
+    "wildturtle-kairos-adc-mentor",
+    "alex-xpecial-chu",
+    "cameron-mold-ruiz",
+    "eirik-rimfrost-hakonsen",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "owen-kite-hughes",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Tuesday 2027-02-16. Kairos Gaming accepts a direct invitation to Elisa Masters Boston. Mold edits the Austin vlog and removes a shot at Zayn's request. dentalplan and Rimfrost clash and make up. The League Main loses 1-2 to Team Liquid. Arthur surveys the garden site. Our First Tournament is published.",
+  "keyEvents": [
+    "8:48 — Elisa Masters Boston invitation accepted (2027-02-24 to 2027-03-02); the sixth-player request is unanswered.",
+    "11:36 — dentalplan's AWP insecurity; he apologises to Rimfrost.",
+    "13:12 — Sable agrees a scrim with Nopal Esports.",
+    "14:30 — Scrim: Kairos Gaming 1-2 Team Liquid.",
+    "17:24 — Arthur surveys the community garden site; Rimfrost suggests strawberries.",
+    "21:16 — Our First Tournament, a twelve-minute Austin vlog, is published."
+  ],
+  "consequences": [
+    "Kairos Gaming's second official competition is set.",
+    "Mold receives his first content-producer credit."
+  ],
+  "canonIntroduced": [
+    "Elisa Masters Boston invitation."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-138"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_135_140_import/episode_139.txt",
+      "locator": "Episódio 139 — Antes das Luzes",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Kairos accepted Elisa Masters Boston on 2027-02-16."
+  ],
+  "unconfirmedDetails": [
+    "Whether Kairos may register a sixth player in Boston.",
+    "Whether the community garden is approved."
+  ],
+  "notes": []
+}

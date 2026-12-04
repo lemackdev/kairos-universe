@@ -1,5 +1,14 @@
 # Canon Changelog
 
+## 0.37.0 - Episodes 135-140
+
+- Canonized Episodes 135-140 (2027-02-12 to 2027-02-17); see EPISODES_135_140_IMPORT.md.
+- Mold has wrist surgery and moves to substitute; Zayn becomes a permanent Kairos Gaming starter; Rimfrost (Eirik Håkonsen) joins Academy Green.
+- FURIA wins IEM Dallas; The MongolZ win CCT North America #1; BLAST Toronto field published; Kairos accepts Elisa Masters Boston.
+- NAOC: ESL FACEIT Group operates; sponsors Red Bull, Logitech G, Secretlab and AT&T; USD 50,000 per split.
+- World ranking updated (Kairos 41st narrated; other movement authored by author answer).
+- Eight private matches, one NAOC publication, 12 Kairoswitter posts.
+
 ## 0.36.2 - North American Open Circuit dates
 
 - Author approval, not narration: Split 1 runs online 2027-04-03 to 2027-05-16 with New York City playoffs 2027-06-11 to 2027-06-13; Split 2 runs online 2027-08-07 to 2027-09-19 with Portland playoffs 2027-10-08 to 2027-10-10. One round each weekend; matchup order stays unconfirmed. See NAOC_2027.md.

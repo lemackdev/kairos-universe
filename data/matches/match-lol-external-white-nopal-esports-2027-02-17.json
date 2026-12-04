@@ -1,0 +1,400 @@
+{
+  "id": "match-lol-external-white-nopal-esports-2027-02-17",
+  "slug": "match-lol-external-white-nopal-esports-2027-02-17",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "mid-february-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-white",
+    "nopal-esports-lol"
+  ],
+  "scheduledDate": "2027-02-17",
+  "date": "2027-02-17",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-white",
+  "teamBId": "nopal-esports-lol",
+  "bestOf": 3,
+  "teamAScore": 1,
+  "teamBScore": 2,
+  "winnerTeamId": "nopal-esports-lol",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-140"
+  ],
+  "relatedPlayerIds": [
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen",
+    "santiago-regio-elizondo",
+    "matias-bolilloconwifi-covarrubias",
+    "gael-ax0l-villasenor",
+    "iker-montemayor",
+    "rodrigo-banqueta-armenta"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_135_140_import/episode_140.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Nopal Esports",
+    "opponentLeague": "NAOC",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "nopal-esports-lol",
+        "provenance": "narrated-canon",
+        "durationMinutes": 26,
+        "kairosKills": 9,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Gnar",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 218,
+            "damageThousands": 14.2
+          },
+          {
+            "playerId": "benjamin-vex-carter",
+            "displayName": "vexemite",
+            "champion": "Vi",
+            "kills": 2,
+            "deaths": 5,
+            "assists": 4,
+            "cs": 162,
+            "damageThousands": 11.3
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Orianna",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 237,
+            "damageThousands": 18.7
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Jinx",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 3,
+            "cs": 256,
+            "damageThousands": 23.4
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Rakan",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 7,
+            "cs": 29,
+            "damageThousands": 4.1
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": "santiago-regio-elizondo",
+            "displayName": "Regio",
+            "champion": "Renekton",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 6,
+            "cs": 235,
+            "damageThousands": 22.1
+          },
+          {
+            "playerId": "matias-bolilloconwifi-covarrubias",
+            "displayName": "bolilloconwifi",
+            "champion": "Viego",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 10,
+            "cs": 191,
+            "damageThousands": 18.4
+          },
+          {
+            "playerId": "gael-ax0l-villasenor",
+            "displayName": "ax0l",
+            "champion": "Akali",
+            "kills": 6,
+            "deaths": 1,
+            "assists": 7,
+            "cs": 251,
+            "damageThousands": 28.6
+          },
+          {
+            "playerId": "iker-montemayor",
+            "displayName": "IKER",
+            "champion": "Kai'Sa",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 263,
+            "damageThousands": 25.7
+          },
+          {
+            "playerId": "rodrigo-banqueta-armenta",
+            "displayName": "banqueta",
+            "champion": "Nautilus",
+            "kills": 1,
+            "deaths": 1,
+            "assists": 16,
+            "cs": 32,
+            "damageThousands": 7.2
+          }
+        ],
+        "opponentKills": 20
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-academy-white",
+        "provenance": "narrated-canon",
+        "durationMinutes": 31,
+        "kairosKills": 21,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Gragas",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 10,
+            "cs": 257,
+            "damageThousands": 23.2
+          },
+          {
+            "playerId": "benjamin-vex-carter",
+            "displayName": "vexemite",
+            "champion": "Sejuani",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 12,
+            "cs": 198,
+            "damageThousands": 16.8
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Taliyah",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 291,
+            "damageThousands": 29.4
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Xayah",
+            "kills": 7,
+            "deaths": 1,
+            "assists": 8,
+            "cs": 324,
+            "damageThousands": 35.7
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Braum",
+            "kills": 1,
+            "deaths": 3,
+            "assists": 17,
+            "cs": 34,
+            "damageThousands": 6.5
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": "santiago-regio-elizondo",
+            "displayName": "Regio",
+            "champion": "Camille",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 264,
+            "damageThousands": 19.8
+          },
+          {
+            "playerId": "matias-bolilloconwifi-covarrubias",
+            "displayName": "bolilloconwifi",
+            "champion": "Wukong",
+            "kills": 3,
+            "deaths": 5,
+            "assists": 5,
+            "cs": 182,
+            "damageThousands": 14.2
+          },
+          {
+            "playerId": "gael-ax0l-villasenor",
+            "displayName": "ax0l",
+            "champion": "Sylas",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 6,
+            "cs": 279,
+            "damageThousands": 23.1
+          },
+          {
+            "playerId": "iker-montemayor",
+            "displayName": "IKER",
+            "champion": "Varus",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 4,
+            "cs": 305,
+            "damageThousands": 26.9
+          },
+          {
+            "playerId": "rodrigo-banqueta-armenta",
+            "displayName": "banqueta",
+            "champion": "Rell",
+            "kills": 0,
+            "deaths": 5,
+            "assists": 9,
+            "cs": 31,
+            "damageThousands": 4.8
+          }
+        ],
+        "opponentKills": 11
+      },
+      {
+        "number": 3,
+        "winnerTeamId": "nopal-esports-lol",
+        "provenance": "narrated-canon",
+        "durationMinutes": 39,
+        "kairosKills": 16,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Ornn",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 8,
+            "cs": 302,
+            "damageThousands": 24.5
+          },
+          {
+            "playerId": "benjamin-vex-carter",
+            "displayName": "vexemite",
+            "champion": "Poppy",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 9,
+            "cs": 229,
+            "damageThousands": 19.8
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Hwei",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 9,
+            "cs": 374,
+            "damageThousands": 38.2
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Ezreal",
+            "kills": 5,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 391,
+            "damageThousands": 42.6
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Bard",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 12,
+            "cs": 43,
+            "damageThousands": 10.1
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": "santiago-regio-elizondo",
+            "displayName": "Regio",
+            "champion": "Kennen",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 10,
+            "cs": 321,
+            "damageThousands": 32.7
+          },
+          {
+            "playerId": "matias-bolilloconwifi-covarrubias",
+            "displayName": "bolilloconwifi",
+            "champion": "Xin Zhao",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 9,
+            "cs": 237,
+            "damageThousands": 24.1
+          },
+          {
+            "playerId": "gael-ax0l-villasenor",
+            "displayName": "ax0l",
+            "champion": "Ahri",
+            "kills": 5,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 362,
+            "damageThousands": 36.4
+          },
+          {
+            "playerId": "iker-montemayor",
+            "displayName": "IKER",
+            "champion": "Aphelios",
+            "kills": 6,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 407,
+            "damageThousands": 46.2
+          },
+          {
+            "playerId": "rodrigo-banqueta-armenta",
+            "displayName": "banqueta",
+            "champion": "Leona",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 15,
+            "cs": 40,
+            "damageThousands": 6.9
+          }
+        ],
+        "opponentKills": 18
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Academy White lost 1-2 to Nopal Esports in the first Kairos scrim against a NAOC organization."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing.",
+    "Fearless Draft: champions used in earlier games of the series cannot be picked again by either team."
+  ]
+}

@@ -66,3 +66,7 @@ Not narrated: Vitality x MIBR and paiN x BC.Game (round 1), every round-3 match,
 ## Update after Episodes 129-134
 
 All 24 group series are recorded. Quarter-finals: Vitality 2-0 Astralis, Falcons 2-1 Spirit, paiN 2-0 Natus Vincere, FURIA 2-1 MOUZ. Semi-finals Vitality x Falcons and paiN x FURIA are unplayed. This replaces the "not narrated" list above.
+
+## Playoff results
+
+Episodes 135 and 137 record the semi-finals (Vitality 2-1 Falcons, FURIA 2-1 paiN Gaming) and the grand final: FURIA 3-1 Vitality on 2027-02-14. KSCERATO was MVP. The event is completed.

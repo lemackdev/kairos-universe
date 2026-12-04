@@ -21,7 +21,8 @@ describe("initial Kairospedia publication", () => {
     ]);
     expect(catalog.teams.map((record) => record.id)).toEqual(manifest.enabledTeams);
     expect(catalog.players).toHaveLength(manifest.enabledPlayers.length);
-    expect(catalog.teams.every(team => team.roster.length === 5)).toBe(true);
+    expect(catalog.teams.every(team => team.roster.filter(entry => entry.isStarter).length === 5)).toBe(true);
+    expect(catalog.teams.flatMap(team => team.roster.filter(entry => !entry.isStarter).map(entry => entry.playerId))).toEqual(["cameron-mold-ruiz"]);
     expect(catalog.players.every(player => player.status.includes("active") || player.status === "signed")).toBe(true);
   });
 

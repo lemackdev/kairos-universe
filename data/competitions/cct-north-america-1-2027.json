@@ -4,15 +4,16 @@
   "continuityId": "kairos-universe",
   "name": "CCT North America #1",
   "gameId": "game-counter-strike",
-  "status": "active",
+  "status": "completed",
   "seasonIds": [],
   "sourceIds": [
     "source-canon-directive-2027-competitive-calendar",
     "source-episodes-115-118",
-    "source-episodes-129-134"
+    "source-episodes-129-134",
+    "source-episodes-135-140"
   ],
   "canonStatus": "confirmed",
-  "overview": "A 2027 Counter-Strike Tier 2 LAN in Austin with sixteen invited teams in four groups of four; the two best of each group reach a single-elimination playoff. The group stage ran from 2027-02-08 to 2027-02-10 and the playoffs began on 2027-02-11, when Kairos Gaming went out in the quarter-final against Ninjas in Pyjamas.",
+  "overview": "A 2027 Counter-Strike Tier 2 LAN in Austin with sixteen invited teams. The MongolZ won the title, beating PARIVISION 3-1 in the grand final on 2027-02-15; Ninjas in Pyjamas and HEROIC finished 3rd-4th, and Kairos Gaming finished 5th-8th with NRG, Fluxo and Wildcard.",
   "format": [
     "16 teams participate",
     "Group stage: 4 groups of 4, drawn at random",
@@ -25,7 +26,9 @@
   "startDate": "2027-02-08",
   "endDate": "2027-02-15",
   "prizePool": "USD 100,000",
-  "participantTeamIds": ["kairos-cs-main"],
+  "participantTeamIds": [
+    "kairos-cs-main"
+  ],
   "rulesetIds": [
     "counter-strike-global-map-pool"
   ],

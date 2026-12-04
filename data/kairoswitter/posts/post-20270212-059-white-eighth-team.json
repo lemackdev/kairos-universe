@@ -1,0 +1,29 @@
+{
+  "id": "post-20270212-059",
+  "slug": "white-eighth-team",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-lol-academy-white",
+  "text": "Seven independent organizations are building a new circuit, and we are the eighth team. Academy White finally has a championship of its own.",
+  "postedAt": "2027-02-12T13:05",
+  "timeZone": "PT",
+  "storyDate": "2027-02-12",
+  "episodeIds": [
+    "episode-135"
+  ],
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-academy-white"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "naoc-2027-split-1",
+    "naoc-2027-split-2"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

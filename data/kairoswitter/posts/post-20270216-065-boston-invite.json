@@ -1,0 +1,28 @@
+{
+  "id": "post-20270216-065",
+  "slug": "boston-invite",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "We're going to Boston. Kairos Gaming has accepted a direct invitation to Elisa Masters Boston, 24 February to 2 March.",
+  "postedAt": "2027-02-16T09:30",
+  "timeZone": "PT",
+  "storyDate": "2027-02-16",
+  "episodeIds": [
+    "episode-139"
+  ],
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "elisa-masters-boston-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

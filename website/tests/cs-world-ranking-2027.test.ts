@@ -12,14 +12,13 @@ describe("Counter-Strike world ranking 2027", () => {
   it("ranks only known external teams, highest points first", () => {
     const ids = new Set(worldState.csExternalRosters.teams.map((team) => team.teamId));
     expect(rows.length).toBe(52);
-    expect(rows.slice(-2).map((row) => row.teamId)).toEqual(["kairos-cs-main", "kairos-cs-academy"]);
-    for (const row of rows.slice(0, 50)) expect(ids.has(row.teamId)).toBe(true);
+    expect([rows[40]!.teamId, rows[51]!.teamId]).toEqual(["kairos-cs-main", "kairos-cs-academy"]);
+    for (const row of rows.filter((entry) => !entry.teamId.startsWith("kairos-"))) expect(ids.has(row.teamId)).toBe(true);
     expect(rows.map((row) => row.position)).toEqual([...rows.map((row) => row.position)].sort((a, b) => a - b));
     expect(rows.map((row) => row.position)).toEqual(Array.from({ length: 52 }, (_, index) => index + 1));
-    expect(rows[0]).toMatchObject({ position: 1, name: "MOUZ" });
-    expect(rows.find((row) => row.name === "The MongolZ")).toMatchObject({ position: 10 });
-    expect(rows.find((row) => row.name === "MIBR")).toMatchObject({ position: 16 });
-    expect(rows.find((row) => row.name === "LAG")).toMatchObject({ position: 50 });
+    expect(rows[0]).toMatchObject({ position: 1, name: "FURIA", previousPosition: 2 });
+    expect(rows.find((row) => row.name === "The MongolZ")).toMatchObject({ position: 6 });
+    expect(rows[40]).toMatchObject({ position: 41, previousPosition: 51 });
   });
 
   it("is registered as a source and a route", () => {

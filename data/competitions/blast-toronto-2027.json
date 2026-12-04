@@ -7,10 +7,11 @@
   "status": "planned",
   "seasonIds": [],
   "sourceIds": [
-    "source-canon-directive-2027-competitive-calendar"
+    "source-canon-directive-2027-competitive-calendar",
+    "source-episodes-135-140"
   ],
   "canonStatus": "confirmed",
-  "overview": "A 2027 Counter-Strike Premier event. No participants, qualification, or results have been confirmed yet.",
+  "overview": "A 2027 Counter-Strike Premier event in Toronto. BLAST published the sixteen teams that accepted invitations on 2027-02-17; Kairos Gaming is not among them. No results are confirmed yet.",
   "format": [
     "16 teams participate",
     "Group stage: 4 groups of 4",

@@ -1,0 +1,110 @@
+{
+  "id": "episode-135",
+  "slug": "episode-135",
+  "episodeNumber": 135,
+  "title": "Um Novo Começo",
+  "historicalTitle": "Um Novo Começo",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-12",
+  "datePrecision": "exact",
+  "publicationOrder": 135,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "cameron-mold-ruiz",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Austin, Texas",
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "emily-chen",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "zaqueri-aphromoo-black",
+    "hai-du-lam",
+    "miles-sable-warren",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen",
+    "tyler-murmur-grant",
+    "owen-kite-hughes",
+    "jacob-xnox-price"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Friday 2027-02-12. The Counter-Strike delegation returns from Austin. Marcus tells the League players that seven independent organizations are forming a new circuit and that Kairos Academy White is its eighth team. Mold aggravates his wrist, is suspended from competitive training and starts learning video editing with June.",
+  "keyEvents": [
+    "7:18 — Flight home from Austin.",
+    "11:46 — NAOC announcement to the fifteen League players; Academy White is the eighth team.",
+    "14:38 — Mold aggravates the right-wrist injury.",
+    "16:17 — Zayn to attend Main sessions while Mold is unavailable; no permanent promotion yet.",
+    "18:42 — Mold edits Austin footage with June; Emily plans to publish part of it after review.",
+    "CCT quarter-finals: PARIVISION 2-1 NRG, HEROIC 2-1 Fluxo. IEM Dallas semi-finals: Vitality 2-1 Falcons, FURIA 2-1 paiN Gaming."
+  ],
+  "consequences": [
+    "Academy White gets its own championship.",
+    "No North American or Brazilian team remains in the CCT."
+  ],
+  "canonIntroduced": [
+    "Seven independent organizations and Kairos Academy White form the North American Open Circuit."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-134"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_135_140_import/episode_135.txt",
+      "locator": "Episódio 135 — Um Novo Começo",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "PARIVISION beat NRG 2-1 and HEROIC beat Fluxo 2-1.",
+    "Vitality and FURIA reached the IEM Dallas final."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

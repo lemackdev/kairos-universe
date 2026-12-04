@@ -267,6 +267,7 @@ export interface CompetitionView {
   sources: SourceView[];
   organizerName: string | null;
   seriesName: string | null;
+  sponsors: Array<{ name: string; role: string }>;
   tier: string | null;
   region: string | null;
   teamsCount: number | null;

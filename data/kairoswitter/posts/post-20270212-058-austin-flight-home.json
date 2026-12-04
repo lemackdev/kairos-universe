@@ -1,0 +1,30 @@
+{
+  "id": "post-20270212-058",
+  "slug": "austin-flight-home",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "milo-velcrodog-radovic",
+  "text": "home. spent the flight helping pick clips and yes, the one where Tarik almost spills his coffee celebrating made it in. in slow motion.",
+  "postedAt": "2027-02-12T10:30",
+  "timeZone": "PT",
+  "storyDate": "2027-02-12",
+  "episodeIds": [
+    "episode-135"
+  ],
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-academy"
+  ],
+  "relatedPlayerIds": [
+    "cameron-mold-ruiz"
+  ],
+  "relatedStaffIds": [
+    "tarik-kairos-cs-academy-head-coach"
+  ],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

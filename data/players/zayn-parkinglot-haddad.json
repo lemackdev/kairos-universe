@@ -22,9 +22,9 @@
   "ageAtCurrentStoryDate": 16,
   "game": "Counter-Strike",
   "role": "Lurker / Rifler",
-  "currentTeam": "kairos-cs-academy",
-  "rosterLevel": "academy",
-  "status": "active-training-pre-debut",
+  "currentTeam": "kairos-cs-main",
+  "rosterLevel": "main",
+  "status": "signed",
   "isCaptain": false,
   "firstAppearance": "episode-073",
   "joinedKairos": "Selected on 2026-11-21",
@@ -49,7 +49,7 @@
   "weaknesses": [],
   "inspirations": [],
   "objectives": [
-    "Develop within the Kairos Academy Green."
+    "Establish himself in the Kairos Gaming five."
   ],
   "insecurities": [],
   "relationships": [
@@ -78,7 +78,11 @@
     "Episode 130 (2027-02-08): Is the registered reserve for the debut against Fluxo and plays no map.",
     "Episode 131 (2027-02-09): Shows a movement of Imperial's that enters the match preparation.",
     "Episode 132 (2027-02-10): Debuts professionally at 16 against BetBoom: 56 kills, 93.4 ADR, and Kairos qualifies.",
-    "Episode 134 (2027-02-11): Keeps the place in the quarter-final, loses to Ninjas in Pyjamas after a solo move in overtime and returns to Academy Green, available for future Main opportunities."
+    "Episode 134 (2027-02-11): Keeps the place in the quarter-final, loses to Ninjas in Pyjamas after a solo move in overtime and returns to Academy Green, available for future Main opportunities.",
+    "Episode 135 (2027-02-12): Takes part in specific Main sessions while Mold is unavailable.",
+    "Episode 136 (2027-02-13): Plays the full M80 scrim from the starter's station.",
+    "Episode 137 (2027-02-14): Permanently promoted to Kairos Gaming as Lurker / Rifler after Mold's ligament tear.",
+    "Episode 139 (2027-02-16): Asks Mold to cut a nervous pre-debut shot from the Austin vlog; Mold removes it."
   ],
   "statistics": {},
   "achievements": [],
@@ -87,10 +91,9 @@
     "His current nickname, p4rkingl0t, is the same nickname restyled with leet-speak spelling."
   ],
   "currentState": [
-    "Active Kairos Academy Green player.",
-    "Training and pre-debut.",
-    "Current role: Lurker / Rifler, assigned episode-091 and reconfirmed as current episode-093.",
-    "Not the team's captain; CS Academy captain remains TBD."
+    "Kairos Gaming starter since 2027-02-14.",
+    "Role: Lurker / Rifler.",
+    "Not the team's captain."
   ],
   "nationalities": [
     "American",
@@ -103,10 +106,10 @@
     "His date of birth is 2010-08-19.",
     "He lives in Irvine, California.",
     "He comes from a Lebanese-American family.",
-    "He is selected for Kairos Academy Green in Episode 73.",
     "His current role is Lurker / Rifler, assigned episode-091 and reconfirmed as current episode-093.",
-    "He is not the team's captain; the CS Academy captaincy remains TBD.",
-    "Zayn made his professional debut on 2027-02-10 against BetBoom as the approved substitute for Mold (Episode 132)."
+    "Zayn made his professional debut on 2027-02-10 against BetBoom as the approved substitute for Mold (Episode 132).",
+    "He is selected for Kairos Academy Green in Episode 73.",
+    "He is permanently promoted to Kairos Gaming on 2027-02-14 (Episode 137)."
   ],
   "unconfirmedDetails": [
     "CS Academy captaincy is TBD.",

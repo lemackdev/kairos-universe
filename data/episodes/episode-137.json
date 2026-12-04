@@ -1,0 +1,130 @@
+{
+  "id": "episode-137",
+  "slug": "episode-137",
+  "episodeNumber": 137,
+  "title": "O Preço de uma Oportunidade",
+  "historicalTitle": "O Preço de uma Oportunidade",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-14",
+  "datePrecision": "exact",
+  "publicationOrder": 137,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "zayn-parkinglot-haddad",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "emily-chen",
+    "marcus-kairos-general-manager",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "zaqueri-aphromoo-black",
+    "hai-du-lam",
+    "miles-sable-warren",
+    "ingrid-hakonsen",
+    "cameron-mold-ruiz",
+    "eirik-rimfrost-hakonsen",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [
+    "ingrid-hakonsen"
+  ],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Sunday 2027-02-14. An MRI shows a complete scapholunate ligament tear and Mold has surgery. Zayn is permanently promoted to Kairos Gaming and Rimfrost joins the Academy Green five. The North American Open Circuit is presented with ESL FACEIT Group, four sponsors and USD 100,000; Academy White enters both splits. FURIA wins IEM Dallas.",
+  "keyEvents": [
+    "8:14 — MRI: complete scapholunate ligament tear; four to six months at first estimate.",
+    "9:42 — Zayn is promoted permanently.",
+    "10:56 — Rimfrost arrives with his mother.",
+    "12:30 — NAOC presentation: ESL FACEIT Group operates; Red Bull, Logitech G, Secretlab and AT&T sponsor; USD 50,000 per split.",
+    "14:18 — Scrims: Main 0-2 Cloud9; White 2-0 Blue.",
+    "17:38 — Mold's surgery is completed without complications.",
+    "19:24 — FURIA beats Vitality 3-1 in the IEM Dallas grand final; KSCERATO is MVP."
+  ],
+  "consequences": [
+    "Kairos Gaming's five changes permanently.",
+    "Academy White is confirmed for both NAOC splits.",
+    "FURIA is IEM Dallas champion."
+  ],
+  "canonIntroduced": [
+    "ESL FACEIT Group operates the NAOC.",
+    "NAOC sponsors and prize distribution."
+  ],
+  "canonChanged": [
+    "Mold moves to substitute; Zayn becomes a starter."
+  ],
+  "continuityDependencies": [
+    "episode-136"
+  ],
+  "continuityNotes": [
+    "The prose places the LCS debut the next morning; by author answer the LCS opens on 2027-02-15 and Kairos debuts on 2027-02-19.",
+    "Mold's substitute listing is by author answer; the prose states he stays contracted and recovering."
+  ],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_135_140_import/episode_137.txt",
+      "locator": "Episódio 137 — O Preço de uma Oportunidade",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Mold had surgery on 2027-02-14.",
+    "FURIA won IEM Dallas 3-1 against Vitality.",
+    "Each NAOC split pays USD 50,000."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

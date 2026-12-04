@@ -38,3 +38,7 @@ The event follows the same page pattern as IEM Dallas 2027 (see IEM_DALLAS_2027_
 ## Update after Episodes 129-134
 
 All 24 group series are recorded. Quarter-finals: The MongolZ 2-0 Wildcard, Ninjas in Pyjamas 2-0 Kairos Gaming; NRG x PARIVISION and HEROIC x Fluxo are unplayed. Kairos Gaming finishes 5th-8th (USD 4,000). Substitution: Zayn for Mold against BetBoom. This replaces the "results are not established" statement above.
+
+## Playoff results
+
+Episodes 135, 136 and 138 record the remaining playoffs: PARIVISION 2-1 NRG, HEROIC 2-1 Fluxo, The MongolZ 2-1 Ninjas in Pyjamas, PARIVISION 2-1 HEROIC, and the grand final The MongolZ 3-1 PARIVISION on 2027-02-15. The event is completed.

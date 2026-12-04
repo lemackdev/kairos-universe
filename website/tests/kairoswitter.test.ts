@@ -26,7 +26,9 @@ describe("Kairoswitter", () => {
     for (const player of catalog.players) {
       const account = accounts.find(entry => entry.key === `player:${player.id}`)!;
       expect(account.displayName).toBe(player.realName);
-      expect(fs.existsSync(path.join(root, "website/public", account.avatarSrc!))).toBe(true);
+      // Rimfrost has no approved portrait yet and falls back to a monogram.
+      if (player.id === "eirik-rimfrost-hakonsen") expect(account.avatarSrc ?? null).toBeNull();
+      else expect(fs.existsSync(path.join(root, "website/public", account.avatarSrc!))).toBe(true);
     }
   });
 

@@ -9,7 +9,7 @@
   "roleId": "role-entry",
   "rosterStatus": "active",
   "isCaptain": false,
-  "isStarter": true,
+  "isStarter": false,
   "joinedDate": "2026-11-16",
   "leftDate": null,
   "datePrecision": "exact",
@@ -18,7 +18,9 @@
   "endReason": null,
   "sourceIds": [
     "source-player-cameron-mold-ruiz",
-    "source-team-kairos-cs-main"
+    "source-team-kairos-cs-main",
+    "source-episodes-135-140",
+    "source-author-directive-2027-02-17-import"
   ],
   "canonStatus": "confirmed"
 }

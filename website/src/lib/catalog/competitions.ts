@@ -5,7 +5,7 @@ import type { CompetitionView, PlayerView, PublicationManifest, SourceView, Team
 const known = (value?: string | null) => value && value !== "TBD" ? value : null;
 
 interface RawOrganizer { id: string; name: string }
-interface RawSeries { id: string; name: string }
+interface RawSeries { id: string; name: string; sponsors?: Array<{ name: string; role: string }> }
 interface RawRuleset { id: string; maps?: string[] }
 interface RawStage { id: string; competitionId: string; name: string; mode?: string; location?: string | null; roundRobin?: string; startDate?: string; endDate?: string; bestOf?: number; draftRule?: string; teamsCount?: number; advancingTeams?: number }
 
@@ -64,6 +64,7 @@ export function buildCompetitionViews(
       participants, results,
       organizerName: organizerRecord?.name ?? null,
       seriesName: seriesRecord?.name ?? null,
+      sponsors: seriesRecord?.sponsors ?? [],
       tier: known(record.tier ?? null),
       region: known(record.region ?? null),
       teamsCount: typeof record.teamsCount === "number" ? record.teamsCount : null,

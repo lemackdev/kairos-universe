@@ -1,0 +1,23 @@
+{
+  "id": "zayn-parkinglot-haddad-kairos-cs-main",
+  "slug": "zayn-parkinglot-haddad-kairos-cs-main",
+  "continuityId": "kairos-universe",
+  "playerId": "zayn-parkinglot-haddad",
+  "organizationId": "kairos-esports",
+  "teamId": "kairos-cs-main",
+  "gameId": "game-counter-strike",
+  "roleId": "role-lurker-rifler",
+  "rosterStatus": "active",
+  "isCaptain": false,
+  "isStarter": true,
+  "joinedDate": "2027-02-14",
+  "leftDate": null,
+  "datePrecision": "exact",
+  "announcementDate": "2027-02-14",
+  "effectiveDate": "2027-02-14",
+  "endReason": null,
+  "sourceIds": [
+    "source-episodes-135-140"
+  ],
+  "canonStatus": "confirmed"
+}

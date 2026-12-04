@@ -1,0 +1,117 @@
+{
+  "id": "episode-138",
+  "slug": "episode-138",
+  "episodeNumber": 138,
+  "title": "A Semana que Importa",
+  "historicalTitle": "A Semana que Importa",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-15",
+  "datePrecision": "exact",
+  "publicationOrder": 138,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "cameron-mold-ruiz",
+  "divisions": [
+    "League of Legends",
+    "Counter-Strike"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "emily-chen",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "zaqueri-aphromoo-black",
+    "hai-du-lam",
+    "miles-sable-warren",
+    "wildturtle-kairos-adc-mentor",
+    "goldenglue-kairos-mid-mentor",
+    "darshan-kairos-top-mentor",
+    "cameron-mold-ruiz",
+    "eirik-rimfrost-hakonsen",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "tyler-murmur-grant",
+    "owen-kite-hughes",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Monday 2027-02-15. The LCS season officially opens, with the first LCS and NACL series on Friday. Mold comes home from hospital. Rimfrost trains with Academy Green for the first time. Kairos Main beats LYON 2-0, The MongolZ beat PARIVISION 3-1 in the CCT final, and an improvised ping-pong tournament closes the night.",
+  "keyEvents": [
+    "8:52 — Mold is discharged and returns to campus.",
+    "10:14 — Rimfrost's first training with Academy Green.",
+    "12:40 — Academy calendar: Blue opens against Complexity; the NAOC starts on the first weekend of April.",
+    "14:08 — Scrim: Kairos Gaming 2-0 LYON.",
+    "16:35 — Adrian and Arthur discuss a community garden.",
+    "18:12 — The MongolZ win CCT North America #1 3-1 against PARIVISION.",
+    "20:48 — Ping-pong doubles: Aphromoo and Luma win."
+  ],
+  "consequences": [
+    "The MongolZ are CCT North America #1 champions.",
+    "Sable plans NAOC scrims with Nopal Esports and Rainfield Collective."
+  ],
+  "canonIntroduced": [
+    "Kairos debuts in the LCS on Friday 2027-02-19 against Cloud9."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-137"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_135_140_import/episode_138.txt",
+      "locator": "Episódio 138 — A Semana que Importa",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "The MongolZ beat PARIVISION 3-1."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

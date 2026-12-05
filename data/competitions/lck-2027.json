@@ -9,13 +9,15 @@
   "sourceIds": [
     "source-canon-directive-2027-competitive-calendar",
     "source-canon-directive-2027-league-regional-restructuring",
-    "source-canon-directive-2027-league-import-ban-and-calendar-revision"
+    "source-canon-directive-2027-league-import-ban-and-calendar-revision",
+    "source-author-directive-double-round-robin-2027"
   ],
   "canonStatus": "confirmed",
-  "overview": "The 2027 LCK season brings eight Korean teams together in Seoul. They play a best-of-three single round robin, meeting each opponent once before the top six advance to playoffs and compete for the regional championship.",
+  "overview": "The 2027 LCK season brings eight Korean teams together in Seoul. They play a best-of-three double round robin, meeting each opponent twice at two series a week, before the top six advance to playoffs and compete for the regional championship.",
   "format": [
     "8 teams participate",
-    "Single Round Robin",
+    "Double Round Robin",
+    "14 series per team, two each match week",
     "All matches are best of three",
     "Top six teams advance to Playoffs"
   ],

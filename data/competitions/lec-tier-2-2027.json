@@ -8,13 +8,15 @@
   "seasonIds": [],
   "sourceIds": [
     "source-canon-directive-2027-competitive-calendar",
-    "source-canon-directive-2027-league-tier-2-ecosystems"
+    "source-canon-directive-2027-league-tier-2-ecosystems",
+    "source-author-directive-double-round-robin-2027"
   ],
   "canonStatus": "confirmed",
-  "overview": "EMEA Masters is the eight-team Tier 2 competition for Europe's League of Legends ecosystem, held in Cologne. Teams face each other once in best-of-three matches during the single round robin, and the top six advance to playoffs.",
+  "overview": "EMEA Masters is the eight-team Tier 2 competition for Europe's League of Legends ecosystem, held in Cologne. Teams face each other twice in best-of-three matches during the double round robin, playing two series a week, and the top six advance to playoffs.",
   "format": [
     "8 teams participate",
-    "Single Round Robin",
+    "Double Round Robin",
+    "14 series per team, two each match week",
     "All matches are best of three",
     "Top six teams advance to Playoffs"
   ],

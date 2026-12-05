@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation";
 import { orgEmblem } from "@/components/OrgLogo";
-import { roundRobinRounds } from "@/lib/leagueSchedule";
-import { formatWindow, OPEN_CIRCUIT_SERIES, roundWeekends } from "@/lib/openCircuit";
+import { formatDate } from "@/lib/formatting/date";
+import { doubleRoundRobinRounds } from "@/lib/leagueSchedule";
+import { OPEN_CIRCUIT_SERIES, roundWeekends } from "@/lib/openCircuit";
 import { TournamentArticle } from "@/components/articles/TournamentArticle";
 import { getCatalog } from "@/lib/canon/server";
 import { csExternalTeams, csOrganizationSlugOf, csRankingRows, csRoleOf, fieldCaptionFor, findTier2Team, groupStageFor, groupStandings, playoffsFor, nationalitiesOf, regionCodeOfLeague, regionalCompetitionSlugs, regionalFieldFor, rosterLeague, rosterSets } from "@/lib/external/worldState2027";
@@ -105,7 +106,7 @@ export default async function TournamentPage({ params }: { params: Promise<{ slu
     });
     const teams = circuitField.map((team) => ({ key: team.key, name: team.name, href: team.href, logo: team.logo }));
     return <TournamentArticle tournament={tournament} regionalField2027={circuitField} fieldCaption="Participants (2027)"
-      leagueResults={{ teams, weeks: [], undatedRounds: roundRobinRounds(teams.map(({ key, name }) => ({ key, name }))), roundLabels: roundWeekends(tournament).map(formatWindow) }}
+      leagueResults={{ teams, weeks: [], undatedRounds: doubleRoundRobinRounds(teams.map(({ key, name }) => ({ key, name }))), roundLabels: roundWeekends(tournament).flatMap((weekend) => [formatDate(weekend.start)!, formatDate(weekend.end)!]) }}
       logo={competitionLogo(slug, tournament.name)} />;
   }
   const isLeague = slug in regionalCompetitionSlugs;

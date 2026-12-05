@@ -1,5 +1,5 @@
-// Deterministic regular-season schedule for single round-robin leagues.
-// Matches are best-of-three and played Friday, Saturday and Sunday.
+// Deterministic regular-season schedule for double round-robin leagues.
+// Each match week holds two rounds, so every team plays twice. Matches are best-of-three, Friday to Sunday.
 // No results exist yet, so every series is unplayed and every record is 0-0.
 
 export interface ScheduleTeam { key: string; name: string }
@@ -32,6 +32,32 @@ export function roundRobinRounds(teams: ScheduleTeam[]): ScheduledMatch[][] {
   return rounds;
 }
 
+// Every pair twice: the second half repeats the first with the sides swapped.
+export function doubleRoundRobinRounds(teams: ScheduleTeam[]): ScheduledMatch[][] {
+  const first = roundRobinRounds(teams);
+  return [...first, ...first.map((matches) => matches.map(({ home, away }) => ({ home: away, away: home })))];
+}
+
+// Spreads a week's matches over the days, earliest first, without a team playing twice on one day.
+function assignDays(matches: ScheduledMatch[], capacity: number[]): ScheduledMatch[][] {
+  const days: ScheduledMatch[][] = capacity.map(() => []);
+  const busy = (day: ScheduledMatch[], match: ScheduledMatch) => day.some((other) =>
+    [other.home.key, other.away.key].some((key) => key === match.home.key || key === match.away.key));
+  const place = (index: number): boolean => {
+    if (index === matches.length) return true;
+    const match = matches[index]!;
+    return days.some((day, dayIndex) => {
+      if (day.length >= capacity[dayIndex]! || busy(day, match)) return false;
+      day.push(match);
+      if (place(index + 1)) return true;
+      day.pop();
+      return false;
+    });
+  };
+  if (!place(0)) throw new Error("League week cannot be scheduled over the available days");
+  return days;
+}
+
 // Friday-Sunday weekends in [start, end]; weekends overlapping a blackout range are dropped.
 function openWeekends(start: string, end: string, blackouts: DateRange[]): number[] {
   const first = parse(start);
@@ -49,24 +75,21 @@ function openWeekends(start: string, end: string, blackouts: DateRange[]): numbe
 const PLAYOFF_WEEKENDS = 3;
 
 export function buildLeagueSchedule(teams: ScheduleTeam[], startDate: string, endDate: string, blackouts: DateRange[] = []): ScheduleWeek[] {
-  const rounds = roundRobinRounds(teams);
+  const rounds = doubleRoundRobinRounds(teams);
+  const matchWeeks = Array.from({ length: rounds.length / 2 }, (_, index) => [...rounds[index * 2]!, ...rounds[index * 2 + 1]!]);
   const weekends = openWeekends(startDate, endDate, blackouts);
-  const usable = weekends.slice(0, Math.max(rounds.length, weekends.length - PLAYOFF_WEEKENDS));
-  const picks = rounds.map((_, index) => {
-    const position = rounds.length === 1 ? 0 : Math.round((index * (usable.length - 1)) / (rounds.length - 1));
+  const usable = weekends.slice(0, Math.max(matchWeeks.length, weekends.length - PLAYOFF_WEEKENDS));
+  const picks = matchWeeks.map((_, index) => {
+    const position = matchWeeks.length === 1 ? 0 : Math.round((index * (usable.length - 1)) / (matchWeeks.length - 1));
     return usable[position]!;
   });
-  return rounds.map((matches, index) => {
+  return matchWeeks.map((matches, index) => {
     const friday = picks[index]!;
-    const perDay = [Math.ceil(matches.length / 4), Math.ceil(matches.length / 2), 0];
-    perDay[2] = matches.length - perDay[0]! - perDay[1]!;
+    const perDay = Math.ceil(matches.length / 3);
+    const assigned = assignDays(matches, [perDay, perDay, matches.length - perDay * 2]);
     const weekdays = ["Fri", "Sat", "Sun"] as const;
-    let cursor = 0;
-    const days = weekdays.map((weekday, dayIndex) => {
-      const slice = matches.slice(cursor, cursor + perDay[dayIndex]!);
-      cursor += perDay[dayIndex]!;
-      return { date: iso(friday + dayIndex * DAY_MS), weekday, matches: slice };
-    }).filter((day) => day.matches.length);
+    const days = weekdays.map((weekday, dayIndex) => ({ date: iso(friday + dayIndex * DAY_MS), weekday, matches: assigned[dayIndex]! }))
+      .filter((day) => day.matches.length);
     return { number: index + 1, start: iso(friday), end: iso(friday + 2 * DAY_MS), days };
   });
 }

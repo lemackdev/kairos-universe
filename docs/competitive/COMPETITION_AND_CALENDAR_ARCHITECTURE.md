@@ -161,7 +161,7 @@ publication manifest publishes the teams into `catalog.openCircuit`, so the
 Kairos publication scope is unchanged. Stages hold the format (mode,
 location, round robin, best-of, draft rule, advancing teams). Split pages use the
 regional-league layout (participant grid, standings, head-to-head and
-schedule); zero standings and weekly round robin rounds are derived at render
+schedule); zero standings and double round robin rounds are derived at render
 time from the participant list; match records are created only when a series is played.
 Players with a confirmed age and unknown birth date use `referenceAge` and
 `birthPlace`; no birth date is derived.

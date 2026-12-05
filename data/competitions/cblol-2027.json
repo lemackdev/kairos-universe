@@ -9,13 +9,15 @@
   "sourceIds": [
     "source-canon-directive-2027-competitive-calendar",
     "source-canon-directive-2027-league-regional-restructuring",
-    "source-canon-directive-2027-league-import-ban-and-calendar-revision"
+    "source-canon-directive-2027-league-import-ban-and-calendar-revision",
+    "source-author-directive-double-round-robin-2027"
   ],
   "canonStatus": "confirmed",
-  "overview": "The 2027 CBLOL season brings Brazil's eight top-flight teams together in São Paulo. each team faces every other team once in a best-of-three round robin, with the top six moving on to the playoffs and the title race.",
+  "overview": "The 2027 CBLOL season brings Brazil's eight top-flight teams together in São Paulo. Each team faces every other team twice in a best-of-three double round robin, playing two series a week, with the top six moving on to the playoffs and the title race.",
   "format": [
     "8 teams participate",
-    "Single Round Robin",
+    "Double Round Robin",
+    "14 series per team, two each match week",
     "All matches are best of three",
     "Top six teams advance to Playoffs"
   ],

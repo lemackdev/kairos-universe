@@ -1,0 +1,16 @@
+{
+  "id": "source-author-directive-double-round-robin-2027",
+  "slug": "source-author-directive-double-round-robin-2027",
+  "continuityId": "kairos-universe",
+  "sourceType": "canon-document",
+  "title": "Author directive: League of Legends double round robin",
+  "path": "docs/canon/LOL_DOUBLE_ROUND_ROBIN_2027.md",
+  "locator": "Directive",
+  "publicLabel": "Kairos Universe canon directive: League of Legends double round robin",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "notes": [
+    "Every League of Legends championship with a single round robin becomes a double round robin.",
+    "Every team plays twice a week."
+  ]
+}

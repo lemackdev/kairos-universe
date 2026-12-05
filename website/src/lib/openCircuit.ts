@@ -24,7 +24,7 @@ function stageWindow(competition: CompetitionView, mode: "online" | "lan"): Date
 
 const addDays = (iso: string, days: number) => new Date(Date.parse(`${iso}T00:00:00Z`) + days * 86_400_000).toISOString().slice(0, 10);
 
-/** One round on each weekend of the online regular season, Saturday to Sunday. */
+/** Saturday-Sunday weekends of the online regular season, one round on each day. */
 export function roundWeekends(competition: CompetitionView): DateWindow[] {
   const regular = stageWindow(competition, "online");
   if (!regular) return [];
@@ -37,7 +37,7 @@ export function formatWindow(window: DateWindow | null): string {
   return window ? `${formatDate(window.start)} \u2013 ${formatDate(window.end)}` : "Date TBD";
 }
 
-/** Single round robin as unordered pairings: n * (n - 1) / 2 series. */
+/** Unordered pairings: n * (n - 1) / 2, each played twice in the double round robin. */
 export function roundRobinPairings<T>(teams: T[]): Array<[T, T]> {
   return teams.flatMap((team, index) => teams.slice(index + 1).map((opponent): [T, T] => [team, opponent]));
 }

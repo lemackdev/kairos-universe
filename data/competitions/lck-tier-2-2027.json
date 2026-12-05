@@ -8,13 +8,15 @@
   "seasonIds": [],
   "sourceIds": [
     "source-canon-directive-2027-competitive-calendar",
-    "source-canon-directive-2027-league-tier-2-ecosystems"
+    "source-canon-directive-2027-league-tier-2-ecosystems",
+    "source-author-directive-double-round-robin-2027"
   ],
   "canonStatus": "confirmed",
-  "overview": "LCK Challengers is Korea's eight-team Tier 2 competition, based in Seoul. Teams meet each opponent once in a best-of-three single round robin, with the top six qualifying for playoffs.",
+  "overview": "LCK Challengers is Korea's eight-team Tier 2 competition, based in Seoul. Teams meet each opponent twice in a best-of-three double round robin, playing two series a week, with the top six qualifying for playoffs.",
   "format": [
     "8 teams participate",
-    "Single Round Robin",
+    "Double Round Robin",
+    "14 series per team, two each match week",
     "All matches are best of three",
     "Top six teams advance to Playoffs"
   ],

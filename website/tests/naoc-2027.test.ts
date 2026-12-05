@@ -99,7 +99,7 @@ describe("North American Open Circuit 2027", () => {
       expect([split.results, split.awards, split.prizes.length]).toEqual([[], [], 5]);
       expect(split.sponsors.map((sponsor) => sponsor.name)).toEqual(["Red Bull", "Logitech G", "Secretlab", "AT&T"]);
       const [regular, playoffs] = split.stages;
-      expect([regular!.mode, regular!.roundRobin, regular!.bestOf, regular!.draftRule, regular!.advancingTeams]).toEqual(["online", "single", 3, "Fearless Draft", 6]);
+      expect([regular!.mode, regular!.roundRobin, regular!.bestOf, regular!.draftRule, regular!.advancingTeams]).toEqual(["online", "double", 3, "Fearless Draft", 6]);
       expect([playoffs!.mode, playoffs!.teamsCount]).toEqual(["lan", 6]);
       const pairings = roundRobinPairings(split.participants.map((team) => team.id));
       expect(new Set(pairings.map((pair) => [...pair].sort().join("/"))).size).toBe(28);
@@ -140,11 +140,11 @@ describe("North American Open Circuit 2027", () => {
     for (const split of openCircuitSplits(catalog)) {
       const html = await render(CompetitionPage, split.slug);
       expect(html).toContain('src="/branding/competitions/naoc-2027.png"');
-      for (const text of ["Regular season standings", "Head to head", "Match schedule", "Show Rosters", "Round 7", "Not started"]) expect(html).toContain(text);
+      for (const text of ["Regular season standings", "Head to head", "Match schedule", "Show Rosters", "Round 14", "Not started"]) expect(html).toContain(text);
       expect(html).toContain(split.splitNumber === 1 ? "15-05-2027" : "18-09-2027");
       expect(html).not.toContain("Date TBD");
-      expect(html).not.toContain("Round 8");
-      expect(html.match(/>Bo3</g)).toHaveLength(28);
+      expect(html).not.toContain("Round 15");
+      expect(html.match(/>Bo3</g)).toHaveLength(56);
       expect(html).toContain("ESL FACEIT Group");
       expect(html).toContain("Secretlab");
       expect(html).toContain("Fearless Draft");

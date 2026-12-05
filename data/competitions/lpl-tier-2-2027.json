@@ -8,13 +8,15 @@
   "seasonIds": [],
   "sourceIds": [
     "source-canon-directive-2027-competitive-calendar",
-    "source-canon-directive-2027-nacl-ldl-tier-2-formalization"
+    "source-canon-directive-2027-nacl-ldl-tier-2-formalization",
+    "source-author-directive-double-round-robin-2027"
   ],
   "canonStatus": "confirmed",
-  "overview": "The 2027 LDL is China's eight-team Tier 2 League of Legends competition, played in Shanghai. Its single round robin features best-of-three series, with the top six teams earning places in playoffs.",
+  "overview": "The 2027 LDL is China's eight-team Tier 2 League of Legends competition, played in Shanghai. Its double round robin features best-of-three series, two a week for every team, with the top six teams earning places in playoffs.",
   "format": [
     "8 teams participate",
-    "Single Round Robin",
+    "Double Round Robin",
+    "14 series per team, two each match week",
     "All matches are best of three",
     "Top six teams advance to Playoffs"
   ],

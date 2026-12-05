@@ -9,13 +9,15 @@
   "sourceIds": [
     "source-canon-directive-2027-competitive-calendar",
     "source-canon-directive-2027-league-regional-restructuring",
-    "source-canon-directive-2027-league-import-ban-and-calendar-revision"
+    "source-canon-directive-2027-league-import-ban-and-calendar-revision",
+    "source-author-directive-double-round-robin-2027"
   ],
   "canonStatus": "confirmed",
-  "overview": "Eight teams contest the 2027 LCP season in Hong Kong, representing the Pacific region's top level of League of Legends. A best-of-three single round robin determines the standings, and the top six teams continue to playoffs.",
+  "overview": "Eight teams contest the 2027 LCP season in Hong Kong, representing the Pacific region's top level of League of Legends. A best-of-three double round robin, with two series a week for every team, determines the standings, and the top six teams continue to playoffs.",
   "format": [
     "8 teams participate",
-    "Single Round Robin",
+    "Double Round Robin",
+    "14 series per team, two each match week",
     "All matches are best of three",
     "Top six teams advance to Playoffs"
   ],

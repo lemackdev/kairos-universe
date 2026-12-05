@@ -1,5 +1,9 @@
 # Canon Changelog
 
+## 0.38.0 - League of Legends double round robin
+
+- Author directive, not an episode: all 12 regional League of Legends leagues and both NAOC splits change from single to double round robin (14 series per team, two a week); see LOL_DOUBLE_ROUND_ROBIN_2027.md. Season dates and the narrative date are unchanged.
+
 ## 0.37.0 - Episodes 135-140
 
 - Canonized Episodes 135-140 (2027-02-12 to 2027-02-17); see EPISODES_135_140_IMPORT.md.

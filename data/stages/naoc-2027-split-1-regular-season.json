@@ -8,12 +8,13 @@
   "stageType": "stage",
   "status": "planned",
   "sourceIds": [
-    "source-canon-directive-naoc-2027"
+    "source-canon-directive-naoc-2027",
+    "source-author-directive-double-round-robin-2027"
   ],
   "canonStatus": "confirmed",
   "mode": "online",
   "location": null,
-  "roundRobin": "single",
+  "roundRobin": "double",
   "bestOf": 3,
   "draftRule": "Fearless Draft",
   "teamsCount": 8,

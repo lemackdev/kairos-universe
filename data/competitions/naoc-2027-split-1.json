@@ -11,18 +11,19 @@
   "splitNumber": 1,
   "sourceIds": [
     "source-canon-directive-naoc-2027",
-    "source-episodes-135-140"
+    "source-episodes-135-140",
+    "source-author-directive-double-round-robin-2027"
   ],
   "canonStatus": "confirmed",
-  "overview": "Split 1 of the 2027 North American Open Circuit, a Tier 3 League of Legends circuit with eight teams. The regular season is played online; the playoffs are an offline LAN in New York City, New York, United States. It is operated by ESL FACEIT Group, with Red Bull, Logitech G, Secretlab and AT&T as official sponsors.",
+  "overview": "Split 1 of the 2027 North American Open Circuit, a Tier 3 League of Legends circuit with eight teams. The regular season is an online double round robin; the playoffs are an offline LAN in New York City, New York, United States. It is operated by ESL FACEIT Group, with Red Bull, Logitech G, Secretlab and AT&T as official sponsors.",
   "format": [
     "8 teams, 40 starters",
-    "Online regular season: single round robin",
-    "7 series per team, 28 series per split",
+    "Online regular season: double round robin",
+    "14 series per team, 56 series per split",
     "All series are best of three with Fearless Draft",
     "Top six teams advance to playoffs",
     "Offline LAN playoffs in New York City, New York, United States",
-    "Regular season: 03-04-2027 to 16-05-2027, one round each weekend",
+    "Regular season: 03-04-2027 to 16-05-2027, two rounds each weekend",
     "Playoffs: 11-06-2027 to 13-06-2027",
     "Playoff bracket, seeding, elimination format and venue: TBD"
   ],

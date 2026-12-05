@@ -12,7 +12,7 @@ const headquartersOf = (organization: OrganizationView) => organization.headquar
   ? [organization.headquarters.city, organization.headquarters.region, organization.headquarters.country].join(", ")
   : "TBD";
 
-/** Both splits with the team's seven opponents; the matchup order within each window is not confirmed. */
+/** Both splits with the team's seven opponents, two series each; the matchup order within each window is not confirmed. */
 export function OpenCircuitSchedule({ catalog, teamId }: { catalog: KairospediaCatalog; teamId: string }) {
   const splits = openCircuitSplits(catalog).filter((split) => split.participants.some((team) => team.id === teamId));
   if (!splits.length) return null;
@@ -23,7 +23,7 @@ export function OpenCircuitSchedule({ catalog, teamId }: { catalog: KairospediaC
         .flatMap(([a, b]) => a.id === teamId ? [b] : b.id === teamId ? [a] : []);
       return <WikiTable key={split.id} caption={`Split ${split.splitNumber}: planned regular season, not started (playoffs in ${stageSummary(split).playoffCity})`}
         columns={["Opponent", "Format", "Window"]} empty="No planned series." rows={opponents.map((opponent) => ({ key: opponent.id, cells: [
-          <ArticleLink key="team" href={`/wiki/teams/${opponent.slug}`}>{opponent.name}</ArticleLink>, "Bo3, online", formatWindow(stageSummary(split).regular),
+          <ArticleLink key="team" href={`/wiki/teams/${opponent.slug}`}>{opponent.name}</ArticleLink>, "2 × Bo3, online", formatWindow(stageSummary(split).regular),
         ] }))} />;
     })}
     <p>{splits.map((split) => <span key={split.id}><Link href={`/wiki/competitions/${split.slug}`}>{split.name}</Link>{" "}</span>)}</p>

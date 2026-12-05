@@ -8,13 +8,15 @@
   "seasonIds": [],
   "sourceIds": [
     "source-canon-directive-2027-competitive-calendar",
-    "source-canon-directive-2027-league-tier-2-ecosystems"
+    "source-canon-directive-2027-league-tier-2-ecosystems",
+    "source-author-directive-double-round-robin-2027"
   ],
   "canonStatus": "confirmed",
-  "overview": "Circuito Desafiante is Brazil's eight-team Tier 2 League of Legends competition, played in São Paulo. The single round robin gives every team two matches against each opponent, with all series contested as best-of-threes. The top six advance to playoffs.",
+  "overview": "Circuito Desafiante is Brazil's eight-team Tier 2 League of Legends competition, played in São Paulo. The double round robin gives every team two matches against each opponent and two series a week, with all series contested as best-of-threes. The top six advance to playoffs.",
   "format": [
     "8 teams participate",
-    "Single Round Robin",
+    "Double Round Robin",
+    "14 series per team, two each match week",
     "All matches are best of three",
     "Top six teams advance to Playoffs"
   ],

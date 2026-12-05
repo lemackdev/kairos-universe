@@ -8,13 +8,15 @@
   "seasonIds": [],
   "sourceIds": [
     "source-canon-directive-2027-competitive-calendar",
-    "source-canon-directive-2027-league-tier-2-ecosystems"
+    "source-canon-directive-2027-league-tier-2-ecosystems",
+    "source-author-directive-double-round-robin-2027"
   ],
   "canonStatus": "confirmed",
-  "overview": "LCP Challengers gathers eight teams in Hong Kong for the Pacific region's Tier 2 League of Legends season. Each team plays one best-of-three series against every other team in the single round robin, and the top six advance to playoffs.",
+  "overview": "LCP Challengers gathers eight teams in Hong Kong for the Pacific region's Tier 2 League of Legends season. Each team plays two best-of-three series against every other team in the double round robin, two a week, and the top six advance to playoffs.",
   "format": [
     "8 teams participate",
-    "Single Round Robin",
+    "Double Round Robin",
+    "14 series per team, two each match week",
     "All matches are best of three",
     "Top six teams advance to Playoffs"
   ],

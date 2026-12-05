@@ -9,13 +9,15 @@
   "sourceIds": [
     "source-canon-directive-2027-competitive-calendar",
     "source-canon-directive-2027-league-regional-restructuring",
-    "source-canon-directive-2027-league-import-ban-and-calendar-revision"
+    "source-canon-directive-2027-league-import-ban-and-calendar-revision",
+    "source-author-directive-double-round-robin-2027"
   ],
   "canonStatus": "confirmed",
-  "overview": "Eight teams meet in Cologne for the 2027 LEC season, EMEA's top-level League of Legends competition. The season's single round robin is played entirely in best-of-three series, with the top six teams qualifying for playoffs.",
+  "overview": "Eight teams meet in Cologne for the 2027 LEC season, EMEA's top-level League of Legends competition. The season's double round robin is played entirely in best-of-three series, two a week for every team, with the top six teams qualifying for playoffs.",
   "format": [
     "8 teams participate",
-    "Single Round Robin",
+    "Double Round Robin",
+    "14 series per team, two each match week",
     "All matches are best of three",
     "Top six teams advance to Playoffs"
   ],

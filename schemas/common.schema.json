@@ -88,6 +88,7 @@
       "enum": [
         "Counter-Strike",
         "League of Legends",
+        "Rocket League",
         "TBD"
       ],
       "description": "A game currently represented in shared game data."
@@ -103,7 +104,8 @@
         "Entry",
         "Entry Rifler",
         "Anchor / Support Rifler",
-        "Lurker / Rifler", "Flex Rifler",
+        "Lurker / Rifler",
+        "Flex Rifler",
         "Founder and CEO",
         "General Manager",
         "Head Coach",

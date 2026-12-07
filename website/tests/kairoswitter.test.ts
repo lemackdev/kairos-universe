@@ -26,15 +26,13 @@ describe("Kairoswitter", () => {
     for (const player of catalog.players) {
       const account = accounts.find(entry => entry.key === `player:${player.id}`)!;
       expect(account.displayName).toBe(player.realName);
-      // Rimfrost has no approved portrait yet and falls back to a monogram.
-      if (player.id === "eirik-rimfrost-hakonsen") expect(account.avatarSrc ?? null).toBeNull();
-      else expect(fs.existsSync(path.join(root, "website/public", account.avatarSrc!))).toBe(true);
+      expect(fs.existsSync(path.join(root, "website/public", account.avatarSrc!))).toBe(true);
     }
   });
 
   it("keeps the images the posts ask for accessible and shows only the ones that exist", () => {
     const requested = readRawPosts().filter(post => post.media);
-    expect(requested).toHaveLength(38);
+    expect(requested).toHaveLength(43);
     for (const post of requested) expect(post.media!.alt.trim().length).toBeGreaterThan(0);
     const shown = catalog.kairoswitter!.posts.filter(post => post.media);
     for (const post of shown) expect(fs.existsSync(path.join(root, "website/public", post.media!.src))).toBe(true);

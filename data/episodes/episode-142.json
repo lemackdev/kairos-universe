@@ -1,0 +1,130 @@
+{
+  "id": "episode-142",
+  "slug": "episode-142",
+  "episodeNumber": 142,
+  "title": "Finalmente, o Palco",
+  "historicalTitle": "Finalmente, o Palco",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-19",
+  "datePrecision": "exact",
+  "publicationOrder": 142,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "daniel-moss-reyes",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California",
+    "LCS and NACL arena, Los Angeles"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "emily-chen",
+    "marcus-kairos-general-manager",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "zaqueri-aphromoo-black",
+    "hai-du-lam",
+    "miles-sable-warren",
+    "thinkcard-kairos-strategic-coach",
+    "wildturtle-kairos-adc-mentor",
+    "goldenglue-kairos-mid-mentor",
+    "xmithie-kairos-jungle-mentor",
+    "darshan-kairos-top-mentor",
+    "alex-xpecial-chu",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Friday 2027-02-19. Kairos Gaming debuts in the LCS and beats Cloud9 2-1 with Kled, Swain, Draven and later Heimerdinger; Moss's mother and Adrian watch from the stands. Academy Blue loses its NACL opener 0-2 to Complexity. Main beats Academy Green 2-0 in a Counter-Strike scrim and Zayn is invited to help build the Boston strategy.",
+  "keyEvents": [
+    "9:20 — Scrim: Main 2-0 Academy Green (Cobblestone 13-4, Inferno 13-9).",
+    "13:05 — LCS: Kairos Gaming 2-1 Cloud9 (28, 23 and 36 minutes). First official League series in Kairos history.",
+    "15:38 — NACL: Academy Blue 0-2 Complexity; Cody Sun praises Murmur's game 2.",
+    "18:27 — Group photo of the three League teams at the main stage.",
+    "19:46 — Luk gives Zayn access to the Boston analysis material.",
+    "21:15 — Adrian has a photo of Main celebrating the debut win printed for the Black Room corridor."
+  ],
+  "consequences": [
+    "Kairos leads the LCS 1-0 after the first night; Blue is 0-1 in the NACL.",
+    "Both teams play again on Saturday (Shopify Rebellion, CLG)."
+  ],
+  "canonIntroduced": [
+    "First official LCS and NACL series of Kairos.",
+    "Zayn joins Boston strategy preparation."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-141"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_141_145_import/episode_142.txt",
+      "locator": "Episódio 142 — Finalmente, o Palco",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Kairos Gaming 2-1 Cloud9: game 1 won in 28 minutes (18-8), game 2 lost in 23 (7-21), game 3 won in 36 (16-12).",
+    "Kairos Academy Blue 0-2 Complexity: 25 minutes (8-18) and 35 minutes (14-17).",
+    "The Counter-Strike scrim ended Main 2-0 Academy Green; Rimfrost had a three-kill round in Inferno."
+  ],
+  "unconfirmedDetails": [
+    "BLAST Toronto round-2 group results and the other week-1 results are in the competition records."
+  ],
+  "notes": []
+}

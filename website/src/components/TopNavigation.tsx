@@ -4,6 +4,7 @@ import Image from "next/image";
 import type { SearchRecord } from "@/types/catalog";
 import { NavMenu } from "./NavMenu";
 import { NavSearch } from "./NavSearch";
+import { asterionUrl } from "@/lib/links";
 
 const links = [
   ["Teams", "/wiki/teams"],
@@ -15,13 +16,15 @@ const links = [
 ] as const;
 
 // Secondary pages live behind "More" on a wide bar and in the hamburger panel on small screens.
-const moreLinks = [
+const baseMoreLinks = [
   ["Organizations", "/wiki/organizations"],
   ["Matches", "/wiki/matches"],
   ["Transfers", "/wiki/transfers"],
   ["Publications", "/wiki/publications"],
   ["Campus", "/wiki/campus"],
 ] as const;
+
+const moreLinks: ReadonlyArray<readonly [string, string]> = [...baseMoreLinks, ["Asterion", asterionUrl("/")] as const];
 
 export function TopNavigation({ searchRecords }: { searchRecords: SearchRecord[] }) {
   return (

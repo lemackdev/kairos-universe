@@ -1,0 +1,232 @@
+{
+  "id": "match-cs-external-main-wildcard-2027-02-20",
+  "slug": "match-cs-external-main-wildcard-2027-02-20",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "mid-february-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-cs-main",
+    "opponent-wildcard"
+  ],
+  "scheduledDate": "2027-02-20",
+  "date": "2027-02-20",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-main",
+  "teamBId": "opponent-wildcard",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 1,
+  "winnerTeamId": "kairos-cs-main",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-143"
+  ],
+  "relatedPlayerIds": [
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_141_145_import/episode_143.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-141-145"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Wildcard",
+    "opponentLeague": "Counter-Strike",
+    "games": [
+      {
+        "number": 1,
+        "map": "Train",
+        "kairosRounds": 3,
+        "opponentRounds": 13,
+        "roundsPlayed": 16,
+        "overtime": false,
+        "winnerTeamId": "opponent-wildcard",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 9,
+            "deaths": 14,
+            "assists": 2,
+            "adr": 65
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 6,
+            "deaths": 14,
+            "assists": 3,
+            "adr": 51
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 8,
+            "deaths": 15,
+            "assists": 2,
+            "adr": 63
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 5,
+            "deaths": 13,
+            "assists": 4,
+            "adr": 48
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 7,
+            "deaths": 13,
+            "assists": 2,
+            "adr": 55
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Cache",
+        "kairosRounds": 13,
+        "opponentRounds": 7,
+        "roundsPlayed": 20,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 17,
+            "deaths": 10,
+            "assists": 3,
+            "adr": 83
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 19,
+            "deaths": 11,
+            "assists": 5,
+            "adr": 101
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 17,
+            "deaths": 13,
+            "assists": 5,
+            "adr": 89
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 13,
+            "deaths": 10,
+            "assists": 8,
+            "adr": 70
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 14,
+            "deaths": 11,
+            "assists": 6,
+            "adr": 73
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "map": "Overpass",
+        "kairosRounds": 13,
+        "opponentRounds": 10,
+        "roundsPlayed": 23,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 19,
+            "deaths": 15,
+            "assists": 4,
+            "adr": 87
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 16,
+            "deaths": 15,
+            "assists": 6,
+            "adr": 77
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 18,
+            "deaths": 17,
+            "assists": 4,
+            "adr": 84
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 14,
+            "deaths": 16,
+            "assists": 9,
+            "adr": 68
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 22,
+            "deaths": 14,
+            "assists": 5,
+            "adr": 100
+          }
+        ]
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Kairos Gaming beat Wildcard 2-1: Train 3-13, Cache 13-7, Overpass 13-10; FLACOGOMEZ won a one-against-three clutch in Overpass; Glacier was the series MVP."
+  ],
+  "unconfirmedDetails": [
+    "Wildcard player statistics are not recorded."
+  ],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing."
+  ]
+}

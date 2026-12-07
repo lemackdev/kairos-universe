@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { OPEN_CIRCUIT_SERIES, stageSummary } from "@/lib/openCircuit";
 import type { CompetitionView } from "@/types/catalog";
+import { phaseLabels, phaseOf } from "@/lib/competitionPhase";
 
 const MONTHS = [
   "January", "February", "March", "April", "May", "June",
@@ -47,7 +48,7 @@ const gameAccent: Record<string, string> = {
 
 const COLLAPSED_COUNT = 5;
 
-export function CalendarView({ competitions }: { competitions: CompetitionView[] }) {
+export function CalendarView({ competitions, today }: { competitions: CompetitionView[]; today: string }) {
   const [game, setGame] = useState("all");
   const [tier, setTier] = useState("all");
   const [region, setRegion] = useState("all");
@@ -155,7 +156,7 @@ export function CalendarView({ competitions }: { competitions: CompetitionView[]
               ? <p className="calendarBreak">COMPETITIVE BREAK</p>
               : (events.length
                 ? <>
-                    <ul className="calendarEventList">{visible.map((competition) => <CalendarRow key={competition.id} competition={competition} />)}</ul>
+                    <ul className="calendarEventList">{visible.map((competition) => <CalendarRow key={competition.id} competition={competition} today={today} />)}</ul>
                     {hiddenCount > 0 && <button type="button" className="calendarExpandButton" onClick={() => toggleExpanded(index)}>
                       Expand all ({hiddenCount} more)
                     </button>}
@@ -172,19 +173,21 @@ export function CalendarView({ competitions }: { competitions: CompetitionView[]
     {month === "all" && unscheduled.length > 0 && <section className="calendarMonthCard calendarMonthCardWide">
       <h3 className="calendarMonthTitle">Date TBD</h3>
       <div className="calendarMonthBody">
-        <ul className="calendarEventList">{unscheduled.map((competition) => <CalendarRow key={competition.id} competition={competition} />)}</ul>
+        <ul className="calendarEventList">{unscheduled.map((competition) => <CalendarRow key={competition.id} competition={competition} today={today} />)}</ul>
       </div>
     </section>}
   </div>;
 }
 
-function CalendarRow({ competition }: { competition: CompetitionView }) {
-  return <li className="calendarRow">
+function CalendarRow({ competition, today }: { competition: CompetitionView; today: string }) {
+  const phase = phaseOf(competition, today);
+  return <li className={`calendarRow calendarRow-${phase}`}>
     <Link href={`/wiki/competitions/${competition.slug}`} className="calendarRowLink">
       <span className={`calendarDot ${gameAccent[competition.gameName] ?? ""}`} aria-hidden="true" />
       <span className="srOnly">{competition.gameName} —{" "}</span>
       <span className="calendarRowName">{competition.name}</span>
       {competition.kairosParticipating && <span className="calendarRowKairos" title="Kairos participating">K</span>}
+      <em className={`eventPhase eventPhase-${phase}`}>{phaseLabels[phase]}</em>
       <span className="calendarRowDate">{competition.startDate ? dateRange(competition.startDate, competition.endDate) : "Date TBD"}</span>
     </Link>
     {competition.seriesId === OPEN_CIRCUIT_SERIES && <p className="calendarRowDetail">

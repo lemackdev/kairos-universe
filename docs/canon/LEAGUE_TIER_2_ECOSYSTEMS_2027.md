@@ -94,8 +94,8 @@ NACL continues to be modeled inside
 (`regions.NACL`), consistent with how it was already tracked by the
 regional-restructuring directive, rather than as a new `tier2Leagues` entry.
 Confirmed 2027 active teams: Kairos Academy Blue, Blue Otter, Dorado
-Gaming, Maryville University, NRG, Sentinels, University of Mississippi,
-Winthrop University.
+Gaming, Maryville University, NRG, Evil Geniuses (originally recorded as
+Sentinels, see below), University of Mississippi, Winthrop University.
 
 - **Kairos Academy Blue** uses the existing `kairos-lol-academy-blue` team
   record and its existing five-player roster; this is not a new team or
@@ -103,14 +103,12 @@ Winthrop University.
   effective 2027-01-01, and remains a distinct entity from Kairos Gaming
   (LCS Tier 1, `kairos-lol-main`) and Kairos Academy White (developmental,
   non-NACL). No automatic promotion exists between any of the three.
-- **Sentinels:** the repository's only existing "Sentinels" team record
-  (`external-lol-team-sentinels`) represents the organization's Tier 1 LCS
-  roster and remains separately active in the LCS region. Per the same
-  "do not merge historical competitive memberships" principle applied to
-  Oh My God below, the NACL participant is recorded as a distinct entity
-  (`tier2-nacl-sentinels`, `parentTeamId: external-lol-team-sentinels`)
-  rather than reusing the Tier 1 record, so the Tier 1 and Tier 2 rosters
-  are never conflated.
+- **Evil Geniuses:** originally recorded as a Sentinels developmental roster
+  (`tier2-nacl-sentinels`, `parentTeamId: external-lol-team-sentinels`). On
+  2026-12-06 the author reassigned the NACL place to Evil Geniuses
+  (`tier2-nacl-evil-geniuses`, no parent team); the roster is unchanged. The
+  Sentinels organization keeps only its Tier 1 LCS team
+  (`external-lol-team-sentinels`). See `docs/retcons/RETCON_HISTORY.md`.
 - **CCG Esports, Contingent Esports, and Conviction** exit active NACL
   competition effective 2026-12-31, remain fully preserved in the frozen
   2026 reference scene, and their rostered players become Free Agents in

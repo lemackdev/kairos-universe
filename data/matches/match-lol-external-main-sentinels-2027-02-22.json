@@ -1,0 +1,288 @@
+{
+  "id": "match-lol-external-main-sentinels-2027-02-22",
+  "slug": "match-lol-external-main-sentinels-2027-02-22",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "mid-february-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-main",
+    "opponent-sentinels"
+  ],
+  "scheduledDate": "2027-02-22",
+  "date": "2027-02-22",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-main",
+  "teamBId": "opponent-sentinels",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-lol-main",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-145"
+  ],
+  "relatedPlayerIds": [
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_141_145_import/episode_145.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-141-145"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Sentinels",
+    "opponentLeague": "LCS",
+    "highlightedPlayer": "Aster",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "kairos-lol-main",
+        "provenance": "narrated-canon",
+        "durationMinutes": 31,
+        "kairosKills": 15,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Maokai",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 241,
+            "damageThousands": 19.4
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Diana",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 218,
+            "damageThousands": 26.7
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Yasuo",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 289,
+            "damageThousands": 28.8
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Jhin",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 7,
+            "cs": 311,
+            "damageThousands": 30.2
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Rell",
+            "kills": 0,
+            "deaths": 2,
+            "assists": 13,
+            "cs": 32,
+            "damageThousands": 6.1
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Dhokla",
+            "champion": "Renekton",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 4,
+            "cs": 283,
+            "damageThousands": 25.2
+          },
+          {
+            "playerId": null,
+            "displayName": "Dardoch",
+            "champion": "Elise",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 184,
+            "damageThousands": 17.8
+          },
+          {
+            "playerId": null,
+            "displayName": "PhyMini",
+            "champion": "Azir",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 4,
+            "cs": 301,
+            "damageThousands": 27.1
+          },
+          {
+            "playerId": null,
+            "displayName": "Tomo",
+            "champion": "Kai'Sa",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 3,
+            "cs": 318,
+            "damageThousands": 29.7
+          },
+          {
+            "playerId": null,
+            "displayName": "Spica",
+            "champion": "Braum",
+            "kills": 0,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 31,
+            "damageThousands": 4.6
+          }
+        ],
+        "opponentKills": 10
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-main",
+        "provenance": "narrated-canon",
+        "durationMinutes": 25,
+        "kairosKills": 22,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Trundle",
+            "kills": 4,
+            "deaths": 1,
+            "assists": 8,
+            "cs": 239,
+            "damageThousands": 22.8
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Ivern",
+            "kills": 3,
+            "deaths": 1,
+            "assists": 14,
+            "cs": 164,
+            "damageThousands": 12.6
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Annie",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 12,
+            "cs": 236,
+            "damageThousands": 25.4
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Twitch",
+            "kills": 9,
+            "deaths": 2,
+            "assists": 7,
+            "cs": 268,
+            "damageThousands": 36.8
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Milio",
+            "kills": 1,
+            "deaths": 1,
+            "assists": 19,
+            "cs": 24,
+            "damageThousands": 4.3
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Dhokla",
+            "champion": "Jax",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 2,
+            "cs": 214,
+            "damageThousands": 14.2
+          },
+          {
+            "playerId": null,
+            "displayName": "Dardoch",
+            "champion": "Viego",
+            "kills": 2,
+            "deaths": 5,
+            "assists": 2,
+            "cs": 153,
+            "damageThousands": 12.8
+          },
+          {
+            "playerId": null,
+            "displayName": "PhyMini",
+            "champion": "Syndra",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 3,
+            "cs": 221,
+            "damageThousands": 18.6
+          },
+          {
+            "playerId": null,
+            "displayName": "Tomo",
+            "champion": "Varus",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 2,
+            "cs": 247,
+            "damageThousands": 21.5
+          },
+          {
+            "playerId": null,
+            "displayName": "Spica",
+            "champion": "Nautilus",
+            "kills": 0,
+            "deaths": 5,
+            "assists": 5,
+            "cs": 29,
+            "damageThousands": 3.8
+          }
+        ],
+        "opponentKills": 6
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Kairos Gaming beat Sentinels 2-0 in a private scrim; Aster had nine kills with Twitch in game 2.",
+    "MVPs: Vanta (game 1), Aster (game 2)."
+  ],
+  "unconfirmedDetails": [
+    "Sentinels here is the LCS team, not the NACL place that now belongs to Evil Geniuses."
+  ],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing.",
+    "Fearless Draft: champions used in earlier games of the series cannot be picked again by either team."
+  ]
+}

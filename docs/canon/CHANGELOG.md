@@ -1,5 +1,15 @@
 # Canon Changelog
 
+## 0.39.0 - Episodes 141-145 and league week 1
+
+- Canonized Episodes 141-145 (2027-02-18 to 2027-02-22); see EPISODES_141_145_IMPORT.md.
+- First official League of Legends series: Kairos 2-1 Cloud9 and 2-1 Shopify Rebellion (LCS); Academy Blue 0-2 Complexity and 2-0 CLG (NACL).
+- BLAST Toronto 2027 in progress: groups complete, semi-finals played, FURIA vs The MongolZ final pending.
+- Author decision: the NACL Sentinels place becomes Evil Geniuses (new NACL team record); Sentinels stays in the LCS only.
+- Rocket League added as a game and planned Kairos division; Kairos Draft Lab announced.
+- League results: week 1 of all 12 leagues. LCS and NACL narrated; the other ten simulated on the author's authorization (league-results-2027.json). Standings, head-to-head and schedule pages now compute from the results.
+- Six Kairoswitter posts (70-75).
+
 ## 0.38.0 - League of Legends double round robin
 
 - Author directive, not an episode: all 12 regional League of Legends leagues and both NAOC splits change from single to double round robin (14 series per team, two a week); see LOL_DOUBLE_ROUND_ROBIN_2027.md. Season dates and the narrative date are unchanged.

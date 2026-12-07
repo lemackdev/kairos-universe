@@ -1,0 +1,133 @@
+{
+  "id": "episode-144",
+  "slug": "episode-144",
+  "episodeNumber": 144,
+  "title": "Um Domingo Sem Uniformes",
+  "historicalTitle": "Um Domingo Sem Uniformes",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-21",
+  "datePrecision": "exact",
+  "publicationOrder": 144,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "adrian-elias-vale",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California",
+    "Santa Monica, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "emily-chen",
+    "marcus-kairos-general-manager",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "zaqueri-aphromoo-black",
+    "hai-du-lam",
+    "miles-sable-warren",
+    "thinkcard-kairos-strategic-coach",
+    "wildturtle-kairos-adc-mentor",
+    "goldenglue-kairos-mid-mentor",
+    "xmithie-kairos-jungle-mentor",
+    "darshan-kairos-top-mentor",
+    "alex-xpecial-chu",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "ethan-kairos-executive",
+    "sofia-kairos-executive",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Sunday 2027-02-21. Adrian gives the players the day off. After the twins' request he decides on one room for every player, approves Rocket League as a new division, and joins everyone in Santa Monica for the evening. Week 1 of the LCS and NACL ends; BLAST Toronto's quarter-finals are played.",
+  "keyEvents": [
+    "9:24 — Adrian orders one room per player for the whole organization, with small personal touches chosen by each player.",
+    "10:46 — Rocket League approved: North America priority, three players, aiming at the RLCS, no hires yet; Street Fighter 6 stays in research.",
+    "11:38 — Academic report: the Academy White average rises from 79.6% to 88.6%.",
+    "12:52 — Santa Monica pier, Kite and June shop for instruments and cameras.",
+    "18:42 — Dinner; Adrian announces Rocket League and the rooms."
+  ],
+  "consequences": [
+    "The room policy needs 29 rooms once Rocket League is staffed.",
+    "Marcus starts the search for a Rocket League head coach."
+  ],
+  "canonIntroduced": [
+    "One player, one room policy.",
+    "Rocket League project approved on 2027-02-21.",
+    "Academic follow-up indicators for Academy White."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-143"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_141_145_import/episode_144.txt",
+      "locator": "Episódio 144 — Um Domingo Sem Uniformes",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Rocket League was approved on 2027-02-21 with an initial roster of three players from the United States or Canada; no player or coach has been signed.",
+    "Active players: 25; rooms needed: 26 including Mold; 29 with Rocket League.",
+    "No Kairos team played a scrim or official match."
+  ],
+  "unconfirmedDetails": [
+    "The room policy's timing and building changes are not established.",
+    "The academic percentages are internal indicators on a 0-100 scale."
+  ],
+  "notes": []
+}

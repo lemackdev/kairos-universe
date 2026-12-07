@@ -1,0 +1,17 @@
+{
+  "id": "source-episodes-141-145",
+  "slug": "source-episodes-141-145",
+  "continuityId": "kairos-universe",
+  "sourceType": "episode",
+  "title": "Episodes 141-145 — author-supplied episode prose",
+  "path": "archive/episode-sources/kairos_141_145_import/",
+  "locator": "Episodes 141 (2027-02-18) through 145 (2027-02-22), extracted from 129-145.pdf into episode_141.txt through episode_145.txt",
+  "publicLabel": "Kairos Universe, Episodes 141-145",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "notes": [
+    "Full episode prose and statistical reports supplied by the author in 129-145.pdf and archived as extracted plain text, one file per episode; each report is kept with the episode it follows. Table cells may be split across lines.",
+    "Episodes 129-140 in the same PDF are word-for-word identical to the earlier imports and were not re-imported.",
+    "The reports name the NACL team of the former Sentinels developmental roster as Sentinels; the author reassigned that place to Evil Geniuses on 2026-12-06, so the records say Evil Geniuses."
+  ]
+}

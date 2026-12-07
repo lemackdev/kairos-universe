@@ -1,0 +1,24 @@
+{
+  "id": "lineup-lol-official-academy-blue-clg-2027-02-20-kairos",
+  "slug": "lineup-lol-official-academy-blue-clg-2027-02-20-kairos",
+  "continuityId": "kairos-universe",
+  "matchId": "match-lol-official-academy-blue-clg-2027-02-20",
+  "teamId": "kairos-lol-academy-blue",
+  "playerIds": [
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster"
+  ],
+  "substitutePlayerIds": [],
+  "coachIds": [
+    "hai-du-lam"
+  ],
+  "captainPlayerId": null,
+  "roleAssignments": {},
+  "sourceIds": [
+    "source-episodes-141-145"
+  ],
+  "canonStatus": "confirmed"
+}

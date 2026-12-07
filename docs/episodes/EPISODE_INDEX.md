@@ -150,3 +150,15 @@ Episodes 135 through 140 (2027-02-12 to 2027-02-17) are canonized from `129-140.
 | 138 | 2027-02-15 | A Semana que Importa |
 | 139 | 2027-02-16 | Antes das Luzes |
 | 140 | 2027-02-17 | Do Outro Lado da Tela |
+
+## Episodes 141-145
+
+Episodes 141 through 145 (2027-02-18 to 2027-02-22) are canonized from `129-145.pdf`; prose in `archive/episode-sources/kairos_141_145_import/`, source [source-episodes-141-145](../../data/sources/source-episodes-141-145.json). See [EPISODES_141_145_IMPORT](../canon/EPISODES_141_145_IMPORT.md).
+
+| Episode | Date | Title |
+| --- | --- | --- |
+| 141 | 2027-02-18 | Fora do Manual |
+| 142 | 2027-02-19 | Finalmente, o Palco |
+| 143 | 2027-02-20 | Nenhum Lugar para Esconder |
+| 144 | 2027-02-21 | Um Domingo Sem Uniformes |
+| 145 | 2027-02-22 | Construindo o Próximo Passo |

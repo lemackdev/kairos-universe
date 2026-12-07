@@ -10,12 +10,12 @@ through React Three Fiber and Drei.
 ```bash
 cd asterion
 npm install
-npm run dev          # http://localhost:3001
+npm run dev          # http://localhost:3002
 npm run typecheck
 npm run lint
 npm test             # snapshot drift + content guard tests
 npm run build
-npm start            # production server on :3001
+npm start            # production server on :3002
 npm run canon:sync   # refresh src/content/canon-snapshot.json from /data
 ```
 
@@ -65,3 +65,7 @@ Deploy only this folder.
 - No contact form. There is no in-universe mailbox or process to submit to, so a form
   would be decorative.
 - No GLB assets. The assembly is built from Three.js geometry at runtime.
+
+## Served under the Kairospedia URL
+
+`npm run embed` builds a static copy with basePath `/asterion` and writes it to `website/public/asterion`; Kairospedia serves it at `<kairos url>/asterion` (rewrites in `website/next.config.ts`) and links it from the menu. Re-run `npm run embed` after changing Asterion and commit the output.

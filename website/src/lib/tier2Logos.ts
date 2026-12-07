@@ -7,6 +7,7 @@ export const tier2LogoParentByTeamId: Record<string, string> = {
 };
 
 export const tier2LogoSlugByTeamId: Record<string, string> = {
+  "tier2-nacl-evil-geniuses": "external-evil-geniuses",
   "tier2-nacl-tsm": "external-tsm",
   "tier2-nacl-clg": "external-clg",
   "tier2-nacl-complexity": "external-complexity",

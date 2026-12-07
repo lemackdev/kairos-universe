@@ -1,7 +1,8 @@
 {
   "enabledGames": [
     "game-league-of-legends",
-    "game-counter-strike"
+    "game-counter-strike",
+    "game-rocket-league"
   ],
   "enabledOrganizations": [
     "kairos-esports"
@@ -153,7 +154,11 @@
     "match-cs-official-kairos-fluxo-2027-02-08",
     "match-cs-official-kairos-imperial-2027-02-09",
     "match-cs-official-kairos-betboom-2027-02-10",
-    "match-cs-official-kairos-ninjas-in-pyjamas-2027-02-11"
+    "match-cs-official-kairos-ninjas-in-pyjamas-2027-02-11",
+    "match-lol-official-kairos-cloud9-2027-02-19",
+    "match-lol-official-kairos-shopify-rebellion-2027-02-20",
+    "match-lol-official-academy-blue-complexity-2027-02-19",
+    "match-lol-official-academy-blue-clg-2027-02-20"
   ],
   "enabledTransfers": []
 }

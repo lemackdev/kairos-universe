@@ -62,6 +62,12 @@ const teams = teamFiles.map(file => JSON.parse(fs.readFileSync(path.join(root, f
 // A superseded photo shows a roster that has since changed: it stays on file but is not published.
 const publishedLineups = lineupManifest.lineups.filter(lineup => !lineup.supersededDate && manifest.enabledTeams.includes(lineup.teamId));
 const lineupDirectory = path.join(appRoot, "public/team-lineups");
+const tenureFiles: string[] = JSON.parse(fs.readFileSync(path.join(root, "index/roster-tenures.json"), "utf8"));
+const activeStarters = new Set<string>();
+for (const file of tenureFiles) {
+  const tenure = JSON.parse(fs.readFileSync(path.join(root, file), "utf8"));
+  if (tenure.isStarter && !tenure.leftDate) activeStarters.add(`${tenure.teamId}/${tenure.playerId}`);
+}
 if (fs.existsSync(lineupDirectory) && !fs.existsSync(path.join(lineupDirectory, ".generated-assets"))) throw new Error("Unowned team-lineups directory");
 fs.mkdirSync(lineupDirectory, { recursive: true });
 fs.writeFileSync(path.join(lineupDirectory, ".generated-assets"), "Generated publication copies only.\n");
@@ -69,7 +75,8 @@ for (const lineup of lineupManifest.lineups) {
   if (lineupIds.has(lineup.teamId)) throw new Error(`Duplicate team lineup: ${lineup.teamId}`);
   lineupIds.add(lineup.teamId);
   const team = teams.find(item => item.id === lineup.teamId);
-  if (!team || (!lineup.supersededDate && JSON.stringify(team.roster) !== JSON.stringify(lineup.playerIds))) throw new Error(`Lineup roster mismatch: ${lineup.teamId}`);
+  const starters = team?.roster.filter(id => activeStarters.has(`${lineup.teamId}/${id}`));
+  if (!team || (!lineup.supersededDate && JSON.stringify(starters) !== JSON.stringify(lineup.playerIds))) throw new Error(`Lineup roster mismatch: ${lineup.teamId}`);
   if (lineup.playerIds.length !== 5 || lineup.playerIds.some(id => !allPortraits.some(p => p.playerId === id))) throw new Error(`Missing approved portrait: ${lineup.teamId}`);
   const bytes = fs.readFileSync(safeAssetPath(root, lineup.file));
   if (!bytes.subarray(0, 8).equals(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])) ||

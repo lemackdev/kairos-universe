@@ -1,0 +1,28 @@
+{
+  "id": "post-20270219-071",
+  "slug": "lcs-week-1-cloud9",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-lol-main",
+  "text": "LCS debut: Cloud9 2-1. Week 1 starts with a win.",
+  "postedAt": "2027-02-19T21:30",
+  "timeZone": "PT",
+  "storyDate": "2027-02-19",
+  "episodeIds": [
+    "episode-142"
+  ],
+  "sourceIds": [
+    "source-episodes-141-145"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "lcs-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

@@ -329,10 +329,9 @@
           "name": "NRG"
         },
         {
-          "teamId": "tier2-nacl-sentinels",
-          "name": "Sentinels",
-          "parentTeamId": "external-lol-team-sentinels",
-          "note": "Sentinels' NACL Tier 2 developmental roster, distinct from the organization's LCS Tier 1 team (external-lol-team-sentinels), which remains separately active in the LCS region above. No historical competitive membership is merged between the two."
+          "teamId": "tier2-nacl-evil-geniuses",
+          "name": "Evil Geniuses",
+          "note": "Holds the NACL place first recorded for a Sentinels developmental roster; the author reassigned the place to Evil Geniuses on 2026-12-06 and the roster is unchanged. Sentinels' Tier 1 team (external-lol-team-sentinels) stays in the LCS only."
         },
         {
           "teamId": "tier2-nacl-clg",

@@ -1,0 +1,32 @@
+{
+  "id": "post-20270220-074",
+  "slug": "academy-blue-clg",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-lol-academy-blue",
+  "text": "First NACL win: CLG 2-0. Good way to end the weekend's first block.",
+  "postedAt": "2027-02-20T19:40",
+  "timeZone": "PT",
+  "storyDate": "2027-02-20",
+  "episodeIds": [
+    "episode-143"
+  ],
+  "sourceIds": [
+    "source-episodes-141-145"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-academy-blue"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "lcs-tier-2-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": [],
+  "media": {
+    "src": "/kairoswitter/media/academy-blue-clg-pov.png",
+    "alt": "Hai shakes a seated Academy Blue player’s hand after the CLG series."
+  }
+}

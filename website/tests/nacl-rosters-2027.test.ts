@@ -25,7 +25,7 @@ describe("NACL 2027 rosters", () => {
 
   it("applies the approved reshuffle and role changes", () => {
     expect(byTeam("Blue Otter")).toEqual(["top:Dcoy", "jungle:Niles", "mid:Retrozing", "bot:Hub", "support:Tubs"]);
-    expect(byTeam("Sentinels")).toEqual(["top:Horder", "jungle:Tomio", "mid:shochi", "bot:Spawn", "support:Only35"]);
+    expect(byTeam("Evil Geniuses")).toEqual(["top:Horder", "jungle:Tomio", "mid:shochi", "bot:Spawn", "support:Only35"]);
     expect(byTeam("Complexity")).toEqual(["top:Wilson", "jungle:Kisno", "mid:Bradley", "bot:Cody Sun", "support:Mixtsure"]);
     expect(byTeam("TSM")[0]).toBe("top:Will");
     expect(byTeam("CLG")).toContain("support:Aeon Crystal");

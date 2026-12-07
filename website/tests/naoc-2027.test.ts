@@ -116,7 +116,7 @@ describe("North American Open Circuit 2027", () => {
   });
 
   it("shows both splits with their dates on the calendar", () => {
-    const html = renderToStaticMarkup(createElement(CalendarView, { competitions: openCircuitSplits(catalog) }));
+    const html = renderToStaticMarkup(createElement(CalendarView, { competitions: openCircuitSplits(catalog), today: "2027-02-22" }));
     expect(html).not.toContain("Date TBD");
     expect(html).toContain("Academy White participating");
     expect(html).toContain("LAN playoffs in Portland");

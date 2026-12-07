@@ -6,7 +6,7 @@
 Backs `data/competitive-world-overrides/nacl-rosters-2027.json`. NACL 2027 has
 eight teams: Kairos Academy Blue (unchanged, internal) and seven external
 teams. The 35 external slots are filled from the author's pool of 33 named
-players plus two NACL free agents (Only35 at Sentinels, Cody Sun at Winthrop
+players plus two NACL free agents (Only35 at Evil Geniuses, Cody Sun at Winthrop
 University).
 
 Role changes approved by the author: Wilson and Will (Jungle to Top), Sushee
@@ -54,7 +54,7 @@ list is the existing Tubs record (Contingent Esports Support).
 - bot: Levitate
 - support: Kim Down
 
-### Sentinels
+### Evil Geniuses
 
 - top: Horder
 - jungle: Tomio

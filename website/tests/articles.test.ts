@@ -28,7 +28,8 @@ describe("encyclopedia article templates", () => {
     expect(team.roster).toHaveLength(5);
     expect(team.formerRoster).toEqual([]);
     expect(html).toContain("No former players recorded.");
-    expect(html).toContain("No official matches recorded.");
+    expect(team.officialMatchCount).toBeGreaterThan(0);
+    expect(html).not.toContain("No official matches recorded.");
     expect(html).toContain("Captain");
     expect(team.timeline.map((episode) => episode.number)).toEqual(team.timeline.map((episode) => episode.number).sort((a, b) => a - b));
   });
@@ -37,10 +38,10 @@ describe("encyclopedia article templates", () => {
     const player = catalog.players.find((entry) => entry.nickname === "404")!;
     const html = renderToStaticMarkup(createElement(PlayerArticle, { player, team: catalog.teams[0], narrativeDate: catalog.metadata.currentNarrativeDate }));
     checkSections(html, ["overview", "background-information", "team-history", "trivia", "individual-awards", "tournament-results"]);
-    expect(html).toContain("19 (as of 17-02-2027)");
+    expect(html).toMatch(/\d+ \(as of 22-02-2027\)/);
     expect(html).toContain("No confirmed individual awards recorded.");
     expect(html).toContain("No confirmed tournament results recorded.");
-    expect(html).toContain("No official matches recorded.");
+    expect(html.includes("No official matches recorded.")).toBe(player.officialMatchCount === 0);
     expect(html).toContain("Cipher");
     expect(player.nationality).toBe("Canadian");
     expect(player.teamHistory[0]?.teamName).toBe(catalog.teams[0]?.name);

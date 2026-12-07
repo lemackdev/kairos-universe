@@ -1,0 +1,135 @@
+{
+  "id": "episode-145",
+  "slug": "episode-145",
+  "episodeNumber": 145,
+  "title": "Construindo o Próximo Passo",
+  "historicalTitle": "Construindo o Próximo Passo",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-22",
+  "datePrecision": "exact",
+  "publicationOrder": 145,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "marcus-kairos-general-manager",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "emily-chen",
+    "marcus-kairos-general-manager",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "zaqueri-aphromoo-black",
+    "hai-du-lam",
+    "miles-sable-warren",
+    "thinkcard-kairos-strategic-coach",
+    "wildturtle-kairos-adc-mentor",
+    "goldenglue-kairos-mid-mentor",
+    "xmithie-kairos-jungle-mentor",
+    "darshan-kairos-top-mentor",
+    "alex-xpecial-chu",
+    "arthur-fletcher",
+    "ethan-kairos-executive",
+    "sofia-kairos-executive",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Monday 2027-02-22. The Counter-Strike staff decides to travel to Boston with the five starters and no reserve; Mold and Rimfrost stay in Los Angeles. Main beats Academy Green 2-0, with Green leading 11-8 in the second map. Three Rocket League coach candidates are interviewed by videoconference; nobody is hired. Main beats Sentinels 2-0 in a scrim, Blue beats White 2-0, and BLAST Toronto reaches its final.",
+  "keyEvents": [
+    "8:36 — Boston delegation confirmed: Atlas, Glacier, MoteConHuesillo, p4rkingl0t, FLACOGOMEZ; coaches Luk and Trace; no reserve.",
+    "9:18 — Scrim: Main 2-0 Academy Green (Nuke 13-2, Dust II 16-14 in overtime).",
+    "11:28 — Three Rocket League coach interviews: Fireburner, Torment and ViolentPanda.",
+    "13:42 — Scrim: Main 2-0 Sentinels (31 and 25 minutes).",
+    "15:26 — Scrim: Academy Blue 2-0 Academy White (29 and 39 minutes).",
+    "17:38 — First room-layout survey presented to Adrian.",
+    "19:14 — BLAST Toronto semi-finals; the final is FURIA against The MongolZ.",
+    "21:32 — Adrian scores a goal in Rocket League against velcroDAWG and Vanta."
+  ],
+  "consequences": [
+    "Boston begins 2027-02-24 with five Kairos players.",
+    "The three coach candidates move to a second interview stage."
+  ],
+  "canonIntroduced": [
+    "Fictional Rocket League coach interviews; the candidates' histories come from their real careers.",
+    "Standard room specification."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-144"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_141_145_import/episode_145.txt",
+      "locator": "Episódio 145 — Construindo o Próximo Passo",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Kairos Gaming beat Sentinels 2-0 in a private scrim: 31 minutes (15-10) and 25 minutes (22-6).",
+    "Academy Blue beat Academy White 2-0: 29 minutes (20-12) and 39 minutes (14-12).",
+    "Main beat Academy Green 2-0: Nuke 13-2, Dust II 16-14 in overtime.",
+    "The Kairos hiring committee's scores for the Rocket League candidates are fictional; no coach has been signed."
+  ],
+  "unconfirmedDetails": [
+    "The Rocket League coach decision.",
+    "The BLAST Toronto final is scheduled for 2027-02-23."
+  ],
+  "notes": []
+}

@@ -5,7 +5,7 @@ import { SourceList } from "@/components/SourceList";
 import { ArticleInfobox, ArticleLink, ArticleSection, Facts, WikiArticle, WikiTable } from "./WikiArticle";
 import { CompetitionParticipants, type CompetitionParticipant, type CompetitionRosterPlayer } from "./CompetitionParticipants";
 import { formatDate } from "@/lib/formatting/date";
-import { LeagueResults, type LeagueResultTeam } from "./LeagueResults";
+import { LeagueResults, type LeagueResultTeam, type LeagueResultsNote, type LeagueSeriesScore } from "./LeagueResults";
 import type { ScheduledMatch, ScheduleWeek } from "@/lib/leagueSchedule";
 import { MapPool } from "./MapPool";
 import { formatWindow, OPEN_CIRCUIT_SERIES, stageSummary } from "@/lib/openCircuit";
@@ -29,7 +29,7 @@ const tierLabels: Record<string, string> = {
   "postseason-international": "Postseason International",
 };
 
-export function TournamentArticle({ prizeTeams, tournament, regionalField2027, participantRosters, fieldCaption = "Participants (2027)", logo, leagueResults, groupStage, playoffs }: { prizeTeams?: Array<PrizeTeam | null>; playoffs?: { title: string; rounds: BracketRound[] }; groupStage?: { format: string; advancing: number; groups: Array<{ name: string; teams: GroupStageTeam[]; matches: GroupStageMatch[] }> }; leagueResults?: { teams: LeagueResultTeam[]; weeks: ScheduleWeek[]; undatedRounds?: ScheduledMatch[][]; roundLabels?: string[] }; tournament: CompetitionView; regionalField2027?: CompetitionParticipant[]; participantRosters?: Record<string, CompetitionRosterPlayer[]>; fieldCaption?: string; logo?: ReactNode }) {
+export function TournamentArticle({ prizeTeams, tournament, regionalField2027, participantRosters, fieldCaption = "Participants (2027)", logo, leagueResults, groupStage, playoffs }: { prizeTeams?: Array<PrizeTeam | null>; playoffs?: { title: string; rounds: BracketRound[] }; groupStage?: { format: string; advancing: number; groups: Array<{ name: string; teams: GroupStageTeam[]; matches: GroupStageMatch[] }> }; leagueResults?: { teams: LeagueResultTeam[]; weeks: ScheduleWeek[]; undatedRounds?: ScheduledMatch[][]; roundLabels?: string[]; results?: LeagueSeriesScore[]; resultsNote?: LeagueResultsNote }; tournament: CompetitionView; regionalField2027?: CompetitionParticipant[]; participantRosters?: Record<string, CompetitionRosterPlayer[]>; fieldCaption?: string; logo?: ReactNode }) {
   const tierLabel = tournament.tier ? tierLabels[tournament.tier] ?? tournament.tier : null;
   const openCircuit = tournament.seriesId === OPEN_CIRCUIT_SERIES;
   const information = [
@@ -72,7 +72,7 @@ export function TournamentArticle({ prizeTeams, tournament, regionalField2027, p
     <ArticleSection {...sections[3]!}>
       {groupStage && <GroupMatches title="Group stage matches" groups={groupStage.groups} />}
       {playoffs && <PlayoffBracket title={playoffs.title} rounds={playoffs.rounds} />}
-      {leagueResults && <LeagueResults teams={leagueResults.teams} weeks={leagueResults.weeks} undatedRounds={leagueResults.undatedRounds} roundLabels={leagueResults.roundLabels} />}
+      {leagueResults && <LeagueResults teams={leagueResults.teams} weeks={leagueResults.weeks} undatedRounds={leagueResults.undatedRounds} roundLabels={leagueResults.roundLabels} results={leagueResults.results} resultsNote={leagueResults.resultsNote} />}
       {openCircuit && <p>Not started: one round each weekend, {formatWindow(stageSummary(tournament).regular)}; the matchup order is not confirmed. The top six advance to an offline LAN in {stageSummary(tournament).playoffCity}, {formatWindow(stageSummary(tournament).playoffs)}; bracket, seeding, elimination format and venue are TBD.</p>}
       {(tournament.results.length > 0 || !(groupStage || playoffs || leagueResults)) && <WikiTable caption="Tournament results" columns={["Place", "Team", "Date"]} empty="No confirmed results recorded."
         rows={tournament.results.map((result) => ({ key: result.id, cells: [result.place,

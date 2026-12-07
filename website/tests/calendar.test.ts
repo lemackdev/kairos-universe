@@ -18,7 +18,7 @@ beforeAll(() => {
 
 describe("2027 competitive calendar", () => {
   it("renders the calendar view with both games represented", () => {
-    const html = renderToStaticMarkup(createElement(CalendarView, { competitions: year2027 }));
+    const html = renderToStaticMarkup(createElement(CalendarView, { competitions: year2027, today: "2027-02-22" }));
     expect(html).toContain("League of Legends");
     expect(html).toContain("Counter-Strike");
   });
@@ -34,7 +34,7 @@ describe("2027 competitive calendar", () => {
   });
 
   it("displays the competitive break in the July column", () => {
-    const html = renderToStaticMarkup(createElement(CalendarView, { competitions: year2027 }));
+    const html = renderToStaticMarkup(createElement(CalendarView, { competitions: year2027, today: "2027-02-22" }));
     expect(html).toContain("COMPETITIVE BREAK");
   });
 

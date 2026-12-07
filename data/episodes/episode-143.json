@@ -1,0 +1,130 @@
+{
+  "id": "episode-143",
+  "slug": "episode-143",
+  "episodeNumber": 143,
+  "title": "Nenhum Lugar para Esconder",
+  "historicalTitle": "Nenhum Lugar para Esconder",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-20",
+  "datePrecision": "exact",
+  "publicationOrder": 143,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "liam-aster-oconnor",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California",
+    "LCS and NACL arena, Los Angeles"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "emily-chen",
+    "marcus-kairos-general-manager",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "zaqueri-aphromoo-black",
+    "hai-du-lam",
+    "miles-sable-warren",
+    "thinkcard-kairos-strategic-coach",
+    "wildturtle-kairos-adc-mentor",
+    "goldenglue-kairos-mid-mentor",
+    "xmithie-kairos-jungle-mentor",
+    "darshan-kairos-top-mentor",
+    "alex-xpecial-chu",
+    "arthur-fletcher",
+    "ingrid-hakonsen",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Saturday 2027-02-20. Kairos Gaming beats Shopify Rebellion 2-1 with three unusual drafts to finish week 1 of the LCS 2-0 for Kairos. Academy Blue beats CLG 2-0 for japalenogrits's first professional win. The Counter-Strike team beats Wildcard 2-1 in a scrim, the community garden is approved, the Hart twins ask for separate rooms, and Mold is told he cannot travel to Boston.",
+  "keyEvents": [
+    "9:42 — Scrim: Kairos Gaming 2-1 Wildcard (Train 3-13, Cache 13-7, Overpass 13-10).",
+    "11:08 — The community garden is approved; Arthur receives seeds from Rimfrost.",
+    "13:18 — LCS: Kairos Gaming 2-1 Shopify Rebellion (29, 32 and 40 minutes).",
+    "16:42 — NACL: Academy Blue 2-0 CLG (34 and 26 minutes).",
+    "18:26 — Elisa Masters Boston approves a sixth registered player; the medical staff advises against Mold travelling.",
+    "21:14 — wrongnumber tells dentalplan he wants his own room."
+  ],
+  "consequences": [
+    "Kairos finishes its first LCS weekend 2-0.",
+    "The reserve for Boston is to be decided after the Sunday and Monday sessions."
+  ],
+  "canonIntroduced": [
+    "A community garden at the Commons, first beds the following week."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-142"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_141_145_import/episode_143.txt",
+      "locator": "Episódio 143 — Nenhum Lugar para Esconder",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Kairos Gaming 2-1 Shopify Rebellion: won in 29 minutes (19-9), lost in 32 (12-20), won in 40 (18-13).",
+    "Kairos Academy Blue 2-0 CLG: 34 minutes (16-11) and 26 minutes (21-7); it was japalenogrits's first professional win.",
+    "The Counter-Strike scrim ended Kairos Gaming 2-1 Wildcard."
+  ],
+  "unconfirmedDetails": [
+    "Wildcard player statistics are not recorded."
+  ],
+  "notes": []
+}

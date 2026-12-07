@@ -1,0 +1,28 @@
+{
+  "id": "post-20270220-075",
+  "slug": "cs-scrim-wildcard",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "Scrim block against Wildcard: 2-1 for us. Boston prep continues.",
+  "postedAt": "2027-02-20T23:00",
+  "timeZone": "PT",
+  "storyDate": "2027-02-20",
+  "episodeIds": [
+    "episode-143"
+  ],
+  "sourceIds": [
+    "source-episodes-141-145"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "elisa-masters-boston-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

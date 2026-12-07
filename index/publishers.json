@@ -1,6 +1,7 @@
 [
   "data/publishers/dust2-us.json",
   "data/publishers/ge-globo.json",
+  "data/publishers/kairos-esports-communications.json",
   "data/publishers/naoc-publisher.json",
   "data/publishers/riot-games-publisher.json",
   "data/publishers/the-competitive-ledger.json"

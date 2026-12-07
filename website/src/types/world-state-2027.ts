@@ -410,7 +410,26 @@ export interface TeamLocations2027 {
   notes: string[];
 }
 
+export interface LeagueSeriesResult2027 {
+  week: number;
+  date: string;
+  homeTeamId: string;
+  awayTeamId: string;
+  homeGames: number;
+  awayGames: number;
+  matchId?: string;
+}
+
+export interface LeagueResults2027 {
+  continuityId: "kairos-universe";
+  originType: "fictional";
+  canonStatus: string;
+  sourceIds: string[];
+  competitions: Record<string, { provenance: "narrated-canon" | "author-authorized-simulation"; note: string; series: LeagueSeriesResult2027[] }>;
+}
+
 export interface WorldState2027 {
+  leagueResults: LeagueResults2027;
   eventInvites: EventInvites2027[];
   lcsRosters: LcsRosters2027;
   lecRosters: LcsRosters2027;

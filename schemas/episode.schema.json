@@ -73,7 +73,12 @@
       "oneOf": [
         {
           "type": "object",
-          "required": ["path", "pageStart", "pageEnd", "duplicatePageRanges"],
+          "required": [
+            "path",
+            "pageStart",
+            "pageEnd",
+            "duplicatePageRanges"
+          ],
           "properties": {
             "path": {
               "type": "string",
@@ -129,7 +134,8 @@
         "mid-december-2026",
         "early-january-2027",
         "late-january-2027",
-        "early-february-2027", "mid-february-2027",
+        "early-february-2027",
+        "mid-february-2027",
         "TBD"
       ]
     },
@@ -149,7 +155,11 @@
       ]
     },
     "datePrecision": {
-      "enum": ["exact", "partial", "unknown"]
+      "enum": [
+        "exact",
+        "partial",
+        "unknown"
+      ]
     },
     "publicationOrder": {
       "type": "integer",
@@ -164,7 +174,11 @@
     "divisions": {
       "type": "array",
       "items": {
-        "enum": ["Counter-Strike", "League of Legends"]
+        "enum": [
+          "Counter-Strike",
+          "League of Legends",
+          "Rocket League"
+        ]
       },
       "uniqueItems": true
     },
@@ -298,7 +312,9 @@
             "$ref": "common.schema.json#/$defs/knownStatus"
           },
           "visibility": {
-            "enum": ["non-public"]
+            "enum": [
+              "non-public"
+            ]
           },
           "official": {
             "const": false
@@ -348,7 +364,12 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "date", "status", "summary"],
+        "required": [
+          "id",
+          "date",
+          "status",
+          "summary"
+        ],
         "properties": {
           "id": {
             "$ref": "common.schema.json#/$defs/stableId"
@@ -389,13 +410,21 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "status", "description", "sourcePath"],
+        "required": [
+          "id",
+          "status",
+          "description",
+          "sourcePath"
+        ],
         "properties": {
           "id": {
             "$ref": "common.schema.json#/$defs/stableId"
           },
           "status": {
-            "enum": ["retconned", "non-canonical"]
+            "enum": [
+              "retconned",
+              "non-canonical"
+            ]
           },
           "description": {
             "type": "string",
@@ -449,10 +478,19 @@
             "minLength": 1
           },
           "evidenceLevel": {
-            "enum": ["explicit", "indirect"]
+            "enum": [
+              "explicit",
+              "indirect"
+            ]
           },
           "confidence": {
-            "enum": ["unknown", "low", "medium", "high", "confirmed"]
+            "enum": [
+              "unknown",
+              "low",
+              "medium",
+              "high",
+              "confirmed"
+            ]
           },
           "userConfirmationRequired": {
             "type": "boolean"
@@ -462,7 +500,13 @@
       }
     },
     "confidence": {
-      "enum": ["unknown", "low", "medium", "high", "confirmed"]
+      "enum": [
+        "unknown",
+        "low",
+        "medium",
+        "high",
+        "confirmed"
+      ]
     },
     "missingInformation": {
       "$ref": "common.schema.json#/$defs/stringArray"

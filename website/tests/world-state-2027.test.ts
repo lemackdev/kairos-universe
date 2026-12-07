@@ -67,18 +67,19 @@ describe("2027 League regional restructuring", () => {
   it("NACL 2027 has exactly the confirmed 8 active teams, using existing records with no duplicates", () => {
     const nacl = catalog.worldState2027!.membership.regions.NACL!;
     const names = nacl.active.map((t) => t.name).sort();
-    expect(names).toEqual(["Blue Otter", "Dorado Gaming", "Kairos Academy Blue", "TSM", "NRG", "Sentinels", "CLG", "Complexity"].sort());
+    expect(names).toEqual(["Blue Otter", "Dorado Gaming", "Kairos Academy Blue", "TSM", "NRG", "Evil Geniuses", "CLG", "Complexity"].sort());
     const blue = nacl.active.find((t) => t.name === "Kairos Academy Blue")!;
     expect(blue.teamId).toBe("kairos-lol-academy-blue");
     expect(catalog.teams.filter((t) => t.id === "kairos-lol-academy-blue")).toHaveLength(1);
   });
 
-  it("Sentinels' NACL participant is distinct from its Tier 1 LCS team, and both stay active in their own region", () => {
+  it("the NACL place first recorded for Sentinels belongs to Evil Geniuses; Sentinels stays only in the LCS", () => {
     const nacl = catalog.worldState2027!.membership.regions.NACL!;
     const lcs = catalog.worldState2027!.membership.regions.LCS!;
-    const naclSentinels = nacl.active.find((t) => t.name === "Sentinels")!;
-    expect(naclSentinels.teamId).not.toBe("external-lol-team-sentinels");
-    expect(naclSentinels.parentTeamId).toBe("external-lol-team-sentinels");
+    const eg = nacl.active.find((t) => t.name === "Evil Geniuses")!;
+    expect(eg.teamId).toBe("tier2-nacl-evil-geniuses");
+    expect(eg.parentTeamId ?? null).toBeNull();
+    expect(nacl.active.some((t) => t.name === "Sentinels")).toBe(false);
     expect(lcs.active.some((t) => t.teamId === "external-lol-team-sentinels")).toBe(true);
   });
 

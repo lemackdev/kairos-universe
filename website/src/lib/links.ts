@@ -29,11 +29,11 @@ export function kairosDbTeamUrl(slug: string): string {
 }
 
 /**
- * Asterion Intelligence's corporate site is a separate deployable app. Its URL is
- * not canon, so links appear only when NEXT_PUBLIC_ASTERION_URL is configured.
+ * Asterion Intelligence's corporate site is a static build served by this site under /asterion
+ * (`npm run embed --prefix asterion`). NEXT_PUBLIC_ASTERION_URL can point at a separate deployment instead.
  */
-const ASTERION_BASE_URL = (process.env.NEXT_PUBLIC_ASTERION_URL ?? "").trim().replace(/\/+$/, "");
+const ASTERION_BASE_URL = (process.env.NEXT_PUBLIC_ASTERION_URL ?? "/asterion").trim().replace(/\/+$/, "");
 
-export function asterionUrl(pathname = "/"): string | null {
-  return ASTERION_BASE_URL ? `${ASTERION_BASE_URL}${pathname}` : null;
+export function asterionUrl(pathname = "/"): string {
+  return `${ASTERION_BASE_URL}${pathname === "/" ? "/" : pathname}`;
 }

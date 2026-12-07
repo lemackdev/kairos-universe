@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { repositoryRoot } from "@/lib/canon/paths";
-import type { CounterStrikeRosterFreeze2027, CsExternalRosters2027, CsPlayerRoles2027, CsWorldRanking2027, EventInvites2027, FreeAgents2027, GroupMatch2027, LcsRosters2027, LeagueRegionalMembership2027, OrganizationOverviews2027, PlayerLegalNames2027, TeamLocations2027, PlayerNationalities2027, Tier2League2027, WorldState2027 } from "@/types/world-state-2027";
+import type { CounterStrikeRosterFreeze2027, CsExternalRosters2027, CsPlayerRoles2027, CsWorldRanking2027, EventInvites2027, FreeAgents2027, GroupMatch2027, LcsRosters2027, LeagueRegionalMembership2027, LeagueResults2027, OrganizationOverviews2027, PlayerLegalNames2027, TeamLocations2027, PlayerNationalities2027, Tier2League2027, WorldState2027 } from "@/types/world-state-2027";
 
 export const regionalCompetitionSlugs: Record<string, { league: string } | { tier2: string }> = {
   "lck-2027": { league: "LCK" },
@@ -121,6 +121,8 @@ export function loadWorldState2027(): WorldState2027 {
   validateCsFreeze(csRosterFreeze);
   validateCsExternalRosters(csExternalRosters, csRosterFreeze);
   validateCsWorldRanking(csWorldRanking, csExternalRosters);
+  const leagueResults = read<LeagueResults2027>("league-results-2027.json");
+  validateLeagueResults(leagueResults);
   const eventInvites = ["iem-dallas-invites-2027.json", "cct-north-america-1-invites-2027.json", "blast-toronto-invites-2027.json"].map((file) => read<EventInvites2027>(file));
   for (const invites of eventInvites) validateEventInvites(invites, csExternalRosters);
   const seenPlayers = new Set<string>();
@@ -138,7 +140,27 @@ export function loadWorldState2027(): WorldState2027 {
     tier2Leagues[key] = league;
   }
 
-  return { membership, freeAgents, tier2Leagues, lcsRosters, lecRosters, lplRosters, cblolRosters, lckRosters, lcpRosters, naclRosters, emeaMastersRosters, lckChallengersRosters, ldlRosters, lcpChallengersRosters, circuitoDesafianteRosters, playerNationalities, playerLegalNames, csPlayerRoles, csWorldRanking, organizationOverviews, teamLocations, csRosterFreeze, csExternalRosters, eventInvites };
+  return { membership, freeAgents, tier2Leagues, lcsRosters, lecRosters, lplRosters, cblolRosters, lckRosters, lcpRosters, naclRosters, emeaMastersRosters, lckChallengersRosters, ldlRosters, lcpChallengersRosters, circuitoDesafianteRosters, playerNationalities, playerLegalNames, csPlayerRoles, csWorldRanking, organizationOverviews, teamLocations, csRosterFreeze, csExternalRosters, eventInvites, leagueResults };
+}
+
+function validateLeagueResults(results: LeagueResults2027) {
+  for (const [slug, entry] of Object.entries(results.competitions)) {
+    if (!(slug in regionalCompetitionSlugs)) throw new Error(`League results for unknown competition: ${slug}`);
+    const seen = new Set<string>();
+    for (const series of entry.series) {
+      const label = `${slug} ${series.date} ${series.homeTeamId} vs ${series.awayTeamId}`;
+      if (series.homeTeamId === series.awayTeamId) throw new Error(`League series against itself: ${label}`);
+      const pair = `${series.date}|${series.homeTeamId}|${series.awayTeamId}`;
+      if (seen.has(pair)) throw new Error(`Duplicate league series: ${label}`);
+      seen.add(pair);
+      const games = [series.homeGames, series.awayGames];
+      if (!games.every((g) => Number.isInteger(g) && g >= 0 && g <= 2) || Math.max(...games) !== 2 || Math.min(...games) === 2) throw new Error(`League series is not a valid best-of-three score: ${label} ${series.homeGames}-${series.awayGames}`);
+    }
+  }
+}
+
+export function leagueResultsFor(worldState: WorldState2027 | undefined, slug: string) {
+  return worldState?.leagueResults.competitions[slug] ?? null;
 }
 
 export function findFreeAgent(worldState: WorldState2027 | undefined, playerId: string) {

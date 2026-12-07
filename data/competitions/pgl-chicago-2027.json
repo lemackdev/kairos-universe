@@ -7,10 +7,11 @@
   "status": "planned",
   "seasonIds": [],
   "sourceIds": [
-    "source-canon-directive-2027-competitive-calendar"
+    "source-canon-directive-2027-competitive-calendar",
+    "source-author-directive-2026-12-07-pgl-elisa-fields"
   ],
   "canonStatus": "confirmed",
-  "overview": "A 2027 Counter-Strike Premier event. No participants, qualification, or results have been confirmed yet.",
+  "overview": "A 2027 Counter-Strike Premier event. Sixteen teams play in four groups of four set by the author and share no team with Elisa Masters Boston; schedule and results are not established.",
   "format": [
     "16 teams participate",
     "Group stage: 4 groups of 4",

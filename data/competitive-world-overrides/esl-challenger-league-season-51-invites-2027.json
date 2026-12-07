@@ -1,0 +1,126 @@
+{
+  "continuityId": "kairos-universe",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "sourceIds": [
+    "source-author-directive-2026-12-07-pgl-elisa-fields"
+  ],
+  "competitionId": "esl-challenger-league-season-51",
+  "competitionSlug": "esl-challenger-league-season-51",
+  "status": "invited",
+  "expectedTeamCount": 16,
+  "inviteDate": null,
+  "teams": [
+    {
+      "teamId": "external-cs-team-1win",
+      "name": "1win"
+    },
+    {
+      "teamId": "external-cs-team-fnatic",
+      "name": "Fnatic"
+    },
+    {
+      "teamId": "external-cs-team-tyloo",
+      "name": "TYLOO"
+    },
+    {
+      "teamId": "external-cs-team-saw",
+      "name": "SAW"
+    },
+    {
+      "teamId": "external-cs-team-heroic",
+      "name": "HEROIC"
+    },
+    {
+      "teamId": "external-cs-team-gamerlegion",
+      "name": "GamerLegion"
+    },
+    {
+      "teamId": "external-cs-team-nrg",
+      "name": "NRG"
+    },
+    {
+      "teamId": "kairos-cs-main",
+      "name": "Kairos Gaming"
+    },
+    {
+      "teamId": "external-cs-team-team-liquid",
+      "name": "Team Liquid"
+    },
+    {
+      "teamId": "external-cs-team-m80",
+      "name": "M80"
+    },
+    {
+      "teamId": "external-cs-team-big",
+      "name": "BIG"
+    },
+    {
+      "teamId": "external-cs-team-bc-game",
+      "name": "BC.Game"
+    },
+    {
+      "teamId": "external-cs-team-faze",
+      "name": "FaZe"
+    },
+    {
+      "teamId": "external-cs-team-eternal-fire",
+      "name": "Eternal Fire"
+    },
+    {
+      "teamId": "external-cs-team-100-thieves",
+      "name": "100 Thieves"
+    },
+    {
+      "teamId": "external-cs-team-alliance",
+      "name": "Alliance"
+    }
+  ],
+  "groupStage": {
+    "format": "4 groups of 4",
+    "advancing": 2,
+    "drawMethod": "Set by the author",
+    "groups": [
+      {
+        "name": "Group A",
+        "teamIds": [
+          "external-cs-team-1win",
+          "external-cs-team-fnatic",
+          "external-cs-team-tyloo",
+          "external-cs-team-saw"
+        ]
+      },
+      {
+        "name": "Group B",
+        "teamIds": [
+          "external-cs-team-heroic",
+          "external-cs-team-gamerlegion",
+          "external-cs-team-nrg",
+          "kairos-cs-main"
+        ]
+      },
+      {
+        "name": "Group C",
+        "teamIds": [
+          "external-cs-team-team-liquid",
+          "external-cs-team-m80",
+          "external-cs-team-big",
+          "external-cs-team-bc-game"
+        ]
+      },
+      {
+        "name": "Group D",
+        "teamIds": [
+          "external-cs-team-faze",
+          "external-cs-team-eternal-fire",
+          "external-cs-team-100-thieves",
+          "external-cs-team-alliance"
+        ]
+      }
+    ]
+  },
+  "notEstablished": [
+    "Invite date, group schedule, seeding and results are not established.",
+    "Kairos Gaming plays in Group B."
+  ]
+}

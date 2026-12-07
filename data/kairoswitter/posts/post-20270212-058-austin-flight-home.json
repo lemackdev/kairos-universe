@@ -26,5 +26,9 @@
   "relatedCompetitionIds": [],
   "pinned": false,
   "canonStatus": "confirmed",
-  "notes": []
+  "notes": [],
+  "media": {
+    "src": "/kairoswitter/media/austin-flight-home-pov.png",
+    "alt": "A laptop on the airplane tray table shows the Austin video edit."
+  }
 }

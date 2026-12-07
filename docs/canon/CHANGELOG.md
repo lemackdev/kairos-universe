@@ -1,5 +1,9 @@
 # Canon Changelog
 
+## 0.39.1 - PGL Chicago and Elisa Masters Boston fields
+
+- Elisa Masters Boston 2027: sixteen teams in four author-set groups (Kairos Gaming in Group B). PGL Chicago 2027: sixteen teams in four author-set groups, none shared with Elisa; ESL Challenger League Season 51: sixteen teams in four author-set groups (Kairos Gaming in Group B); ZOTAC Cup Masters Córdoba: sixteen teams in four author-set groups (Kairos Academy Green in Group D); see PGL_CHICAGO_ELISA_BOSTON_FIELDS_2027.md.
+
 ## 0.39.0 - Episodes 141-145 and league week 1
 
 - Canonized Episodes 141-145 (2027-02-18 to 2027-02-22); see EPISODES_141_145_IMPORT.md.

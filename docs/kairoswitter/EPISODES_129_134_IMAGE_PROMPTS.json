@@ -10,9 +10,12 @@
     },
     {
       "episodeId": "episode-130",
-      "output": "/kairoswitter/media/austin-first-round.png",
-      "references": [],
-      "prompt": "A candid wide photograph from one end of Kairos Gaming's row at the CCT in Austin, just before their first official series. Five empty competition chairs and monitors recede toward the end of the row. Black and gold accents, event lighting, no identifiable players or legible tactics."
+      "output": "/kairoswitter/media/austin-lan-stage-pov.png",
+      "references": [
+        "https://stclairsaints.ca/news/fragadelphia19",
+        "website/public/kairoswitter/media/austin-lan-stage.png"
+      ],
+      "prompt": "A new single photorealistic handheld landscape 3:2 phone picture for a fictional Counter-Strike 2 pregame kweet, 'Five chairs in Austin.' Take it from the walking-height POV of a Kairos team member arriving at an intimate Tier 2 LAN in a converted venue in Austin, a few minutes before the first match. The first reference is a real small CS2 stage: borrow its excellent sight lines, close spacing of guests, elevated spectator broadcast display and two distinct rows of five stations. The second reference is a scale and ten-station layout guide. Create an original room and moment; reproduce neither source photo. Camera is halfway up the left-hand spectator aisle, slightly oblique, wide enough to show BOTH teams' full low black platform and the short steps at one end. Two five-player benches with a break between them: exactly FIVE slim black player monitors and five plain tournament chairs on the left bench and FIVE on the right; make monitors easy to count, no extra stage PCs. All player monitors face the seated players, so lens sees their backs. Players have not taken their seats. Plain matte black desk fronts, a wired headset hung on one chair. A single modest 70–85-inch spectator TV mounted high above and between benches shows a quiet CS2 pregame spectator view of a sunlit map with subdued HUD, with no readable names, brands or scores. This screen is the only other display. A short line of practical stage lamps, a quiet blue edge light on stage, regular house lights illuminating the first few rows of stackable chairs, low ceiling. It should feel like an actual event halfway through tech checks: a couple of guests finding seats, crew member crouching by a road case at the side. Candid uneven timing, minor obstructions confined to the bottom corners, no one posing or facing the camera. Team identities never appear on stage. Use no logos of any kind, no signage, no symbols, no branding, no graphic overlays, no words, no LED wall or enormous arena. Give the viewer the feeling of walking in and seeing where a real five-versus-five match is about to be played."
     },
     {
       "episodeId": "episode-131",

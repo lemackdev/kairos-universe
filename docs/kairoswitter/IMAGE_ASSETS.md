@@ -4,6 +4,8 @@
 
 Include first-person photos alongside portraits and group shots. For each personal kweet, decide who held the phone and what made them reach for it. Let that choice set the framing. A teammate laughing halfway through a replay, or the exact watch-party photo a parent sent, can carry the story on its own.
 
+Match competition photos to the venue in the episode. The Austin CCT takes place on a small shared LAN stage with neutral desks and equipment for both teams.
+
 ## Gaming mansion revision, 13 November 2026
 
 Thirteen post images and six player avatars were regenerated to follow the author's private gaming mansion direction. The revised posts include seven photos of equipment, food, and residential spaces without identifiable faces, alongside candid group moments and a mirror selfie. Existing family and beach images remain. Tweet text is unchanged.

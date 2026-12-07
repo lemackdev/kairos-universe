@@ -1,0 +1,125 @@
+{
+  "continuityId": "kairos-universe",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "sourceIds": [
+    "source-author-directive-2026-12-07-pgl-elisa-fields"
+  ],
+  "competitionId": "pgl-chicago-2027",
+  "competitionSlug": "pgl-chicago-2027",
+  "status": "invited",
+  "expectedTeamCount": 16,
+  "inviteDate": null,
+  "teams": [
+    {
+      "teamId": "external-cs-team-furia",
+      "name": "FURIA"
+    },
+    {
+      "teamId": "external-cs-team-natus-vincere",
+      "name": "Natus Vincere"
+    },
+    {
+      "teamId": "external-cs-team-fut",
+      "name": "FUT"
+    },
+    {
+      "teamId": "external-cs-team-pain-gaming",
+      "name": "paiN Gaming"
+    },
+    {
+      "teamId": "external-cs-team-team-vitality",
+      "name": "Team Vitality"
+    },
+    {
+      "teamId": "external-cs-team-aurora",
+      "name": "Aurora"
+    },
+    {
+      "teamId": "external-cs-team-parivision",
+      "name": "PARIVISION"
+    },
+    {
+      "teamId": "external-cs-team-astralis",
+      "name": "Astralis"
+    },
+    {
+      "teamId": "external-cs-team-mouz",
+      "name": "MOUZ"
+    },
+    {
+      "teamId": "external-cs-team-the-mongolz",
+      "name": "The MongolZ"
+    },
+    {
+      "teamId": "external-cs-team-nemiga",
+      "name": "Nemiga"
+    },
+    {
+      "teamId": "external-cs-team-ninjas-in-pyjamas",
+      "name": "Ninjas in Pyjamas"
+    },
+    {
+      "teamId": "external-cs-team-spirit",
+      "name": "Spirit"
+    },
+    {
+      "teamId": "external-cs-team-falcons",
+      "name": "Falcons"
+    },
+    {
+      "teamId": "external-cs-team-betboom",
+      "name": "BetBoom"
+    },
+    {
+      "teamId": "external-cs-team-g2-esports",
+      "name": "G2 Esports"
+    }
+  ],
+  "notEstablished": [
+    "Invite date, group schedule, seeding and results are not established."
+  ],
+  "groupStage": {
+    "format": "4 groups of 4",
+    "advancing": 2,
+    "drawMethod": "Set by the author",
+    "groups": [
+      {
+        "name": "Group A",
+        "teamIds": [
+          "external-cs-team-furia",
+          "external-cs-team-natus-vincere",
+          "external-cs-team-fut",
+          "external-cs-team-pain-gaming"
+        ]
+      },
+      {
+        "name": "Group B",
+        "teamIds": [
+          "external-cs-team-team-vitality",
+          "external-cs-team-aurora",
+          "external-cs-team-parivision",
+          "external-cs-team-astralis"
+        ]
+      },
+      {
+        "name": "Group C",
+        "teamIds": [
+          "external-cs-team-mouz",
+          "external-cs-team-the-mongolz",
+          "external-cs-team-nemiga",
+          "external-cs-team-ninjas-in-pyjamas"
+        ]
+      },
+      {
+        "name": "Group D",
+        "teamIds": [
+          "external-cs-team-spirit",
+          "external-cs-team-falcons",
+          "external-cs-team-betboom",
+          "external-cs-team-g2-esports"
+        ]
+      }
+    ]
+  }
+}

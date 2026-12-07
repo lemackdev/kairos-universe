@@ -1,0 +1,126 @@
+{
+  "continuityId": "kairos-universe",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "sourceIds": [
+    "source-author-directive-2026-12-07-pgl-elisa-fields"
+  ],
+  "competitionId": "zotac-cup-masters-cordoba-2027",
+  "competitionSlug": "zotac-cup-masters-cordoba-2027",
+  "status": "invited",
+  "expectedTeamCount": 16,
+  "inviteDate": null,
+  "teams": [
+    {
+      "teamId": "external-cs-team-legacy",
+      "name": "Legacy"
+    },
+    {
+      "teamId": "external-cs-team-bestia",
+      "name": "BESTIA"
+    },
+    {
+      "teamId": "external-cs-team-eyeballers",
+      "name": "EYEBALLERS"
+    },
+    {
+      "teamId": "external-cs-team-og",
+      "name": "OG"
+    },
+    {
+      "teamId": "external-cs-team-mibr",
+      "name": "MIBR"
+    },
+    {
+      "teamId": "external-cs-team-sinners",
+      "name": "SINNERS"
+    },
+    {
+      "teamId": "external-cs-team-fluxo",
+      "name": "Fluxo"
+    },
+    {
+      "teamId": "external-cs-team-marsborne",
+      "name": "Marsborne"
+    },
+    {
+      "teamId": "external-cs-team-luminosity",
+      "name": "Luminosity"
+    },
+    {
+      "teamId": "external-cs-team-jijiehao",
+      "name": "JiJieHao"
+    },
+    {
+      "teamId": "external-cs-team-flyquest",
+      "name": "FlyQuest"
+    },
+    {
+      "teamId": "external-cs-team-metizport",
+      "name": "Metizport"
+    },
+    {
+      "teamId": "external-cs-team-dendele",
+      "name": "DENDELE"
+    },
+    {
+      "teamId": "external-cs-team-imperial",
+      "name": "Imperial"
+    },
+    {
+      "teamId": "external-cs-team-chinggis-warriors",
+      "name": "Chinggis Warriors"
+    },
+    {
+      "teamId": "kairos-cs-academy",
+      "name": "Kairos Academy Green"
+    }
+  ],
+  "groupStage": {
+    "format": "4 groups of 4",
+    "advancing": 2,
+    "drawMethod": "Set by the author",
+    "groups": [
+      {
+        "name": "Group A",
+        "teamIds": [
+          "external-cs-team-legacy",
+          "external-cs-team-bestia",
+          "external-cs-team-eyeballers",
+          "external-cs-team-og"
+        ]
+      },
+      {
+        "name": "Group B",
+        "teamIds": [
+          "external-cs-team-mibr",
+          "external-cs-team-sinners",
+          "external-cs-team-fluxo",
+          "external-cs-team-marsborne"
+        ]
+      },
+      {
+        "name": "Group C",
+        "teamIds": [
+          "external-cs-team-luminosity",
+          "external-cs-team-jijiehao",
+          "external-cs-team-flyquest",
+          "external-cs-team-metizport"
+        ]
+      },
+      {
+        "name": "Group D",
+        "teamIds": [
+          "external-cs-team-dendele",
+          "external-cs-team-imperial",
+          "external-cs-team-chinggis-warriors",
+          "kairos-cs-academy"
+        ]
+      }
+    ]
+  },
+  "notEstablished": [
+    "Invite date, group schedule, seeding and results are not established.",
+    "Kairos Academy Green plays in Group D."
+  ]
+}

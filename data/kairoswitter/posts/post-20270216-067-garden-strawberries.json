@@ -22,5 +22,9 @@
   "relatedCompetitionIds": [],
   "pinned": false,
   "canonStatus": "confirmed",
-  "notes": []
+  "notes": [],
+  "media": {
+    "src": "/kairoswitter/media/garden-strawberries-pov.png",
+    "alt": "Arthur points to the soil beside a packet of strawberry seeds."
+  }
 }

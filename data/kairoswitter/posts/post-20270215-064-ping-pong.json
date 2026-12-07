@@ -24,5 +24,9 @@
   "relatedCompetitionIds": [],
   "pinned": false,
   "canonStatus": "confirmed",
-  "notes": []
+  "notes": [],
+  "media": {
+    "src": "/kairoswitter/media/ping-pong-pov.png",
+    "alt": "Two paddles meet over the ping-pong table after the doubles match."
+  }
 }

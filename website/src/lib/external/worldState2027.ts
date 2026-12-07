@@ -123,7 +123,7 @@ export function loadWorldState2027(): WorldState2027 {
   validateCsWorldRanking(csWorldRanking, csExternalRosters);
   const leagueResults = read<LeagueResults2027>("league-results-2027.json");
   validateLeagueResults(leagueResults);
-  const eventInvites = ["iem-dallas-invites-2027.json", "cct-north-america-1-invites-2027.json", "blast-toronto-invites-2027.json"].map((file) => read<EventInvites2027>(file));
+  const eventInvites = ["iem-dallas-invites-2027.json", "cct-north-america-1-invites-2027.json", "blast-toronto-invites-2027.json", "pgl-chicago-invites-2027.json", "elisa-masters-boston-invites-2027.json", "esl-challenger-league-season-51-invites-2027.json", "zotac-cup-masters-cordoba-invites-2027.json"].map((file) => read<EventInvites2027>(file));
   for (const invites of eventInvites) validateEventInvites(invites, csExternalRosters);
   const seenPlayers = new Set<string>();
   for (const player of freeAgents.players) {
@@ -415,7 +415,7 @@ function validateEventInvites(invites: EventInvites2027, rosters: CsExternalRost
   const ids = invites.teams.map((team) => team.teamId);
   if (ids.length !== invites.expectedTeamCount || ids.length !== 16) fail(`expected 16 invited teams, found ${ids.length}`);
   if (new Set(ids).size !== ids.length) fail("duplicate invited team");
-  const known = new Set([...rosters.teams.map((team) => team.teamId), "kairos-cs-main"]);
+  const known = new Set([...rosters.teams.map((team) => team.teamId), "kairos-cs-main", "kairos-cs-academy"]);
   for (const id of ids) if (!known.has(id)) fail(`invited team is not a Counter-Strike team: ${id}`);
   if (invites.playoffs) {
     const sizes = invites.playoffs.rounds.map((round) => round.matches.length);

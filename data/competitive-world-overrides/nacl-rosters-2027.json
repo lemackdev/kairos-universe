@@ -230,8 +230,8 @@
       ]
     },
     {
-      "teamId": "tier2-nacl-sentinels",
-      "name": "Sentinels",
+      "teamId": "tier2-nacl-evil-geniuses",
+      "name": "Evil Geniuses",
       "starters": [
         {
           "role": "top",
@@ -615,8 +615,8 @@
       "designation": "main",
       "tenureId": "external-lol-tenure-cupid-esports-horder-pre-worlds-2026-domestic",
       "reason": "transferred",
-      "destinationTeamId": "tier2-nacl-sentinels",
-      "destinationTeamName": "Sentinels"
+      "destinationTeamId": "tier2-nacl-evil-geniuses",
+      "destinationTeamName": "Evil Geniuses"
     },
     {
       "playerId": "external-lol-player-tomio",
@@ -628,8 +628,8 @@
       "designation": "main",
       "tenureId": "external-lol-tenure-conviction-tomio-pre-worlds-2026-domestic",
       "reason": "transferred",
-      "destinationTeamId": "tier2-nacl-sentinels",
-      "destinationTeamName": "Sentinels"
+      "destinationTeamId": "tier2-nacl-evil-geniuses",
+      "destinationTeamName": "Evil Geniuses"
     },
     {
       "playerId": "external-lol-player-shochi",
@@ -641,8 +641,8 @@
       "designation": "substitute",
       "tenureId": "external-lol-tenure-contingent-esports-shochi-pre-worlds-2026-domestic",
       "reason": "transferred",
-      "destinationTeamId": "tier2-nacl-sentinels",
-      "destinationTeamName": "Sentinels"
+      "destinationTeamId": "tier2-nacl-evil-geniuses",
+      "destinationTeamName": "Evil Geniuses"
     },
     {
       "playerId": "external-lol-player-spawn",
@@ -654,8 +654,8 @@
       "designation": "main",
       "tenureId": "external-lol-tenure-ccg-esports-spawn-pre-worlds-2026-domestic",
       "reason": "transferred",
-      "destinationTeamId": "tier2-nacl-sentinels",
-      "destinationTeamName": "Sentinels"
+      "destinationTeamId": "tier2-nacl-evil-geniuses",
+      "destinationTeamName": "Evil Geniuses"
     },
     {
       "playerId": "external-lol-player-only35",
@@ -667,8 +667,8 @@
       "designation": "main",
       "tenureId": "external-lol-tenure-ccg-esports-only35-pre-worlds-2026-domestic",
       "reason": "transferred",
-      "destinationTeamId": "tier2-nacl-sentinels",
-      "destinationTeamName": "Sentinels"
+      "destinationTeamId": "tier2-nacl-evil-geniuses",
+      "destinationTeamName": "Evil Geniuses"
     },
     {
       "playerId": "external-lol-player-fiji",

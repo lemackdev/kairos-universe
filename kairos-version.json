@@ -1,23 +1,23 @@
 {
-  "canonVersion": "0.38.0",
+  "canonVersion": "0.39.0",
   "project": "Kairos Universe",
-  "storyEpisode": 140,
+  "storyEpisode": 145,
   "storyStartPeriod": "early-2026",
   "storyPeriod": "mid-february-2027",
   "storyYear": 2027,
-  "currentNarrativeDate": "2027-02-17",
+  "currentNarrativeDate": "2027-02-22",
   "nextCompetitiveMilestone": {
     "period": "february-2027",
-    "displayName": "Kairos LCS debut",
-    "exactDate": "2027-02-19",
-    "dateMeaning": "first LCS series of the season: Kairos Gaming against Cloud9"
+    "displayName": "BLAST Toronto 2027 grand final",
+    "exactDate": "2027-02-23",
+    "dateMeaning": "FURIA vs The MongolZ; Elisa Masters Boston, with Kairos Gaming, starts 2027-02-24"
   },
   "websiteImplemented": true,
   "competitiveDatabaseImplemented": true,
-  "currentDocumentationPhase": "episodes-135-140-canonized",
+  "currentDocumentationPhase": "episodes-141-145-canonized",
   "nextPhase": "2027-preseason-competition-preparation",
-  "reconstructedThroughEpisode": 140,
-  "episodeRecordsCreatedThrough": 140,
+  "reconstructedThroughEpisode": 145,
+  "episodeRecordsCreatedThrough": 145,
   "lastValidated": null,
   "notes": [
     "Episodes 1-29 are reconstructed from the immutable historical PDF.",
@@ -93,6 +93,11 @@
     "Arthur Fletcher was discharged on 2027-02-11 and is home on campus, with treatment continuing.",
     "Episodes 135-140 (2027-02-12 to 2027-02-17) are canonized; see docs/canon/EPISODES_135_140_IMPORT.md. Episode 140 is the current story episode and the current narrative date is 2027-02-17.",
     "FURIA won IEM Dallas 2027 and The MongolZ won CCT North America #1; Kairos Gaming is 41st in the 2027-02-17 world ranking.",
-    "On 2027-02-14 Zayn became a permanent Kairos Gaming starter, Mold moved to substitute after wrist surgery and Rimfrost joined Academy Green."
+    "On 2027-02-14 Zayn became a permanent Kairos Gaming starter, Mold moved to substitute after wrist surgery and Rimfrost joined Academy Green.",
+    "Episodes 141-145 (2027-02-18 to 2027-02-22) are canonized; see docs/canon/EPISODES_141_145_IMPORT.md. Episode 145 is the current story episode and the current narrative date is 2027-02-22.",
+    "Kairos Gaming played its first LCS series (2-1 Cloud9 on 2027-02-19, 2-1 Shopify Rebellion on 2027-02-20); Academy Blue played its first NACL series (0-2 Complexity, 2-0 CLG). LCS and NACL week 1 results are narrated; the other ten leagues' week 1 results are simulated on the author's authorization (data/competitive-world-overrides/league-results-2027.json).",
+    "The NACL place first recorded for Sentinels belongs to Evil Geniuses (author decision, 2026-12-06 session); Sentinels stays only in the LCS. See docs/retcons/RETCON_HISTORY.md.",
+    "BLAST Toronto 2027 is in progress: group stage 2027-02-18 to 2027-02-20, quarter-finals and semi-finals through 2027-02-22; the grand final FURIA vs The MongolZ (2027-02-23) is not yet played. The world ranking is not updated until the final.",
+    "Kairos announces the Kairos Draft Lab initiative (2027-02-18) and approves a Rocket League division (2027-02-21) with no team, players or coach yet."
   ]
 }

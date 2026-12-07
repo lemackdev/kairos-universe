@@ -32,3 +32,12 @@
 @media (prefers-color-scheme: dark) {
   .wrap { --article-bg: #282c30; --article-panel: #20262b; --article-muted: #adb7bf; --article-line: #434b52; --article-link: #71bce7; --article-bar: #123449; }
 }
+.note { margin: 0 0 8px; font-size: 12px; color: var(--article-muted); }
+.played { color: inherit; font-weight: 600; }
+.played a { color: inherit; }
+.winner { font-weight: 700; }
+.loser { opacity: 0.65; }
+.win { color: #2e7d32; }
+.loss { color: #b23b3b; }
+.table th, .table td { white-space: nowrap; }
+@media (max-width: 620px) { .panel { width: 100%; } .table { min-width: 100%; } }

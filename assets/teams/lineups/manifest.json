@@ -36,21 +36,21 @@
     },
     {
       "teamId": "kairos-cs-main",
-      "supersededDate": "2027-02-14",
-      "file": "assets/teams/lineups/kairos-cs-main.png",
+      "effectiveDate": "2027-02-14",
+      "file": "assets/teams/lineups/kairos-cs-main-20270214.png",
       "width": 2048,
       "height": 768,
-      "sha256": "507d8dca068774c38972381e5cb2dd9248dd298740985a2b97a5ea96f276f3d9",
-      "playerIds": ["caleb-atlas-mercer", "owen-glacier-fletcher", "emiliano-moteconhuesillo-navarro", "cameron-mold-ruiz", "vincente-flacogomez-galan"]
+      "sha256": "fdd3cd7640f9943b52cb0f887cc9c717f996a9e3039a09665347433df0a18296",
+      "playerIds": ["caleb-atlas-mercer", "owen-glacier-fletcher", "emiliano-moteconhuesillo-navarro", "zayn-parkinglot-haddad", "vincente-flacogomez-galan"]
     },
     {
       "teamId": "kairos-cs-academy",
-      "supersededDate": "2027-02-14",
-      "file": "assets/teams/lineups/kairos-cs-academy.png",
-      "width": 1774,
-      "height": 887,
-      "sha256": "1b1e1d99f6b0076893bf836519a0f72bd59439f290e3da908aefb8f3c2ff4bdd",
-      "playerIds": ["evan-soupcrime-nakamura", "milo-velcrodog-radovic", "zayn-parkinglot-haddad", "nolan-dentalplan-hart", "reid-wrongnumber-hart"]
+      "effectiveDate": "2027-02-14",
+      "file": "assets/teams/lineups/kairos-cs-academy-20270214.png",
+      "width": 1983,
+      "height": 793,
+      "sha256": "c0dae459038d2e49c92e038eae2ef516628ac68a7cb42d5543048d89459f0d19",
+      "playerIds": ["evan-soupcrime-nakamura", "milo-velcrodog-radovic", "nolan-dentalplan-hart", "reid-wrongnumber-hart", "eirik-rimfrost-hakonsen"]
     }
   ]
 }

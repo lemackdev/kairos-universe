@@ -1,0 +1,105 @@
+{
+  "id": "kairos-draft-lab-initiative",
+  "slug": "kairos-draft-lab-initiative",
+  "continuityId": "kairos-universe",
+  "title": "Kairos Draft Lab",
+  "subtitle": "A training philosophy for experimental drafts, applied to Main and both League academies.",
+  "publisherId": "kairos-esports-communications",
+  "authorIds": [],
+  "byline": "Kairos Esports",
+  "publicationDate": "2027-02-18",
+  "fictionalWorldDate": "2027-02-18",
+  "articleType": "announcement",
+  "classification": "official-announcement",
+  "canonStatus": "confirmed",
+  "publicationStatus": "published",
+  "featured": false,
+  "summary": "Kairos sets up the Draft Lab: flexible positions, experimental compositions, individual champion identity and compositions that work against prepared opponents.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "The Kairos Draft Lab is a new competitive initiative created on 2027-02-18, the day before Kairos Gaming's LCS debut. It began with a breakfast conversation about champions that are not usually played in their positions."
+    },
+    {
+      "type": "heading",
+      "text": "Four principles",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Position flexibility: champions able to fill two or more roles, which makes the opposing draft harder to read."
+    },
+    {
+      "type": "paragraph",
+      "text": "Experimental compositions: unusual combinations, alternative bottom lanes and different win conditions."
+    },
+    {
+      "type": "paragraph",
+      "text": "Individual identity: exploring champions in which each player has their own experience, regardless of the meta."
+    },
+    {
+      "type": "paragraph",
+      "text": "Competitive viability: a composition has to work against prepared opponents, not rely on surprise."
+    },
+    {
+      "type": "heading",
+      "text": "Who runs it",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Thinkcard and Aphromoo are responsible, with the five mentors, Hai and Sable. Thinkcard keeps a private catalogue of the compositions, with training results, strengths, weaknesses and likely opposing answers. The catalogue stays strategic material of the organization and is not published."
+    },
+    {
+      "type": "heading",
+      "text": "First test",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "The first evaluation was a private series against Dignitas on the afternoon of the creation. Kairos Gaming won 2-1: composition 001 Lifeline lost, 002 Blackout and 003 Everywhere won and were approved for further tests. The academies adopt the approach at their own pace: Academy White gets more freedom ahead of the North American Open Circuit, and Academy Blue stays cautious before its NACL series."
+    }
+  ],
+  "cover": null,
+  "imageCredits": [],
+  "relatedOrganizationIds": [
+    "kairos-esports"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [
+    "zaqueri-aphromoo-black",
+    "thinkcard-kairos-strategic-coach",
+    "hai-du-lam",
+    "miles-sable-warren"
+  ],
+  "relatedCompetitionIds": [
+    "lcs-2027"
+  ],
+  "relatedGameIds": [
+    "game-league-of-legends"
+  ],
+  "relatedEpisodeIds": [
+    "episode-141"
+  ],
+  "relatedPublicationIds": [],
+  "sourceIds": [
+    "source-episodes-141-145"
+  ],
+  "realWorldCitation": null,
+  "rumorAuthorization": null,
+  "corrections": [],
+  "tags": [
+    "kairos",
+    "draft-lab",
+    "league-of-legends"
+  ],
+  "notes": [
+    "Written only from Episode 141; the composition catalogue is private and not described."
+  ],
+  "lastUpdated": "2026-12-06"
+}

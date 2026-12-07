@@ -9,17 +9,17 @@
   "season": null,
   "teams": [
     "kairos-lol-academy-blue",
-    "opponent-sentinels"
+    "opponent-evil-geniuses"
   ],
   "scheduledDate": "2027-02-09",
   "date": "2027-02-09",
   "datePrecision": "exact",
   "teamAId": "kairos-lol-academy-blue",
-  "teamBId": "opponent-sentinels",
+  "teamBId": "opponent-evil-geniuses",
   "bestOf": 3,
   "teamAScore": 0,
   "teamBScore": 2,
-  "winnerTeamId": "opponent-sentinels",
+  "winnerTeamId": "opponent-evil-geniuses",
   "visibility": "public",
   "officialStatus": "practice",
   "provenance": "narrated-canon",
@@ -43,12 +43,12 @@
   ],
   "canonStatus": "confirmed",
   "result": {
-    "opponentName": "Sentinels",
+    "opponentName": "Evil Geniuses",
     "opponentLeague": "NACL (Horder, Tomio, shochi, Spawn, Only35)",
     "games": [
       {
         "number": 1,
-        "winnerTeamId": "opponent-sentinels",
+        "winnerTeamId": "opponent-evil-geniuses",
         "provenance": "narrated-canon",
         "durationMinutes": 22,
         "kairosKills": 4,
@@ -113,7 +113,7 @@
       },
       {
         "number": 2,
-        "winnerTeamId": "opponent-sentinels",
+        "winnerTeamId": "opponent-evil-geniuses",
         "provenance": "narrated-canon",
         "durationMinutes": 36,
         "kairosKills": 17,
@@ -162,7 +162,7 @@
     "highlightedPlayer": "Murmur"
   },
   "confirmedFacts": [
-    "The NACL Sentinels beat Kairos Academy Blue 2-0 in a private Fearless Draft MD3 on 2027-02-09 (Episode 133)."
+    "The NACL Evil Geniuses beat Kairos Academy Blue 2-0 in a private Fearless Draft MD3 on 2027-02-09 (Episode 133)."
   ],
   "unconfirmedDetails": [
     "Per-player lines of Game 2 are not established; only series totals are."

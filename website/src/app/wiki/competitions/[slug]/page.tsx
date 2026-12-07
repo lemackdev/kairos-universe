@@ -5,7 +5,7 @@ import { doubleRoundRobinRounds } from "@/lib/leagueSchedule";
 import { OPEN_CIRCUIT_SERIES, roundWeekends } from "@/lib/openCircuit";
 import { TournamentArticle } from "@/components/articles/TournamentArticle";
 import { getCatalog } from "@/lib/canon/server";
-import { csExternalTeams, csOrganizationSlugOf, csRankingRows, csRoleOf, fieldCaptionFor, findTier2Team, groupStageFor, groupStandings, playoffsFor, nationalitiesOf, regionCodeOfLeague, regionalCompetitionSlugs, regionalFieldFor, rosterLeague, rosterSets } from "@/lib/external/worldState2027";
+import { csExternalTeams, csOrganizationSlugOf, csRankingRows, csRoleOf, fieldCaptionFor, findTier2Team, groupStageFor, groupStandings, playoffsFor, nationalitiesOf, regionCodeOfLeague, regionalCompetitionSlugs, leagueResultsFor, regionalFieldFor, rosterLeague, rosterSets } from "@/lib/external/worldState2027";
 import { buildLeagueSchedule } from "@/lib/leagueSchedule";
 import { buildTbdPattern, patternTeamCounts, prizeSlotTeams, quarterFinalSeedPairs, seedAdvancingTeams } from "@/lib/tournamentPattern";
 import { externalLogoPath } from "@/lib/externalLogos";
@@ -115,7 +115,13 @@ export default async function TournamentPage({ params }: { params: Promise<{ slu
       .filter((entry) => entry.gameName === "League of Legends" && !(entry.slug in regionalCompetitionSlugs) && entry.startDate && entry.endDate)
       .map((entry) => ({ start: entry.startDate!, end: entry.endDate! }));
     const teams = regionalField2027.map((team) => ({ key: team.key, name: team.name, href: team.href, logo: team.logo }));
-    return { teams, weeks: buildLeagueSchedule(teams, tournament.startDate, tournament.endDate, blackouts) };
+    const keyOf = (teamId: string) => regionalField2027[(field ?? []).findIndex((entry) => entry.teamId === teamId)]?.key;
+    const recorded = leagueResultsFor(worldState, slug);
+    const results = (recorded?.series ?? []).flatMap((series) => {
+      const homeKey = keyOf(series.homeTeamId), awayKey = keyOf(series.awayTeamId);
+      return homeKey && awayKey ? [{ homeKey, awayKey, date: series.date, homeGames: series.homeGames, awayGames: series.awayGames, matchHref: series.matchId ? `/wiki/matches/${series.matchId}` : undefined }] : [];
+    });
+    return { teams, weeks: buildLeagueSchedule(teams, tournament.startDate, tournament.endDate, blackouts), results, resultsNote: recorded ? { provenance: recorded.provenance, note: recorded.note } : undefined };
   })() : undefined;
   const drawn = groupStageFor(worldState, slug);
   const groupStage = drawn && regionalField2027 ? (() => {

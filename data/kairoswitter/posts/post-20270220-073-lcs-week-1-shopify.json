@@ -1,0 +1,28 @@
+{
+  "id": "post-20270220-073",
+  "slug": "lcs-week-1-shopify",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-lol-main",
+  "text": "Shopify Rebellion 2-1. Two series, two wins in LCS week 1.",
+  "postedAt": "2027-02-20T21:30",
+  "timeZone": "PT",
+  "storyDate": "2027-02-20",
+  "episodeIds": [
+    "episode-143"
+  ],
+  "sourceIds": [
+    "source-episodes-141-145"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "lcs-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

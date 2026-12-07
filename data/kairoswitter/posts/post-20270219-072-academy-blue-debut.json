@@ -1,0 +1,28 @@
+{
+  "id": "post-20270219-072",
+  "slug": "academy-blue-debut",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-lol-academy-blue",
+  "text": "NACL debut: Complexity took it 2-0. We play again tomorrow.",
+  "postedAt": "2027-02-19T20:30",
+  "timeZone": "PT",
+  "storyDate": "2027-02-19",
+  "episodeIds": [
+    "episode-142"
+  ],
+  "sourceIds": [
+    "source-episodes-141-145"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-academy-blue"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "lcs-tier-2-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

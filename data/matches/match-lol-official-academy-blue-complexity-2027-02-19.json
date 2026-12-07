@@ -1,0 +1,287 @@
+{
+  "id": "match-lol-official-academy-blue-complexity-2027-02-19",
+  "slug": "match-lol-official-academy-blue-complexity-2027-02-19",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "mid-february-2027",
+  "competition": "lcs-tier-2-2027",
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-blue",
+    "tier2-nacl-complexity"
+  ],
+  "scheduledDate": "2027-02-19",
+  "date": "2027-02-19",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-blue",
+  "teamBId": "tier2-nacl-complexity",
+  "bestOf": 3,
+  "teamAScore": 0,
+  "teamBScore": 2,
+  "winnerTeamId": "tier2-nacl-complexity",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-142"
+  ],
+  "relatedPlayerIds": [
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_141_145_import/episode_142.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-141-145"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Complexity",
+    "stage": "Week 1",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "tier2-nacl-complexity",
+        "provenance": "narrated-canon",
+        "durationMinutes": 25,
+        "kairosKills": 8,
+        "playerLines": [
+          {
+            "playerId": "connor-mako-sullivan",
+            "displayName": "SullCon",
+            "champion": "Sett",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 3,
+            "cs": 205,
+            "damageThousands": 15.8
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Nidalee",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 166,
+            "damageThousands": 14.1
+          },
+          {
+            "playerId": "owen-kite-hughes",
+            "displayName": "Kite",
+            "champion": "Lee Sin",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 198,
+            "damageThousands": 13.6
+          },
+          {
+            "playerId": "tyler-murmur-grant",
+            "displayName": "Murmur",
+            "champion": "Lucian",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 3,
+            "cs": 248,
+            "damageThousands": 23.7
+          },
+          {
+            "playerId": "lucas-grit-foster",
+            "displayName": "japalenogrits",
+            "champion": "Nami",
+            "kills": 0,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 28,
+            "damageThousands": 5.9
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Wilson",
+            "champion": "Aatrox",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 7,
+            "cs": 241,
+            "damageThousands": 24.4
+          },
+          {
+            "playerId": null,
+            "displayName": "Kisno",
+            "champion": "Viego",
+            "kills": 4,
+            "deaths": 1,
+            "assists": 10,
+            "cs": 195,
+            "damageThousands": 19.7
+          },
+          {
+            "playerId": null,
+            "displayName": "Bradley",
+            "champion": "Hwei",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 267,
+            "damageThousands": 29.6
+          },
+          {
+            "playerId": null,
+            "displayName": "Cody Sun",
+            "champion": "Aphelios",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 6,
+            "cs": 281,
+            "damageThousands": 31.4
+          },
+          {
+            "playerId": null,
+            "displayName": "Mixtsure",
+            "champion": "Thresh",
+            "kills": 1,
+            "deaths": 1,
+            "assists": 13,
+            "cs": 30,
+            "damageThousands": 7.2
+          }
+        ],
+        "opponentKills": 18
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "tier2-nacl-complexity",
+        "provenance": "narrated-canon",
+        "durationMinutes": 35,
+        "kairosKills": 14,
+        "playerLines": [
+          {
+            "playerId": "connor-mako-sullivan",
+            "displayName": "SullCon",
+            "champion": "Urgot",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 7,
+            "cs": 296,
+            "damageThousands": 29.4
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Lillia",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 9,
+            "cs": 234,
+            "damageThousands": 26.3
+          },
+          {
+            "playerId": "owen-kite-hughes",
+            "displayName": "Kite",
+            "champion": "Pyke",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 6,
+            "cs": 208,
+            "damageThousands": 19.1
+          },
+          {
+            "playerId": "tyler-murmur-grant",
+            "displayName": "Murmur",
+            "champion": "Nilah",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 339,
+            "damageThousands": 38.6
+          },
+          {
+            "playerId": "lucas-grit-foster",
+            "displayName": "japalenogrits",
+            "champion": "Taric",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 11,
+            "cs": 38,
+            "damageThousands": 6.7
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Wilson",
+            "champion": "Gnar",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 315,
+            "damageThousands": 27.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Kisno",
+            "champion": "Sejuani",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 10,
+            "cs": 213,
+            "damageThousands": 18.9
+          },
+          {
+            "playerId": null,
+            "displayName": "Bradley",
+            "champion": "Syndra",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 346,
+            "damageThousands": 36.2
+          },
+          {
+            "playerId": null,
+            "displayName": "Cody Sun",
+            "champion": "Zeri",
+            "kills": 5,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 372,
+            "damageThousands": 45.1
+          },
+          {
+            "playerId": null,
+            "displayName": "Mixtsure",
+            "champion": "Milio",
+            "kills": 1,
+            "deaths": 3,
+            "assists": 13,
+            "cs": 35,
+            "damageThousands": 5.8
+          }
+        ],
+        "opponentKills": 17
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Complexity beat Kairos Academy Blue 2-0 in the NACL opener of both teams on 2027-02-19.",
+    "MVPs: Bradley (game 1), Cody Sun (game 2)."
+  ],
+  "unconfirmedDetails": [
+    "Complexity player identities beyond their nicknames are not linked to canon records."
+  ],
+  "canonNotes": [
+    "Official NACL 2027 series, Fearless Draft, best of three.",
+    "Player lines are narrated in the Episode report; each game's MVP is listed in confirmed facts."
+  ]
+}

@@ -344,6 +344,18 @@ earlier 0.7.0 state but no longer governs the active Academy roster.
   within Kairos.
 - The transition is not a firing, removal, or punitive demotion.
 
+## NACL Sentinels becomes Evil Geniuses
+
+**Entry ID:** `clarification-nacl-evil-geniuses-2026-12-06`
+**Classification:** Author retcon of a team identity
+**Effective date:** 06/12/2026
+
+- The NACL participant first recorded as "Sentinels" (`tier2-nacl-sentinels`) is now Evil Geniuses (`tier2-nacl-evil-geniuses`). The roster is unchanged.
+- Structured records, pages and tests now say Evil Geniuses: Episodes 99 and 133, the private scrim of 2027-02-09 (match id `match-lol-external-blue-sentinels-2027-02-09` keeps its stable id), the Academy Blue and player records, the NACL roster and membership overlays and the NACL docs.
+- Left as written: the archived episode prose, the original source directive notes and older CHANGELOG entries still say Sentinels for the NACL team; they are historical text, not current canon.
+- Episodes 142-145 name the NACL team Sentinels in their competitive reports; the import records them as Evil Geniuses under this entry.
+- The Tier 1 LCS team of Sentinels is unaffected.
+
 ## Related documents
 
 - [Canon inconsistency audit](CANON_INCONSISTENCY_AUDIT.md)

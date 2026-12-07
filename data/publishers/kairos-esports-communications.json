@@ -1,0 +1,22 @@
+{
+  "id": "kairos-esports-communications",
+  "slug": "kairos-esports-communications",
+  "continuityId": "kairos-universe",
+  "name": "Kairos Esports Communications",
+  "shortName": "Kairos",
+  "category": "corporate-press-office",
+  "description": "Internal and public communications of Kairos Esports.",
+  "originType": "fictional",
+  "realWorldEntity": null,
+  "coverageDisclosure": "Internal provenance: fictional organization communication built from Episode 141.",
+  "organizationId": "kairos-esports",
+  "homepage": null,
+  "logoPath": null,
+  "canonStatus": "confirmed",
+  "sourceIds": [
+    "source-episodes-141-145"
+  ],
+  "notes": [
+    "Used for the Kairos Draft Lab initiative notice of 2027-02-18."
+  ]
+}

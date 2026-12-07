@@ -1,0 +1,855 @@
+{
+  "continuityId": "kairos-universe",
+  "originType": "fictional",
+  "canonStatus": "mixed: narrated canon (LCS, NACL) and author-authorized simulation (other leagues)",
+  "sourceIds": [
+    "source-episodes-141-145",
+    "source-author-directive-2026-12-06-import"
+  ],
+  "competitions": {
+    "lck-2027": {
+      "provenance": "author-authorized-simulation",
+      "note": "Week 1 results simulated on the author's authorization (2026-12-06): stronger teams usually win, a few upsets. Not narrated in an episode; may be replaced by episode canon.",
+      "series": [
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-brion",
+          "awayTeamId": "external-lol-team-t1",
+          "homeGames": 0,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-dplus",
+          "awayTeamId": "external-lol-team-nongshim-redforce",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-soopers",
+          "awayTeamId": "external-lol-team-kt-rolster",
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-gen-g-esports",
+          "awayTeamId": "external-lol-team-hanwha-life-esports",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-nongshim-redforce",
+          "awayTeamId": "external-lol-team-brion",
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-kt-rolster",
+          "awayTeamId": "external-lol-team-t1",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "external-lol-team-hanwha-life-esports",
+          "awayTeamId": "external-lol-team-dplus",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "external-lol-team-gen-g-esports",
+          "awayTeamId": "external-lol-team-soopers",
+          "homeGames": 2,
+          "awayGames": 0
+        }
+      ]
+    },
+    "lpl-2027": {
+      "provenance": "author-authorized-simulation",
+      "note": "Week 1 results simulated on the author's authorization (2026-12-06): stronger teams usually win, a few upsets. Not narrated in an episode; may be replaced by episode canon.",
+      "series": [
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-bilibili-gaming",
+          "awayTeamId": "external-lol-team-oh-my-god",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-top-esports",
+          "awayTeamId": "external-lol-team-weibo-gaming",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-anyone-s-legend",
+          "awayTeamId": "external-lol-team-lng-esports",
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-jd-gaming",
+          "awayTeamId": "external-lol-team-invictus-gaming",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-weibo-gaming",
+          "awayTeamId": "external-lol-team-bilibili-gaming",
+          "homeGames": 0,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-lng-esports",
+          "awayTeamId": "external-lol-team-oh-my-god",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "external-lol-team-invictus-gaming",
+          "awayTeamId": "external-lol-team-top-esports",
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "external-lol-team-jd-gaming",
+          "awayTeamId": "external-lol-team-anyone-s-legend",
+          "homeGames": 2,
+          "awayGames": 1
+        }
+      ]
+    },
+    "lec-2027": {
+      "provenance": "author-authorized-simulation",
+      "note": "Week 1 results simulated on the author's authorization (2026-12-06): stronger teams usually win, a few upsets. Not narrated in an episode; may be replaced by episode canon.",
+      "series": [
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-fnatic",
+          "awayTeamId": "external-lol-team-team-vitality",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-g2-esports",
+          "awayTeamId": "external-lol-team-sk-gaming",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-giantx",
+          "awayTeamId": "external-lol-team-natus-vincere",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-karmine-corp",
+          "awayTeamId": "external-lol-team-movistar-koi",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-sk-gaming",
+          "awayTeamId": "external-lol-team-fnatic",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-natus-vincere",
+          "awayTeamId": "external-lol-team-team-vitality",
+          "homeGames": 0,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "external-lol-team-movistar-koi",
+          "awayTeamId": "external-lol-team-g2-esports",
+          "homeGames": 0,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "external-lol-team-karmine-corp",
+          "awayTeamId": "external-lol-team-giantx",
+          "homeGames": 1,
+          "awayGames": 2
+        }
+      ]
+    },
+    "lcs-2027": {
+      "provenance": "narrated-canon",
+      "note": "Week 1 results come from Episodes 141-145 (the author's episode text). Opponent scores for series Kairos did not play are as stated in the episodes.",
+      "series": [
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-cloud9",
+          "awayTeamId": "kairos-lol-main",
+          "homeGames": 1,
+          "awayGames": 2,
+          "matchId": "match-lol-official-kairos-cloud9-2027-02-19"
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-dignitas",
+          "awayTeamId": "external-lol-team-team-liquid",
+          "homeGames": 0,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-flyquest",
+          "awayTeamId": "external-lol-team-shopify-rebellion",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-lyon",
+          "awayTeamId": "external-lol-team-sentinels",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-team-liquid",
+          "awayTeamId": "external-lol-team-cloud9",
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-shopify-rebellion",
+          "awayTeamId": "kairos-lol-main",
+          "homeGames": 1,
+          "awayGames": 2,
+          "matchId": "match-lol-official-kairos-shopify-rebellion-2027-02-20"
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "external-lol-team-sentinels",
+          "awayTeamId": "external-lol-team-dignitas",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "external-lol-team-lyon",
+          "awayTeamId": "external-lol-team-flyquest",
+          "homeGames": 1,
+          "awayGames": 2
+        }
+      ]
+    },
+    "lcp-2027": {
+      "provenance": "author-authorized-simulation",
+      "note": "Week 1 results simulated on the author's authorization (2026-12-06): stronger teams usually win, a few upsets. Not narrated in an episode; may be replaced by episode canon.",
+      "series": [
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-ctbc-flying-oyster",
+          "awayTeamId": "external-lol-team-deep-cross-gaming",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-softbank-hawks-gaming",
+          "awayTeamId": "external-lol-team-mvk-esports",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-gam-esports",
+          "awayTeamId": "external-lol-team-detonation-focusme",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-ground-zero-gaming",
+          "awayTeamId": "external-lol-team-secret-whales",
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-mvk-esports",
+          "awayTeamId": "external-lol-team-ctbc-flying-oyster",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-detonation-focusme",
+          "awayTeamId": "external-lol-team-deep-cross-gaming",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "external-lol-team-secret-whales",
+          "awayTeamId": "external-lol-team-softbank-hawks-gaming",
+          "homeGames": 0,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "external-lol-team-ground-zero-gaming",
+          "awayTeamId": "external-lol-team-gam-esports",
+          "homeGames": 0,
+          "awayGames": 2
+        }
+      ]
+    },
+    "cblol-2027": {
+      "provenance": "author-authorized-simulation",
+      "note": "Week 1 results simulated on the author's authorization (2026-12-06): stronger teams usually win, a few upsets. Not narrated in an episode; may be replaced by episode canon.",
+      "series": [
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-fluxo-w7m",
+          "awayTeamId": "external-lol-team-los",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-furia",
+          "awayTeamId": "external-lol-team-leviatan",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-keyd-stars",
+          "awayTeamId": "external-lol-team-red-canids",
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-loud",
+          "awayTeamId": "external-lol-team-pain-gaming",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-leviatan",
+          "awayTeamId": "external-lol-team-fluxo-w7m",
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "external-lol-team-red-canids",
+          "awayTeamId": "external-lol-team-los",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "external-lol-team-pain-gaming",
+          "awayTeamId": "external-lol-team-furia",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "external-lol-team-loud",
+          "awayTeamId": "external-lol-team-keyd-stars",
+          "homeGames": 2,
+          "awayGames": 0
+        }
+      ]
+    },
+    "lcs-tier-2-2027": {
+      "provenance": "narrated-canon",
+      "note": "Week 1 results come from Episodes 141-145 (the author's episode text). Opponent scores for series Kairos did not play are as stated in the episodes.",
+      "series": [
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "kairos-lol-academy-blue",
+          "awayTeamId": "tier2-nacl-complexity",
+          "homeGames": 0,
+          "awayGames": 2,
+          "matchId": "match-lol-official-academy-blue-complexity-2027-02-19"
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-blue-otter",
+          "awayTeamId": "tier2-nacl-clg",
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "external-lol-team-dorado-gaming",
+          "awayTeamId": "tier2-nacl-evil-geniuses",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-nacl-tsm",
+          "awayTeamId": "external-lol-team-nrg",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-nacl-clg",
+          "awayTeamId": "kairos-lol-academy-blue",
+          "homeGames": 0,
+          "awayGames": 2,
+          "matchId": "match-lol-official-academy-blue-clg-2027-02-20"
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-nacl-evil-geniuses",
+          "awayTeamId": "tier2-nacl-complexity",
+          "homeGames": 0,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "external-lol-team-nrg",
+          "awayTeamId": "external-lol-team-blue-otter",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "tier2-nacl-tsm",
+          "awayTeamId": "external-lol-team-dorado-gaming",
+          "homeGames": 1,
+          "awayGames": 2
+        }
+      ]
+    },
+    "lec-tier-2-2027": {
+      "provenance": "author-authorized-simulation",
+      "note": "Week 1 results simulated on the author's authorization (2026-12-06): stronger teams usually win, a few upsets. Not narrated in an episode; may be replaced by episode canon.",
+      "series": [
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "tier2-emea-masters-galions",
+          "awayTeamId": "tier2-emea-masters-karmine-corp-blue",
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "tier2-emea-masters-solary",
+          "awayTeamId": "tier2-emea-masters-g2-nord",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "tier2-emea-masters-movistar-koi-fenix",
+          "awayTeamId": "tier2-emea-masters-kaufland-hangry-knights",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-emea-masters-anubis-gaming",
+          "awayTeamId": "tier2-emea-masters-tln-pirates",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-emea-masters-g2-nord",
+          "awayTeamId": "tier2-emea-masters-galions",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-emea-masters-kaufland-hangry-knights",
+          "awayTeamId": "tier2-emea-masters-karmine-corp-blue",
+          "homeGames": 0,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "tier2-emea-masters-tln-pirates",
+          "awayTeamId": "tier2-emea-masters-solary",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "tier2-emea-masters-anubis-gaming",
+          "awayTeamId": "tier2-emea-masters-movistar-koi-fenix",
+          "homeGames": 1,
+          "awayGames": 2
+        }
+      ]
+    },
+    "lck-tier-2-2027": {
+      "provenance": "author-authorized-simulation",
+      "note": "Week 1 results simulated on the author's authorization (2026-12-06): stronger teams usually win, a few upsets. Not narrated in an episode; may be replaced by episode canon.",
+      "series": [
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "tier2-lck-challengers-t1-esports-academy",
+          "awayTeamId": "tier2-lck-challengers-hanwha-life-esports-challengers",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "tier2-lck-challengers-dplus-kia-challengers",
+          "awayTeamId": "tier2-lck-challengers-bnk-fearx-youth",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "tier2-lck-challengers-kt-rolster-challengers",
+          "awayTeamId": "tier2-lck-challengers-kiwoom-drx-challengers",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-lck-challengers-nongshim-esports-academy",
+          "awayTeamId": "tier2-lck-challengers-dn-soopers-challengers",
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-lck-challengers-bnk-fearx-youth",
+          "awayTeamId": "tier2-lck-challengers-t1-esports-academy",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-lck-challengers-kiwoom-drx-challengers",
+          "awayTeamId": "tier2-lck-challengers-hanwha-life-esports-challengers",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "tier2-lck-challengers-dn-soopers-challengers",
+          "awayTeamId": "tier2-lck-challengers-dplus-kia-challengers",
+          "homeGames": 0,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "tier2-lck-challengers-nongshim-esports-academy",
+          "awayTeamId": "tier2-lck-challengers-kt-rolster-challengers",
+          "homeGames": 0,
+          "awayGames": 2
+        }
+      ]
+    },
+    "lcp-tier-2-2027": {
+      "provenance": "author-authorized-simulation",
+      "note": "Week 1 results simulated on the author's authorization (2026-12-06): stronger teams usually win, a few upsets. Not narrated in an episode; may be replaced by episode canon.",
+      "series": [
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "tier2-lcp-challengers-cfo-academy",
+          "awayTeamId": "tier2-lcp-challengers-rogersama",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "tier2-lcp-challengers-frank-esports",
+          "awayTeamId": "tier2-lcp-challengers-ground-zero-academy",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "tier2-lcp-challengers-sillysilly-gaming",
+          "awayTeamId": "tier2-lcp-challengers-ewh",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-lcp-challengers-reignfall",
+          "awayTeamId": "tier2-lcp-challengers-sponge-gaming",
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-lcp-challengers-ground-zero-academy",
+          "awayTeamId": "tier2-lcp-challengers-cfo-academy",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-lcp-challengers-ewh",
+          "awayTeamId": "tier2-lcp-challengers-rogersama",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "tier2-lcp-challengers-sponge-gaming",
+          "awayTeamId": "tier2-lcp-challengers-frank-esports",
+          "homeGames": 0,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "tier2-lcp-challengers-reignfall",
+          "awayTeamId": "tier2-lcp-challengers-sillysilly-gaming",
+          "homeGames": 1,
+          "awayGames": 2
+        }
+      ]
+    },
+    "cblol-tier-2-2027": {
+      "provenance": "author-authorized-simulation",
+      "note": "Week 1 results simulated on the author's authorization (2026-12-06): stronger teams usually win, a few upsets. Not narrated in an episode; may be replaced by episode canon.",
+      "series": [
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "tier2-circuito-desafiante-estral-esports",
+          "awayTeamId": "tier2-circuito-desafiante-7rex",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "tier2-circuito-desafiante-kabum-idl",
+          "awayTeamId": "tier2-circuito-desafiante-pain-academy",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "tier2-circuito-desafiante-vks-academy",
+          "awayTeamId": "tier2-circuito-desafiante-ei-nerd-esports",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-circuito-desafiante-intz",
+          "awayTeamId": "tier2-circuito-desafiante-rmd-gaming",
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-circuito-desafiante-pain-academy",
+          "awayTeamId": "tier2-circuito-desafiante-estral-esports",
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-circuito-desafiante-ei-nerd-esports",
+          "awayTeamId": "tier2-circuito-desafiante-7rex",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "tier2-circuito-desafiante-rmd-gaming",
+          "awayTeamId": "tier2-circuito-desafiante-kabum-idl",
+          "homeGames": 0,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "tier2-circuito-desafiante-intz",
+          "awayTeamId": "tier2-circuito-desafiante-vks-academy",
+          "homeGames": 1,
+          "awayGames": 2
+        }
+      ]
+    },
+    "lpl-tier-2-2027": {
+      "provenance": "author-authorized-simulation",
+      "note": "Week 1 results simulated on the author's authorization (2026-12-06): stronger teams usually win, a few upsets. Not narrated in an episode; may be replaced by episode canon.",
+      "series": [
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "tier2-ldl-blg-junior",
+          "awayTeamId": "tier2-ldl-al-young",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "tier2-ldl-tes-challenger",
+          "awayTeamId": "tier2-ldl-we-academy",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-19",
+          "homeTeamId": "tier2-ldl-oh-my-god",
+          "awayTeamId": "tier2-ldl-lgd-young-team",
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-ldl-edg-youth-team",
+          "awayTeamId": "tier2-ldl-wbg-youth-team",
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-ldl-we-academy",
+          "awayTeamId": "tier2-ldl-blg-junior",
+          "homeGames": 0,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-20",
+          "homeTeamId": "tier2-ldl-lgd-young-team",
+          "awayTeamId": "tier2-ldl-al-young",
+          "homeGames": 2,
+          "awayGames": 0
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "tier2-ldl-wbg-youth-team",
+          "awayTeamId": "tier2-ldl-tes-challenger",
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        {
+          "week": 1,
+          "date": "2027-02-21",
+          "homeTeamId": "tier2-ldl-edg-youth-team",
+          "awayTeamId": "tier2-ldl-oh-my-god",
+          "homeGames": 2,
+          "awayGames": 0
+        }
+      ]
+    }
+  }
+}

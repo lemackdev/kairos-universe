@@ -67,6 +67,17 @@
       "altText": "AI-generated illustrative portrait of Reid Hart (wrongnumber) in the Kairos CS Academy green jersey",
       "sourceRecord": "data/players/reid-wrongnumber-hart.json",
       "artDirection": "Family resemblance to Nolan, messier sandy hair and playful smile; Long Beach promenade-inspired background."
+    },
+    {
+      "playerId": "eirik-rimfrost-hakonsen",
+      "file": "assets/players/portraits-cs-academy/eirik-rimfrost-hakonsen.png",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "1c80502315fa66f7c7a81da3b7831e839239b6691ca72b987826a233d8b40ccf",
+      "age": 16,
+      "altText": "AI-generated illustrative portrait of Eirik Håkonsen (Rimfrost) in the Kairos CS Academy green jersey",
+      "sourceRecord": "data/players/eirik-rimfrost-hakonsen.json",
+      "artDirection": "Original fictional face, side-parted copper hair and freckles, with a Bellingham-inspired waterfront."
     }
   ]
 }

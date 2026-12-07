@@ -28,8 +28,8 @@ function directoryRole(role: string, isCs: boolean) {
 
 export default function PlayersPage() {
   const catalog = getCatalog();
-  const allPlayers = [...catalog.players, ...catalog.openCircuit.players];
-  const teams = [...catalog.teams, ...catalog.openCircuit.teams]
+  const allPlayers = catalog.players;
+  const teams = catalog.teams
     .map((team) => ({ team, players: allPlayers.filter((player) => player.currentTeamId === team.id) }))
     .filter((entry) => entry.players.length > 0);
   const total = allPlayers.length;
@@ -40,7 +40,7 @@ export default function PlayersPage() {
       <PageHeader
         eyebrow={`${total} players`}
         title="Players"
-        description="Kairos players and the North American Open Circuit players, grouped by the roster they play on."
+        description="Kairos players, grouped by the roster they play on."
         compact
       />
       {teams.map(({ team, players }) => {

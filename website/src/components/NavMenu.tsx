@@ -45,7 +45,9 @@ export function NavMenu({ links, moreLinks = [] }: { links: ReadonlyArray<readon
         {moreLinks.length > 0 && <div className="navMore">
           <button type="button" className="navMoreButton" aria-expanded={moreOpen} onClick={() => setMoreOn(moreOpen ? null : pathname)}>More <span className="navMoreCaret" aria-hidden="true" /></button>
           <div className={`navMoreList${moreOpen ? " isOpen" : ""}`}>
-            {moreLinks.map(([label, href]) => <Link key={href} href={href} onClick={() => { setOpen(false); setMoreOn(null); }}>{label}</Link>)}
+            {moreLinks.map(([label, href]) => href.startsWith("/wiki")
+              ? <Link key={href} href={href} onClick={() => { setOpen(false); setMoreOn(null); }}>{label}</Link>
+              : <a key={href} href={href}>{label}</a>)}
           </div>
         </div>}
       </div>

@@ -4,14 +4,35 @@
     {
       "name": "kairospedia",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev", "--prefix", "website"],
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "website"
+      ],
       "port": 3000
     },
     {
       "name": "kairosdb",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev", "--prefix", "kairosdb"],
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "kairosdb"
+      ],
       "port": 3100
+    },
+    {
+      "name": "asterion",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "asterion"
+      ],
+      "port": 3002
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "id": "post-20270218-070",
+  "slug": "draft-lab",
+  "continuityId": "kairos-universe",
+  "authorType": "organization",
+  "authorId": "kairos-esports",
+  "text": "Kairos Draft Lab is coming: a new initiative on how we prepare drafts. More soon.",
+  "postedAt": "2027-02-18T10:00",
+  "timeZone": "PT",
+  "storyDate": "2027-02-18",
+  "episodeIds": [
+    "episode-141"
+  ],
+  "sourceIds": [
+    "source-episodes-141-145"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

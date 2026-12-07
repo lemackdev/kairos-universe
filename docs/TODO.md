@@ -7,8 +7,11 @@
 ## Deferred
 
 - Portrait for Rimfrost, and new group photos for Kairos Gaming and Academy Green (the old ones are marked superseded and hidden).
+- Review the Episode 141-145 points listed in docs/canon/EPISODES_141_145_IMPORT.md.
+- Fetch an Evil Geniuses logo (none downloaded; the site shows a monogram) if the author wants one.
+- Week 2 and later league results (only week 1 exists).
 - Review the Episode 135-140 points listed in docs/canon/EPISODES_135_140_IMPORT.md.
-- BLAST Toronto results, the Elisa Masters Boston field and whether Kairos may register a sixth player there.
+- BLAST Toronto final result (2027-02-23), world ranking update, and the Elisa Masters Boston roster (five starters, no registered reserve).
 - Images for the Episode 135-140 Kairoswitter posts were not requested.
 - NAOC: matchup order, playoff bracket and seeding, venues, coaches and staff of the seven new teams, player birth dates, and portraits are TBD (docs/canon/NAOC_2027.md).
 - League of Legends head coaches for the external teams (the author postponed it).

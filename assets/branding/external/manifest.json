@@ -3,6 +3,14 @@
   "fetchedDate": "2026-11-09",
   "logos": [
     {
+      "slug": "external-evil-geniuses",
+      "name": "Evil Geniuses",
+      "file": "external-evil-geniuses-light.png",
+      "darkFile": "external-evil-geniuses.png",
+      "wikiPage": "https://evilgeniuses.gg/",
+      "sourceUrl": "https://evilgeniuses.gg/cdn/shop/files/logo.png?v=1772848791&width=512"
+    },
+    {
       "slug": "external-100-thieves",
       "name": "100 Thieves",
       "file": "external-100-thieves.png",

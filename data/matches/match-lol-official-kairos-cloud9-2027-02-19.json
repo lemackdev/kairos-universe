@@ -1,0 +1,400 @@
+{
+  "id": "match-lol-official-kairos-cloud9-2027-02-19",
+  "slug": "match-lol-official-kairos-cloud9-2027-02-19",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "mid-february-2027",
+  "competition": "lcs-2027",
+  "season": null,
+  "teams": [
+    "kairos-lol-main",
+    "external-lol-team-cloud9"
+  ],
+  "scheduledDate": "2027-02-19",
+  "date": "2027-02-19",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-main",
+  "teamBId": "external-lol-team-cloud9",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 1,
+  "winnerTeamId": "kairos-lol-main",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-142"
+  ],
+  "relatedPlayerIds": [
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_141_145_import/episode_142.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-141-145"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Cloud9",
+    "stage": "Week 1",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "kairos-lol-main",
+        "provenance": "narrated-canon",
+        "durationMinutes": 28,
+        "kairosKills": 18,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Kled",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 232,
+            "damageThousands": 23.4
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Elise",
+            "kills": 4,
+            "deaths": 1,
+            "assists": 10,
+            "cs": 173,
+            "damageThousands": 18.2
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Swain",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 247,
+            "damageThousands": 28.7
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Draven",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 7,
+            "cs": 286,
+            "damageThousands": 32.1
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Renata Glasc",
+            "kills": 1,
+            "deaths": 1,
+            "assists": 14,
+            "cs": 31,
+            "damageThousands": 7.3
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Zamudo",
+            "champion": "Gnar",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 3,
+            "cs": 226,
+            "damageThousands": 17.6
+          },
+          {
+            "playerId": null,
+            "displayName": "eXyu",
+            "champion": "Vi",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 165,
+            "damageThousands": 12.8
+          },
+          {
+            "playerId": null,
+            "displayName": "DARKWINGS",
+            "champion": "Orianna",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 4,
+            "cs": 261,
+            "damageThousands": 23.1
+          },
+          {
+            "playerId": null,
+            "displayName": "Tactical",
+            "champion": "Jinx",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 3,
+            "cs": 279,
+            "damageThousands": 24.2
+          },
+          {
+            "playerId": null,
+            "displayName": "Busio",
+            "champion": "Nautilus",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 6,
+            "cs": 29,
+            "damageThousands": 5.6
+          }
+        ],
+        "opponentKills": 8
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "external-lol-team-cloud9",
+        "provenance": "narrated-canon",
+        "durationMinutes": 23,
+        "kairosKills": 7,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Tryndamere",
+            "kills": 1,
+            "deaths": 5,
+            "assists": 2,
+            "cs": 195,
+            "damageThousands": 13.4
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Kha'Zix",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 3,
+            "cs": 147,
+            "damageThousands": 11.7
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Twisted Fate",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 183,
+            "damageThousands": 10.8
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Sivir",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 2,
+            "cs": 219,
+            "damageThousands": 19.2
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Bard",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 5,
+            "cs": 26,
+            "damageThousands": 5.4
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Zamudo",
+            "champion": "Renekton",
+            "kills": 4,
+            "deaths": 1,
+            "assists": 7,
+            "cs": 216,
+            "damageThousands": 21.5
+          },
+          {
+            "playerId": null,
+            "displayName": "eXyu",
+            "champion": "Lee Sin",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 12,
+            "cs": 181,
+            "damageThousands": 24.3
+          },
+          {
+            "playerId": null,
+            "displayName": "DARKWINGS",
+            "champion": "Lissandra",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 10,
+            "cs": 227,
+            "damageThousands": 26.7
+          },
+          {
+            "playerId": null,
+            "displayName": "Tactical",
+            "champion": "Xayah",
+            "kills": 6,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 254,
+            "damageThousands": 29.1
+          },
+          {
+            "playerId": null,
+            "displayName": "Busio",
+            "champion": "Rakan",
+            "kills": 1,
+            "deaths": 1,
+            "assists": 16,
+            "cs": 30,
+            "damageThousands": 6.8
+          }
+        ],
+        "opponentKills": 21
+      },
+      {
+        "number": 3,
+        "winnerTeamId": "kairos-lol-main",
+        "provenance": "narrated-canon",
+        "durationMinutes": 36,
+        "kairosKills": 16,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Camille",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 321,
+            "damageThousands": 31.2
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Taliyah",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 10,
+            "cs": 236,
+            "damageThousands": 26.8
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Cassiopeia",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 362,
+            "damageThousands": 42.7
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Heimerdinger",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 345,
+            "damageThousands": 36.4
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Alistar",
+            "kills": 1,
+            "deaths": 3,
+            "assists": 13,
+            "cs": 41,
+            "damageThousands": 8.2
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Zamudo",
+            "champion": "Kennen",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 6,
+            "cs": 303,
+            "damageThousands": 28.5
+          },
+          {
+            "playerId": null,
+            "displayName": "eXyu",
+            "champion": "Xin Zhao",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 218,
+            "damageThousands": 19.4
+          },
+          {
+            "playerId": null,
+            "displayName": "DARKWINGS",
+            "champion": "Ahri",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 6,
+            "cs": 337,
+            "damageThousands": 32.1
+          },
+          {
+            "playerId": null,
+            "displayName": "Tactical",
+            "champion": "Varus",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 356,
+            "damageThousands": 39.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Busio",
+            "champion": "Leona",
+            "kills": 0,
+            "deaths": 3,
+            "assists": 10,
+            "cs": 38,
+            "damageThousands": 6.4
+          }
+        ],
+        "opponentKills": 12
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Kairos Gaming beat Cloud9 2-1 on 2027-02-19: its first official League series, played on the opening Friday of the LCS.",
+    "MVPs: Aster (game 1), eXyu (game 2), 404 (game 3).",
+    "The three Kairos drafts were Kled-Elise-Swain-Draven-Renata Glasc, Tryndamere-Kha'Zix-Twisted Fate-Sivir-Bard and Camille-Taliyah-Cassiopeia-Heimerdinger-Alistar."
+  ],
+  "unconfirmedDetails": [
+    "Cloud9 player identities beyond their nicknames are not linked to canon records."
+  ],
+  "canonNotes": [
+    "Official LCS 2027 series, Fearless Draft, best of three.",
+    "Player lines are narrated in the Episode report; each game's MVP is listed in confirmed facts."
+  ]
+}

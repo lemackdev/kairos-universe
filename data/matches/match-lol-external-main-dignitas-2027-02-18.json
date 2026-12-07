@@ -1,0 +1,107 @@
+{
+  "id": "match-lol-external-main-dignitas-2027-02-18",
+  "slug": "match-lol-external-main-dignitas-2027-02-18",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "mid-february-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-main",
+    "opponent-dignitas"
+  ],
+  "scheduledDate": "2027-02-18",
+  "date": "2027-02-18",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-main",
+  "teamBId": "opponent-dignitas",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 1,
+  "winnerTeamId": "kairos-lol-main",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-141"
+  ],
+  "relatedPlayerIds": [
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_141_145_import/episode_141.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-141-145"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Dignitas",
+    "opponentLeague": "LCS",
+    "highlightedPlayer": "Aster",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "opponent-dignitas",
+        "provenance": "narrated-canon",
+        "durationMinutes": 33,
+        "picks": {
+          "404": "Tristana",
+          "rkN": "Zac",
+          "Vanta": "Kindred",
+          "Aster": "Seraphine",
+          "Moss": "Pantheon"
+        },
+        "compositionName": "001 Lifeline"
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-main",
+        "provenance": "narrated-canon",
+        "durationMinutes": 24,
+        "picks": {
+          "404": "Galio",
+          "rkN": "Rumble",
+          "Vanta": "Nocturne",
+          "Aster": "Kalista",
+          "Moss": "Neeko"
+        },
+        "compositionName": "002 Blackout"
+      },
+      {
+        "number": 3,
+        "winnerTeamId": "kairos-lol-main",
+        "provenance": "narrated-canon",
+        "durationMinutes": 36,
+        "picks": {
+          "404": "Lucian",
+          "rkN": "Shen",
+          "Vanta": "Karthus",
+          "Aster": "Ziggs",
+          "Moss": "Poppy"
+        },
+        "compositionName": "003 Everywhere"
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Kairos Gaming beat Dignitas 2-1 in a private series built on three Kairos Draft Lab compositions.",
+    "Game 3 ended five minutes after the 31-minute Baron attempt, about 36 minutes."
+  ],
+  "unconfirmedDetails": [
+    "Dignitas players and champions, kills, damage and individual statistics are not recorded.",
+    "The kill score of each game is not recorded."
+  ],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing.",
+    "Fearless Draft: champions used in earlier games of the series cannot be picked again by either team."
+  ]
+}

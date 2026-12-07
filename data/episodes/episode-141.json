@@ -1,0 +1,133 @@
+{
+  "id": "episode-141",
+  "slug": "episode-141",
+  "episodeNumber": 141,
+  "title": "Fora do Manual",
+  "historicalTitle": "Fora do Manual",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-18",
+  "datePrecision": "exact",
+  "publicationOrder": 141,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "liam-aster-oconnor",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "emily-chen",
+    "marcus-kairos-general-manager",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "zaqueri-aphromoo-black",
+    "hai-du-lam",
+    "miles-sable-warren",
+    "thinkcard-kairos-strategic-coach",
+    "wildturtle-kairos-adc-mentor",
+    "goldenglue-kairos-mid-mentor",
+    "xmithie-kairos-jungle-mentor",
+    "darshan-kairos-top-mentor",
+    "alex-xpecial-chu",
+    "arthur-fletcher",
+    "ingrid-hakonsen",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Thursday 2027-02-18. A breakfast conversation about off-meta champions becomes the Kairos Draft Lab, led by Thinkcard and Aphromoo with the five mentors, Hai and Sable. Main beats Dignitas 2-1 in a private series with three experimental compositions. BLAST Toronto opens, players' relatives arrive, Mold records the pilot of his show Offline, and Main spends the night before the LCS debut deciding on Cloud9 drafts.",
+  "keyEvents": [
+    "7:32 — Aster, 404, Moss and Vanta pitch off-meta champions; Thinkcard moves the talk to the Black Room.",
+    "8:24 — Aphromoo creates the Kairos Draft Lab (position flexibility, experimental compositions, individual identity, competitive viability); Thinkcard keeps a private composition catalogue.",
+    "10:16 — BLAST Toronto opens; Mold borrows a microphone for the first scenes of his weekly show.",
+    "13:35 — Scrim: Kairos Gaming 2-1 Dignitas (Lifeline lost, Blackout won, Everywhere won).",
+    "16:52 — Hai and Sable adapt the Draft Lab for Blue and White; White gets more freedom for the NAOC.",
+    "18:23 — Dinner for the arrived families; Rimfrost's mother Ingrid leaves for Bellingham the next morning.",
+    "20:14 — Mold records the pilot of Offline with Atlas and Glacier.",
+    "22:06 — Main studies Cloud9 until Aphromoo ends the session; 404 writes \"Make them uncomfortable.\""
+  ],
+  "consequences": [
+    "The Draft Lab becomes a standing training philosophy for Main and both League academies.",
+    "Main debuts in the LCS the next day."
+  ],
+  "canonIntroduced": [
+    "Kairos Draft Lab.",
+    "Offline, a weekly Counter-Strike show hosted by Mold.",
+    "Compositions 001 Lifeline, 002 Blackout and 003 Everywhere (private)."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-140"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_141_145_import/episode_141.txt",
+      "locator": "Episódio 141 — Fora do Manual",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Kairos Gaming beat Dignitas 2-1 in a private Fearless Draft MD3: Dignitas won game 1 in 33 minutes, Kairos won game 2 in 24 minutes and game 3 in about 36 minutes.",
+    "Composition 001 Lifeline lost and needs resource-distribution changes; 002 Blackout and 003 Everywhere were approved for further tests."
+  ],
+  "unconfirmedDetails": [
+    "Kills, damage and individual statistics of the Dignitas scrim are not recorded.",
+    "The names of the players' relatives other than Ingrid are not given."
+  ],
+  "notes": []
+}

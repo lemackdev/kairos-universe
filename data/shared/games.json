@@ -8,5 +8,10 @@
     "id": "game-league-of-legends",
     "name": "League of Legends",
     "value": "League of Legends"
+  },
+  {
+    "id": "game-rocket-league",
+    "name": "Rocket League",
+    "value": "Rocket League"
   }
 ]

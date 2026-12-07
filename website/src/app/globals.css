@@ -1749,6 +1749,12 @@ body:has(.wikiGrid) { background: var(--paper-muted); }
 .eventCardBody { flex: 1 1 auto; display: flex; flex-direction: column; gap: 3px; min-width: 0; padding-left: 16px; border-left: 1px solid var(--hairline, rgba(128, 128, 128, 0.25)); }
 .eventCardBody strong { font-size: 15px; line-height: 1.25; }
 .eventCardGame { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted, #8a9490); }
+.eventPhase { margin-left: 8px; padding: 1px 6px; border-radius: 999px; border: 1px solid currentColor; font-style: normal; font-size: 9.5px; letter-spacing: 0.08em; }
+.eventPhase-live { color: #5fd08a; }
+.eventPhase-upcoming { color: var(--gold); }
+.eventPhase-finished { color: var(--muted, #8a9490); }
+.wikiGrid:not(:has(.wikiArticle)) .mainContent a.eventCard-live { border-color: #5fd08a; }
+.wikiGrid:not(:has(.wikiArticle)) .mainContent a.eventCard-finished { opacity: 0.6; }
 .eventCardMeta { font-size: 12.5px; color: var(--muted, #8a9490); }
 .eventCardLogo { flex: 0 0 auto; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 4px; box-sizing: border-box; background: #fff; border-radius: 6px; color: #555; font-size: 11px; font-weight: 700; }
 .eventCardLogo img { max-width: 100%; max-height: 100%; object-fit: contain; }
@@ -1779,4 +1785,32 @@ body:has(.wikiGrid) { background: var(--paper-muted); }
   width: 32px;
   height: 32px;
   border: 1px solid rgba(0, 0, 0, 0.55);
+}
+.calendarRow .eventPhase { margin-left: 6px; font-size: 9px; }
+.calendarRow-finished .calendarRowName, .calendarRow-finished .calendarRowDate { opacity: 0.6; }
+
+/* Phone menu: the links open as an overlay under the top bar (the page below no longer jumps), every row is the same width and centred. */
+@media (max-width: 1180px) {
+  .topNavLinks.isOpen {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 40;
+    align-items: stretch;
+    gap: 0;
+    width: auto;
+    max-height: calc(100dvh - 6rem);
+    padding: 0 1rem 0.5rem;
+    overflow-x: hidden;
+    overflow-y: auto;
+    border-top: 0;
+    border-bottom: 1px solid var(--line-strong);
+    background: var(--paper-raised);
+    box-shadow: 0 18px 32px rgba(0, 0, 0, 0.28);
+  }
+  .topNavLinks.isOpen a { display: block; padding: 0.95rem 0.25rem; text-align: center; }
+  .topNavLinks.isOpen a:last-child { border-bottom: 0; }
+  .topNavLinks.isOpen .navMore { display: contents; }
+  .topNavLinks.isOpen .navMoreList { display: contents; }
 }

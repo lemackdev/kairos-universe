@@ -1,6 +1,17 @@
 # Current World State
 
-## Canonical Endpoint: 17 February 2027
+## Canonical Endpoint: 22 February 2027
+
+- **Current episode:** 145, "Construindo o Próximo Passo".
+- **Current narrative date:** 2027-02-22.
+- **League:** LCS and NACL week 1 are played. Kairos beat Cloud9 2-1 (2027-02-19) and Shopify Rebellion 2-1 (2027-02-20), so Kairos is 2-0 in series. Academy Blue lost 0-2 to Complexity and beat CLG 2-0. Week 1 of the other ten leagues is simulated on the author's authorization (see [LEAGUE_RESULTS_2027](../canon/LEAGUE_RESULTS_2027.md)).
+- **NACL:** the place first recorded for Sentinels belongs to Evil Geniuses; Sentinels plays only in the LCS.
+- **Counter-Strike:** Main beat Academy 2-0 in two internal scrims and Wildcard 2-1 in an external scrim; Elisa Masters Boston starts 2027-02-24 with five starters and no registered reserve.
+- **BLAST Toronto:** in progress without Kairos; the grand final FURIA vs The MongolZ is 2027-02-23. The world ranking is not updated until it ends.
+- **Organization:** Kairos Draft Lab announced (2027-02-18); a Rocket League division is approved (2027-02-21) with no team, players or coach yet.
+- **North American Open Circuit:** unchanged from the 2027-02-17 state; not started. See [NAOC_2027](../canon/NAOC_2027.md).
+
+## Previous Endpoint: 17 February 2027
 
 - **Current episode:** 140, "Do Outro Lado da Tela".
 - **Current narrative date:** 2027-02-17.

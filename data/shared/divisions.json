@@ -8,5 +8,10 @@
     "id": "division-league-of-legends",
     "name": "League of Legends",
     "value": "League of Legends"
+  },
+  {
+    "id": "division-rocket-league",
+    "name": "Rocket League",
+    "value": "Rocket League"
   }
 ]

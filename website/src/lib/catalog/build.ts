@@ -42,6 +42,7 @@ import type { CanonUniverse } from "@/types/canon";
 const gameIdByName: Record<string, string> = {
   "League of Legends": "game-league-of-legends",
   "Counter-Strike": "game-counter-strike",
+  "Rocket League": "game-rocket-league",
 };
 
 const roleOrderByGame: Record<string, string[]> = {

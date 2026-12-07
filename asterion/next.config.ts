@@ -5,11 +5,10 @@ import path from "node:path";
 const embed = process.env.ASTERION_EMBED === "1";
 
 const nextConfig: NextConfig = {
-  ...(embed ? { output: "export" as const, basePath: "/asterion", trailingSlash: true, images: { unoptimized: true } } : {}),
+  ...(embed ? { output: "export" as const, basePath: "/asterion", trailingSlash: true, images: { unoptimized: true }, env: { NEXT_PUBLIC_EMBED: "1" } } : {}),
   reactStrictMode: true,
   turbopack: { root: path.resolve(process.cwd()) },
   outputFileTracingRoot: path.resolve(process.cwd()),
-  transpilePackages: ["three"],
 };
 
 export default nextConfig;

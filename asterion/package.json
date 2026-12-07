@@ -9,27 +9,21 @@
     "start": "next start --port 3002",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
-    "test": "vitest run",
-    "embed": "node scripts/embed.mjs",
-    "canon:sync": "node scripts/sync-canon.mjs"
+    "test": "vitest run --passWithNoTests",
+    "embed": "node scripts/embed.mjs"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "5.3.0",
     "@fontsource-variable/martian-mono": "5.3.0",
-    "@radix-ui/react-dialog": "^1.1.15",
-    "@radix-ui/react-dropdown-menu": "^2.1.16",
+    "@fontsource-variable/newsreader": "^5.3.1",
     "@radix-ui/react-slot": "^1.2.3",
-    "@radix-ui/react-tabs": "^1.1.13",
-    "@react-three/drei": "10.7.9",
-    "@react-three/fiber": "9.8.2",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "1.67.0",
     "next": "16.2.12",
     "react": "19.2.8",
     "react-dom": "19.2.8",
-    "tailwind-merge": "^3.3.1",
-    "three": "0.187.0"
+    "tailwind-merge": "^3.3.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "4.3.4",

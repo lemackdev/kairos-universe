@@ -1,17 +1,16 @@
 const raw = process.env.NEXT_PUBLIC_KAIROSPEDIA_URL?.trim();
 
-/** Absolute Kairospedia origin, or null when not configured. */
-export const kairospediaOrigin: string | null = raw ? raw.replace(/\/+$/, "") : null;
+/** Kairospedia origin: same site when embedded under /asterion, otherwise the configured URL (or none). */
+export const kairospediaOrigin: string | null = process.env.NEXT_PUBLIC_EMBED === "1" ? "" : raw ? raw.replace(/\/+$/, "") : null;
 
-/** Build an absolute Kairospedia URL. Returns null when no origin is configured. */
 export function kairospediaHref(pathname: string): string | null {
-  if (!kairospediaOrigin) return null;
+  if (kairospediaOrigin === null) return null;
   return `${kairospediaOrigin}${pathname.startsWith("/") ? pathname : `/${pathname}`}`;
 }
 
 export const navItems = [
-  { label: "Approach", href: "/approach" },
-  { label: "Systems", href: "/systems" },
-  { label: "Ventures", href: "/ventures" },
+  { label: "Method", href: "/approach" },
+  { label: "Ledger", href: "/systems" },
+  { label: "Kairos", href: "/ventures" },
   { label: "Company", href: "/company" },
 ] as const;

@@ -48,6 +48,24 @@ export default function PlayersPage() {
         const roles = isCs ? csRoles : leagueRoles;
         const sorted = players.map(player => ({ ...player, role: directoryRole(player.role, isCs) }))
           .sort((a, b) => roles.indexOf(a.role) - roles.indexOf(b.role) || a.nickname.localeCompare(b.nickname));
+        const onBench = (playerId: string) => team.roster.some((entry) => entry.playerId === playerId && entry.isStarter === false && !entry.leftDate);
+        const active = sorted.filter((player) => !onBench(player.id));
+        const inactive = sorted.filter((player) => onBench(player.id));
+        const card = (player: typeof sorted[number]) => (
+                <Link className={styles.player} href={`/wiki/players/${player.slug}`} key={player.id}>
+            <span className={styles.photo}>
+              {hasPortrait(player.id)
+                ? <Image src={`/portraits/${player.id}.png`} alt="" fill sizes="(max-width: 640px) 45vw, (max-width: 1100px) 30vw, 230px" />
+                : <span className={styles.monogram} aria-hidden="true">{player.nickname.slice(0, 2)}</span>}
+              {player.isCaptain && <span className={styles.captain}>Captain</span>}
+            </span>
+            <span className={styles.info}>
+              <span className={styles.nick}>{player.nickname}<NationalityFlags nationality={player.nationality} nationalities={player.nationalities} compact /></span>
+              <span className={styles.real}>{player.realName}</span>
+              <span className={styles.role}>{isCs ? <CsRoleIcons role={player.role} size={18} /> : <RoleIcon role={player.role} />}{player.role}</span>
+            </span>
+          </Link>
+        );
         return (
           <section className={styles.team} key={team.id} aria-labelledby={`team-${team.id}`}>
             <div className={styles.teamHead}>
@@ -59,22 +77,14 @@ export default function PlayersPage() {
               <Link className={styles.teamLink} href={`/wiki/teams/${team.slug}`}>Team page <span aria-hidden="true">&rarr;</span></Link>
             </div>
             <div className={styles.roster}>
-              {sorted.map((player) => (
-                <Link className={styles.player} href={`/wiki/players/${player.slug}`} key={player.id}>
-                  <span className={styles.photo}>
-                    {hasPortrait(player.id)
-                      ? <Image src={`/portraits/${player.id}.png`} alt="" fill sizes="(max-width: 640px) 45vw, (max-width: 1100px) 30vw, 230px" />
-                      : <span className={styles.monogram} aria-hidden="true">{player.nickname.slice(0, 2)}</span>}
-                    {player.isCaptain && <span className={styles.captain}>Captain</span>}
-                  </span>
-                  <span className={styles.info}>
-                    <span className={styles.nick}>{player.nickname}<NationalityFlags nationality={player.nationality} nationalities={player.nationalities} compact /></span>
-                    <span className={styles.real}>{player.realName}</span>
-                    <span className={styles.role}>{isCs ? <CsRoleIcons role={player.role} size={18} /> : <RoleIcon role={player.role} />}{player.role}</span>
-                  </span>
-                </Link>
-              ))}
+              {active.map(card)}
             </div>
+            {inactive.length > 0 && <>
+              <h3 className={styles.benchHead}>Inactive</h3>
+              <div className={`${styles.roster} ${styles.bench}`}>
+                {inactive.map(card)}
+              </div>
+            </>}
           </section>
         );
       })}

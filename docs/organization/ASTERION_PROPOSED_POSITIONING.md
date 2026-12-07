@@ -94,3 +94,13 @@ corresponding item marked **Proposed** or "Not yet defined".
 - Do not invent departments, clients, products, investors, revenue, valuation,
   or corporate history.
 - Do not invent Adrian Vale's biography, offices, or headcount.
+
+## Revised direction (author request, 2026-12-07) - PROPOSED
+
+The author asked for Asterion to read as an AI company that grew very fast, with a proposal different from the frontier-model labs (chat assistants, capability benchmarks, safety essays). The website was redesigned accordingly. Everything below is proposed, and the site shows no mention of canon or fiction.
+
+- **Line:** "Intelligence that keeps score."
+- **Proposal:** Asterion builds accountable forecasting and decision-support models. Each model states a forecast and its confidence before an event, seals it, is scored against the outcome, and the whole record (hits and misses) is public. Differentiators: calibration over capability, a track record over benchmarks, long horizons over launch demos, no general chat assistant.
+- **Look:** light ledger/auditor style (serif display, tabular numerals, hairline rules) in place of the dark, gradient, 3D look; the interactive 3D assembly was removed.
+- **Sample ledger:** the front-page and Ledger tables use real LCS week-1 outcomes (Episodes 141-145) with invented stated probabilities. The probabilities and the calibration chart are illustrative placeholders, to be approved or replaced.
+- **Not stated anywhere:** revenue, valuation, headcount, headquarters, founding date, clients. The only confirmed facts shown are that Adrian Vale founded and leads Asterion and that it is the parent company of Kairos Esports.

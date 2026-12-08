@@ -1,23 +1,23 @@
 {
-  "canonVersion": "0.39.0",
+  "canonVersion": "0.40.0",
   "project": "Kairos Universe",
-  "storyEpisode": 145,
+  "storyEpisode": 151,
   "storyStartPeriod": "early-2026",
-  "storyPeriod": "mid-february-2027",
+  "storyPeriod": "late-february-2027",
   "storyYear": 2027,
-  "currentNarrativeDate": "2027-02-22",
+  "currentNarrativeDate": "2027-02-28",
   "nextCompetitiveMilestone": {
-    "period": "february-2027",
-    "displayName": "BLAST Toronto 2027 grand final",
-    "exactDate": "2027-02-23",
-    "dateMeaning": "FURIA vs The MongolZ; Elisa Masters Boston, with Kairos Gaming, starts 2027-02-24"
+    "period": "march-2027",
+    "displayName": "Elisa Masters Boston semi-final",
+    "exactDate": "2027-03-01",
+    "dateMeaning": "Kairos Gaming vs MIBR; the grand final is 2027-03-02"
   },
   "websiteImplemented": true,
   "competitiveDatabaseImplemented": true,
-  "currentDocumentationPhase": "episodes-141-145-canonized",
+  "currentDocumentationPhase": "episodes-146-151-canonized",
   "nextPhase": "2027-preseason-competition-preparation",
-  "reconstructedThroughEpisode": 145,
-  "episodeRecordsCreatedThrough": 145,
+  "reconstructedThroughEpisode": 151,
+  "episodeRecordsCreatedThrough": 151,
   "lastValidated": null,
   "notes": [
     "Episodes 1-29 are reconstructed from the immutable historical PDF.",
@@ -98,6 +98,8 @@
     "Kairos Gaming played its first LCS series (2-1 Cloud9 on 2027-02-19, 2-1 Shopify Rebellion on 2027-02-20); Academy Blue played its first NACL series (0-2 Complexity, 2-0 CLG). LCS and NACL week 1 results are narrated; the other ten leagues' week 1 results are simulated on the author's authorization (data/competitive-world-overrides/league-results-2027.json).",
     "The NACL place first recorded for Sentinels belongs to Evil Geniuses (author decision, 2026-12-06 session); Sentinels stays only in the LCS. See docs/retcons/RETCON_HISTORY.md.",
     "BLAST Toronto 2027 is in progress: group stage 2027-02-18 to 2027-02-20, quarter-finals and semi-finals through 2027-02-22; the grand final FURIA vs The MongolZ (2027-02-23) is not yet played. The world ranking is not updated until the final.",
-    "Kairos announces the Kairos Draft Lab initiative (2027-02-18) and approves a Rocket League division (2027-02-21) with no team, players or coach yet."
+    "Kairos announces the Kairos Draft Lab initiative (2027-02-18) and approves a Rocket League division (2027-02-21) with no team, players or coach yet.",
+    "Episodes 146-151 (2027-02-23 to 2027-02-28) are canonized; see docs/canon/EPISODES_146_151_IMPORT.md. Episode 151 is the current story episode and the current narrative date is 2027-02-28.",
+    "The MongolZ won BLAST Toronto 2027. Kairos Gaming is in the Elisa Masters Boston semi-finals; LCS and NACL week 2 are narrated and the other ten leagues are simulated by author authorization."
   ]
 }

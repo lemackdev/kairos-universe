@@ -1,0 +1,285 @@
+{
+  "id": "match-lol-official-academy-blue-evil-geniuses-2027-02-26",
+  "slug": "match-lol-official-academy-blue-evil-geniuses-2027-02-26",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "late-february-2027",
+  "competition": "lcs-tier-2-2027",
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-blue",
+    "tier2-nacl-evil-geniuses"
+  ],
+  "scheduledDate": "2027-02-26",
+  "date": "2027-02-26",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-blue",
+  "teamBId": "tier2-nacl-evil-geniuses",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-lol-academy-blue",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-149"
+  ],
+  "relatedPlayerIds": [
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_146_151_import/episode_149.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Evil Geniuses",
+    "stage": "Week 2",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "kairos-lol-academy-blue",
+        "provenance": "narrated-canon",
+        "durationMinutes": 28,
+        "kairosKills": 19,
+        "playerLines": [
+          {
+            "playerId": "connor-mako-sullivan",
+            "displayName": "SullCon",
+            "champion": "Aatrox",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 253,
+            "damageThousands": 25.7
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Vi",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 12,
+            "cs": 187,
+            "damageThousands": 18.3
+          },
+          {
+            "playerId": "owen-kite-hughes",
+            "displayName": "Kite",
+            "champion": "Vex",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 271,
+            "damageThousands": 30.8
+          },
+          {
+            "playerId": "tyler-murmur-grant",
+            "displayName": "Murmur",
+            "champion": "Miss Fortune",
+            "kills": 6,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 293,
+            "damageThousands": 34.6
+          },
+          {
+            "playerId": "lucas-grit-foster",
+            "displayName": "japalenogrits",
+            "champion": "Rell",
+            "kills": 1,
+            "deaths": 2,
+            "assists": 15,
+            "cs": 31,
+            "damageThousands": 6.8
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Horder",
+            "champion": "Urgot",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 239,
+            "damageThousands": 22.3
+          },
+          {
+            "playerId": null,
+            "displayName": "Tomio",
+            "champion": "Viego",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 6,
+            "cs": 169,
+            "damageThousands": 16.4
+          },
+          {
+            "playerId": null,
+            "displayName": "shochi",
+            "champion": "Orianna",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 263,
+            "damageThousands": 25.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Spawn",
+            "champion": "Kai'Sa",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 5,
+            "cs": 285,
+            "damageThousands": 28.1
+          },
+          {
+            "playerId": null,
+            "displayName": "Only35",
+            "champion": "Nautilus",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 9,
+            "cs": 30,
+            "damageThousands": 5.1
+          }
+        ],
+        "opponentKills": 11
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-academy-blue",
+        "provenance": "narrated-canon",
+        "durationMinutes": 41,
+        "kairosKills": 11,
+        "playerLines": [
+          {
+            "playerId": "connor-mako-sullivan",
+            "displayName": "SullCon",
+            "champion": "Heimerdinger",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 5,
+            "cs": 382,
+            "damageThousands": 41.3
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Karthus",
+            "kills": 2,
+            "deaths": 2,
+            "assists": 7,
+            "cs": 316,
+            "damageThousands": 43.6
+          },
+          {
+            "playerId": "owen-kite-hughes",
+            "displayName": "Kite",
+            "champion": "Hwei",
+            "kills": 2,
+            "deaths": 2,
+            "assists": 6,
+            "cs": 371,
+            "damageThousands": 38.7
+          },
+          {
+            "playerId": "tyler-murmur-grant",
+            "displayName": "Murmur",
+            "champion": "Sivir",
+            "kills": 4,
+            "deaths": 1,
+            "assists": 5,
+            "cs": 427,
+            "damageThousands": 40.9
+          },
+          {
+            "playerId": "lucas-grit-foster",
+            "displayName": "japalenogrits",
+            "champion": "Alistar",
+            "kills": 0,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 42,
+            "damageThousands": 7.3
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Horder",
+            "champion": "Camille",
+            "kills": 2,
+            "deaths": 2,
+            "assists": 4,
+            "cs": 359,
+            "damageThousands": 32.1
+          },
+          {
+            "playerId": null,
+            "displayName": "Tomio",
+            "champion": "Kindred",
+            "kills": 2,
+            "deaths": 2,
+            "assists": 5,
+            "cs": 279,
+            "damageThousands": 29.4
+          },
+          {
+            "playerId": null,
+            "displayName": "shochi",
+            "champion": "Xerath",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 4,
+            "cs": 384,
+            "damageThousands": 45.1
+          },
+          {
+            "playerId": null,
+            "displayName": "Spawn",
+            "champion": "Aphelios",
+            "kills": 2,
+            "deaths": 2,
+            "assists": 5,
+            "cs": 413,
+            "damageThousands": 39.2
+          },
+          {
+            "playerId": null,
+            "displayName": "Only35",
+            "champion": "Thresh",
+            "kills": 0,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 41,
+            "damageThousands": 6.4
+          }
+        ],
+        "opponentKills": 9
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Academy Blue beat Evil Geniuses 2-0 on 2027-02-26.",
+    "MVPs: Kite (game 1), xNox (game 2)."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Official league series, Fearless Draft, best of three.",
+    "Player lines are narrated in the Episode report."
+  ]
+}

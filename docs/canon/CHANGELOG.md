@@ -1,5 +1,14 @@
 # Canon Changelog
 
+## 0.40.0 - Episodes 146-151 and league week 2
+
+- Canonized Episodes 146-151 (2027-02-23 to 2027-02-28); see EPISODES_146_151_IMPORT.md.
+- BLAST Toronto 2027 completed (The MongolZ 3-2 FURIA). Elisa Masters Boston: groups and quarter-finals. PGL Chicago: group stage.
+- League week 2: LCS and NACL narrated; the other ten leagues simulated by author authorization.
+- League match weeks now run on consecutive open weekends (they were spread across the season, which contradicted the narrated week 2 and week 3 dates).
+- Counter-Strike world ranking updated to 2027-02-28 (authored on request): Kairos Gaming 29th, Academy Green 51st.
+- Fireburner hired as Rocket League head coach; Kairoswitter posts 076-093.
+
 ## 0.39.1 - PGL Chicago and Elisa Masters Boston fields
 
 - Elisa Masters Boston 2027: sixteen teams in four author-set groups (Kairos Gaming in Group B). PGL Chicago 2027: sixteen teams in four author-set groups, none shared with Elisa; ESL Challenger League Season 51: sixteen teams in four author-set groups (Kairos Gaming in Group B); ZOTAC Cup Masters Córdoba: sixteen teams in four author-set groups (Kairos Academy Green in Group D); see PGL_CHICAGO_ELISA_BOSTON_FIELDS_2027.md.

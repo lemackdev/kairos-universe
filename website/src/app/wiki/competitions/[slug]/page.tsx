@@ -156,7 +156,8 @@ export default async function TournamentPage({ params }: { params: Promise<{ slu
         return { key: team.key, name: team.name, href: team.href, logo: team.logo, rank: worldRank.get(teamId) ?? null };
       };
       const score = { mapsA: match.mapsA ?? null, mapsB: match.mapsB ?? null, maps: match.maps, date: match.date ?? null };
-      if (roundIndex === 0 && sixteenTeamStage) {
+      // A narrated pairing overrides the seeding rule: the other slots then stay TBD instead of being seeded.
+      if (roundIndex === 0 && sixteenTeamStage && !round.matches.some((entry) => entry.teamAId || entry.teamBId)) {
         const [seedA, seedB] = quarterFinalSeedPairs[matchIndex]!;
         return { teamA: slot(match.teamAId ?? seedOrder?.[seedA - 1] ?? null), teamB: slot(match.teamBId ?? seedOrder?.[seedB - 1] ?? null), seedA, seedB, ...score };
       }

@@ -1,0 +1,222 @@
+{
+  "id": "match-cs-official-kairos-gamerlegion-2027-02-26",
+  "slug": "match-cs-official-kairos-gamerlegion-2027-02-26",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "late-february-2027",
+  "competition": "elisa-masters-boston-2027",
+  "season": null,
+  "teams": [
+    "kairos-cs-main",
+    "external-cs-team-gamerlegion"
+  ],
+  "scheduledDate": "2027-02-26",
+  "date": "2027-02-26",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-main",
+  "teamBId": "external-cs-team-gamerlegion",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-cs-main",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-149"
+  ],
+  "relatedPlayerIds": [
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_146_151_import/episode_149.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "GamerLegion",
+    "stage": "Group B, round 3",
+    "games": [
+      {
+        "number": 1,
+        "map": "Nuke",
+        "kairosRounds": 13,
+        "opponentRounds": 11,
+        "roundsPlayed": 24,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 24,
+            "deaths": 16,
+            "assists": 5,
+            "adr": 108
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 21,
+            "deaths": 17,
+            "assists": 6,
+            "adr": 94
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 18,
+            "deaths": 18,
+            "assists": 8,
+            "adr": 81
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 15,
+            "deaths": 18,
+            "assists": 5,
+            "adr": 72
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 13,
+            "deaths": 19,
+            "assists": 3,
+            "adr": 61
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Overpass",
+        "kairosRounds": 19,
+        "opponentRounds": 17,
+        "roundsPlayed": 36,
+        "overtime": true,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 34,
+            "deaths": 23,
+            "assists": 7,
+            "adr": 109
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 29,
+            "deaths": 25,
+            "assists": 6,
+            "adr": 91
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 27,
+            "deaths": 24,
+            "assists": 8,
+            "adr": 87
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 23,
+            "deaths": 26,
+            "assists": 11,
+            "adr": 75
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 21,
+            "deaths": 25,
+            "assists": 5,
+            "adr": 66
+          }
+        ]
+      }
+    ],
+    "seriesAggregate": [
+      {
+        "playerId": "emiliano-moteconhuesillo-navarro",
+        "displayName": "MoteConHuesillo",
+        "team": "kairos-cs-main",
+        "kills": 53,
+        "deaths": 41,
+        "assists": 11,
+        "adr": 97.8
+      },
+      {
+        "playerId": "zayn-parkinglot-haddad",
+        "displayName": "p4rkingl0t",
+        "team": "kairos-cs-main",
+        "kills": 49,
+        "deaths": 41,
+        "assists": 12,
+        "adr": 94.2
+      },
+      {
+        "playerId": "vincente-flacogomez-galan",
+        "displayName": "FLACOGOMEZ",
+        "team": "kairos-cs-main",
+        "kills": 48,
+        "deaths": 41,
+        "assists": 14,
+        "adr": 89.8
+      },
+      {
+        "playerId": "caleb-atlas-mercer",
+        "displayName": "Atlas",
+        "team": "kairos-cs-main",
+        "kills": 41,
+        "deaths": 44,
+        "assists": 19,
+        "adr": 77.4
+      },
+      {
+        "playerId": "owen-glacier-fletcher",
+        "displayName": "Glacier",
+        "team": "kairos-cs-main",
+        "kills": 34,
+        "deaths": 44,
+        "assists": 8,
+        "adr": 64
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Kairos Gaming beat GamerLegion 2-0 (Nuke 13-11, Overpass 19-17 in double overtime) and qualified for the playoffs; MoteConHuesillo was the series MVP."
+  ],
+  "unconfirmedDetails": [
+    "Opponent player statistics are not recorded."
+  ],
+  "canonNotes": [
+    "Official Elisa Masters Boston series."
+  ]
+}

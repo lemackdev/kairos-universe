@@ -1,0 +1,28 @@
+{
+  "id": "post-20270227-088",
+  "slug": "semifinal",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "Legacy 2-1. The first semi-final in Kairos history. See you Monday, MIBR.",
+  "postedAt": "2027-02-27T13:40",
+  "timeZone": "PT",
+  "storyDate": "2027-02-27",
+  "episodeIds": [
+    "episode-150"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "elisa-masters-boston-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

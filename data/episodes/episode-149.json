@@ -1,0 +1,118 @@
+{
+  "id": "episode-149",
+  "slug": "episode-149",
+  "episodeNumber": 149,
+  "title": "Aprender a Viver",
+  "historicalTitle": "Aprender a Viver",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "late-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-26",
+  "datePrecision": "exact",
+  "publicationOrder": 149,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "adrian-elias-vale",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Boston, Massachusetts",
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen",
+    "ingrid-hakonsen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Friday 2027-02-26. Families and Adrian agree that from March every player takes care of daily tasks. Kairos Gaming beats GamerLegion 2-0 to reach the Boston playoffs, Main loses its first LCS series (1-2 to LYON), Academy Blue beats Evil Geniuses 2-0 and PGL Chicago opens with Nemiga beating The MongolZ.",
+  "keyEvents": [
+    "8:43 — Personal-responsibility agreement with the families, effective in March.",
+    "10:16 — Elisa Masters: Kairos Gaming 2-0 GamerLegion (Nuke 13-11, Overpass 19-17 in double overtime).",
+    "13:18 — LCS: LYON 2-1 Kairos Gaming.",
+    "16:24 — NACL: Academy Blue 2-0 Evil Geniuses.",
+    "19:36 — PGL Chicago round 1; Kairos draws Legacy in the Boston quarter-final."
+  ],
+  "consequences": [
+    "Kairos is in the playoffs of its second professional event.",
+    "Personal chores become mandatory from March; injury restrictions are respected."
+  ],
+  "canonIntroduced": [
+    "Player personal-responsibility programme.",
+    "FLACOGOMEZ's interest in architecture."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-148"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_146_151_import/episode_149.txt",
+      "locator": "Episódio 149 — Aprender a Viver",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Kairos Gaming beat GamerLegion 2-0; MoteConHuesillo was the series MVP.",
+    "LYON beat Kairos Gaming 2-1 in the LCS, the team's first official loss.",
+    "Academy Blue beat Evil Geniuses 2-0 in the NACL."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

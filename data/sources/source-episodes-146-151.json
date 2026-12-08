@@ -1,0 +1,17 @@
+{
+  "id": "source-episodes-146-151",
+  "slug": "source-episodes-146-151",
+  "continuityId": "kairos-universe",
+  "sourceType": "episode",
+  "title": "Episodes 146-151 — author-supplied episode prose",
+  "path": "archive/episode-sources/kairos_146_151_import/",
+  "locator": "Episodes 146 (2027-02-23) through 151 (2027-02-28), extracted from 129-151.pdf into episode_146.txt through episode_151.txt",
+  "publicLabel": "Kairos Universe, Episodes 146-151",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "notes": [
+    "Full episode prose and statistical reports supplied by the author in 129-151.pdf and archived as extracted plain text, one file per episode; each report is kept with the episode it follows. Table cells may be split across lines.",
+    "Episodes 129-145 in the same PDF were already imported and were not re-imported.",
+    "Pre-event title chances for PGL Chicago in Episode 148 are labelled by the source itself as a fictional estimate and are not recorded as results."
+  ]
+}

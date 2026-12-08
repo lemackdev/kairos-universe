@@ -1,0 +1,26 @@
+{
+  "id": "post-20270223-076",
+  "slug": "truco-on-the-plane",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "vincente-flacogomez-galan",
+  "text": "taught the whole plane truco. Adrian lost three in a row and asked to see the rules again.",
+  "postedAt": "2027-02-23T08:40",
+  "timeZone": "PT",
+  "storyDate": "2027-02-23",
+  "episodeIds": [
+    "episode-146"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "post-20270228-092",
+  "slug": "lcs-dignitas",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-lol-main",
+  "text": "Dignitas 2-0. Week 2 closes at 3-1.",
+  "postedAt": "2027-02-28T15:45",
+  "timeZone": "PT",
+  "storyDate": "2027-02-28",
+  "episodeIds": [
+    "episode-151"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "lcs-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

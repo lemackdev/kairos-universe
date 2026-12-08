@@ -1,0 +1,26 @@
+{
+  "id": "post-20270228-093",
+  "slug": "laundry-basket",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "vincente-flacogomez-galan",
+  "text": "designed my whole room. forgot the laundry basket. thanks dad.",
+  "postedAt": "2027-02-28T21:55",
+  "timeZone": "PT",
+  "storyDate": "2027-02-28",
+  "episodeIds": [
+    "episode-151"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

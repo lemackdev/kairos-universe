@@ -1,0 +1,285 @@
+{
+  "id": "match-lol-official-kairos-dignitas-2027-02-28",
+  "slug": "match-lol-official-kairos-dignitas-2027-02-28",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "late-february-2027",
+  "competition": "lcs-2027",
+  "season": null,
+  "teams": [
+    "kairos-lol-main",
+    "external-lol-team-dignitas"
+  ],
+  "scheduledDate": "2027-02-28",
+  "date": "2027-02-28",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-main",
+  "teamBId": "external-lol-team-dignitas",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-lol-main",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-151"
+  ],
+  "relatedPlayerIds": [
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_146_151_import/episode_151.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Dignitas",
+    "stage": "Week 2",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "kairos-lol-main",
+        "provenance": "narrated-canon",
+        "durationMinutes": 31,
+        "kairosKills": 16,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Kennen",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 268,
+            "damageThousands": 32.7
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Lee Sin",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 10,
+            "cs": 198,
+            "damageThousands": 21.4
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Lissandra",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 287,
+            "damageThousands": 24.8
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Aphelios",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 6,
+            "cs": 326,
+            "damageThousands": 34.6
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Thresh",
+            "kills": 0,
+            "deaths": 2,
+            "assists": 14,
+            "cs": 34,
+            "damageThousands": 6.3
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Denathor",
+            "champion": "Gnar",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 5,
+            "cs": 274,
+            "damageThousands": 23.8
+          },
+          {
+            "playerId": null,
+            "displayName": "KryRa",
+            "champion": "Viego",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 211,
+            "damageThousands": 22.1
+          },
+          {
+            "playerId": null,
+            "displayName": "Palafox",
+            "champion": "Syndra",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 6,
+            "cs": 301,
+            "damageThousands": 31.2
+          },
+          {
+            "playerId": null,
+            "displayName": "ScaryJerry",
+            "champion": "Varus",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 319,
+            "damageThousands": 34.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Breezy",
+            "champion": "Braum",
+            "kills": 0,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 30,
+            "damageThousands": 4.7
+          }
+        ],
+        "opponentKills": 10
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-main",
+        "provenance": "narrated-canon",
+        "durationMinutes": 42,
+        "kairosKills": 19,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Shen",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 12,
+            "cs": 312,
+            "damageThousands": 23.6
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Xin Zhao",
+            "kills": 4,
+            "deaths": 4,
+            "assists": 10,
+            "cs": 267,
+            "damageThousands": 28.1
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Aurelion Sol",
+            "kills": 7,
+            "deaths": 3,
+            "assists": 9,
+            "cs": 418,
+            "damageThousands": 59.3
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Xayah",
+            "kills": 6,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 437,
+            "damageThousands": 44.8
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Rakan",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 16,
+            "cs": 43,
+            "damageThousands": 8.2
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Denathor",
+            "champion": "Ornn",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 8,
+            "cs": 346,
+            "damageThousands": 27.4
+          },
+          {
+            "playerId": null,
+            "displayName": "KryRa",
+            "champion": "Nocturne",
+            "kills": 4,
+            "deaths": 4,
+            "assists": 9,
+            "cs": 259,
+            "damageThousands": 29.6
+          },
+          {
+            "playerId": null,
+            "displayName": "Palafox",
+            "champion": "Yone",
+            "kills": 5,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 391,
+            "damageThousands": 48.2
+          },
+          {
+            "playerId": null,
+            "displayName": "ScaryJerry",
+            "champion": "Kai'Sa",
+            "kills": 4,
+            "deaths": 4,
+            "assists": 7,
+            "cs": 408,
+            "damageThousands": 46.7
+          },
+          {
+            "playerId": null,
+            "displayName": "Breezy",
+            "champion": "Nautilus",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 12,
+            "cs": 39,
+            "damageThousands": 6.1
+          }
+        ],
+        "opponentKills": 16
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Kairos Gaming beat Dignitas 2-0 on 2027-02-28 and ended LCS week 2 at three wins and one loss.",
+    "MVPs: rkN (game 1), 404 (game 2)."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Official league series, Fearless Draft, best of three.",
+    "Player lines are narrated in the Episode report."
+  ]
+}

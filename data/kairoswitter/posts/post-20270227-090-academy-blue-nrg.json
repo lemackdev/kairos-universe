@@ -1,0 +1,28 @@
+{
+  "id": "post-20270227-090",
+  "slug": "academy-blue-nrg",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-lol-academy-blue",
+  "text": "NRG wins it 2-1. We review it Monday.",
+  "postedAt": "2027-02-27T17:45",
+  "timeZone": "PT",
+  "storyDate": "2027-02-27",
+  "episodeIds": [
+    "episode-150"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-academy-blue"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "lcs-tier-2-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

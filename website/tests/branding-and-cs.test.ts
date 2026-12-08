@@ -53,8 +53,8 @@ describe("branding and Counter-Strike publication", () => {
     expect(team.roster.find(p => p.nickname === "MoteConHuesillo")?.nationalities).toEqual(["Mexican", "Chilean"]);
     expect(team.staff.map(s => s.staffId)).toContain("lukas-luk-novak");
     const html = renderToStaticMarkup(createElement(TeamArticle, { team, organization: catalog.organizations[0] }));
-    expect(team.officialMatchCount).toBe(4);
-    expect(players.find(p => p.nickname === "Atlas")?.officialMatchCount).toBe(4);
+    expect(team.officialMatchCount).toBe(8);
+    expect(players.find(p => p.nickname === "Atlas")?.officialMatchCount).toBe(8);
     expect(html).not.toContain("No official matches recorded.");
     expect(html).toContain("2027 Uniform");
     for (const player of players) {

@@ -1,6 +1,19 @@
 # Current World State
 
-## Canonical Endpoint: 22 February 2027
+## Canonical Endpoint: 28 February 2027
+
+- **Current episode:** 151, "O Que Fica para Depois".
+- **Current narrative date:** 2027-02-28.
+- **League:** LCS and NACL weeks 1 and 2 are played. Kairos Gaming is 3-1 (7-4 in games), tied second behind LYON; Academy Blue is 2-2, fifth. Weeks 1 and 2 of the other ten leagues are simulated on the author's authorization. Week 3 starts 2027-03-05.
+- **Counter-Strike:** at Elisa Masters Boston, Kairos finished 2-1 in Group B (M80 2-0, BESTIA 1-2, GamerLegion 2-0) and beat Legacy 2-1; the semi-final against MIBR is 2027-03-01 (BIG plays Fnatic).
+- **PGL Chicago:** group stage complete; FURIA meets Vitality in a quarter-final (2027-03-03 or 04).
+- **BLAST Toronto:** The MongolZ beat FURIA 3-2.
+- **World ranking (2027-02-28):** Kairos Gaming 29th, Academy Green 51st.
+- **Upcoming:** ESL Challenger League S51 (Kairos Gaming) and ZOTAC Cup Masters Córdoba (Academy Green) both start 2027-03-06.
+- **Rocket League:** Fireburner is head coach; no player signed; assistant coach under negotiation.
+- **Campus:** personal-responsibility programme from 2027-03-01; separate rooms being fitted; Mold recovering and running an experimental bicycle project.
+
+## Previous Endpoint: 22 February 2027
 
 - **Current episode:** 145, "Construindo o Próximo Passo".
 - **Current narrative date:** 2027-02-22.

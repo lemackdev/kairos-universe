@@ -4,11 +4,12 @@
   "canonStatus": "confirmed",
   "sourceIds": [
     "source-episodes-135-140",
-    "source-episodes-141-145"
+    "source-episodes-141-145",
+    "source-episodes-146-151"
   ],
   "competitionId": "blast-toronto-2027",
   "competitionSlug": "blast-toronto-2027",
-  "status": "in-progress",
+  "status": "completed",
   "expectedTeamCount": 16,
   "inviteDate": null,
   "teams": [
@@ -741,7 +742,6 @@
     ]
   },
   "notEstablished": [
-    "The grand final of 2027-02-23 has not been played; the champion and the final standings are not established.",
     "Times of play are not established."
   ],
   "playoffs": {
@@ -895,12 +895,38 @@
         "matchFormat": "Bo5",
         "matches": [
           {
-            "teamAId": "external-cs-team-furia",
-            "teamBId": "external-cs-team-the-mongolz",
-            "mapsA": null,
-            "mapsB": null,
+            "teamAId": "external-cs-team-the-mongolz",
+            "teamBId": "external-cs-team-furia",
+            "mapsA": 3,
+            "mapsB": 2,
             "date": "2027-02-23",
-            "maps": []
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 7,
+                "scoreB": 13
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 11
+              },
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 4
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 14,
+                "scoreB": 16
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 9
+              }
+            ]
           }
         ]
       }

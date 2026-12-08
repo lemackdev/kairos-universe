@@ -1,0 +1,26 @@
+{
+  "id": "post-20270225-083",
+  "slug": "bowling-trophy",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "caleb-atlas-mercer",
+  "text": "founder of the organization just won bowling night. we gave him a plastic trophy. first title.",
+  "postedAt": "2027-02-25T18:30",
+  "timeZone": "PT",
+  "storyDate": "2027-02-25",
+  "episodeIds": [
+    "episode-148"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

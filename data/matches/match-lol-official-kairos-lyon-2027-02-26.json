@@ -1,0 +1,397 @@
+{
+  "id": "match-lol-official-kairos-lyon-2027-02-26",
+  "slug": "match-lol-official-kairos-lyon-2027-02-26",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "late-february-2027",
+  "competition": "lcs-2027",
+  "season": null,
+  "teams": [
+    "kairos-lol-main",
+    "external-lol-team-lyon"
+  ],
+  "scheduledDate": "2027-02-26",
+  "date": "2027-02-26",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-main",
+  "teamBId": "external-lol-team-lyon",
+  "bestOf": 3,
+  "teamAScore": 1,
+  "teamBScore": 2,
+  "winnerTeamId": "external-lol-team-lyon",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-149"
+  ],
+  "relatedPlayerIds": [
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_146_151_import/episode_149.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "LYON",
+    "stage": "Week 2",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "kairos-lol-main",
+        "provenance": "narrated-canon",
+        "durationMinutes": 29,
+        "kairosKills": 18,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Renekton",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 10,
+            "cs": 264,
+            "damageThousands": 27.1
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Elise",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 11,
+            "cs": 186,
+            "damageThousands": 20.4
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Viktor",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 7,
+            "cs": 291,
+            "damageThousands": 32.7
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Kalista",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 304,
+            "damageThousands": 29.8
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Renata Glasc",
+            "kills": 1,
+            "deaths": 2,
+            "assists": 15,
+            "cs": 31,
+            "damageThousands": 7.2
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Crimson",
+            "champion": "Gnar",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 5,
+            "cs": 237,
+            "damageThousands": 18.6
+          },
+          {
+            "playerId": null,
+            "displayName": "Armao",
+            "champion": "Sejuani",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 4,
+            "cs": 179,
+            "damageThousands": 12.7
+          },
+          {
+            "playerId": null,
+            "displayName": "APA",
+            "champion": "Ahri",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 5,
+            "cs": 273,
+            "damageThousands": 23.1
+          },
+          {
+            "playerId": null,
+            "displayName": "Massu",
+            "champion": "Xayah",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 4,
+            "cs": 295,
+            "damageThousands": 27.4
+          },
+          {
+            "playerId": null,
+            "displayName": "Redemption",
+            "champion": "Rakan",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 8,
+            "cs": 29,
+            "damageThousands": 5.2
+          }
+        ],
+        "opponentKills": 10
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "external-lol-team-lyon",
+        "provenance": "narrated-canon",
+        "durationMinutes": 23,
+        "kairosKills": 5,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Kled",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 2,
+            "cs": 186,
+            "damageThousands": 12.8
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Lillia",
+            "kills": 1,
+            "deaths": 5,
+            "assists": 2,
+            "cs": 151,
+            "damageThousands": 11.2
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Akshan",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 2,
+            "cs": 208,
+            "damageThousands": 16.4
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Ziggs",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 1,
+            "cs": 225,
+            "damageThousands": 22.8
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Leona",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 26,
+            "damageThousands": 3.4
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Crimson",
+            "champion": "Gragas",
+            "kills": 4,
+            "deaths": 1,
+            "assists": 9,
+            "cs": 211,
+            "damageThousands": 19.3
+          },
+          {
+            "playerId": null,
+            "displayName": "Armao",
+            "champion": "Xin Zhao",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 11,
+            "cs": 184,
+            "damageThousands": 23.6
+          },
+          {
+            "playerId": null,
+            "displayName": "APA",
+            "champion": "Syndra",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 10,
+            "cs": 246,
+            "damageThousands": 29.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Massu",
+            "champion": "Caitlyn",
+            "kills": 6,
+            "deaths": 1,
+            "assists": 8,
+            "cs": 268,
+            "damageThousands": 31.5
+          },
+          {
+            "playerId": null,
+            "displayName": "Redemption",
+            "champion": "Lux",
+            "kills": 1,
+            "deaths": 1,
+            "assists": 16,
+            "cs": 38,
+            "damageThousands": 14.6
+          }
+        ],
+        "opponentKills": 21
+      },
+      {
+        "number": 3,
+        "winnerTeamId": "external-lol-team-lyon",
+        "provenance": "narrated-canon",
+        "durationMinutes": 39,
+        "kairosKills": 16,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Gwen",
+            "kills": 4,
+            "deaths": 4,
+            "assists": 7,
+            "cs": 346,
+            "damageThousands": 36.2
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Wukong",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 10,
+            "cs": 238,
+            "damageThousands": 24.6
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Taliyah",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 357,
+            "damageThousands": 39.1
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Jinx",
+            "kills": 5,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 391,
+            "damageThousands": 45.4
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Tahm Kench",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 14,
+            "cs": 39,
+            "damageThousands": 9.7
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Crimson",
+            "champion": "Jayce",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 351,
+            "damageThousands": 39.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Armao",
+            "champion": "Poppy",
+            "kills": 4,
+            "deaths": 4,
+            "assists": 10,
+            "cs": 227,
+            "damageThousands": 21.8
+          },
+          {
+            "playerId": null,
+            "displayName": "APA",
+            "champion": "Azir",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 9,
+            "cs": 376,
+            "damageThousands": 44.2
+          },
+          {
+            "playerId": null,
+            "displayName": "Massu",
+            "champion": "Varus",
+            "kills": 6,
+            "deaths": 3,
+            "assists": 9,
+            "cs": 402,
+            "damageThousands": 51.6
+          },
+          {
+            "playerId": null,
+            "displayName": "Redemption",
+            "champion": "Bard",
+            "kills": 1,
+            "deaths": 3,
+            "assists": 14,
+            "cs": 43,
+            "damageThousands": 10.4
+          }
+        ],
+        "opponentKills": 18
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "LYON beat Kairos Gaming 2-1 on 2027-02-26, the team's first official LCS loss.",
+    "MVPs: rkN (game 1), Armao (game 2), Massu (game 3)."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Official league series, Fearless Draft, best of three.",
+    "Player lines are narrated in the Episode report."
+  ]
+}

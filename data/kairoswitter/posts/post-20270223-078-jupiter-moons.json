@@ -1,0 +1,26 @@
+{
+  "id": "post-20270223-078",
+  "slug": "jupiter-moons",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "zayn-parkinglot-haddad",
+  "text": "bought two space books in Boston. Jupiter's moons are better than Mars. not taking questions.",
+  "postedAt": "2027-02-23T21:40",
+  "timeZone": "PT",
+  "storyDate": "2027-02-23",
+  "episodeIds": [
+    "episode-146"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

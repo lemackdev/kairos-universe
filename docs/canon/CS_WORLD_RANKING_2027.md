@@ -14,6 +14,10 @@
 
 ## Current snapshot
 
+Ranking of 2027-02-28 (Episode 151), authored on the author's request from BLAST Toronto, the PGL Chicago group stage and Elisa Masters Boston through the quarter-finals. Premier results weigh more than Tier 2; upsets add weight. Kairos Gaming is 29th and Academy Green 51st. No episode narrates these positions.
+
+## Previous snapshot
+
 Ranking of 2027-02-17 (Episode 140). Kairos Gaming 41st (from 51st) and Academy Green 52nd are narrated. All other movement is authored by author answer from the IEM Dallas and CCT North America #1 results: playoff teams climb, higher-ranked early exits drop, idle teams can be passed.
 
 ## Opening snapshot

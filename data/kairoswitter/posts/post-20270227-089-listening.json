@@ -1,0 +1,28 @@
+{
+  "id": "post-20270227-089",
+  "slug": "listening",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "caleb-atlas-mercer",
+  "text": "what changed after map one? I started listening.",
+  "postedAt": "2027-02-27T17:30",
+  "timeZone": "PT",
+  "storyDate": "2027-02-27",
+  "episodeIds": [
+    "episode-150"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "elisa-masters-boston-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

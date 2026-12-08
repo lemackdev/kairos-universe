@@ -118,7 +118,7 @@
       "id": "kairos-rocket-league",
       "slug": "rocket-league",
       "name": "Rocket League",
-      "status": "project-approved",
+      "status": "staffing",
       "approvedDate": "2027-02-21",
       "gameId": "game-rocket-league",
       "priorityRegion": "North America",
@@ -128,17 +128,17 @@
       "signedPlayerCount": 0,
       "signedPlayers": [],
       "teams": [],
-      "headCoach": null,
+      "headCoach": "Fireburner (Jayson Nunez)",
       "nextSteps": [
-        "Hire a head coach who takes part in selecting the players.",
-        "Scout young talent from the United States and Canada.",
-        "Individual evaluations and collective tryouts.",
-        "Prepare the training structure.",
+        "Scout players aged 15 to 18 from the United States and Canada.",
+        "Individual evaluations and collective tryouts with a first list of 18 candidates.",
+        "Negotiate with Torment for an assistant coach role.",
         "Form the main roster."
       ],
       "notes": [
         "Approved in Episode 144 (2027-02-21). No player or coach is signed. Coach interviews of Episode 145 are fictional; the candidates' histories come from their real careers.",
-        "Street Fighter 6 stays in research; EA Sports FC and Formula 1 are only listed as future expansion options."
+        "Street Fighter 6 stays in research; EA Sports FC and Formula 1 are only listed as future expansion options.",
+        "Fireburner accepted the head coach offer on 2027-02-27 (Episode 150) and starts in March. No player is signed."
       ]
     }
   ],
@@ -292,7 +292,9 @@
     "New Balance signed as official technical apparel partner on 2026-12-04 and was publicly announced on 2026-12-07.",
     "The primary 2027 competitive debut window begins 2027-02-08; no first match or opponent is confirmed.",
     "On 2027-02-21 (Episode 144) Kairos approved a Rocket League division (three players, North America first, aiming at the RLCS); no player or coach is signed.",
-    "On 2027-02-21 (Episode 144) Kairos adopted a one-player-one-room policy for every player of the organization."
+    "On 2027-02-21 (Episode 144) Kairos adopted a one-player-one-room policy for every player of the organization.",
+    "Fireburner is the head coach of the Kairos Rocket League project from 2027-02-27 (Episode 150).",
+    "From March 2027 every Kairos player is responsible for personal chores, agreed with the families on 2027-02-26 (Episode 149)."
   ],
   "unconfirmedDetails": [
     "The exact founding date is TBD.",
@@ -303,7 +305,7 @@
     "The exact campus address, dimensions, costs, room counts, architecture, and completion dates are TBD.",
     "Project Casa Arthur's cost, dimensions, address, construction schedule, medical approval, and final acceptance are TBD.",
     "The selected restaurant chains' responses and any future agreement terms are TBD.",
-    "Rocket League head coach, roster, team name and start date."
+    "Rocket League assistant coach, roster, team name and competitive start date."
   ],
   "canonNotes": [
     "A planned debut is not an official match.",

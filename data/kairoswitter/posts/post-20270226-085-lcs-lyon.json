@@ -1,0 +1,28 @@
+{
+  "id": "post-20270226-085",
+  "slug": "lcs-lyon",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-lol-main",
+  "text": "LYON takes the series 2-1. First LCS loss. Back to the replay.",
+  "postedAt": "2027-02-26T15:20",
+  "timeZone": "PT",
+  "storyDate": "2027-02-26",
+  "episodeIds": [
+    "episode-149"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "lcs-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

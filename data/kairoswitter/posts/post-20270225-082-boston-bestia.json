@@ -1,0 +1,28 @@
+{
+  "id": "post-20270225-082",
+  "slug": "boston-bestia",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "BESTIA takes it 2-1. Cache was ours, Inferno and Train were theirs. GamerLegion tomorrow decides the group.",
+  "postedAt": "2027-02-25T11:20",
+  "timeZone": "PT",
+  "storyDate": "2027-02-25",
+  "episodeIds": [
+    "episode-148"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "elisa-masters-boston-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

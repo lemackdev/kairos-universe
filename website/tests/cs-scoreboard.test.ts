@@ -18,8 +18,10 @@ describe("counter-strike scoreboards", () => {
   });
 
   it("keep simulated opponent figures consistent with the narrated Kairos box score", () => {
-    expect(official).toHaveLength(4);
-    for (const match of official) {
+    // Only CCT opponents were simulated; Elisa Masters Boston has no opponent figures.
+    const simulated = official.filter((match) => match.result.opponentStatsProvenance);
+    expect(simulated).toHaveLength(4);
+    for (const match of simulated) {
       expect(match.result.opponentStatsProvenance).toBe("author-authorized-simulation");
       const names = match.result.opponentRoster.split(", ").sort();
       for (const game of match.result.games as CsScoreGame[]) {
@@ -36,7 +38,7 @@ describe("counter-strike scoreboards", () => {
   it("aggregate all maps for both teams and keep the recorded Kairos totals", () => {
     for (const match of official) {
       const games = match.result.games as CsScoreGame[];
-      for (const teamId of [match.teamAId, match.teamBId]) {
+      for (const teamId of match.result.opponentStatsProvenance ? [match.teamAId, match.teamBId] : [match.teamAId]) {
         const series = csSeriesLines(games, teamId, match.result.seriesAggregate);
         expect(series).toHaveLength(5);
         expect(series.reduce((sum, line) => sum + line.kills, 0)).toBe(games.flatMap((game) => csMapLines(game, teamId)).reduce((sum, line) => sum + line.kills, 0));

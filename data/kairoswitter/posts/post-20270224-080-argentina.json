@@ -1,0 +1,28 @@
+{
+  "id": "post-20270224-080",
+  "slug": "argentina",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "milo-velcrodog-radovic",
+  "text": "WE'RE GOING TO ARGENTINA. like the real one.",
+  "postedAt": "2027-02-24T09:30",
+  "timeZone": "PT",
+  "storyDate": "2027-02-24",
+  "episodeIds": [
+    "episode-147"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-academy"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "zotac-cup-masters-cordoba-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

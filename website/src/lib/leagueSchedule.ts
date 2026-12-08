@@ -72,19 +72,14 @@ function openWeekends(start: string, end: string, blackouts: DateRange[]): numbe
   return weekends;
 }
 
-const PLAYOFF_WEEKENDS = 3;
-
 export function buildLeagueSchedule(teams: ScheduleTeam[], startDate: string, endDate: string, blackouts: DateRange[] = []): ScheduleWeek[] {
   const rounds = doubleRoundRobinRounds(teams);
   const matchWeeks = Array.from({ length: rounds.length / 2 }, (_, index) => [...rounds[index * 2]!, ...rounds[index * 2 + 1]!]);
   const weekends = openWeekends(startDate, endDate, blackouts);
-  const usable = weekends.slice(0, Math.max(matchWeeks.length, weekends.length - PLAYOFF_WEEKENDS));
-  const picks = matchWeeks.map((_, index) => {
-    const position = matchWeeks.length === 1 ? 0 : Math.round((index * (usable.length - 1)) / (matchWeeks.length - 1));
-    return usable[position]!;
-  });
+  if (weekends.length < matchWeeks.length) throw new Error("League window has too few open weekends");
+  // Match weeks run on consecutive open weekends: Episodes 142-151 play weeks 1 and 2 back to back.
   return matchWeeks.map((matches, index) => {
-    const friday = picks[index]!;
+    const friday = weekends[index]!;
     const perDay = Math.ceil(matches.length / 3);
     const assigned = assignDays(matches, [perDay, perDay, matches.length - perDay * 2]);
     const weekdays = ["Fri", "Sat", "Sun"] as const;

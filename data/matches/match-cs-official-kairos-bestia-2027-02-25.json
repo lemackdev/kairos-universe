@@ -1,0 +1,279 @@
+{
+  "id": "match-cs-official-kairos-bestia-2027-02-25",
+  "slug": "match-cs-official-kairos-bestia-2027-02-25",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "late-february-2027",
+  "competition": "elisa-masters-boston-2027",
+  "season": null,
+  "teams": [
+    "kairos-cs-main",
+    "external-cs-team-bestia"
+  ],
+  "scheduledDate": "2027-02-25",
+  "date": "2027-02-25",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-main",
+  "teamBId": "external-cs-team-bestia",
+  "bestOf": 3,
+  "teamAScore": 1,
+  "teamBScore": 2,
+  "winnerTeamId": "external-cs-team-bestia",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-148"
+  ],
+  "relatedPlayerIds": [
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_146_151_import/episode_148.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "BESTIA",
+    "stage": "Group B, round 2",
+    "games": [
+      {
+        "number": 1,
+        "map": "Inferno",
+        "kairosRounds": 11,
+        "opponentRounds": 13,
+        "roundsPlayed": 24,
+        "overtime": false,
+        "winnerTeamId": "external-cs-team-bestia",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 25,
+            "deaths": 16,
+            "assists": 4,
+            "adr": 113
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 18,
+            "deaths": 17,
+            "assists": 4,
+            "adr": 82
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 16,
+            "deaths": 19,
+            "assists": 5,
+            "adr": 73
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 14,
+            "deaths": 18,
+            "assists": 8,
+            "adr": 69
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 13,
+            "deaths": 19,
+            "assists": 5,
+            "adr": 62
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Cache",
+        "kairosRounds": 13,
+        "opponentRounds": 3,
+        "roundsPlayed": 16,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 22,
+            "deaths": 7,
+            "assists": 4,
+            "adr": 133
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 16,
+            "deaths": 8,
+            "assists": 3,
+            "adr": 98
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 15,
+            "deaths": 8,
+            "assists": 6,
+            "adr": 92
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 12,
+            "deaths": 7,
+            "assists": 5,
+            "adr": 75
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 11,
+            "deaths": 8,
+            "assists": 8,
+            "adr": 70
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "map": "Train",
+        "kairosRounds": 10,
+        "opponentRounds": 13,
+        "roundsPlayed": 23,
+        "overtime": false,
+        "winnerTeamId": "external-cs-team-bestia",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 22,
+            "deaths": 17,
+            "assists": 5,
+            "adr": 101
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 19,
+            "deaths": 16,
+            "assists": 4,
+            "adr": 88
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 13,
+            "deaths": 18,
+            "assists": 5,
+            "adr": 64
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 12,
+            "deaths": 17,
+            "assists": 8,
+            "adr": 60
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 10,
+            "deaths": 19,
+            "assists": 4,
+            "adr": 51
+          }
+        ]
+      }
+    ],
+    "seriesAggregate": [
+      {
+        "playerId": "vincente-flacogomez-galan",
+        "displayName": "FLACOGOMEZ",
+        "team": "kairos-cs-main",
+        "kills": 59,
+        "deaths": 40,
+        "assists": 14,
+        "adr": 99
+      },
+      {
+        "playerId": "owen-glacier-fletcher",
+        "displayName": "Glacier",
+        "team": "kairos-cs-main",
+        "kills": 53,
+        "deaths": 41,
+        "assists": 11,
+        "adr": 88.3
+      },
+      {
+        "playerId": "emiliano-moteconhuesillo-navarro",
+        "displayName": "MoteConHuesillo",
+        "team": "kairos-cs-main",
+        "kills": 51,
+        "deaths": 44,
+        "assists": 14,
+        "adr": 85
+      },
+      {
+        "playerId": "caleb-atlas-mercer",
+        "displayName": "Atlas",
+        "team": "kairos-cs-main",
+        "kills": 37,
+        "deaths": 43,
+        "assists": 24,
+        "adr": 66
+      },
+      {
+        "playerId": "zayn-parkinglot-haddad",
+        "displayName": "p4rkingl0t",
+        "team": "kairos-cs-main",
+        "kills": 38,
+        "deaths": 46,
+        "assists": 15,
+        "adr": 65.6
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "BESTIA beat Kairos Gaming 2-1; FLACOGOMEZ was the best Kairos player (59 kills, 99.0 ADR) and drop of BESTIA the series MVP."
+  ],
+  "unconfirmedDetails": [
+    "Opponent player statistics are not recorded."
+  ],
+  "canonNotes": [
+    "Official Elisa Masters Boston series."
+  ]
+}

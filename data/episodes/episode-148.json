@@ -1,0 +1,114 @@
+{
+  "id": "episode-148",
+  "slug": "episode-148",
+  "episodeNumber": 148,
+  "title": "O Peso de Cada Round",
+  "historicalTitle": "O Peso de Cada Round",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "late-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-25",
+  "datePrecision": "exact",
+  "publicationOrder": 148,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "vincente-flacogomez-galan",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Boston, Massachusetts",
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Thursday 2027-02-25. BESTIA beats Kairos Gaming 2-1 despite 59 kills from FLACOGOMEZ. Marcus sends Fireburner a formal head coach offer, Mold starts the bicycle project with Arthur, Main loses 0-2 to FlyQuest in practice, and Adrian wins the team bowling night.",
+  "keyEvents": [
+    "9:42 — Elisa Masters: BESTIA 2-1 Kairos Gaming (Inferno 11-13, Cache 13-3, Train 10-13).",
+    "10:38 — Fireburner receives a formal head coach offer.",
+    "12:14 — First bicycle-workshop session.",
+    "13:35 — Scrim: FlyQuest 2-0 Kairos Gaming.",
+    "17:48 — Bowling: Adrian wins with 168."
+  ],
+  "consequences": [
+    "Kairos must beat GamerLegion to reach the playoffs."
+  ],
+  "canonIntroduced": [
+    "An experimental bicycle project, not a formal social programme."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-147"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_146_151_import/episode_148.txt",
+      "locator": "Episódio 148 — O Peso de Cada Round",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "BESTIA beat Kairos Gaming 2-1; drop of BESTIA was the series MVP.",
+    "FlyQuest beat Kairos Gaming 2-0 in a private series."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

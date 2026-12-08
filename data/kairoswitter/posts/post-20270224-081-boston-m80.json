@@ -1,0 +1,28 @@
+{
+  "id": "post-20270224-081",
+  "slug": "boston-m80",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "Elisa Masters Boston, round 1: M80 2-0. Overpass 13-9, Cache 13-5.",
+  "postedAt": "2027-02-24T12:10",
+  "timeZone": "PT",
+  "storyDate": "2027-02-24",
+  "episodeIds": [
+    "episode-147"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "elisa-masters-boston-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

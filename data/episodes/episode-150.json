@@ -1,0 +1,118 @@
+{
+  "id": "episode-150",
+  "slug": "episode-150",
+  "episodeNumber": 150,
+  "title": "Mais do que Promessas",
+  "historicalTitle": "Mais do que Promessas",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "late-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-27",
+  "datePrecision": "exact",
+  "publicationOrder": 150,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "caleb-atlas-mercer",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Boston, Massachusetts",
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Saturday 2027-02-27. Kairos Gaming beats Legacy 2-1 and reaches the first semi-final of its history. Fireburner accepts the Rocket League head coach job. Academy Blue loses 1-2 to NRG, and June talks to Sable about drifting from friends back home.",
+  "keyEvents": [
+    "10:52 — Fireburner (Jayson Nunez) accepts the Rocket League head coach offer; he starts in March.",
+    "11:15 — Elisa Masters quarter-final: Kairos Gaming 2-1 Legacy (Inferno 8-13, Overpass 13-4, Dust II 13-11).",
+    "15:32 — NACL: NRG 2-1 Academy Blue.",
+    "18:36 — June admits some friendships are growing distant.",
+    "20:12 — PGL Chicago round 2."
+  ],
+  "consequences": [
+    "Kairos meets MIBR in the semi-final on 2027-03-01.",
+    "The Rocket League project has a head coach and no players."
+  ],
+  "canonIntroduced": [
+    "First Rocket League hire."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-149"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_146_151_import/episode_150.txt",
+      "locator": "Episódio 150 — Mais do que Promessas",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Kairos Gaming beat Legacy 2-1; Glacier was the series MVP.",
+    "Fireburner is the head coach of the Kairos Rocket League project.",
+    "NRG beat Academy Blue 2-1 in the NACL."
+  ],
+  "unconfirmedDetails": [
+    "Hiring of an assistant coach (Torment) is not settled."
+  ],
+  "notes": []
+}

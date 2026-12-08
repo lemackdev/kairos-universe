@@ -1,0 +1,283 @@
+{
+  "id": "match-lol-external-white-rainfield-collective-2027-02-24",
+  "slug": "match-lol-external-white-rainfield-collective-2027-02-24",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "late-february-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-white",
+    "rainfield-collective-lol"
+  ],
+  "scheduledDate": "2027-02-24",
+  "date": "2027-02-24",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-white",
+  "teamBId": "rainfield-collective-lol",
+  "bestOf": 3,
+  "teamAScore": 0,
+  "teamBScore": 2,
+  "winnerTeamId": "rainfield-collective-lol",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-147"
+  ],
+  "relatedPlayerIds": [
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_146_151_import/episode_147.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Rainfield Collective",
+    "opponentLeague": "NAOC",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "rainfield-collective-lol",
+        "provenance": "narrated-canon",
+        "durationMinutes": 28,
+        "kairosKills": 8,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Gragas",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 221,
+            "damageThousands": 16.4
+          },
+          {
+            "playerId": "benjamin-vex-carter",
+            "displayName": "vexemite",
+            "champion": "Wukong",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 178,
+            "damageThousands": 13.8
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Syndra",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 3,
+            "cs": 263,
+            "damageThousands": 23.1
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Sivir",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 3,
+            "cs": 297,
+            "damageThousands": 26.7
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Braum",
+            "kills": 0,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 28,
+            "damageThousands": 4.2
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "fray",
+            "champion": "Renekton",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 6,
+            "cs": 248,
+            "damageThousands": 22.3
+          },
+          {
+            "playerId": null,
+            "displayName": "Y2K",
+            "champion": "Elise",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 187,
+            "damageThousands": 18.9
+          },
+          {
+            "playerId": null,
+            "displayName": "fernnotfound",
+            "champion": "Akshan",
+            "kills": 4,
+            "deaths": 1,
+            "assists": 8,
+            "cs": 284,
+            "damageThousands": 30.4
+          },
+          {
+            "playerId": null,
+            "displayName": "SEA12",
+            "champion": "Xayah",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 6,
+            "cs": 309,
+            "damageThousands": 33.8
+          },
+          {
+            "playerId": null,
+            "displayName": "aisle",
+            "champion": "Rakan",
+            "kills": 1,
+            "deaths": 1,
+            "assists": 13,
+            "cs": 32,
+            "damageThousands": 6.1
+          }
+        ],
+        "opponentKills": 17
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "rainfield-collective-lol",
+        "provenance": "narrated-canon",
+        "durationMinutes": 37,
+        "kairosKills": 15,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Kled",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 7,
+            "cs": 298,
+            "damageThousands": 29.8
+          },
+          {
+            "playerId": "benjamin-vex-carter",
+            "displayName": "vexemite",
+            "champion": "Taliyah",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 9,
+            "cs": 231,
+            "damageThousands": 26.4
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Lissandra",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 319,
+            "damageThousands": 28.9
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Veigar",
+            "kills": 4,
+            "deaths": 4,
+            "assists": 7,
+            "cs": 357,
+            "damageThousands": 38.2
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Senna",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 12,
+            "cs": 39,
+            "damageThousands": 24.1
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "fray",
+            "champion": "Jayce",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 341,
+            "damageThousands": 35.4
+          },
+          {
+            "playerId": null,
+            "displayName": "Y2K",
+            "champion": "Poppy",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 10,
+            "cs": 215,
+            "damageThousands": 19.7
+          },
+          {
+            "playerId": null,
+            "displayName": "fernnotfound",
+            "champion": "Xerath",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 11,
+            "cs": 352,
+            "damageThousands": 43.6
+          },
+          {
+            "playerId": null,
+            "displayName": "SEA12",
+            "champion": "Caitlyn",
+            "kills": 7,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 386,
+            "damageThousands": 47.2
+          },
+          {
+            "playerId": null,
+            "displayName": "aisle",
+            "champion": "Morgana",
+            "kills": 1,
+            "deaths": 3,
+            "assists": 14,
+            "cs": 36,
+            "damageThousands": 13.8
+          }
+        ],
+        "opponentKills": 19
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Rainfield Collective beat Academy White 2-0 in a private series on 2027-02-24."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing."
+  ]
+}

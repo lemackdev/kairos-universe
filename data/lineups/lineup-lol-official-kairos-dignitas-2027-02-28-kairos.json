@@ -1,0 +1,24 @@
+{
+  "id": "lineup-lol-official-kairos-dignitas-2027-02-28-kairos",
+  "slug": "lineup-lol-official-kairos-dignitas-2027-02-28-kairos",
+  "continuityId": "kairos-universe",
+  "matchId": "match-lol-official-kairos-dignitas-2027-02-28",
+  "teamId": "kairos-lol-main",
+  "playerIds": [
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes"
+  ],
+  "substitutePlayerIds": [],
+  "coachIds": [
+    "zaqueri-aphromoo-black"
+  ],
+  "captainPlayerId": "daniel-moss-reyes",
+  "roleAssignments": {},
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "canonStatus": "confirmed"
+}

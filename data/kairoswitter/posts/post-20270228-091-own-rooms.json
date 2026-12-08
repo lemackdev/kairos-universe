@@ -1,0 +1,26 @@
+{
+  "id": "post-20270228-091",
+  "slug": "own-rooms",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "reid-wrongnumber-hart",
+  "text": "saw the new rooms. my records finally get their own shelf. Nolan can visit.",
+  "postedAt": "2027-02-28T10:20",
+  "timeZone": "PT",
+  "storyDate": "2027-02-28",
+  "episodeIds": [
+    "episode-151"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-academy"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

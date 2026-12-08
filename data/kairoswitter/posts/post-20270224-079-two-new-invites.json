@@ -1,0 +1,30 @@
+{
+  "id": "post-20270224-079",
+  "slug": "two-new-invites",
+  "continuityId": "kairos-universe",
+  "authorType": "organization",
+  "authorId": "kairos-esports",
+  "text": "Two more invitations accepted: Kairos Gaming plays ESL Challenger League S51 in Los Angeles, and Academy Green travels to Córdoba for the ZOTAC Cup Masters.",
+  "postedAt": "2027-02-24T09:05",
+  "timeZone": "PT",
+  "storyDate": "2027-02-24",
+  "episodeIds": [
+    "episode-147"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main",
+    "kairos-cs-academy"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "esl-challenger-league-season-51",
+    "zotac-cup-masters-cordoba-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

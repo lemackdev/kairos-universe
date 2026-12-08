@@ -1,0 +1,397 @@
+{
+  "id": "match-lol-official-academy-blue-nrg-2027-02-27",
+  "slug": "match-lol-official-academy-blue-nrg-2027-02-27",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "late-february-2027",
+  "competition": "lcs-tier-2-2027",
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-blue",
+    "external-lol-team-nrg"
+  ],
+  "scheduledDate": "2027-02-27",
+  "date": "2027-02-27",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-blue",
+  "teamBId": "external-lol-team-nrg",
+  "bestOf": 3,
+  "teamAScore": 1,
+  "teamBScore": 2,
+  "winnerTeamId": "external-lol-team-nrg",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-150"
+  ],
+  "relatedPlayerIds": [
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_146_151_import/episode_150.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "NRG",
+    "stage": "Week 2",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "external-lol-team-nrg",
+        "provenance": "narrated-canon",
+        "durationMinutes": 30,
+        "kairosKills": 10,
+        "playerLines": [
+          {
+            "playerId": "connor-mako-sullivan",
+            "displayName": "SullCon",
+            "champion": "Kennen",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 5,
+            "cs": 251,
+            "damageThousands": 25.8
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Xin Zhao",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 6,
+            "cs": 193,
+            "damageThousands": 16.2
+          },
+          {
+            "playerId": "owen-kite-hughes",
+            "displayName": "Kite",
+            "champion": "Ryze",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 4,
+            "cs": 297,
+            "damageThousands": 23.7
+          },
+          {
+            "playerId": "tyler-murmur-grant",
+            "displayName": "Murmur",
+            "champion": "Ezreal",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 4,
+            "cs": 321,
+            "damageThousands": 31.6
+          },
+          {
+            "playerId": "lucas-grit-foster",
+            "displayName": "japalenogrits",
+            "champion": "Leona",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 9,
+            "cs": 29,
+            "damageThousands": 5.2
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Sniper",
+            "champion": "Renekton",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 7,
+            "cs": 278,
+            "damageThousands": 27.1
+          },
+          {
+            "playerId": null,
+            "displayName": "Griffin",
+            "champion": "Vi",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 10,
+            "cs": 218,
+            "damageThousands": 22.3
+          },
+          {
+            "playerId": null,
+            "displayName": "AoJune",
+            "champion": "Azir",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 312,
+            "damageThousands": 33.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Levitate",
+            "champion": "Kai'Sa",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 337,
+            "damageThousands": 36.4
+          },
+          {
+            "playerId": null,
+            "displayName": "Kim Down",
+            "champion": "Rell",
+            "kills": 1,
+            "deaths": 2,
+            "assists": 14,
+            "cs": 32,
+            "damageThousands": 7.1
+          }
+        ],
+        "opponentKills": 18
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-academy-blue",
+        "provenance": "narrated-canon",
+        "durationMinutes": 26,
+        "kairosKills": 22,
+        "playerLines": [
+          {
+            "playerId": "connor-mako-sullivan",
+            "displayName": "SullCon",
+            "champion": "Olaf",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 8,
+            "cs": 248,
+            "damageThousands": 28.3
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Taliyah",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 12,
+            "cs": 193,
+            "damageThousands": 23.1
+          },
+          {
+            "playerId": "owen-kite-hughes",
+            "displayName": "Kite",
+            "champion": "Sylas",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 10,
+            "cs": 253,
+            "damageThousands": 27.8
+          },
+          {
+            "playerId": "tyler-murmur-grant",
+            "displayName": "Murmur",
+            "champion": "Seraphine",
+            "kills": 7,
+            "deaths": 2,
+            "assists": 11,
+            "cs": 276,
+            "damageThousands": 29.4
+          },
+          {
+            "playerId": "lucas-grit-foster",
+            "displayName": "japalenogrits",
+            "champion": "Pyke",
+            "kills": 1,
+            "deaths": 1,
+            "assists": 18,
+            "cs": 28,
+            "damageThousands": 13.7
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Sniper",
+            "champion": "Ornn",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 3,
+            "cs": 207,
+            "damageThousands": 14.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Griffin",
+            "champion": "Viego",
+            "kills": 2,
+            "deaths": 5,
+            "assists": 4,
+            "cs": 162,
+            "damageThousands": 15.2
+          },
+          {
+            "playerId": null,
+            "displayName": "AoJune",
+            "champion": "Ahri",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 239,
+            "damageThousands": 18.4
+          },
+          {
+            "playerId": null,
+            "displayName": "Levitate",
+            "champion": "Jinx",
+            "kills": 2,
+            "deaths": 5,
+            "assists": 3,
+            "cs": 251,
+            "damageThousands": 21.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Kim Down",
+            "champion": "Nautilus",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 6,
+            "cs": 27,
+            "damageThousands": 4.3
+          }
+        ],
+        "opponentKills": 7
+      },
+      {
+        "number": 3,
+        "winnerTeamId": "external-lol-team-nrg",
+        "provenance": "narrated-canon",
+        "durationMinutes": 39,
+        "kairosKills": 13,
+        "playerLines": [
+          {
+            "playerId": "connor-mako-sullivan",
+            "displayName": "SullCon",
+            "champion": "Gragas",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 323,
+            "damageThousands": 30.4
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Jarvan IV",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 237,
+            "damageThousands": 19.8
+          },
+          {
+            "playerId": "owen-kite-hughes",
+            "displayName": "Kite",
+            "champion": "Corki",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 6,
+            "cs": 379,
+            "damageThousands": 43.7
+          },
+          {
+            "playerId": "tyler-murmur-grant",
+            "displayName": "Murmur",
+            "champion": "Varus",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 396,
+            "damageThousands": 45.2
+          },
+          {
+            "playerId": "lucas-grit-foster",
+            "displayName": "japalenogrits",
+            "champion": "Braum",
+            "kills": 0,
+            "deaths": 3,
+            "assists": 11,
+            "cs": 38,
+            "damageThousands": 6.4
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Sniper",
+            "champion": "Gnar",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 6,
+            "cs": 348,
+            "damageThousands": 36.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Griffin",
+            "champion": "Wukong",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 9,
+            "cs": 244,
+            "damageThousands": 27.4
+          },
+          {
+            "playerId": null,
+            "displayName": "AoJune",
+            "champion": "Viktor",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 387,
+            "damageThousands": 46.1
+          },
+          {
+            "playerId": null,
+            "displayName": "Levitate",
+            "champion": "Aphelios",
+            "kills": 5,
+            "deaths": 3,
+            "assists": 6,
+            "cs": 411,
+            "damageThousands": 49.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Kim Down",
+            "champion": "Thresh",
+            "kills": 0,
+            "deaths": 2,
+            "assists": 12,
+            "cs": 42,
+            "damageThousands": 8.6
+          }
+        ],
+        "opponentKills": 15
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "NRG beat Academy Blue 2-1 on 2027-02-27.",
+    "MVPs: Griffin (game 1), Murmur (game 2), Levitate (game 3)."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Official league series, Fearless Draft, best of three.",
+    "Player lines are narrated in the Episode report."
+  ]
+}

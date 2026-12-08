@@ -1,0 +1,28 @@
+{
+  "id": "post-20270226-086",
+  "slug": "academy-blue-eg",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-lol-academy-blue",
+  "text": "Evil Geniuses 2-0. Yes, that was Heimerdinger top.",
+  "postedAt": "2027-02-26T18:05",
+  "timeZone": "PT",
+  "storyDate": "2027-02-26",
+  "episodeIds": [
+    "episode-149"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-academy-blue"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "lcs-tier-2-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

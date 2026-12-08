@@ -1,0 +1,24 @@
+{
+  "id": "lineup-lol-official-kairos-lyon-2027-02-26-kairos",
+  "slug": "lineup-lol-official-kairos-lyon-2027-02-26-kairos",
+  "continuityId": "kairos-universe",
+  "matchId": "match-lol-official-kairos-lyon-2027-02-26",
+  "teamId": "kairos-lol-main",
+  "playerIds": [
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes"
+  ],
+  "substitutePlayerIds": [],
+  "coachIds": [
+    "zaqueri-aphromoo-black"
+  ],
+  "captainPlayerId": "daniel-moss-reyes",
+  "roleAssignments": {},
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "canonStatus": "confirmed"
+}

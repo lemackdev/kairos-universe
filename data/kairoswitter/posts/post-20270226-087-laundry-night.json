@@ -1,0 +1,26 @@
+{
+  "id": "post-20270226-087",
+  "slug": "laundry-night",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "cameron-mold-ruiz",
+  "text": "three professional players, one washing machine, a whole box of soap.",
+  "postedAt": "2027-02-26T21:30",
+  "timeZone": "PT",
+  "storyDate": "2027-02-26",
+  "episodeIds": [
+    "episode-149"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-academy"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

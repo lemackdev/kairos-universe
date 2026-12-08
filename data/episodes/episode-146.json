@@ -1,0 +1,118 @@
+{
+  "id": "episode-146",
+  "slug": "episode-146",
+  "episodeNumber": 146,
+  "title": "Entre Dois Mundos",
+  "historicalTitle": "Entre Dois Mundos",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "late-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-23",
+  "datePrecision": "exact",
+  "publicationOrder": 146,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "zayn-parkinglot-haddad",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Boston, Massachusetts",
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Tuesday 2027-02-23. The Counter-Strike team flies to Boston on Adrian's private plane without Mold, who finds chess at the campus. Main beats LYON 2-1, Academy White beats Blue 2-0 and Academy Green beats Chalkline 2-1 in practice. Kairos learns its Elisa Masters group, and The MongolZ beat FURIA 3-2 in the BLAST Toronto final.",
+  "keyEvents": [
+    "6:42 — Arthur packs sandwiches for the trip to Boston.",
+    "9:48 — Mold's post-surgery check goes well; the wrist stays immobilized.",
+    "11:24 — Marcus receives the three Rocket League coaching plans; Fireburner remains the favourite.",
+    "13:12 — Scrim: Kairos Gaming 2-1 LYON.",
+    "14:20 — Scrim: Academy Green 2-1 Chalkline, its first external series win since Rimfrost arrived.",
+    "16:08 — Scrim: Academy White 2-0 Academy Blue.",
+    "19:48 — The MongolZ win BLAST Toronto 3-2 over FURIA."
+  ],
+  "consequences": [
+    "Kairos opens Elisa Masters Boston against M80.",
+    "The MongolZ hold two titles in a row."
+  ],
+  "canonIntroduced": [
+    "Mold takes up chess.",
+    "Zayn's interest in astronomy."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-145"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_146_151_import/episode_146.txt",
+      "locator": "Episódio 146 — Entre Dois Mundos",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Kairos Gaming beat LYON 2-1 in a private Fearless Draft series.",
+    "The MongolZ beat FURIA 3-2 in the BLAST Toronto 2027 grand final: Inferno 7-13, Nuke 13-11, Cache 13-4, Overpass 14-16, Dust II 13-9."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

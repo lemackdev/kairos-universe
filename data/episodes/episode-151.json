@@ -1,0 +1,117 @@
+{
+  "id": "episode-151",
+  "slug": "episode-151",
+  "episodeNumber": 151,
+  "title": "O Que Fica para Depois",
+  "historicalTitle": "O Que Fica para Depois",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "late-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-28",
+  "datePrecision": "exact",
+  "publicationOrder": 151,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "vincente-flacogomez-galan",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Boston, Massachusetts",
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Sunday 2027-02-28. Kairos Gaming beats Dignitas 2-0 to end LCS week 2 at 3-1. Academy Green loses 0-2 to Marsborne in practice. The Hart twins see their separate rooms, Fireburner starts scouting, Mold looks into buying tools from his old workshop, and the Boston semi-finalists are set: Kairos, MIBR, BIG and Fnatic.",
+  "keyEvents": [
+    "9:38 — The Hart twins visit their future rooms.",
+    "10:26 — Fireburner's first official meeting; Adrian authorizes talks with Torment.",
+    "11:48 — Scrim: Marsborne 2-0 Academy Green.",
+    "13:24 — LCS: Kairos Gaming 2-0 Dignitas.",
+    "20:14 — BIG and Fnatic reach the Boston semi-finals; PGL Chicago group stage ends."
+  ],
+  "consequences": [
+    "Boston semi-finals on 2027-03-01: Kairos v MIBR and BIG v Fnatic.",
+    "PGL Chicago quarter-finals on 2027-03-03 and 04, including FURIA v Vitality."
+  ],
+  "canonIntroduced": [
+    "Visits from friends become a possible policy."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-150"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_146_151_import/episode_151.txt",
+      "locator": "Episódio 151 — O Que Fica para Depois",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Kairos Gaming beat Dignitas 2-0 in the LCS.",
+    "Marsborne beat Academy Green 2-0 in practice (Cobblestone 13-11, Nuke 13-5)."
+  ],
+  "unconfirmedDetails": [
+    "The Boston semi-finals and final and the PGL Chicago playoffs have not been played."
+  ],
+  "notes": []
+}

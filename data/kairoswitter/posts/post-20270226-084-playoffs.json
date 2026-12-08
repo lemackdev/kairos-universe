@@ -1,0 +1,28 @@
+{
+  "id": "post-20270226-084",
+  "slug": "playoffs",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "GamerLegion 2-0. Nuke 13-11, Overpass 19-17. PLAYOFFS.",
+  "postedAt": "2027-02-26T11:55",
+  "timeZone": "PT",
+  "storyDate": "2027-02-26",
+  "episodeIds": [
+    "episode-149"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "elisa-masters-boston-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

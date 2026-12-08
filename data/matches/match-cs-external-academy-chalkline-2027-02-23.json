@@ -1,0 +1,232 @@
+{
+  "id": "match-cs-external-academy-chalkline-2027-02-23",
+  "slug": "match-cs-external-academy-chalkline-2027-02-23",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "late-february-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-cs-academy",
+    "opponent-chalkline"
+  ],
+  "scheduledDate": "2027-02-23",
+  "date": "2027-02-23",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-academy",
+  "teamBId": "opponent-chalkline",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 1,
+  "winnerTeamId": "kairos-cs-academy",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-146"
+  ],
+  "relatedPlayerIds": [
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_146_151_import/episode_146.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Chalkline",
+    "opponentLeague": "Counter-Strike",
+    "games": [
+      {
+        "number": 1,
+        "map": "Inferno",
+        "kairosRounds": 13,
+        "opponentRounds": 8,
+        "roundsPlayed": 21,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-academy",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 21,
+            "deaths": 12,
+            "assists": 4,
+            "adr": 102
+          },
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 16,
+            "deaths": 13,
+            "assists": 6,
+            "adr": 85
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 15,
+            "deaths": 11,
+            "assists": 3,
+            "adr": 77
+          },
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 13,
+            "deaths": 14,
+            "assists": 8,
+            "adr": 70
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 12,
+            "deaths": 12,
+            "assists": 7,
+            "adr": 65
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Train",
+        "kairosRounds": 5,
+        "opponentRounds": 13,
+        "roundsPlayed": 18,
+        "overtime": false,
+        "winnerTeamId": "opponent-chalkline",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 12,
+            "deaths": 14,
+            "assists": 4,
+            "adr": 71
+          },
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 11,
+            "deaths": 14,
+            "assists": 3,
+            "adr": 66
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 10,
+            "deaths": 15,
+            "assists": 3,
+            "adr": 63
+          },
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 9,
+            "deaths": 16,
+            "assists": 4,
+            "adr": 53
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 8,
+            "deaths": 15,
+            "assists": 2,
+            "adr": 49
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "map": "Cache",
+        "kairosRounds": 16,
+        "opponentRounds": 13,
+        "roundsPlayed": 29,
+        "overtime": true,
+        "winnerTeamId": "kairos-cs-academy",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 25,
+            "deaths": 19,
+            "assists": 6,
+            "adr": 96
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 24,
+            "deaths": 18,
+            "assists": 4,
+            "adr": 91
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 22,
+            "deaths": 21,
+            "assists": 5,
+            "adr": 87
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 20,
+            "deaths": 19,
+            "assists": 8,
+            "adr": 80
+          },
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 16,
+            "deaths": 21,
+            "assists": 9,
+            "adr": 68
+          }
+        ]
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Academy Green beat Chalkline 2-1; Rimfrost was the series MVP."
+  ],
+  "unconfirmedDetails": [
+    "Opponent player statistics are not recorded."
+  ],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing."
+  ]
+}

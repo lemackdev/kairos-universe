@@ -1,0 +1,117 @@
+{
+  "id": "episode-147",
+  "slug": "episode-147",
+  "episodeNumber": 147,
+  "title": "Um Lugar à Mesa",
+  "historicalTitle": "Um Lugar à Mesa",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "late-february-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-02-24",
+  "datePrecision": "exact",
+  "publicationOrder": 147,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "caleb-atlas-mercer",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Boston, Massachusetts",
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "lukas-luk-novak",
+    "ethan-trace-miller",
+    "tarik-kairos-cs-academy-head-coach",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen",
+    "ingrid-hakonsen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Wednesday 2027-02-24. PGL Chicago, ESL Challenger League Season 51 and ZOTAC Cup Masters Córdoba publish their fields; Adrian accepts both Kairos invitations. Kairos Gaming beats M80 2-0 in its Boston opener. Mold suggests a bicycle workshop and Academy White loses 0-2 to Rainfield Collective.",
+  "keyEvents": [
+    "8:34 — Kairos accepts ESL Challenger League S51 (main team) and ZOTAC Córdoba (Academy Green).",
+    "10:46 — Elisa Masters: Kairos Gaming 2-0 M80 (Overpass 13-9, Cache 13-5).",
+    "11:58 — Mold proposes a volunteer bicycle workshop.",
+    "13:22 — Scrim: Rainfield Collective 2-0 Academy White.",
+    "21:38 — All PGL Chicago invitations are confirmed."
+  ],
+  "consequences": [
+    "Academy Green plays its first professional event, in Argentina, from 2027-03-06.",
+    "Zayn has his first official win as a full starter."
+  ],
+  "canonIntroduced": [
+    "Academy Green's first international trip.",
+    "Bicycle maintenance project."
+  ],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-146"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_146_151_import/episode_147.txt",
+      "locator": "Episódio 147 — Um Lugar à Mesa",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Kairos Gaming beat M80 2-0 at Elisa Masters Boston; Atlas was the series MVP (40 kills, 101.3 ADR).",
+    "BESTIA beat GamerLegion 2-1 in the same group."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

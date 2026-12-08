@@ -1,0 +1,175 @@
+{
+  "id": "match-cs-external-academy-marsborne-2027-02-28",
+  "slug": "match-cs-external-academy-marsborne-2027-02-28",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "late-february-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-cs-academy",
+    "opponent-marsborne"
+  ],
+  "scheduledDate": "2027-02-28",
+  "date": "2027-02-28",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-academy",
+  "teamBId": "opponent-marsborne",
+  "bestOf": 3,
+  "teamAScore": 0,
+  "teamBScore": 2,
+  "winnerTeamId": "opponent-marsborne",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-151"
+  ],
+  "relatedPlayerIds": [
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_146_151_import/episode_151.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-146-151"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Marsborne",
+    "opponentLeague": "Counter-Strike",
+    "games": [
+      {
+        "number": 1,
+        "map": "Cobblestone",
+        "kairosRounds": 11,
+        "opponentRounds": 13,
+        "roundsPlayed": 24,
+        "overtime": false,
+        "winnerTeamId": "opponent-marsborne",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 25,
+            "deaths": 17,
+            "assists": 5,
+            "adr": 103
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 20,
+            "deaths": 19,
+            "assists": 3,
+            "adr": 88
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 18,
+            "deaths": 18,
+            "assists": 4,
+            "adr": 82
+          },
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 16,
+            "deaths": 19,
+            "assists": 6,
+            "adr": 75
+          },
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 14,
+            "deaths": 20,
+            "assists": 8,
+            "adr": 62
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Nuke",
+        "kairosRounds": 5,
+        "opponentRounds": 13,
+        "roundsPlayed": 18,
+        "overtime": false,
+        "winnerTeamId": "opponent-marsborne",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 14,
+            "deaths": 15,
+            "assists": 3,
+            "adr": 78
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 12,
+            "deaths": 15,
+            "assists": 4,
+            "adr": 68
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 10,
+            "deaths": 14,
+            "assists": 2,
+            "adr": 57
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 9,
+            "deaths": 16,
+            "assists": 4,
+            "adr": 54
+          },
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 8,
+            "deaths": 15,
+            "assists": 6,
+            "adr": 49
+          }
+        ]
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Marsborne beat Academy Green 2-0 (Cobblestone 13-11, Nuke 13-5); wrongnumber was the best Green player."
+  ],
+  "unconfirmedDetails": [
+    "Opponent player statistics are not recorded."
+  ],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing."
+  ]
+}

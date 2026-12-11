@@ -56,4 +56,4 @@ confirmed and existing values are preserved.
 
 ## Later change (2026-12-11)
 
-By author decision, Stage 1 league play now runs through 2027-03-18: week 4 is played 2027-03-16 to 18. See [`COMPETITIVE_CALENDAR_2027.md`](COMPETITIVE_CALENDAR_2027.md).
+By author decision, Stage 1 league play now runs through 2027-03-17: week 4 is played 2027-03-16 and 17. See [`COMPETITIVE_CALENDAR_2027.md`](COMPETITIVE_CALENDAR_2027.md).

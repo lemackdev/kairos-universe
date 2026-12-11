@@ -27,7 +27,7 @@ describe("league schedule", () => {
   it("stays inside the window and avoids blackouts", () => {
     for (const week of weeks) {
       expect(week.start >= "2027-02-15" && week.end <= "2027-09-19").toBe(true);
-      // Week 4 is the one midweek round (Tuesday to Thursday).
+      // Week 4 is the one midweek round (Tuesday and Wednesday).
       expect(new Date(`${week.start}T00:00:00Z`).getUTCDay()).toBe(week.number === 4 ? 2 : 5);
       expect(week.start > "2027-03-28" || week.end < "2027-03-20").toBe(true);
     }

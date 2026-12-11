@@ -9,7 +9,7 @@ Source: 152-165.pdf, archived in `archive/episode-sources/kairos_152_165_import/
 
 ## Author answers (2026-12-11)
 
-- No league plays on 12-14 March. Week 4 is played 16-18 March (Stage 1 runs through 18 March) and week 5 on 2-4 April.
+- No league plays on 12-14 March. Week 4 is played 16-17 March (Stage 1 runs through 17 March) and week 5 on 2-4 April.
 
 ## Not recorded as fact
 

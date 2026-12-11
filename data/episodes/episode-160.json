@@ -1,0 +1,106 @@
+{
+  "id": "episode-160",
+  "slug": "episode-160",
+  "episodeNumber": 160,
+  "title": "Lugares Diferentes",
+  "historicalTitle": "Lugares Diferentes",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "early-march-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-03-09",
+  "datePrecision": "exact",
+  "publicationOrder": 160,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "jacob-xnox-price",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California",
+    "Córdoba, Argentina"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Tuesday 2027-03-09. Nathan, Luma and japalenogrits start a competitive-analysis app, xNox struggles in White and apologizes, Legacy wins ZOTAC Córdoba 3-2 over MIBR and Academy Green returns home.",
+  "keyEvents": [
+    "10:24 — Scrim: Academy Blue 2-0 Blue Otter.",
+    "14:18 — Scrim: Sundown Phoenix 2-0 Academy White.",
+    "19:48 — Legacy 3-2 MIBR in the ZOTAC Córdoba final.",
+    "21:36 — Academy Green is back on campus."
+  ],
+  "consequences": [],
+  "canonIntroduced": [],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-159"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_152_165_import/episode_160.txt",
+      "locator": "Episódio 160 — Lugares Diferentes",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Legacy won ZOTAC Cup Masters Córdoba 2027; dumau was the event MVP.",
+    "Academy Green finished 9th-16th (US$ 875)."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

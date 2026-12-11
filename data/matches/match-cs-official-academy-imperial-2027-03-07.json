@@ -1,0 +1,175 @@
+{
+  "id": "match-cs-official-academy-imperial-2027-03-07",
+  "slug": "match-cs-official-academy-imperial-2027-03-07",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "early-march-2027",
+  "competition": "zotac-cup-masters-cordoba-2027",
+  "season": null,
+  "teams": [
+    "kairos-cs-academy",
+    "external-cs-team-imperial"
+  ],
+  "scheduledDate": "2027-03-07",
+  "date": "2027-03-07",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-academy",
+  "teamBId": "external-cs-team-imperial",
+  "bestOf": 3,
+  "teamAScore": 0,
+  "teamBScore": 2,
+  "winnerTeamId": "external-cs-team-imperial",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-158"
+  ],
+  "relatedPlayerIds": [
+    "eirik-rimfrost-hakonsen",
+    "milo-velcrodog-radovic",
+    "reid-wrongnumber-hart",
+    "evan-soupcrime-nakamura",
+    "nolan-dentalplan-hart"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_152_165_import/episode_158.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Imperial",
+    "stage": "Group D, round 3",
+    "games": [
+      {
+        "number": 1,
+        "map": "Train",
+        "kairosRounds": 4,
+        "opponentRounds": 13,
+        "roundsPlayed": 17,
+        "overtime": false,
+        "winnerTeamId": "external-cs-team-imperial",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 12,
+            "deaths": 14,
+            "assists": 3,
+            "adr": 75
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 10,
+            "deaths": 15,
+            "assists": 3,
+            "adr": 62
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 9,
+            "deaths": 14,
+            "assists": 5,
+            "adr": 58
+          },
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 8,
+            "deaths": 14,
+            "assists": 4,
+            "adr": 48
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 7,
+            "deaths": 15,
+            "assists": 2,
+            "adr": 45
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Inferno",
+        "kairosRounds": 10,
+        "opponentRounds": 13,
+        "roundsPlayed": 23,
+        "overtime": false,
+        "winnerTeamId": "external-cs-team-imperial",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 22,
+            "deaths": 17,
+            "assists": 6,
+            "adr": 99
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 20,
+            "deaths": 18,
+            "assists": 4,
+            "adr": 90
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 17,
+            "deaths": 16,
+            "assists": 6,
+            "adr": 83
+          },
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 16,
+            "deaths": 17,
+            "assists": 5,
+            "adr": 78
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 14,
+            "deaths": 17,
+            "assists": 3,
+            "adr": 65
+          }
+        ]
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Imperial beat Academy Green 2-0 on 2027-03-07."
+  ],
+  "unconfirmedDetails": [
+    "Opponent player statistics are not recorded."
+  ],
+  "canonNotes": [
+    "Official series."
+  ]
+}

@@ -3,11 +3,12 @@
   "originType": "fictional",
   "canonStatus": "confirmed",
   "sourceIds": [
-    "source-author-directive-2026-12-07-pgl-elisa-fields"
+    "source-author-directive-2026-12-07-pgl-elisa-fields",
+    "source-episodes-152-165"
   ],
   "competitionId": "esl-challenger-league-season-51",
   "competitionSlug": "esl-challenger-league-season-51",
-  "status": "invited",
+  "status": "in-progress",
   "expectedTeamCount": 16,
   "inviteDate": null,
   "teams": [
@@ -88,6 +89,161 @@
           "external-cs-team-fnatic",
           "external-cs-team-tyloo",
           "external-cs-team-saw"
+        ],
+        "matches": [
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-1win",
+            "teamBId": "external-cs-team-saw",
+            "format": "Bo3",
+            "mapsA": 1,
+            "mapsB": 2,
+            "roundsA": 31,
+            "roundsB": 33,
+            "date": "2027-03-06",
+            "maps": [
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 7
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 8,
+                "scoreB": 13
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 10,
+                "scoreB": 13
+              }
+            ]
+          },
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-fnatic",
+            "teamBId": "external-cs-team-tyloo",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 26,
+            "roundsB": 14,
+            "date": "2027-03-06",
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 5
+              },
+              {
+                "map": "Train",
+                "scoreA": 13,
+                "scoreB": 9
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-fnatic",
+            "teamBId": "external-cs-team-saw",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 1,
+            "roundsA": 36,
+            "roundsB": 24,
+            "date": "2027-03-10",
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 4
+              },
+              {
+                "map": "Train",
+                "scoreA": 10,
+                "scoreB": 13
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 7
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-1win",
+            "teamBId": "external-cs-team-tyloo",
+            "format": "Bo3",
+            "mapsA": 0,
+            "mapsB": 2,
+            "roundsA": 14,
+            "roundsB": 26,
+            "date": "2027-03-10",
+            "maps": [
+              {
+                "map": "Dust II",
+                "scoreA": 9,
+                "scoreB": 13
+              },
+              {
+                "map": "Cache",
+                "scoreA": 5,
+                "scoreB": 13
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-fnatic",
+            "teamBId": "external-cs-team-1win",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 26,
+            "roundsB": 10,
+            "date": "2027-03-13",
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 6
+              },
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 4
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-tyloo",
+            "teamBId": "external-cs-team-saw",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 1,
+            "roundsA": 34,
+            "roundsB": 31,
+            "date": "2027-03-13",
+            "maps": [
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 7
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 8,
+                "scoreB": 13
+              },
+              {
+                "map": "Train",
+                "scoreA": 13,
+                "scoreB": 11
+              }
+            ]
+          }
         ]
       },
       {
@@ -97,6 +253,156 @@
           "external-cs-team-gamerlegion",
           "external-cs-team-nrg",
           "kairos-cs-main"
+        ],
+        "matches": [
+          {
+            "round": 1,
+            "teamAId": "kairos-cs-main",
+            "teamBId": "external-cs-team-heroic",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 1,
+            "roundsA": 29,
+            "roundsB": 31,
+            "date": "2027-03-06",
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 3,
+                "scoreB": 13
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 7
+              },
+              {
+                "map": "Cobblestone",
+                "scoreA": 13,
+                "scoreB": 11
+              }
+            ]
+          },
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-gamerlegion",
+            "teamBId": "external-cs-team-nrg",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 26,
+            "roundsB": 12,
+            "date": "2027-03-06",
+            "maps": [
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 8
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 4
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-nrg",
+            "teamBId": "kairos-cs-main",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 1,
+            "roundsA": 34,
+            "roundsB": 32,
+            "date": "2027-03-10",
+            "maps": [
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 8
+              },
+              {
+                "map": "Train",
+                "scoreA": 8,
+                "scoreB": 13
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 11
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-heroic",
+            "teamBId": "external-cs-team-gamerlegion",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 26,
+            "roundsB": 17,
+            "date": "2027-03-10",
+            "maps": [
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 6
+              },
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 11
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "teamAId": "kairos-cs-main",
+            "teamBId": "external-cs-team-gamerlegion",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 26,
+            "roundsB": 12,
+            "date": "2027-03-13",
+            "maps": [
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 9
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 3
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-heroic",
+            "teamBId": "external-cs-team-nrg",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 26,
+            "roundsB": 15,
+            "date": "2027-03-13",
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 5
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 10
+              }
+            ]
+          }
         ]
       },
       {
@@ -106,6 +412,156 @@
           "external-cs-team-m80",
           "external-cs-team-big",
           "external-cs-team-bc-game"
+        ],
+        "matches": [
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-team-liquid",
+            "teamBId": "external-cs-team-bc-game",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 26,
+            "roundsB": 9,
+            "date": "2027-03-06",
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 3
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 6
+              }
+            ]
+          },
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-m80",
+            "teamBId": "external-cs-team-big",
+            "format": "Bo3",
+            "mapsA": 0,
+            "mapsB": 2,
+            "roundsA": 16,
+            "roundsB": 26,
+            "date": "2027-03-06",
+            "maps": [
+              {
+                "map": "Overpass",
+                "scoreA": 9,
+                "scoreB": 13
+              },
+              {
+                "map": "Train",
+                "scoreA": 7,
+                "scoreB": 13
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-team-liquid",
+            "teamBId": "external-cs-team-big",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 1,
+            "roundsA": 34,
+            "roundsB": 25,
+            "date": "2027-03-10",
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 8,
+                "scoreB": 13
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 3
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 9
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-m80",
+            "teamBId": "external-cs-team-bc-game",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 29,
+            "roundsB": 21,
+            "date": "2027-03-10",
+            "maps": [
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 7
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 16,
+                "scoreB": 14
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-team-liquid",
+            "teamBId": "external-cs-team-m80",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 1,
+            "roundsA": 35,
+            "roundsB": 28,
+            "date": "2027-03-13",
+            "maps": [
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 7
+              },
+              {
+                "map": "Cache",
+                "scoreA": 9,
+                "scoreB": 13
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 8
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-big",
+            "teamBId": "external-cs-team-bc-game",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 26,
+            "roundsB": 13,
+            "date": "2027-03-13",
+            "maps": [
+              {
+                "map": "Train",
+                "scoreA": 13,
+                "scoreB": 4
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 9
+              }
+            ]
+          }
         ]
       },
       {
@@ -115,12 +571,246 @@
           "external-cs-team-eternal-fire",
           "external-cs-team-100-thieves",
           "external-cs-team-alliance"
+        ],
+        "matches": [
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-faze",
+            "teamBId": "external-cs-team-alliance",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 26,
+            "roundsB": 8,
+            "date": "2027-03-06",
+            "maps": [
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 2
+              },
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 6
+              }
+            ]
+          },
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-eternal-fire",
+            "teamBId": "external-cs-team-100-thieves",
+            "format": "Bo3",
+            "mapsA": 1,
+            "mapsB": 2,
+            "roundsA": 38,
+            "roundsB": 38,
+            "date": "2027-03-06",
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 9
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 11,
+                "scoreB": 13
+              },
+              {
+                "map": "Train",
+                "scoreA": 14,
+                "scoreB": 16
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-faze",
+            "teamBId": "external-cs-team-100-thieves",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 1,
+            "roundsA": 35,
+            "roundsB": 31,
+            "date": "2027-03-10",
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 7
+              },
+              {
+                "map": "Train",
+                "scoreA": 9,
+                "scoreB": 13
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 11
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-eternal-fire",
+            "teamBId": "external-cs-team-alliance",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 26,
+            "roundsB": 12,
+            "date": "2027-03-10",
+            "maps": [
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 4
+              },
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 8
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-faze",
+            "teamBId": "external-cs-team-eternal-fire",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 0,
+            "roundsA": 26,
+            "roundsB": 16,
+            "date": "2027-03-13",
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 6
+              },
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 10
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-100-thieves",
+            "teamBId": "external-cs-team-alliance",
+            "format": "Bo3",
+            "mapsA": 2,
+            "mapsB": 1,
+            "roundsA": 36,
+            "roundsB": 25,
+            "date": "2027-03-13",
+            "maps": [
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 5
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 10,
+                "scoreB": 13
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 7
+              }
+            ]
+          }
         ]
       }
     ]
   },
   "notEstablished": [
-    "Invite date, group schedule, seeding and results are not established.",
-    "Kairos Gaming plays in Group B."
-  ]
+    "The quarter-finals of 2027-03-16 and 17, the semi-finals and the final have not been played.",
+    "Times of play are not established."
+  ],
+  "playoffs": {
+    "name": "Playoffs",
+    "format": "Single elimination; best of three until the grand final, which is a best of five",
+    "participants": "The two best teams of each group (8 teams)",
+    "rounds": [
+      {
+        "name": "Quarter-finals",
+        "matchFormat": "Bo3",
+        "matches": [
+          {
+            "teamAId": "external-cs-team-fnatic",
+            "teamBId": "external-cs-team-heroic",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-16",
+            "maps": []
+          },
+          {
+            "teamAId": "external-cs-team-team-liquid",
+            "teamBId": "external-cs-team-100-thieves",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-16",
+            "maps": []
+          },
+          {
+            "teamAId": "kairos-cs-main",
+            "teamBId": "external-cs-team-tyloo",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-17",
+            "maps": []
+          },
+          {
+            "teamAId": "external-cs-team-faze",
+            "teamBId": "external-cs-team-big",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-17",
+            "maps": []
+          }
+        ]
+      },
+      {
+        "name": "Semi-finals",
+        "matchFormat": "Bo3",
+        "matches": [
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "maps": []
+          },
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "maps": []
+          }
+        ]
+      },
+      {
+        "name": "Grand final",
+        "matchFormat": "Bo5",
+        "matches": [
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-20",
+            "maps": []
+          }
+        ]
+      }
+    ]
+  }
 }

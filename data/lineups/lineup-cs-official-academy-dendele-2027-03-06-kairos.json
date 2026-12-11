@@ -1,0 +1,24 @@
+{
+  "id": "lineup-cs-official-academy-dendele-2027-03-06-kairos",
+  "slug": "lineup-cs-official-academy-dendele-2027-03-06-kairos",
+  "continuityId": "kairos-universe",
+  "matchId": "match-cs-official-academy-dendele-2027-03-06",
+  "teamId": "kairos-cs-academy",
+  "playerIds": [
+    "reid-wrongnumber-hart",
+    "eirik-rimfrost-hakonsen",
+    "milo-velcrodog-radovic",
+    "evan-soupcrime-nakamura",
+    "nolan-dentalplan-hart"
+  ],
+  "substitutePlayerIds": [],
+  "coachIds": [
+    "tarik-kairos-cs-academy-head-coach"
+  ],
+  "captainPlayerId": "evan-soupcrime-nakamura",
+  "roleAssignments": {},
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed"
+}

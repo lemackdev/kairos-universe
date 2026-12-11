@@ -1,0 +1,27 @@
+{
+  "id": "post-20270314-111",
+  "slug": "academy-moves",
+  "continuityId": "kairos-universe",
+  "authorType": "organization",
+  "authorId": "kairos-esports",
+  "text": "Roster update: vexemite and Luma join Academy Blue. xNox and japalenogrits join Academy White.",
+  "postedAt": "2027-03-14T10:05",
+  "timeZone": "PT",
+  "storyDate": "2027-03-14",
+  "episodeIds": [
+    "episode-165"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

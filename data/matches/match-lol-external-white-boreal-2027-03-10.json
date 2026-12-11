@@ -1,0 +1,283 @@
+{
+  "id": "match-lol-external-white-boreal-2027-03-10",
+  "slug": "match-lol-external-white-boreal-2027-03-10",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-march-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-white",
+    "boreal-gaming-lol"
+  ],
+  "scheduledDate": "2027-03-10",
+  "date": "2027-03-10",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-white",
+  "teamBId": "boreal-gaming-lol",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-lol-academy-white",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-161"
+  ],
+  "relatedPlayerIds": [
+    "isaac-pebble-young",
+    "jacob-xnox-price",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_152_165_import/episode_161.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Boréal Québec",
+    "opponentLeague": "NAOC",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "kairos-lol-academy-white",
+        "provenance": "narrated-canon",
+        "durationMinutes": 31,
+        "kairosKills": 18,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Jax",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 6,
+            "cs": 301,
+            "damageThousands": 35.2
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Lee Sin",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 11,
+            "cs": 205,
+            "damageThousands": 26.1
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Orianna",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 10,
+            "cs": 309,
+            "damageThousands": 29.8
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Xayah",
+            "kills": 5,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 331,
+            "damageThousands": 34.6
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Rakan",
+            "kills": 1,
+            "deaths": 1,
+            "assists": 15,
+            "cs": 33,
+            "damageThousands": 8.2
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "fr0id",
+            "champion": "Gwen",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 289,
+            "damageThousands": 31.6
+          },
+          {
+            "playerId": null,
+            "displayName": "Poutine",
+            "champion": "Viego",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 5,
+            "cs": 211,
+            "damageThousands": 22.7
+          },
+          {
+            "playerId": null,
+            "displayName": "cestpasgrave",
+            "champion": "Syndra",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 304,
+            "damageThousands": 28.4
+          },
+          {
+            "playerId": null,
+            "displayName": "sirop",
+            "champion": "Jinx",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 324,
+            "damageThousands": 32.9
+          },
+          {
+            "playerId": null,
+            "displayName": "HABZ",
+            "champion": "Leona",
+            "kills": 0,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 31,
+            "damageThousands": 5.2
+          }
+        ],
+        "opponentKills": 10
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-academy-white",
+        "provenance": "narrated-canon",
+        "durationMinutes": 29,
+        "kairosKills": 22,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Gragas",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 10,
+            "cs": 268,
+            "damageThousands": 24.7
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Karthus",
+            "kills": 7,
+            "deaths": 2,
+            "assists": 12,
+            "cs": 252,
+            "damageThousands": 39.8
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Tristana",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 296,
+            "damageThousands": 30.3
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Draven",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 10,
+            "cs": 318,
+            "damageThousands": 36.4
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Pyke",
+            "kills": 3,
+            "deaths": 1,
+            "assists": 15,
+            "cs": 34,
+            "damageThousands": 14.2
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "fr0id",
+            "champion": "Renekton",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 3,
+            "cs": 249,
+            "damageThousands": 21.6
+          },
+          {
+            "playerId": null,
+            "displayName": "Poutine",
+            "champion": "Sejuani",
+            "kills": 1,
+            "deaths": 5,
+            "assists": 6,
+            "cs": 184,
+            "damageThousands": 13.8
+          },
+          {
+            "playerId": null,
+            "displayName": "cestpasgrave",
+            "champion": "Ahri",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 271,
+            "damageThousands": 23.4
+          },
+          {
+            "playerId": null,
+            "displayName": "sirop",
+            "champion": "Varus",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 3,
+            "cs": 284,
+            "damageThousands": 28.7
+          },
+          {
+            "playerId": null,
+            "displayName": "HABZ",
+            "champion": "Braum",
+            "kills": 0,
+            "deaths": 5,
+            "assists": 7,
+            "cs": 29,
+            "damageThousands": 4.9
+          }
+        ],
+        "opponentKills": 8
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Academy White beat Boréal Québec 2-0 on 2027-03-10 in a private series."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing."
+  ]
+}

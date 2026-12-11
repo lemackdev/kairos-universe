@@ -1,0 +1,232 @@
+{
+  "id": "match-cs-external-main-envy-2027-03-03",
+  "slug": "match-cs-external-main-envy-2027-03-03",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-march-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-cs-main",
+    "opponent-envy"
+  ],
+  "scheduledDate": "2027-03-03",
+  "date": "2027-03-03",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-main",
+  "teamBId": "opponent-envy",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 1,
+  "winnerTeamId": "kairos-cs-main",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-154"
+  ],
+  "relatedPlayerIds": [
+    "owen-glacier-fletcher",
+    "zayn-parkinglot-haddad",
+    "emiliano-moteconhuesillo-navarro",
+    "caleb-atlas-mercer",
+    "vincente-flacogomez-galan"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_152_165_import/episode_154.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Envy",
+    "opponentLeague": "Counter-Strike",
+    "games": [
+      {
+        "number": 1,
+        "map": "Cobblestone",
+        "kairosRounds": 13,
+        "opponentRounds": 4,
+        "roundsPlayed": 17,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 21,
+            "deaths": 9,
+            "assists": 3,
+            "adr": 112
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 15,
+            "deaths": 10,
+            "assists": 5,
+            "adr": 91
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 14,
+            "deaths": 11,
+            "assists": 4,
+            "adr": 88
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 13,
+            "deaths": 8,
+            "assists": 8,
+            "adr": 76
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 12,
+            "deaths": 8,
+            "assists": 6,
+            "adr": 71
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Train",
+        "kairosRounds": 7,
+        "opponentRounds": 13,
+        "roundsPlayed": 20,
+        "overtime": false,
+        "winnerTeamId": "opponent-envy",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 18,
+            "deaths": 17,
+            "assists": 2,
+            "adr": 92
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 15,
+            "deaths": 16,
+            "assists": 4,
+            "adr": 82
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 12,
+            "deaths": 16,
+            "assists": 3,
+            "adr": 65
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 11,
+            "deaths": 15,
+            "assists": 5,
+            "adr": 63
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 10,
+            "deaths": 16,
+            "assists": 6,
+            "adr": 59
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "map": "Cache",
+        "kairosRounds": 13,
+        "opponentRounds": 10,
+        "roundsPlayed": 23,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 23,
+            "deaths": 16,
+            "assists": 4,
+            "adr": 103
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 21,
+            "deaths": 15,
+            "assists": 7,
+            "adr": 98
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 19,
+            "deaths": 16,
+            "assists": 6,
+            "adr": 90
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 16,
+            "deaths": 15,
+            "assists": 4,
+            "adr": 76
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 14,
+            "deaths": 17,
+            "assists": 9,
+            "adr": 73
+          }
+        ]
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Kairos Gaming beat Envy 2-1 on 2027-03-03 in a private series."
+  ],
+  "unconfirmedDetails": [
+    "Opponent player statistics are not recorded."
+  ],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing."
+  ]
+}

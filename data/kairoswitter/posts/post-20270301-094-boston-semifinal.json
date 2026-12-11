@@ -1,0 +1,28 @@
+{
+  "id": "post-20270301-094",
+  "slug": "boston-semifinal",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "MIBR takes the semi-final 2-0. We leave Boston 3rd-4th. Thank you for staying up with us.",
+  "postedAt": "2027-03-01T11:40",
+  "timeZone": "PT",
+  "storyDate": "2027-03-01",
+  "episodeIds": [
+    "episode-152"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "elisa-masters-boston-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

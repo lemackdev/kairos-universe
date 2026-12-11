@@ -1,0 +1,106 @@
+{
+  "id": "episode-152",
+  "slug": "episode-152",
+  "episodeNumber": 152,
+  "title": "O Primeiro Dia de Março",
+  "historicalTitle": "O Primeiro Dia de Março",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "early-march-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-03-01",
+  "datePrecision": "exact",
+  "publicationOrder": 152,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "owen-glacier-fletcher",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Boston, Massachusetts",
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Monday 2027-03-01. The personal-responsibility programme starts on campus. MIBR beats Kairos Gaming 2-0 in the Boston semi-final, ending a 3rd-4th campaign, while Academy White beats Boréal Gaming 2-0 and BIG reaches the final.",
+  "keyEvents": [
+    "8:16 — First morning of laundry and housekeeping orientation.",
+    "10:42 — Elisa Masters semi-final: MIBR 2-0 Kairos Gaming (Cache 16-14, Train 13-6).",
+    "13:36 — Scrim: Academy White 2-0 Boréal Gaming.",
+    "20:48 — BIG beats Fnatic 2-1."
+  ],
+  "consequences": [],
+  "canonIntroduced": [],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-151"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_152_165_import/episode_152.txt",
+      "locator": "Episódio 152 — O Primeiro Dia de Março",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "MIBR beat Kairos Gaming 2-0 in the Elisa Masters Boston semi-final; insani was the series MVP.",
+    "Kairos finished 3rd-4th at its first Elisa Masters (US$ 7,500)."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

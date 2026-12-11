@@ -15,8 +15,8 @@
   "ageAtCurrentStoryDate": 16,
   "game": "League of Legends",
   "role": "Support",
-  "currentTeam": "kairos-lol-academy-white",
-  "rosterLevel": "academy-white",
+  "currentTeam": "kairos-lol-academy-blue",
+  "rosterLevel": "academy-blue",
   "status": "active-training-pre-debut",
   "isCaptain": null,
   "firstAppearance": "TBD",
@@ -46,6 +46,13 @@
     {
       "organizationId": "kairos-esports",
       "teamId": "kairos-lol-academy-white",
+      "status": "inactive",
+      "joinedKairos": "TBD",
+      "firstProfessionalTeam": "TBD"
+    },
+    {
+      "organizationId": "kairos-esports",
+      "teamId": "kairos-lol-academy-blue",
       "status": "active",
       "joinedKairos": "TBD",
       "firstProfessionalTeam": "TBD"
@@ -58,7 +65,8 @@
     "Episode 123 (2027-02-02): Xpecial wants him to tell a recovery opportunity from a compensation attempt.",
     "Episode 129 (2027-02-07): Chooses patience over a forced fight against G2 NORD.",
     "Episode 133 (2027-02-09): Helps June with photography for the documentary.",
-    "Episode 133 (2027-02-10): Organizes the closing movement of the 2-0 over the University of Mississippi."
+    "Episode 133 (2027-02-10): Organizes the closing movement of the 2-0 over the University of Mississippi.",
+    "Episode 165 (2027-03-14): Moves permanently from Academy White to Academy Blue."
   ],
   "statistics": {},
   "achievements": [],
@@ -68,7 +76,7 @@
     "Refuses to look at the scoreboard until the game is over."
   ],
   "confirmedFacts": [
-    "Ryan Chen \"Luma\" is active on Kairos Academy White.",
+    "Ryan Chen \"Luma\" is active on Kairos Academy Blue from 2027-03-14, having moved from Academy White (Episode 165).",
     "The player is training in Los Angeles.",
     "The player has not made an official competitive debut with Kairos.",
     "The player's role is Support.",

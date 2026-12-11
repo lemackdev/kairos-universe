@@ -1,0 +1,45 @@
+{
+  "id": "kyle-torment-storer",
+  "slug": "kyle-torment-storer",
+  "realName": "Kyle Storer",
+  "nickname": "Torment",
+  "nationality": "American",
+  "role": "Assistant Coach",
+  "division": "Rocket League",
+  "currentOrganization": "kairos-esports",
+  "currentTeam": "TBD",
+  "status": "active",
+  "firstAppearance": "episode-152",
+  "joinedKairos": "2027-03-08",
+  "realWorldFigure": true,
+  "formerPlayingCareer": "TBD",
+  "coachingPhilosophy": "TBD",
+  "responsibilities": [
+    "Assist the head coach in tryouts, individual development, defensive fundamentals and rotations."
+  ],
+  "personality": "TBD",
+  "relationships": [
+    {
+      "subjectId": "kairos-esports",
+      "type": "coach",
+      "status": "confirmed"
+    }
+  ],
+  "objectives": [],
+  "careerHistory": [],
+  "individualTimeline": [
+    "Episode 159 (2027-03-08): Accepts the assistant coach offer.",
+    "Episode 162 (2027-03-11): Evaluates the first candidates remotely."
+  ],
+  "achievements": [],
+  "confirmedFacts": [
+    "Torment accepted the Rocket League assistant coach offer on 2027-03-08 (Episode 159).",
+    "He is due on campus from 2027-03-15."
+  ],
+  "unconfirmedDetails": [
+    "Contract terms and salary are TBD."
+  ],
+  "canonNotes": [
+    "Real-world professional used in fictional canon; the Kairos role is fictional."
+  ]
+}

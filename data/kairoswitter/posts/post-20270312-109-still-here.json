@@ -1,0 +1,26 @@
+{
+  "id": "post-20270312-109",
+  "slug": "still-here",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "cameron-mold-ruiz",
+  "text": "first stream done. thanks for coming. still here.",
+  "postedAt": "2027-03-12T19:00",
+  "timeZone": "PT",
+  "storyDate": "2027-03-12",
+  "episodeIds": [
+    "episode-163"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-academy"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

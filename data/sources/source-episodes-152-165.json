@@ -1,0 +1,16 @@
+{
+  "id": "source-episodes-152-165",
+  "slug": "source-episodes-152-165",
+  "continuityId": "kairos-universe",
+  "sourceType": "episode",
+  "title": "Episodes 152-165 — author-supplied episode prose",
+  "path": "archive/episode-sources/kairos_152_165_import/",
+  "locator": "Episodes 152 (2027-03-01) through 165 (2027-03-14), extracted from 152-165.pdf into episode_152.txt through episode_165.txt",
+  "publicLabel": "Kairos Universe, Episodes 152-165",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "notes": [
+    "Full episode prose and statistical reports supplied by the author in 152-165.pdf and archived as extracted plain text, one file per episode; each report is kept with the episode it follows. Table cells may be split across lines.",
+    "Short notes about the repository found between episodes in the source document are not part of the episodes and were not archived."
+  ]
+}

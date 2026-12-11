@@ -53,3 +53,7 @@ confirmed and existing values are preserved.
   Episode 111 describes Korean retirements only in general terms.
 - No First Stand qualifiers, groups, brackets, or results.
 - No Tier 2 start dates.
+
+## Later change (2026-12-11)
+
+By author decision, Stage 1 league play now runs through 2027-03-18: week 4 is played 2027-03-16 to 18. See [`COMPETITIVE_CALENDAR_2027.md`](COMPETITIVE_CALENDAR_2027.md).

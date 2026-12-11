@@ -15,8 +15,8 @@
   "ageAtCurrentStoryDate": 17,
   "game": "League of Legends",
   "role": "Jungle",
-  "currentTeam": "kairos-lol-academy-blue",
-  "rosterLevel": "academy-blue",
+  "currentTeam": "kairos-lol-academy-white",
+  "rosterLevel": "academy-white",
   "status": "active-training-pre-debut",
   "isCaptain": null,
   "firstAppearance": "TBD",
@@ -40,6 +40,13 @@
     {
       "organizationId": "kairos-esports",
       "teamId": "kairos-lol-academy-blue",
+      "status": "inactive",
+      "joinedKairos": "TBD",
+      "firstProfessionalTeam": "TBD"
+    },
+    {
+      "organizationId": "kairos-esports",
+      "teamId": "kairos-lol-academy-white",
       "status": "active",
       "joinedKairos": "TBD",
       "firstProfessionalTeam": "TBD"
@@ -51,7 +58,8 @@
     "Episode 124 (2027-02-03): Repairs a handheld console with Nathan and Zayn.",
     "Episode 127 (2027-02-06): Blue beat Dorado Gaming 2-1.",
     "Episode 129 (2027-02-07): Protects the carry with Ivern in the deciding win over TLN Pirates.",
-    "Episode 133 (2027-02-10): Follows Zayn's series against BetBoom with close interest."
+    "Episode 133 (2027-02-10): Follows Zayn's series against BetBoom with close interest.",
+    "Episode 165 (2027-03-14): Moves permanently from Academy Blue to Academy White."
   ],
   "statistics": {},
   "achievements": [],
@@ -61,7 +69,7 @@
     "Keeps three spare mouse pads in his bag 'just in case'."
   ],
   "confirmedFacts": [
-    "Jacob Price \"xNox\" is active on Kairos Academy Blue.",
+    "Jacob Price \"xNox\" is active on Kairos Academy White from 2027-03-14, having moved from Academy Blue (Episode 165).",
     "The player is training in Los Angeles.",
     "The player has not made an official competitive debut with Kairos.",
     "The player's role is Jungle.",

@@ -1,0 +1,106 @@
+{
+  "id": "episode-154",
+  "slug": "episode-154",
+  "episodeNumber": 154,
+  "title": "O Som do Outro Lado da Parede",
+  "historicalTitle": "O Som do Outro Lado da Parede",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "early-march-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-03-03",
+  "datePrecision": "exact",
+  "publicationOrder": 154,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "nathan-0bit-hall",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Wednesday 2027-03-03. Nathan starts learning to program with Adrian, five players form a rock band, optional language classes are offered, and PGL Chicago begins its quarter-finals.",
+  "keyEvents": [
+    "9:18 — First band rehearsal.",
+    "11:12 — Scrim: Kairos Gaming 2-1 Envy.",
+    "14:08 — Scrim: Main 2-0 Academy Blue.",
+    "19:16 — NAVI and Falcons reach the PGL Chicago semi-finals."
+  ],
+  "consequences": [
+    "The band is Flacogomez, velcroDAWG, June, Kite and Murmur."
+  ],
+  "canonIntroduced": [],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-153"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_152_165_import/episode_154.txt",
+      "locator": "Episódio 154 — O Som do Outro Lado da Parede",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "NAVI beat Astralis 2-1 and Falcons beat MOUZ 2-1 in the PGL Chicago quarter-finals."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

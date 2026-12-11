@@ -4,13 +4,14 @@
   "continuityId": "kairos-universe",
   "name": "FISSURE London 2027",
   "gameId": "game-counter-strike",
-  "status": "planned",
+  "status": "active",
   "seasonIds": [],
   "sourceIds": [
-    "source-canon-directive-2027-competitive-calendar"
+    "source-canon-directive-2027-competitive-calendar",
+    "source-episodes-152-165"
   ],
   "canonStatus": "confirmed",
-  "overview": "A 2027 Counter-Strike Premier event. No participants, qualification, or results have been confirmed yet.",
+  "overview": "A 2027 Counter-Strike Premier event in London with sixteen teams. Groups and quarter-finals are played: MOUZ meets Vitality and Spirit meets BetBoom in the semi-finals on 2027-03-15, and the final is on 2027-03-16.",
   "format": [
     "16 teams participate",
     "Group stage: 4 groups of 4",

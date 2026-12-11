@@ -1,0 +1,106 @@
+{
+  "id": "episode-157",
+  "slug": "episode-157",
+  "episodeNumber": 157,
+  "title": "Quatro Frentes",
+  "historicalTitle": "Quatro Frentes",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "early-march-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-03-06",
+  "datePrecision": "exact",
+  "publicationOrder": 157,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "adrian-elias-vale",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California",
+    "Córdoba, Argentina"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Saturday 2027-03-06. Four Kairos teams play official matches on the same day: the main team beats HEROIC in the ESL Challenger League, Academy Green loses its debut to DENDELE, Main loses 0-2 to Team Liquid and Academy Blue loses 1-2 to Dorado. NAVI and Spirit reach the PGL Chicago final.",
+  "keyEvents": [
+    "11:28 — ZOTAC Córdoba: DENDELE 2-1 Academy Green.",
+    "11:24 — ESL Challenger League: Kairos Gaming 2-1 HEROIC.",
+    "14:18 — NACL: Dorado Gaming 2-1 Academy Blue.",
+    "16:42 — LCS: Team Liquid 2-0 Kairos Gaming."
+  ],
+  "consequences": [],
+  "canonIntroduced": [],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-156"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_152_165_import/episode_157.txt",
+      "locator": "Episódio 157 — Quatro Frentes",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Kairos Gaming beat HEROIC 2-1.",
+    "Academy Green played its first official match and lost 2-1 to DENDELE."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

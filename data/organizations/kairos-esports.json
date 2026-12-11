@@ -130,16 +130,18 @@
       "teams": [],
       "headCoach": "Fireburner (Jayson Nunez)",
       "nextSteps": [
-        "Scout players aged 15 to 18 from the United States and Canada.",
-        "Individual evaluations and collective tryouts with a first list of 18 candidates.",
-        "Negotiate with Torment for an assistant coach role.",
-        "Form the main roster."
+        "Trio tryouts with the twelve remaining candidates.",
+        "Six finalists evaluated at the Kairos Campus.",
+        "Meet the finalists and their families before signing.",
+        "Form a roster of three players."
       ],
       "notes": [
         "Approved in Episode 144 (2027-02-21). No player or coach is signed. Coach interviews of Episode 145 are fictional; the candidates' histories come from their real careers.",
         "Street Fighter 6 stays in research; EA Sports FC and Formula 1 are only listed as future expansion options.",
-        "Fireburner accepted the head coach offer on 2027-02-27 (Episode 150) and starts in March. No player is signed."
-      ]
+        "Fireburner accepted the head coach offer on 2027-02-27 (Episode 150) and starts in March. No player is signed.",
+        "Torment accepted the assistant coach offer on 2027-03-08 (Episode 159). Eighteen candidates were evaluated from 2027-03-11 and twelve advanced on 2027-03-13 (Episode 164). No player is signed."
+      ],
+      "assistantCoach": "Torment (Kyle Storer)"
     }
   ],
   "philosophy": [
@@ -305,7 +307,7 @@
     "The exact campus address, dimensions, costs, room counts, architecture, and completion dates are TBD.",
     "Project Casa Arthur's cost, dimensions, address, construction schedule, medical approval, and final acceptance are TBD.",
     "The selected restaurant chains' responses and any future agreement terms are TBD.",
-    "Rocket League assistant coach, roster, team name and competitive start date."
+    "Rocket League roster, team name and competitive start date."
   ],
   "canonNotes": [
     "A planned debut is not an official match.",

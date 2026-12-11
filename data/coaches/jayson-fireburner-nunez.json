@@ -1,0 +1,45 @@
+{
+  "id": "jayson-fireburner-nunez",
+  "slug": "jayson-fireburner-nunez",
+  "realName": "Jayson Nunez",
+  "nickname": "Fireburner",
+  "nationality": "American",
+  "role": "Head Coach",
+  "division": "Rocket League",
+  "currentOrganization": "kairos-esports",
+  "currentTeam": "TBD",
+  "status": "active",
+  "firstAppearance": "episode-145",
+  "joinedKairos": "2027-02-27",
+  "realWorldFigure": true,
+  "formerPlayingCareer": "TBD",
+  "coachingPhilosophy": "Look for three players who are better together, not the three best individuals.",
+  "responsibilities": [
+    "Lead the Rocket League project and its tryouts."
+  ],
+  "personality": "TBD",
+  "relationships": [
+    {
+      "subjectId": "kairos-esports",
+      "type": "coach",
+      "status": "confirmed"
+    }
+  ],
+  "objectives": [],
+  "careerHistory": [],
+  "individualTimeline": [
+    "Episode 150 (2027-02-27): Accepts the head coach offer.",
+    "Episode 159 (2027-03-08): Selects eighteen candidates and fixes a four-stage process.",
+    "Episode 164 (2027-03-13): Twelve candidates advance."
+  ],
+  "achievements": [],
+  "confirmedFacts": [
+    "Fireburner is the head coach of the Kairos Rocket League project from 2027-02-27 (Episode 150)."
+  ],
+  "unconfirmedDetails": [
+    "Contract terms and salary are TBD."
+  ],
+  "canonNotes": [
+    "Real-world professional used in fictional canon; the Kairos role is fictional."
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "id": "match-lol-internal-academy-blue-white-2027-03-02",
+  "slug": "match-lol-internal-academy-blue-white-2027-03-02",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-march-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "scheduledDate": "2027-03-02",
+  "date": "2027-03-02",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-blue",
+  "teamBId": "kairos-lol-academy-white",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-lol-academy-blue",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-153"
+  ],
+  "relatedPlayerIds": [
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_152_165_import/episode_153.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Kairos Academy White (internal)",
+    "opponentLeague": "Kairos internal",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "kairos-lol-academy-blue",
+        "provenance": "narrated-canon",
+        "durationMinutes": 29,
+        "kairosKills": 17,
+        "playerLines": [
+          {
+            "playerId": "connor-mako-sullivan",
+            "displayName": "SullCon",
+            "champion": "Jax",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 7,
+            "cs": 281,
+            "damageThousands": 31.2
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Sejuani",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 11,
+            "cs": 186,
+            "damageThousands": 17.4
+          },
+          {
+            "playerId": "owen-kite-hughes",
+            "displayName": "Kite",
+            "champion": "Orianna",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 284,
+            "damageThousands": 29.6
+          },
+          {
+            "playerId": "tyler-murmur-grant",
+            "displayName": "Murmur",
+            "champion": "Lucian",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 307,
+            "damageThousands": 34.1
+          },
+          {
+            "playerId": "lucas-grit-foster",
+            "displayName": "japalenogrits",
+            "champion": "Nami",
+            "kills": 1,
+            "deaths": 1,
+            "assists": 13,
+            "cs": 29,
+            "damageThousands": 8.2
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Gnar",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 253,
+            "damageThousands": 23.6
+          },
+          {
+            "playerId": "benjamin-vex-carter",
+            "displayName": "vexemite",
+            "champion": "Vi",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 181,
+            "damageThousands": 15.9
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Viktor",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 4,
+            "cs": 279,
+            "damageThousands": 25.8
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Ezreal",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 3,
+            "cs": 296,
+            "damageThousands": 30.4
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Karma",
+            "kills": 0,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 32,
+            "damageThousands": 9.6
+          }
+        ],
+        "opponentKills": 9
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-academy-blue",
+        "provenance": "narrated-canon",
+        "durationMinutes": 37,
+        "kairosKills": 14,
+        "playerLines": [
+          {
+            "playerId": "connor-mako-sullivan",
+            "displayName": "SullCon",
+            "champion": "Ornn",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 9,
+            "cs": 311,
+            "damageThousands": 24.8
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Poppy",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 231,
+            "damageThousands": 19.2
+          },
+          {
+            "playerId": "owen-kite-hughes",
+            "displayName": "Kite",
+            "champion": "Vel'Koz",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 349,
+            "damageThousands": 48.6
+          },
+          {
+            "playerId": "tyler-murmur-grant",
+            "displayName": "Murmur",
+            "champion": "Jhin",
+            "kills": 5,
+            "deaths": 3,
+            "assists": 6,
+            "cs": 371,
+            "damageThousands": 37.2
+          },
+          {
+            "playerId": "lucas-grit-foster",
+            "displayName": "japalenogrits",
+            "champion": "Braum",
+            "kills": 0,
+            "deaths": 2,
+            "assists": 12,
+            "cs": 37,
+            "damageThousands": 6.1
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Camille",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 6,
+            "cs": 338,
+            "damageThousands": 35.1
+          },
+          {
+            "playerId": "benjamin-vex-carter",
+            "displayName": "vexemite",
+            "champion": "Jarvan IV",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 226,
+            "damageThousands": 23.4
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Galio",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 302,
+            "damageThousands": 27.8
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Samira",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 355,
+            "damageThousands": 36.2
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Rell",
+            "kills": 0,
+            "deaths": 3,
+            "assists": 10,
+            "cs": 34,
+            "damageThousands": 7.9
+          }
+        ],
+        "opponentKills": 12
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Academy Blue beat Kairos Academy White (internal) 2-0 on 2027-03-02 in a private series."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing."
+  ]
+}

@@ -1,0 +1,481 @@
+Episódio 154: O Som do Outro Lado da
+Parede
+3 de março de 2027, quarta-feira, 7h28
+Kairos Campus, Los Angeles.
+Adrian estava tomando café no Commons quando 0bit (Nathan) apareceu com seu
+notebook debaixo do braço. O garoto permaneceu próximo à mesa durante alguns
+segundos, aparentemente procurando uma maneira de iniciar a conversa.
+"Você ainda sabe programar?"
+Adrian levantou os olhos.
+"Espero que sim. Construí uma empresa inteira fazendo isso."
+0bit (Nathan) explicou que havia tentado aprender Python utilizando alguns vídeos na
+internet, mas encontrava dificuldades para compreender determinados conceitos. Sabia
+reproduzir os exemplos apresentados nos tutoriais, porém não conseguia desenvolver algo
+sozinho.
+Abriu o notebook e mostrou um pequeno programa que deveria registrar os resultados das
+partidas da White. O código apresentava diversos erros, e o garoto já havia tentado corrigi-
+los utilizando inteligência artificial.
+Adrian puxou uma cadeira.
+"Antes de corrigirmos isso, quero entender uma coisa. O que você realmente quer
+construir?"
+"Um jogo. Não sei exatamente como seria, mas queria criar alguma coisa que outras
+pessoas pudessem jogar."
+Os dois passaram cerca de quarenta minutos conversando. Adrian ensinou alguns
+conceitos básicos e ajudou o garoto a identificar um dos problemas no programa. Também
+combinou que, sempre que estivesse disponível, reservaria algum tempo para acompanhá-
+lo.
+Antes de sair, 0bit (Nathan) perguntou se poderia visitar algum dia os escritórios da Asterion
+Intelligence.
+"Claro. Mas você vai conhecer os engenheiros, não ficar sentado na minha sala."
+O garoto saiu sorrindo.
+9h18, a primeira banda da Kairos
+June (Cole) estava tentando tocar uma linha de baixo no Music Room quando Kite (Owen)
+apareceu para praticar piano. Pouco depois, Murmur (Tyler) entrou na sala e sentou-se
+atrás da bateria, sem pedir autorização.
+Dessa vez, ninguém o mandou embora.
+Os três tentaram tocar juntos uma música do Green Day. Kite (Owen) era o único com
+experiência musical consistente, enquanto June (Cole) ainda precisava olhar
+constantemente para os próprios dedos. Murmur (Tyler) conseguia acompanhar o ritmo
+durante alguns segundos antes de começar a improvisar.
+O barulho atraiu velcroDAWG (Milo), que revelou possuir uma guitarra elétrica na casa dos
+pais, em Sacramento. Havia aprendido alguns acordes durante a infância, mas abandonara
+o instrumento quando começou a dedicar mais tempo ao Counter-Strike.
+"Podemos montar uma banda", sugeriu June (Cole).
+"Precisamos de alguém que cante", respondeu Kite (Owen).
+Murmur (Tyler) saiu da sala e retornou acompanhado de FLACOGOMEZ (Vincente), que
+havia sido encontrado no corredor.
+"Por que vocês acham que eu sei cantar?"
+"Porque você fala mais alto do que todo mundo", respondeu Murmur (Tyler).
+FLACOGOMEZ (Vincente) aceitou experimentar. Para surpresa dos companheiros, possuía
+uma voz razoavelmente boa, embora não tivesse experiência cantando acompanhado de
+instrumentos.
+A primeira tentativa foi desastrosa. Os cinco começaram em momentos diferentes,
+velcroDAWG (Milo) esqueceu a sequência de acordes e Murmur (Tyler) terminou a música
+antes de todos.
+Ainda assim, decidiram continuar.
+Integrante
+Função
+inicial
+FLACOGOMEZ (Vincente) Vocal
+velcroDAWG (Milo) Guitarra
+June (Cole) Baixo
+Kite (Owen) Teclado
+Murmur (Tyler) Bateria
+A banda ainda não possuía nome. Os integrantes combinaram ensaiar durante o tempo
+livre, sem comprometer os treinamentos ou transformar a atividade em uma obrigação da
+organização.
+11h12, Counter-Strike: Kairos Gaming x Envy
+Luk organizou a primeira scrim completa após o retorno de Boston. A prioridade era corrigir
+algumas dificuldades observadas durante a semifinal contra a MIBR, especialmente a
+conversão de vantagens numéricas.
+Em Cobblestone, Glacier (Owen) apresentou uma atuação dominante, conseguindo 21
+eliminações em apenas 17 rounds. A Kairos venceu por 13 a 4.
+O segundo mapa, Train, trouxe uma resposta bastante forte da Envy. A equipe conseguiu
+explorar as dificuldades da Kairos durante as movimentações ofensivas, vencendo por 13 a
+7. Atlas (Caleb) demonstrou irritação com algumas decisões precipitadas de
+MoteConHuesillo (Emiliano).
+"Não precisa tentar recuperar sozinho todo round que começa errado."
+"Se ninguém fizer nada, também vamos perder", respondeu MoteConHuesillo (Emiliano).
+Luk interveio durante a análise entre os mapas. Havia espaço para a agressividade do
+jogador, mas ela precisava estar conectada às decisões coletivas.
+Em Cache, MoteConHuesillo (Emiliano) encontrou um equilíbrio melhor. FLACOGOMEZ
+(Vincente) também apresentou uma atuação importante, participando de várias
+recuperações defensivas.
+A Kairos venceu por 13 a 10 e encerrou a série por 2 a 1.
+Mold (Cameron) acompanhou parte do treinamento diretamente da sala, oferecendo
+algumas observações durante a revisão. Ainda sentia falta de participar das partidas e
+perguntou a Luk se poderia começar a estudar funções diferentes enquanto estivesse
+afastado.
+O treinador gostou da iniciativa e disponibilizou materiais para que o jogador aprofundasse
+seus conhecimentos sobre leitura de jogo e decisões coletivas.
+12h48, aprendendo outros idiomas
+Marcus apresentou uma proposta desenvolvida pela equipe educacional: aulas opcionais de
+idiomas, custeadas pela Kairos e organizadas conforme o interesse dos próprios jogadores.
+Não haveria obrigação de escolher uma língua estrangeira. Os interessados poderiam
+estudar individualmente ou formar pequenos grupos.
+June (Cole) foi um dos primeiros a se inscrever, escolhendo francês. Queria compreender
+melhor os jogadores da Boréal e também se comunicar com canadenses francófonos.
+MoteConHuesillo (Emiliano) escolheu japonês, motivado pelo interesse em cinema e
+animação. Luma (Ryan) optou por coreano, enquanto velcroDAWG (Milo) confirmou seu
+interesse pelo espanhol.
+dentalplan (Nolan) perguntou a Rimfrost (Eirik) se aprender norueguês seria muito difícil.
+"Para você? Provavelmente."
+"Então vou aprender só para poder te xingar."
+Rimfrost (Eirik) ensinou-lhe uma expressão completamente inofensiva e afirmou que se
+tratava de um insulto. dentalplan (Nolan) passou parte do almoço repetindo a frase, sem
+entender por que o companheiro ria tanto.
+14h08, League of Legends: Main x Academy Blue
+Aphromoo e Hai organizaram um confronto interno para testar diferentes abordagens antes
+da terceira semana das ligas nacionais.
+No primeiro jogo, o Main apresentou uma composição convencional, utilizando Camille, Vi,
+Taliyah, Jhin e Rell. Aster (Liam) e Moss (Daniel) estabeleceram uma vantagem importante
+na rota inferior, enquanto Vanta (Ethan) encontrou boas oportunidades de movimentação
+pelo mapa.
+O Main venceu em 27 minutos.
+No segundo jogo, rkN (Noah) utilizou Udyr na rota superior, acompanhado de Maokai na
+selva. A composição era construída em torno do controle territorial de Zoe e Ezreal, com
+Moss (Daniel) utilizando Bard para criar oportunidades de movimentação.
+A Blue ofereceu bastante resistência. Murmur (Tyler) chegou a ameaçar uma vitória durante
+os últimos minutos, mas 404 (Mason) encontrou duas eliminações decisivas antes da
+disputa pelo Barão.
+O Main venceu em 38 minutos, encerrando a série por 2 a 0.
+Após o treinamento, Hai conversou com japalenogrits (Lucas). O treinador acreditava que o
+jogador possuía boas ideias, mas ainda demonstrava receio de contrariar os companheiros
+mais experientes.
+"Você não precisa esperar que alguém autorize todas as suas decisões."
+japalenogrits (Lucas) admitiu que tinha medo de cometer erros que prejudicassem a equipe.
+Hai decidiu atribuir-lhe maior participação nas chamadas coletivas durante os próximos
+treinamentos.
+16h24, a primeira habilitação
+FLACOGOMEZ (Vincente) encontrou Marcus na administração para conversar sobre as
+aulas de direção. O responsável pela organização havia entrado em contato com os pais do
+jogador, que autorizaram o início do processo.
+A Kairos organizaria sua inscrição em uma autoescola, respeitando as exigências aplicáveis
+à sua idade na Califórnia.
+Enquanto estudava algumas questões teóricas no celular, FLACOGOMEZ (Vincente)
+começou a pesquisar carros usados. Estava particularmente interessado em modelos
+antigos da Honda e da Mazda.
+Adrian encontrou o jogador observando fotografias de um Mazda MX-5.
+"Você ainda não sabe dirigir e já está querendo comprar um conversível?"
+"Estou estabelecendo objetivos."
+"Estabeleça primeiro o objetivo de não bater em um poste."
+Glacier (Owen) também demonstrou interesse em obter a habilitação. Gostaria de poder
+levar Arthur para passear sem depender constantemente dos veículos da organização.
+Os dois combinaram estudar juntos, embora precisassem seguir processos diferentes
+devido às suas idades e documentações.
+17h38, um problema antes da Argentina
+Tarik encontrou velcroDAWG (Milo) e RAMENSOUP (Evan) discutindo na residência. O
+motivo não tinha relação direta com Counter-Strike: o garoto havia deixado suas roupas
+dentro de uma máquina de lavar durante quase duas horas, impedindo que o companheiro
+utilizasse o equipamento.
+RAMENSOUP (Evan) havia retirado as roupas e colocado tudo em um cesto, o que irritou
+velcroDAWG (Milo).
+"Você não precisava mexer nas minhas coisas."
+"E você não precisava esquecer que existem outras pessoas aqui."
+Tarik pediu que resolvessem a situação antes de viajar. Não queria que pequenas irritações
+domésticas se acumulassem e prejudicassem a convivência durante o campeonato.
+Mais tarde, os dois terminaram de preparar suas malas. wrongnumber (Reid) havia criado
+uma lista com os documentos, equipamentos e objetos pessoais necessários para a
+viagem, disponibilizando-a aos companheiros.
+Rimfrost (Eirik) telefonou para a mãe antes de dormir. Ingrid não conseguiria acompanhá-lo
+até Córdoba, mas prometeu assistir a todas as partidas.
+Seria a primeira viagem competitiva internacional do garoto sem nenhum familiar presente.
+19h16, PGL Chicago
+Os jogadores acompanharam as primeiras quartas de final no Commons.
+A NAVI derrotou a Astralis após perder o mapa inicial. Na outra série, a Falcons eliminou a
+MOUZ, que havia encerrado a fase de grupos invicta.
+A atuação de NiKo chamou particularmente a atenção de MoteConHuesillo (Emiliano), que
+permaneceu assistindo aos melhores momentos mesmo depois de os companheiros
+deixarem a sala.
+Enquanto isso, Atlas (Caleb) recebeu uma mensagem de seu irmão, perguntando se
+poderia ajudá-lo com uma despesa inesperada. O capitão aceitou, mas percebeu que
+precisava estabelecer limites para suas contribuições financeiras.
+Enviou uma mensagem a Marcus solicitando aquela conversa sobre planejamento
+financeiro que havia discutido com Glacier (Owen) em Boston.
+21h08, a segunda tentativa
+Kite (Owen) retornou ao Music Room depois do jantar e encontrou June (Cole) praticando
+sozinho. Os dois decidiram simplificar a música que haviam tentado tocar pela manhã.
+Pouco depois, os demais integrantes apareceram. velcroDAWG (Milo) utilizou uma guitarra
+emprestada do campus, enquanto FLACOGOMEZ (Vincente) havia anotado a letra da
+música em um caderno.
+Dessa vez, conseguiram tocar quase um minuto sem interromper a execução.
+Murmur (Tyler) levantou-se da bateria e comemorou como se tivesse acabado de vencer
+uma final.
+"Precisamos de um nome."
+Após diversas sugestões questionáveis, os cinco decidiram deixar a escolha para quando
+conseguissem tocar uma música inteira.
+Do lado de fora, Mold (Cameron) e Arthur passaram pelo corredor carregando algumas
+pequenas ferramentas. Pararam para ouvir durante alguns segundos.
+"Você acha que eles são bons?", perguntou Mold (Cameron).
+Arthur permaneceu em silêncio.
+"Podemos fechar a porta?"
+Fim do episódio 154.
+Relatório competitivo
+1. Counter-Strike: Kairos Gaming 2–1 Envy
+Scrim externa, MD3.
+Mapa Kairos Envy
+Cobbleston
+e
+13 4
+Train 7 13
+Cache 13 10
+Cobblestone | 13–4
+Jogador K/D/A +/- ADR K/D
+Glacier (Owen) 21/9/3 +12112
+2,3
+3
+p4rkingl0t (Zayn) 15/10/5+5 91
+1,5
+0
+MoteConHuesillo (Emiliano) 14/11/4 +3 88
+1,2
+7
+Atlas (Caleb) 13/8/8 +5 76
+1,6
+3
+FLACOGOMEZ (Vincente) 12/8/6 +4 71
+1,5
+0
+Train | 7–13
+Jogador K/D/A +/- ADR K/D
+MoteConHuesillo (Emiliano) 18/17/2+1 92
+1,0
+6
+p4rkingl0t (Zayn) 15/16/4-1 82
+0,9
+4
+Glacier (Owen) 12/16/3-4 65
+0,7
+5
+FLACOGOMEZ (Vincente) 11/15/5 -4 63
+0,7
+3
+Atlas (Caleb) 10/16/6-6 59
+0,6
+3
+Cache | 13–10
+Jogador K/D/A +/- ADR K/D
+MoteConHuesillo (Emiliano) 23/16/4+7 103
+1,4
+4
+FLACOGOMEZ (Vincente) 21/15/7+6 98
+1,4
+0
+p4rkingl0t (Zayn) 19/16/6+3 90
+1,1
+9
+Glacier (Owen) 16/15/4+1 76
+1,0
+7
+Atlas (Caleb) 14/17/9-3 73
+0,8
+2
+Estatísticas consolidadas
+Jogador K/D/A +/- ADR K/D
+MoteConHuesillo (Emiliano)
+55/44/1
+0
++11 95,1
+1,2
+5
+Glacier (Owen)
+49/40/1
+0
++9 82,5
+1,2
+3
+p4rkingl0t (Zayn)
+49/42/1
+5
++7 87,6
+1,1
+7
+FLACOGOMEZ (Vincente)
+44/38/1
+8
++6 78,7
+1,1
+6
+Atlas (Caleb)
+37/41/2
+3
+-4 69,2
+0,9
+0
+MVP: MoteConHuesillo (Emiliano).
+ELIMINAÇÕES POR JOGADOR
+MoteConHuesillo (Emiliano)
+55
+Glacier (Owen)
+49
+p4rkingl0t (Zayn)
+49
+FLACOGOMEZ (Vincente)
+44
+Atlas (Caleb)
+37
+2. League of Legends: Main 2–0 Academy Blue
+Scrim interna, Fearless Draft.
+Jogo 1 | 27 minutos | 19–8
+Jogador
+Campeã
+o
+K/D/A CS
+Dan
+o
+Main
+rkN (Noah) Camille 4/2/8
+24
+5
+25,8k
+Vanta (Ethan) Vi 3/2/12
+18
+4
+17,6k
+404 (Mason) Taliyah 5/1/8
+26
+8
+29,4k
+Aster (Liam) Jhin 6/2/7
+28
+7
+32,7k
+Moss (Daniel) Rell 1/1/15 29 5,8k
+Academy Blue
+SullCon (Connor) Gnar 2/4/3
+23
+2
+21,6k
+xNox (Jacob) Xin Zhao 1/4/5
+16
+3
+13,1k
+Kite (Owen) Syndra 2/3/4
+25
+1
+24,7k
+Murmur (Tyler) Kai'Sa 3/4/2
+27
+6
+28,2k
+japalenogrits
+(Lucas)
+Nautilus 0/4/7 26 4,6k
+MVP: Aster (Liam).
+Jogo 2 | 38 minutos | 13–11
+Jogador
+Campeã
+o
+K/D/A CS
+Dan
+o
+Main
+rkN (Noah) Udyr 2/3/7
+34
+1
+28,3k
+Vanta (Ethan) Maokai 4/2/6
+22
+8
+23,6k
+404 (Mason) Zoe 3/2/8
+35
+7
+42,8k
+Aster (Liam) Ezreal 4/2/6
+38
+9
+46,1k
+Moss (Daniel) Bard 0/2/11 39 9,2k
+Academy Blue
+SullCon (Connor) Renekton 3/3/5
+31
+9
+29,6k
+xNox (Jacob) Nocturne 2/3/6
+24
+1
+21,8k
+Kite (Owen) Orianna 2/2/6
+36
+2
+36,2k
+Murmur (Tyler) Aphelios 4/3/4
+40
+1
+44,7k
+japalenogrits
+(Lucas)
+Thresh 0/2/9 35 7,3k
+MVP: 404 (Mason).
+A Academy White realizou atividades escolares e treinamentos individuais. A Academy
+Green realizou preparação estratégica antes da viagem.
+3. PGL Chicago 2027
+Quartas de final: primeiro dia
+NAVI
+2 : 1
+Astralis
+9
+Train
+13
+13
+Nuke
+5
+13
+Inferno
+8
+MVP: b1t
+MOUZ
+1 : 2
+Falcons
+13
+Nuke
+7
+6
+Dust II
+13
+12
+Overpass (OT)
+16
+MVP: NiKo
+Playoffs
+Quartas de final
+Resultad
+o
+NAVI x Astralis 2–1
+MOUZ x Falcons 1–2
+Vitality x FURIA 04/03
+Spirit x Nemiga 04/03
+Semifinais (06/03)
+NAVI x Falcons
+Vitality ou FURIA x Spirit ou Nemiga
+A NAVI permanece invicta no campeonato. A Falcons alcança sua segunda semifinal
+consecutiva em um evento Premier, após Toronto.
+Novidades do campus
+Aulas opcionais de idiomas
+Primeiras inscrições confirmadas:
+Jogador Idioma
+June (Cole) Francês
+MoteConHuesillo (Emiliano) Japonês
+Luma (Ryan) Coreano
+velcroDAWG (Milo) Espanhol
+dentalplan (Nolan)
+Norueguê
+s
+Os demais jogadores poderão aderir posteriormente. As aulas serão custeadas pela
+organização.
+Novos projetos pessoais
+Projeto Participantes Situação
+Banda de rock Cinco jogadores Primeiros ensaios
+Programação 0bit (Nathan) e Adrian Iniciado
+Habilitação FLACOGOMEZ (Vincente), Glacier (Owen) Preparação inicial
+Educação
+financeira
+Atlas (Caleb), Glacier (Owen) Solicitada
+Oficina de bicicletas Mold (Cameron), Arthur
+Em
+desenvolvimento
+Próximos compromissos
+Data Evento
+04/0
+3
+Embarque da Academy Green para
+Córdoba
+04/0
+3
+Quartas de final da PGL Chicago
+05/0
+3
+Terceira semana da LCS e NACL
+06/0
+3
+Estreia da Academy Green
+06/0
+3
+Início da ESL Challenger S51
+07/0
+3
+Final da PGL Chicago
+09/0
+3
+Final da ZOTAC Córdoba

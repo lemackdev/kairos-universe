@@ -1,0 +1,175 @@
+{
+  "id": "match-cs-external-main-100-thieves-2027-03-04",
+  "slug": "match-cs-external-main-100-thieves-2027-03-04",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-march-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-cs-main",
+    "opponent-100-thieves"
+  ],
+  "scheduledDate": "2027-03-04",
+  "date": "2027-03-04",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-main",
+  "teamBId": "opponent-100-thieves",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-cs-main",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-155"
+  ],
+  "relatedPlayerIds": [
+    "owen-glacier-fletcher",
+    "vincente-flacogomez-galan",
+    "caleb-atlas-mercer",
+    "emiliano-moteconhuesillo-navarro",
+    "zayn-parkinglot-haddad"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_152_165_import/episode_155.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "100 Thieves",
+    "opponentLeague": "Counter-Strike",
+    "games": [
+      {
+        "number": 1,
+        "map": "Train",
+        "kairosRounds": 13,
+        "opponentRounds": 7,
+        "roundsPlayed": 20,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 20,
+            "deaths": 10,
+            "assists": 3,
+            "adr": 99
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 19,
+            "deaths": 12,
+            "assists": 7,
+            "adr": 94
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 18,
+            "deaths": 11,
+            "assists": 8,
+            "adr": 88
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 16,
+            "deaths": 14,
+            "assists": 5,
+            "adr": 82
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 15,
+            "deaths": 12,
+            "assists": 4,
+            "adr": 78
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Nuke",
+        "kairosRounds": 16,
+        "opponentRounds": 13,
+        "roundsPlayed": 29,
+        "overtime": true,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 24,
+            "deaths": 18,
+            "assists": 8,
+            "adr": 101
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 22,
+            "deaths": 20,
+            "assists": 6,
+            "adr": 85
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 20,
+            "deaths": 18,
+            "assists": 10,
+            "adr": 86
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 19,
+            "deaths": 20,
+            "assists": 3,
+            "adr": 73
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 18,
+            "deaths": 21,
+            "assists": 5,
+            "adr": 70
+          }
+        ]
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Kairos Gaming beat 100 Thieves 2-0 on 2027-03-04 in a private series."
+  ],
+  "unconfirmedDetails": [
+    "Opponent player statistics are not recorded."
+  ],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing."
+  ]
+}

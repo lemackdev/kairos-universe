@@ -1,0 +1,28 @@
+{
+  "id": "post-20270306-099",
+  "slug": "heroic",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "Kairos 2-1 HEROIC. From 3-13 on Nuke to taking the series on Cobblestone.",
+  "postedAt": "2027-03-06T12:50",
+  "timeZone": "PT",
+  "storyDate": "2027-03-06",
+  "episodeIds": [
+    "episode-157"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "esl-challenger-league-season-51"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

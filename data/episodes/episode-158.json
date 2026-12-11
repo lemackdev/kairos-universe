@@ -1,0 +1,107 @@
+{
+  "id": "episode-158",
+  "slug": "episode-158",
+  "episodeNumber": 158,
+  "title": "A Primeira Vitória",
+  "historicalTitle": "A Primeira Vitória",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "early-march-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-03-07",
+  "datePrecision": "exact",
+  "publicationOrder": 158,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "reid-wrongnumber-hart",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California",
+    "Córdoba, Argentina"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Sunday 2027-03-07. Academy Green beats Chinggis Warriors for its first official win and then goes out to Imperial. Main beats Sentinels 2-1 to end LCS week 3 at 4-2, and NAVI wins PGL Chicago 3-1 over Spirit.",
+  "keyEvents": [
+    "11:12 — ZOTAC Córdoba: Academy Green 2-1 Chinggis Warriors.",
+    "11:26 — Scrim: Ironwood 2-1 Academy White.",
+    "14:36 — LCS: Kairos Gaming 2-1 Sentinels.",
+    "16:42 — ZOTAC Córdoba: Imperial 2-0 Academy Green.",
+    "18:46 — NAVI 3-1 Spirit in the PGL Chicago final."
+  ],
+  "consequences": [],
+  "canonIntroduced": [],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-157"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_152_165_import/episode_158.txt",
+      "locator": "Episódio 158 — A Primeira Vitória",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Academy Green won its first official series.",
+    "NAVI won PGL Chicago 2027; b1t was the event MVP."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

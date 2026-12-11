@@ -7,18 +7,19 @@
   "teamId": "kairos-lol-academy-white",
   "gameId": "game-league-of-legends",
   "roleId": "role-jungle",
-  "rosterStatus": "active",
+  "rosterStatus": "inactive",
   "isCaptain": false,
-  "isStarter": true,
+  "isStarter": false,
   "joinedDate": "TBD",
-  "leftDate": null,
+  "leftDate": "2027-03-14",
   "datePrecision": "unknown",
   "announcementDate": "TBD",
   "effectiveDate": "TBD",
-  "endReason": null,
+  "endReason": "internal-transfer",
   "sourceIds": [
     "source-player-benjamin-vex-carter",
-    "source-team-kairos-lol-academy-white"
+    "source-team-kairos-lol-academy-white",
+    "source-episodes-152-165"
   ],
   "canonStatus": "confirmed"
 }

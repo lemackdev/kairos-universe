@@ -1,0 +1,104 @@
+{
+  "id": "episode-162",
+  "slug": "episode-162",
+  "episodeNumber": 162,
+  "title": "Encontrando o Próprio Espaço",
+  "historicalTitle": "Encontrando o Próprio Espaço",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-march-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-03-11",
+  "datePrecision": "exact",
+  "publicationOrder": 162,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "lucas-grit-foster",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Thursday 2027-03-11. japalenogrits and xNox play together for White, the first Rocket League candidates are evaluated, and the bicycles arrive from New Mexico.",
+  "keyEvents": [
+    "9:08 — First Rocket League evaluations.",
+    "11:18 — Scrim: Academy White 2-0 Nopal Guadalajara.",
+    "14:32 — Scrim: Complexity 2-1 Academy Blue.",
+    "17:42 — Eleven bicycles arrive."
+  ],
+  "consequences": [],
+  "canonIntroduced": [],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-161"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_152_165_import/episode_162.txt",
+      "locator": "Episódio 162 — Encontrando o Próprio Espaço",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Academy White beat Nopal Guadalajara 2-0 with xNox and japalenogrits."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

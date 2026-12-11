@@ -1,0 +1,175 @@
+{
+  "id": "match-cs-official-kairos-gamerlegion-2027-03-13",
+  "slug": "match-cs-official-kairos-gamerlegion-2027-03-13",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "mid-march-2027",
+  "competition": "esl-challenger-league-season-51",
+  "season": null,
+  "teams": [
+    "kairos-cs-main",
+    "external-cs-team-gamerlegion"
+  ],
+  "scheduledDate": "2027-03-13",
+  "date": "2027-03-13",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-main",
+  "teamBId": "external-cs-team-gamerlegion",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-cs-main",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-164"
+  ],
+  "relatedPlayerIds": [
+    "zayn-parkinglot-haddad",
+    "caleb-atlas-mercer",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "owen-glacier-fletcher"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_152_165_import/episode_164.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "GamerLegion",
+    "stage": "Group B, round 3",
+    "games": [
+      {
+        "number": 1,
+        "map": "Cache",
+        "kairosRounds": 13,
+        "opponentRounds": 9,
+        "roundsPlayed": 22,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 23,
+            "deaths": 14,
+            "assists": 5,
+            "adr": 108
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 21,
+            "deaths": 14,
+            "assists": 11,
+            "adr": 100
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 18,
+            "deaths": 16,
+            "assists": 6,
+            "adr": 88
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 17,
+            "deaths": 12,
+            "assists": 7,
+            "adr": 84
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 16,
+            "deaths": 13,
+            "assists": 4,
+            "adr": 79
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Overpass",
+        "kairosRounds": 13,
+        "opponentRounds": 3,
+        "roundsPlayed": 16,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 21,
+            "deaths": 6,
+            "assists": 4,
+            "adr": 120
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 19,
+            "deaths": 8,
+            "assists": 4,
+            "adr": 112
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 13,
+            "deaths": 7,
+            "assists": 4,
+            "adr": 84
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 11,
+            "deaths": 8,
+            "assists": 7,
+            "adr": 73
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 10,
+            "deaths": 3,
+            "assists": 6,
+            "adr": 70
+          }
+        ]
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Kairos Gaming beat GamerLegion 2-0 on 2027-03-13."
+  ],
+  "unconfirmedDetails": [
+    "Opponent player statistics are not recorded."
+  ],
+  "canonNotes": [
+    "Official series."
+  ]
+}

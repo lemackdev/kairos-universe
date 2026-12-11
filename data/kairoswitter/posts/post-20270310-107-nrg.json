@@ -1,0 +1,28 @@
+{
+  "id": "post-20270310-107",
+  "slug": "nrg",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "NRG takes it 2-1. One win, one loss in Group B. It all comes down to GamerLegion.",
+  "postedAt": "2027-03-10T18:40",
+  "timeZone": "PT",
+  "storyDate": "2027-03-10",
+  "episodeIds": [
+    "episode-161"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "esl-challenger-league-season-51"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

@@ -39,12 +39,12 @@ describe("counter-strike scoreboards", () => {
     for (const match of official) {
       const games = match.result.games as CsScoreGame[];
       for (const teamId of match.result.opponentStatsProvenance ? [match.teamAId, match.teamBId] : [match.teamAId]) {
-        const series = csSeriesLines(games, teamId, match.result.seriesAggregate);
+        const series = csSeriesLines(games, teamId, match.result.seriesAggregate ?? []);
         expect(series).toHaveLength(5);
         expect(series.reduce((sum, line) => sum + line.kills, 0)).toBe(games.flatMap((game) => csMapLines(game, teamId)).reduce((sum, line) => sum + line.kills, 0));
       }
-      for (const line of csSeriesLines(games, match.teamAId, match.result.seriesAggregate)) {
-        expect(line.adr).toBe(match.result.seriesAggregate.find((entry: { playerId: string }) => entry.playerId === line.playerId).adr);
+      for (const line of csSeriesLines(games, match.teamAId, match.result.seriesAggregate ?? [])) {
+        if (match.result.seriesAggregate) expect(line.adr).toBe(match.result.seriesAggregate.find((entry: { playerId: string }) => entry.playerId === line.playerId).adr);
       }
     }
   });

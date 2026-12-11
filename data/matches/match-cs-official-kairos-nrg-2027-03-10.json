@@ -1,0 +1,232 @@
+{
+  "id": "match-cs-official-kairos-nrg-2027-03-10",
+  "slug": "match-cs-official-kairos-nrg-2027-03-10",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "early-march-2027",
+  "competition": "esl-challenger-league-season-51",
+  "season": null,
+  "teams": [
+    "kairos-cs-main",
+    "external-cs-team-nrg"
+  ],
+  "scheduledDate": "2027-03-10",
+  "date": "2027-03-10",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-main",
+  "teamBId": "external-cs-team-nrg",
+  "bestOf": 3,
+  "teamAScore": 1,
+  "teamBScore": 2,
+  "winnerTeamId": "external-cs-team-nrg",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-161"
+  ],
+  "relatedPlayerIds": [
+    "zayn-parkinglot-haddad",
+    "emiliano-moteconhuesillo-navarro",
+    "owen-glacier-fletcher",
+    "vincente-flacogomez-galan",
+    "caleb-atlas-mercer"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_152_165_import/episode_161.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "NRG",
+    "stage": "Group B, round 2",
+    "games": [
+      {
+        "number": 1,
+        "map": "Dust II",
+        "kairosRounds": 8,
+        "opponentRounds": 13,
+        "roundsPlayed": 21,
+        "overtime": false,
+        "winnerTeamId": "external-cs-team-nrg",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 17,
+            "deaths": 16,
+            "assists": 4,
+            "adr": 84
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 16,
+            "deaths": 17,
+            "assists": 5,
+            "adr": 81
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 14,
+            "deaths": 17,
+            "assists": 2,
+            "adr": 66
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 13,
+            "deaths": 16,
+            "assists": 6,
+            "adr": 70
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 10,
+            "deaths": 18,
+            "assists": 7,
+            "adr": 54
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Train",
+        "kairosRounds": 13,
+        "opponentRounds": 8,
+        "roundsPlayed": 21,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 23,
+            "deaths": 12,
+            "assists": 5,
+            "adr": 110
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 20,
+            "deaths": 13,
+            "assists": 7,
+            "adr": 96
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 18,
+            "deaths": 12,
+            "assists": 4,
+            "adr": 84
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 15,
+            "deaths": 14,
+            "assists": 4,
+            "adr": 78
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 12,
+            "deaths": 12,
+            "assists": 10,
+            "adr": 64
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "map": "Nuke",
+        "kairosRounds": 11,
+        "opponentRounds": 13,
+        "roundsPlayed": 24,
+        "overtime": false,
+        "winnerTeamId": "external-cs-team-nrg",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 24,
+            "deaths": 17,
+            "assists": 5,
+            "adr": 106
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 20,
+            "deaths": 18,
+            "assists": 4,
+            "adr": 86
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 18,
+            "deaths": 19,
+            "assists": 6,
+            "adr": 82
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 14,
+            "deaths": 17,
+            "assists": 7,
+            "adr": 70
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 13,
+            "deaths": 19,
+            "assists": 9,
+            "adr": 65
+          }
+        ]
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "NRG beat Kairos Gaming 2-1 on 2027-03-10."
+  ],
+  "unconfirmedDetails": [
+    "Opponent player statistics are not recorded."
+  ],
+  "canonNotes": [
+    "Official series."
+  ]
+}

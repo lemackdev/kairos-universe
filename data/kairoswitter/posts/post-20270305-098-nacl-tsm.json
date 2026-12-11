@@ -1,0 +1,28 @@
+{
+  "id": "post-20270305-098",
+  "slug": "nacl-tsm",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-lol-academy-blue",
+  "text": "Academy Blue 2, TSM 1.",
+  "postedAt": "2027-03-05T15:30",
+  "timeZone": "PT",
+  "storyDate": "2027-03-05",
+  "episodeIds": [
+    "episode-156"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-academy-blue"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "lcs-tier-2-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

@@ -33,7 +33,7 @@ beforeAll(() => {
   served.catalog = { ...generated, ...catalog, externalScene: generated.externalScene, worldState2027: generated.worldState2027, publications: generated.publications };
 });
 
-const WHITE = ["isaac-pebble-young", "benjamin-vex-carter", "nathan-0bit-hall", "cole-june-mercer", "ryan-luma-chen"];
+const WHITE = ["isaac-pebble-young", "jacob-xnox-price", "nathan-0bit-hall", "cole-june-mercer", "lucas-grit-foster"];
 const roles = ["Top", "Jungle", "Mid", "ADC", "Support"];
 const newPlayers = () => getCollection<RawPlayer>(universe, "players").filter((player) => player.rosterLevel === "tier-3");
 const render = async (page: (props: { params: Promise<{ slug: string }> }) => Promise<React.ReactNode>, slug: string) =>

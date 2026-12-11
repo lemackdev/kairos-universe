@@ -4,14 +4,15 @@
   "continuityId": "kairos-universe",
   "name": "ESL Challenger League Season 51",
   "gameId": "game-counter-strike",
-  "status": "planned",
+  "status": "active",
   "seasonIds": [],
   "sourceIds": [
     "source-canon-directive-2027-competitive-calendar",
-    "source-author-directive-2026-12-07-pgl-elisa-fields"
+    "source-author-directive-2026-12-07-pgl-elisa-fields",
+    "source-episodes-152-165"
   ],
   "canonStatus": "confirmed",
-  "overview": "A 2027 Counter-Strike Tier 2 online event. Sixteen teams play in four groups of four set by the author, with Kairos Gaming in Group B; schedule and results are not established.",
+  "overview": "A 2027 Counter-Strike league with sixteen teams. The group stage is complete: Kairos Gaming won Group B on the head-to-head with HEROIC and meets TYLOO in the quarter-final on 2027-03-17; the final is due on 2027-03-20.",
   "format": [
     "16 teams participate",
     "Group stage: 4 groups of 4",

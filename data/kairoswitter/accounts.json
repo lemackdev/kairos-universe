@@ -221,6 +221,14 @@
     {
       "key": "player:eirik-rimfrost-hakonsen",
       "handle": "Rimfrost"
+    },
+    {
+      "key": "staff:jayson-fireburner-nunez",
+      "handle": "Fireburner"
+    },
+    {
+      "key": "staff:kyle-torment-storer",
+      "handle": "Torment"
     }
   ]
 }

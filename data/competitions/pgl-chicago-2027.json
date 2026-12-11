@@ -4,15 +4,16 @@
   "continuityId": "kairos-universe",
   "name": "PGL Chicago 2027",
   "gameId": "game-counter-strike",
-  "status": "active",
+  "status": "completed",
   "seasonIds": [],
   "sourceIds": [
     "source-canon-directive-2027-competitive-calendar",
     "source-author-directive-2026-12-07-pgl-elisa-fields",
-    "source-episodes-146-151"
+    "source-episodes-146-151",
+    "source-episodes-152-165"
   ],
   "canonStatus": "confirmed",
-  "overview": "A 2027 Counter-Strike Premier event in Chicago with sixteen teams. The group stage is complete: NAVI, Vitality, MOUZ and Spirit won their groups unbeaten in series, with FURIA, Astralis, Nemiga and Falcons also through. The quarter-finals are on 2027-03-03 and 04.",
+  "overview": "A 2027 Counter-Strike Premier event in Chicago with sixteen teams. NAVI won the title unbeaten in series, beating Spirit 3-1 in the grand final on 2027-03-07; Vitality and Falcons finished 3rd-4th. b1t of NAVI was the event MVP.",
   "format": [
     "16 teams participate",
     "Group stage: 4 groups of 4",

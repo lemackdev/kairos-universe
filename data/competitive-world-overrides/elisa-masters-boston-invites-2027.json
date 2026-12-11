@@ -4,11 +4,12 @@
   "canonStatus": "confirmed",
   "sourceIds": [
     "source-author-directive-2026-12-07-pgl-elisa-fields",
-    "source-episodes-146-151"
+    "source-episodes-146-151",
+    "source-episodes-152-165"
   ],
   "competitionId": "elisa-masters-boston-2027",
   "competitionSlug": "elisa-masters-boston-2027",
-  "status": "in-progress",
+  "status": "completed",
   "expectedTeamCount": 16,
   "inviteDate": null,
   "teams": [
@@ -78,7 +79,6 @@
     }
   ],
   "notEstablished": [
-    "The semi-finals of 2027-03-01 and the grand final of 2027-03-02 have not been played.",
     "Times of play are not established."
   ],
   "groupStage": {
@@ -848,18 +848,45 @@
           {
             "teamAId": "external-cs-team-mibr",
             "teamBId": "kairos-cs-main",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 0,
             "date": "2027-03-01",
-            "maps": []
+            "maps": [
+              {
+                "map": "Cache",
+                "scoreA": 16,
+                "scoreB": 14
+              },
+              {
+                "map": "Train",
+                "scoreA": 13,
+                "scoreB": 6
+              }
+            ]
           },
           {
             "teamAId": "external-cs-team-big",
             "teamBId": "external-cs-team-fnatic",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 1,
             "date": "2027-03-01",
-            "maps": []
+            "maps": [
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 5
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 8,
+                "scoreB": 13
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 11
+              }
+            ]
           }
         ]
       },
@@ -868,12 +895,33 @@
         "matchFormat": "Bo5",
         "matches": [
           {
-            "teamAId": null,
-            "teamBId": null,
-            "mapsA": null,
-            "mapsB": null,
+            "teamAId": "external-cs-team-mibr",
+            "teamBId": "external-cs-team-big",
+            "mapsA": 3,
+            "mapsB": 1,
             "date": "2027-03-02",
-            "maps": []
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 7
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 9,
+                "scoreB": 13
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 16,
+                "scoreB": 12
+              },
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 4
+              }
+            ]
           }
         ]
       }

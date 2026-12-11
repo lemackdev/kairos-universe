@@ -1,0 +1,284 @@
+{
+  "id": "match-lol-official-kairos-team-liquid-2027-03-06",
+  "slug": "match-lol-official-kairos-team-liquid-2027-03-06",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "early-march-2027",
+  "competition": "lcs-2027",
+  "season": null,
+  "teams": [
+    "kairos-lol-main",
+    "external-lol-team-team-liquid"
+  ],
+  "scheduledDate": "2027-03-06",
+  "date": "2027-03-06",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-main",
+  "teamBId": "external-lol-team-team-liquid",
+  "bestOf": 3,
+  "teamAScore": 0,
+  "teamBScore": 2,
+  "winnerTeamId": "external-lol-team-team-liquid",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-157"
+  ],
+  "relatedPlayerIds": [
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_152_165_import/episode_157.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Team Liquid",
+    "stage": "Week 3",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "external-lol-team-team-liquid",
+        "provenance": "narrated-canon",
+        "durationMinutes": 34,
+        "kairosKills": 11,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Gragas",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 6,
+            "cs": 286,
+            "damageThousands": 24.8
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Jarvan IV",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 6,
+            "cs": 213,
+            "damageThousands": 19.6
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Hwei",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 338,
+            "damageThousands": 36.2
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Kai'Sa",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 4,
+            "cs": 361,
+            "damageThousands": 38.1
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Nautilus",
+            "kills": 0,
+            "deaths": 3,
+            "assists": 9,
+            "cs": 34,
+            "damageThousands": 5.7
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Berik",
+            "champion": "Gwen",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 7,
+            "cs": 312,
+            "damageThousands": 31.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Blaber",
+            "champion": "Vi",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 10,
+            "cs": 231,
+            "damageThousands": 24.1
+          },
+          {
+            "playerId": null,
+            "displayName": "jojopyun",
+            "champion": "Viktor",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 349,
+            "damageThousands": 38.4
+          },
+          {
+            "playerId": null,
+            "displayName": "Yeon",
+            "champion": "Xayah",
+            "kills": 6,
+            "deaths": 3,
+            "assists": 6,
+            "cs": 376,
+            "damageThousands": 46.7
+          },
+          {
+            "playerId": null,
+            "displayName": "Zeyzal",
+            "champion": "Rakan",
+            "kills": 0,
+            "deaths": 2,
+            "assists": 14,
+            "cs": 37,
+            "damageThousands": 6.8
+          }
+        ],
+        "opponentKills": 16
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "external-lol-team-team-liquid",
+        "provenance": "narrated-canon",
+        "durationMinutes": 25,
+        "kairosKills": 5,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Kennen",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 2,
+            "cs": 214,
+            "damageThousands": 16.8
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Fiddlesticks",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 3,
+            "cs": 171,
+            "damageThousands": 14.3
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Jayce",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 2,
+            "cs": 239,
+            "damageThousands": 21.6
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Jhin",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 2,
+            "cs": 257,
+            "damageThousands": 23.1
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Bard",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 29,
+            "damageThousands": 5.3
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Berik",
+            "champion": "Renekton",
+            "kills": 4,
+            "deaths": 1,
+            "assists": 7,
+            "cs": 248,
+            "damageThousands": 25.4
+          },
+          {
+            "playerId": null,
+            "displayName": "Blaber",
+            "champion": "Xin Zhao",
+            "kills": 4,
+            "deaths": 1,
+            "assists": 12,
+            "cs": 194,
+            "damageThousands": 22.8
+          },
+          {
+            "playerId": null,
+            "displayName": "jojopyun",
+            "champion": "Akali",
+            "kills": 7,
+            "deaths": 1,
+            "assists": 8,
+            "cs": 261,
+            "damageThousands": 34.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Yeon",
+            "champion": "Lucian",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 10,
+            "cs": 279,
+            "damageThousands": 31.7
+          },
+          {
+            "playerId": null,
+            "displayName": "Zeyzal",
+            "champion": "Nami",
+            "kills": 0,
+            "deaths": 0,
+            "assists": 17,
+            "cs": 27,
+            "damageThousands": 8.6
+          }
+        ],
+        "opponentKills": 19
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Team Liquid beat Kairos Gaming 2-0 on 2027-03-06."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Official league series, Fearless Draft, best of three.",
+    "Player lines are narrated in the Episode report."
+  ]
+}

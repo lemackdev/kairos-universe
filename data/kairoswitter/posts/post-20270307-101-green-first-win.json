@@ -1,0 +1,28 @@
+{
+  "id": "post-20270307-101",
+  "slug": "green-first-win",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-academy",
+  "text": "OUR FIRST OFFICIAL WIN. Academy Green 2-1 Chinggis Warriors.",
+  "postedAt": "2027-03-07T09:10",
+  "timeZone": "PT",
+  "storyDate": "2027-03-07",
+  "episodeIds": [
+    "episode-158"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-academy"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "zotac-cup-masters-cordoba-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

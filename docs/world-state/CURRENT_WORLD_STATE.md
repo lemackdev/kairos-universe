@@ -1,6 +1,17 @@
 # Current World State
 
-## Canonical Endpoint: 28 February 2027
+## Canonical Endpoint: 14 March 2027
+
+- **Current episode:** 165, "A Escolha dos Quatro".
+- **Current narrative date:** 2027-03-14.
+- **League:** LCS and NACL weeks 1-3 are played. Kairos Gaming is 4-2; Academy Blue 3-3. The other ten leagues' weeks 1-3 are simulated on the author's authorization. No league plays on 12-14 March.
+- **Academies:** from 2027-03-14 Blue is SullCon, vexemite, Kite, Murmur, Luma; White is Pebble, xNox, 0bit, June, japalenogrits. Competitive registration still follows league rules.
+- **Counter-Strike:** Kairos finished 3rd-4th at Elisa Masters Boston (MIBR champion), won Group B of ESL Challenger League S51 and meets TYLOO on 2027-03-17. Academy Green finished 9th-16th at ZOTAC Córdoba (Legacy champion).
+- **Premier events:** NAVI won PGL Chicago 3-1 over Spirit. FISSURE London semi-finals are 2027-03-15 (MOUZ v Vitality, Spirit v BetBoom).
+- **Rocket League:** Fireburner head coach, Torment assistant coach; twelve candidates in tryouts, no player signed.
+- **Open threads:** Mold recovering and streaming; birthday celebration planned for 2027-03-22; sponsorship talks without signed contracts.
+
+## Previous Endpoint: 28 February 2027
 
 - **Current episode:** 151, "O Que Fica para Depois".
 - **Current narrative date:** 2027-02-28.

@@ -22,8 +22,8 @@
   "ageAtCurrentStoryDate": 17,
   "game": "League of Legends",
   "role": "Jungle",
-  "currentTeam": "kairos-lol-academy-white",
-  "rosterLevel": "academy-white",
+  "currentTeam": "kairos-lol-academy-blue",
+  "rosterLevel": "academy-blue",
   "status": "active-training-pre-debut",
   "isCaptain": null,
   "firstAppearance": "episode-022",
@@ -47,6 +47,13 @@
     {
       "organizationId": "kairos-esports",
       "teamId": "kairos-lol-academy-white",
+      "status": "inactive",
+      "joinedKairos": "TBD",
+      "firstProfessionalTeam": "TBD"
+    },
+    {
+      "organizationId": "kairos-esports",
+      "teamId": "kairos-lol-academy-blue",
       "status": "active",
       "joinedKairos": "TBD",
       "firstProfessionalTeam": "TBD"
@@ -60,7 +67,8 @@
     "Episode 121 (2027-02-01): White beat the University of Mississippi 2-1.",
     "Episode 127 (2027-02-06): White lose 0-2 to Maryville University.",
     "Episode 129 (2027-02-07): Asks for retreat when the team has no vision against G2 NORD.",
-    "Episode 133 (2027-02-10): Is Academy White's standout (8/3/16) in the 2-0 over the University of Mississippi."
+    "Episode 133 (2027-02-10): Is Academy White's standout (8/3/16) in the 2-0 over the University of Mississippi.",
+    "Episode 165 (2027-03-14): Moves permanently from Academy White to Academy Blue."
   ],
   "statistics": {},
   "achievements": [],
@@ -71,7 +79,7 @@
     "Still has the empty Vegemite jar and uses it as a pen holder."
   ],
   "confirmedFacts": [
-    "Benjamin Carter \"vexemite\" (formerly \"Vex\" through 2027-01-03) is active on Kairos Academy White.",
+    "Benjamin Carter \"vexemite\" is active on Kairos Academy Blue from 2027-03-14, having moved from Academy White (Episode 165).",
     "The player is training in Los Angeles.",
     "The player has not made an official competitive debut with Kairos.",
     "The player's first confirmed appearance is episode-022.",

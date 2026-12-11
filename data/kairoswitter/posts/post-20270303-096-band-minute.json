@@ -1,0 +1,26 @@
+{
+  "id": "post-20270303-096",
+  "slug": "band-minute",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "tyler-murmur-grant",
+  "text": "we played ALMOST ONE MINUTE without stopping. world tour soon.",
+  "postedAt": "2027-03-03T21:20",
+  "timeZone": "PT",
+  "storyDate": "2027-03-03",
+  "episodeIds": [
+    "episode-154"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-academy-blue"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

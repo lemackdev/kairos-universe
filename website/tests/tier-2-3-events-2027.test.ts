@@ -48,12 +48,13 @@ describe("2027 Tier 2 and Tier 3 Counter-Strike events", () => {
     for (const a of all) for (const b of all) if (a < b) expect(overlaps(find(a), find(b)), `${a} overlaps ${b}`).toBe(false);
   });
 
-  it("establishes no participants or results (the team count follows the tier: 16 for Tier 2, 8 for Tier 3)", () => {
+  it("establishes no participants or results for unplayed events (the team count follows the tier: 16 for Tier 2, 8 for Tier 3)", () => {
     for (const slug of all) {
       const event = find(slug);
       expect(event.teamsCount).toBe(event.tier === "tier-3" ? 8 : 16);
       expect(event.participants).toEqual([]);
-      expect(event.status).toBe("planned");
+      // ZOTAC Córdoba was played in Episodes 156-160.
+      expect(event.status).toBe(slug === "zotac-cup-masters-cordoba-2027" ? "completed" : "planned");
       expect(event.prizePool).toMatch(/^USD [\d,]+$/);
     }
   });

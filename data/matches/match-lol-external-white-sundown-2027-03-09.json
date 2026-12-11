@@ -1,0 +1,283 @@
+{
+  "id": "match-lol-external-white-sundown-2027-03-09",
+  "slug": "match-lol-external-white-sundown-2027-03-09",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-march-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-white",
+    "sundown-athletic-lol"
+  ],
+  "scheduledDate": "2027-03-09",
+  "date": "2027-03-09",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-white",
+  "teamBId": "sundown-athletic-lol",
+  "bestOf": 3,
+  "teamAScore": 0,
+  "teamBScore": 2,
+  "winnerTeamId": "sundown-athletic-lol",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-160"
+  ],
+  "relatedPlayerIds": [
+    "isaac-pebble-young",
+    "jacob-xnox-price",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_152_165_import/episode_160.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Sundown Phoenix",
+    "opponentLeague": "NAOC",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "sundown-athletic-lol",
+        "provenance": "narrated-canon",
+        "durationMinutes": 37,
+        "kairosKills": 14,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Malphite",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 9,
+            "cs": 309,
+            "damageThousands": 23.8
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Viego",
+            "kills": 4,
+            "deaths": 4,
+            "assists": 6,
+            "cs": 238,
+            "damageThousands": 28.1
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Viktor",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 365,
+            "damageThousands": 41.7
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Jinx",
+            "kills": 5,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 392,
+            "damageThousands": 44.6
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Rakan",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 12,
+            "cs": 39,
+            "damageThousands": 7.2
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Kiln",
+            "champion": "Gwen",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 358,
+            "damageThousands": 39.6
+          },
+          {
+            "playerId": null,
+            "displayName": "d3scalzo",
+            "champion": "Jarvan IV",
+            "kills": 5,
+            "deaths": 3,
+            "assists": 10,
+            "cs": 241,
+            "damageThousands": 29.4
+          },
+          {
+            "playerId": null,
+            "displayName": "coyote",
+            "champion": "Hwei",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 9,
+            "cs": 373,
+            "damageThousands": 46.8
+          },
+          {
+            "playerId": null,
+            "displayName": "chicle",
+            "champion": "Aphelios",
+            "kills": 5,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 407,
+            "damageThousands": 49.2
+          },
+          {
+            "playerId": null,
+            "displayName": "ABQ",
+            "champion": "Nautilus",
+            "kills": 0,
+            "deaths": 2,
+            "assists": 15,
+            "cs": 37,
+            "damageThousands": 6.7
+          }
+        ],
+        "opponentKills": 18
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "sundown-athletic-lol",
+        "provenance": "narrated-canon",
+        "durationMinutes": 24,
+        "kairosKills": 4,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Kled",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 2,
+            "cs": 201,
+            "damageThousands": 16.2
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Nocturne",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 2,
+            "cs": 168,
+            "damageThousands": 12.7
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Akali",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 1,
+            "cs": 218,
+            "damageThousands": 18.6
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Sivir",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 2,
+            "cs": 249,
+            "damageThousands": 22.4
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Karma",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 3,
+            "cs": 29,
+            "damageThousands": 8.1
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Kiln",
+            "champion": "Gnar",
+            "kills": 4,
+            "deaths": 1,
+            "assists": 7,
+            "cs": 237,
+            "damageThousands": 24.6
+          },
+          {
+            "playerId": null,
+            "displayName": "d3scalzo",
+            "champion": "Elise",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 11,
+            "cs": 189,
+            "damageThousands": 26.7
+          },
+          {
+            "playerId": null,
+            "displayName": "coyote",
+            "champion": "Taliyah",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 9,
+            "cs": 254,
+            "damageThousands": 31.8
+          },
+          {
+            "playerId": null,
+            "displayName": "chicle",
+            "champion": "Draven",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 8,
+            "cs": 278,
+            "damageThousands": 34.1
+          },
+          {
+            "playerId": null,
+            "displayName": "ABQ",
+            "champion": "Leona",
+            "kills": 1,
+            "deaths": 0,
+            "assists": 16,
+            "cs": 26,
+            "damageThousands": 5.9
+          }
+        ],
+        "opponentKills": 20
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Sundown Phoenix beat Academy White 2-0 on 2027-03-09 in a private series."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing."
+  ]
+}

@@ -24,10 +24,11 @@ describe("league schedule", () => {
     expect([weeks[0]!.days[0]!.matches[0]!.home.key, weeks[0]!.days[0]!.matches[0]!.away.key]).toEqual(["t0", "t7"]);
   });
 
-  it("uses Friday to Sunday inside the window and avoids blackouts", () => {
+  it("stays inside the window and avoids blackouts", () => {
     for (const week of weeks) {
       expect(week.start >= "2027-02-15" && week.end <= "2027-09-19").toBe(true);
-      expect(new Date(`${week.start}T00:00:00Z`).getUTCDay()).toBe(5);
+      // Week 4 is the one midweek round (Tuesday to Thursday).
+      expect(new Date(`${week.start}T00:00:00Z`).getUTCDay()).toBe(week.number === 4 ? 2 : 5);
       expect(week.start > "2027-03-28" || week.end < "2027-03-20").toBe(true);
     }
   });

@@ -1,0 +1,24 @@
+{
+  "id": "lineup-cs-official-academy-chinggis-warriors-2027-03-07-kairos",
+  "slug": "lineup-cs-official-academy-chinggis-warriors-2027-03-07-kairos",
+  "continuityId": "kairos-universe",
+  "matchId": "match-cs-official-academy-chinggis-warriors-2027-03-07",
+  "teamId": "kairos-cs-academy",
+  "playerIds": [
+    "eirik-rimfrost-hakonsen",
+    "reid-wrongnumber-hart",
+    "nolan-dentalplan-hart",
+    "milo-velcrodog-radovic",
+    "evan-soupcrime-nakamura"
+  ],
+  "substitutePlayerIds": [],
+  "coachIds": [
+    "tarik-kairos-cs-academy-head-coach"
+  ],
+  "captainPlayerId": "evan-soupcrime-nakamura",
+  "roleAssignments": {},
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed"
+}

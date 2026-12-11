@@ -112,7 +112,7 @@ export default async function TournamentPage({ params }: { params: Promise<{ slu
   const isLeague = slug in regionalCompetitionSlugs;
   const leagueResults = isLeague && regionalField2027?.length && tournament.startDate && tournament.endDate ? (() => {
     const blackouts = catalog.competitions
-      .filter((entry) => entry.gameName === "League of Legends" && !(entry.slug in regionalCompetitionSlugs) && entry.startDate && entry.endDate)
+      .filter((entry) => entry.gameName === "League of Legends" && !(entry.slug in regionalCompetitionSlugs) && entry.tier !== "tier-3" && entry.startDate && entry.endDate)
       .map((entry) => ({ start: entry.startDate!, end: entry.endDate! }));
     const teams = regionalField2027.map((team) => ({ key: team.key, name: team.name, href: team.href, logo: team.logo }));
     const keyOf = (teamId: string) => regionalField2027[(field ?? []).findIndex((entry) => entry.teamId === teamId)]?.key;

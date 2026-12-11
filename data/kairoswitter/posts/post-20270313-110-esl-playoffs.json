@@ -1,0 +1,28 @@
+{
+  "id": "post-20270313-110",
+  "slug": "esl-playoffs",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "GamerLegion 2-0. Cache 13-9, Overpass 13-3. FIRST IN GROUP B. TYLOO in the quarter-final.",
+  "postedAt": "2027-03-13T13:55",
+  "timeZone": "PT",
+  "storyDate": "2027-03-13",
+  "episodeIds": [
+    "episode-164"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "esl-challenger-league-season-51"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

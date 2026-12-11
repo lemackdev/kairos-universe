@@ -1,0 +1,106 @@
+{
+  "id": "episode-165",
+  "slug": "episode-165",
+  "episodeNumber": 165,
+  "title": "A Escolha dos Quatro",
+  "historicalTitle": "A Escolha dos Quatro",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-march-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-03-14",
+  "datePrecision": "exact",
+  "publicationOrder": 165,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "jacob-xnox-price",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Sunday 2027-03-14. The academy tests end with four permanent internal moves: vexemite and Luma to Academy Blue, xNox and japalenogrits to Academy White. Rocket League starts trio tryouts and the FISSURE London semi-finals are set.",
+  "keyEvents": [
+    "9:12 — The academy moves are approved.",
+    "10:46 — Scrim: Academy Blue 2-1 NRG.",
+    "14:18 — First Rocket League trios.",
+    "19:42 — Spirit and BetBoom reach the FISSURE London semi-finals."
+  ],
+  "consequences": [
+    "Competitive registration of the new lineups follows league rules."
+  ],
+  "canonIntroduced": [],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-164"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_152_165_import/episode_165.txt",
+      "locator": "Episódio 165 — A Escolha dos Quatro",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "vexemite and Luma moved to Academy Blue; xNox and japalenogrits moved to Academy White on 2027-03-14."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

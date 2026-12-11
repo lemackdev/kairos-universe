@@ -1,0 +1,107 @@
+{
+  "id": "episode-153",
+  "slug": "episode-153",
+  "episodeNumber": 153,
+  "title": "De Volta para Casa",
+  "historicalTitle": "De Volta para Casa",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "early-march-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-03-02",
+  "datePrecision": "exact",
+  "publicationOrder": 153,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "cameron-mold-ruiz",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Boston, Massachusetts",
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Tuesday 2027-03-02. The Boston team visits the New England Aquarium and flies home, the first individual rooms are occupied, and Mold decides to take the bicycles of his former workshop. MIBR beats BIG 3-1 to win Elisa Masters Boston.",
+  "keyEvents": [
+    "9:14 — New England Aquarium.",
+    "11:52 — Scrim: Academy Green 2-0 LAG.",
+    "14:16 — Scrim: Academy Blue 2-0 Academy White.",
+    "18:46 — MIBR beats BIG 3-1 in the Elisa Masters Boston final."
+  ],
+  "consequences": [
+    "Dentalplan and wrongnumber are the first players in individual rooms."
+  ],
+  "canonIntroduced": [],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-152"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_152_165_import/episode_153.txt",
+      "locator": "Episódio 153 — De Volta para Casa",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "MIBR won Elisa Masters Boston 2027, beating BIG 3-1; insani was the event MVP."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

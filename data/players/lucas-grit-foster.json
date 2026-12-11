@@ -22,8 +22,8 @@
   "ageAtCurrentStoryDate": 18,
   "game": "League of Legends",
   "role": "Support",
-  "currentTeam": "kairos-lol-academy-blue",
-  "rosterLevel": "academy-blue",
+  "currentTeam": "kairos-lol-academy-white",
+  "rosterLevel": "academy-white",
   "status": "active-training-pre-debut",
   "isCaptain": null,
   "firstAppearance": "TBD",
@@ -53,6 +53,13 @@
     {
       "organizationId": "kairos-esports",
       "teamId": "kairos-lol-academy-blue",
+      "status": "inactive",
+      "joinedKairos": "TBD",
+      "firstProfessionalTeam": "TBD"
+    },
+    {
+      "organizationId": "kairos-esports",
+      "teamId": "kairos-lol-academy-white",
       "status": "active",
       "joinedKairos": "TBD",
       "firstProfessionalTeam": "TBD"
@@ -66,7 +73,8 @@
     "Episode 127 (2027-02-06): With Tyler learns to ask instead of guess; Blue beat Dorado Gaming 2-1.",
     "Episode 129 (2027-02-07): Learns to check that Murmur can follow before engaging; Blue beats TLN Pirates 2-1.",
     "Episode 133 (2027-02-08): Starts joint support work with Xpecial.",
-    "Episode 134 (2027-02-11): Asks Hai whether the NACL has become much harder."
+    "Episode 134 (2027-02-11): Asks Hai whether the NACL has become much harder.",
+    "Episode 165 (2027-03-14): Moves permanently from Academy Blue to Academy White."
   ],
   "statistics": {},
   "achievements": [],
@@ -77,7 +85,7 @@
     "Never eats grits on match days anymore."
   ],
   "confirmedFacts": [
-    "Lucas Foster \"japalenogrits\" (formerly \"Grit\" through 2027-01-03) is active on Kairos Academy Blue.",
+    "Lucas Foster \"japalenogrits\" is active on Kairos Academy White from 2027-03-14, having moved from Academy Blue (Episode 165).",
     "The player is training in Los Angeles.",
     "The player has not made an official competitive debut with Kairos.",
     "The player's role is Support.",

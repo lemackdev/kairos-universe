@@ -1,0 +1,395 @@
+{
+  "id": "match-lol-external-white-ironwood-2027-03-07",
+  "slug": "match-lol-external-white-ironwood-2027-03-07",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-march-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-white",
+    "ironwood-gaming-lol"
+  ],
+  "scheduledDate": "2027-03-07",
+  "date": "2027-03-07",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-white",
+  "teamBId": "ironwood-gaming-lol",
+  "bestOf": 3,
+  "teamAScore": 1,
+  "teamBScore": 2,
+  "winnerTeamId": "ironwood-gaming-lol",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-158"
+  ],
+  "relatedPlayerIds": [
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_152_165_import/episode_158.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Ironwood",
+    "opponentLeague": "NAOC",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "ironwood-gaming-lol",
+        "provenance": "narrated-canon",
+        "durationMinutes": 25,
+        "kairosKills": 8,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Rumble",
+            "kills": 1,
+            "deaths": 5,
+            "assists": 3,
+            "cs": 207,
+            "damageThousands": 18.2
+          },
+          {
+            "playerId": "benjamin-vex-carter",
+            "displayName": "vexemite",
+            "champion": "Wukong",
+            "kills": 2,
+            "deaths": 5,
+            "assists": 4,
+            "cs": 164,
+            "damageThousands": 14.8
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Ahri",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 238,
+            "damageThousands": 22.6
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Jinx",
+            "kills": 3,
+            "deaths": 5,
+            "assists": 3,
+            "cs": 261,
+            "damageThousands": 25.1
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Rell",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 7,
+            "cs": 28,
+            "damageThousands": 4.1
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "h3mlock",
+            "champion": "Jayce",
+            "kills": 6,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 254,
+            "damageThousands": 33.7
+          },
+          {
+            "playerId": null,
+            "displayName": "unpaidreceipt",
+            "champion": "Jarvan IV",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 13,
+            "cs": 185,
+            "damageThousands": 23.4
+          },
+          {
+            "playerId": null,
+            "displayName": "August",
+            "champion": "Sylas",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 11,
+            "cs": 268,
+            "damageThousands": 29.8
+          },
+          {
+            "playerId": null,
+            "displayName": "FRACTAL",
+            "champion": "Kai'Sa",
+            "kills": 6,
+            "deaths": 2,
+            "assists": 10,
+            "cs": 281,
+            "damageThousands": 34.2
+          },
+          {
+            "playerId": null,
+            "displayName": "LOWERCASE",
+            "champion": "Nautilus",
+            "kills": 1,
+            "deaths": 1,
+            "assists": 18,
+            "cs": 31,
+            "damageThousands": 6.3
+          }
+        ],
+        "opponentKills": 23
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-academy-white",
+        "provenance": "narrated-canon",
+        "durationMinutes": 29,
+        "kairosKills": 19,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Renekton",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 271,
+            "damageThousands": 26.1
+          },
+          {
+            "playerId": "benjamin-vex-carter",
+            "displayName": "vexemite",
+            "champion": "Nidalee",
+            "kills": 6,
+            "deaths": 1,
+            "assists": 10,
+            "cs": 229,
+            "damageThousands": 32.6
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Taliyah",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 284,
+            "damageThousands": 31.7
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Ezreal",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 10,
+            "cs": 303,
+            "damageThousands": 29.8
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Karma",
+            "kills": 1,
+            "deaths": 1,
+            "assists": 15,
+            "cs": 34,
+            "damageThousands": 12.4
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "h3mlock",
+            "champion": "Gnar",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 249,
+            "damageThousands": 21.3
+          },
+          {
+            "playerId": null,
+            "displayName": "unpaidreceipt",
+            "champion": "Xin Zhao",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 5,
+            "cs": 183,
+            "damageThousands": 17.8
+          },
+          {
+            "playerId": null,
+            "displayName": "August",
+            "champion": "Orianna",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 271,
+            "damageThousands": 24.6
+          },
+          {
+            "playerId": null,
+            "displayName": "FRACTAL",
+            "champion": "Varus",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 3,
+            "cs": 294,
+            "damageThousands": 26.1
+          },
+          {
+            "playerId": null,
+            "displayName": "LOWERCASE",
+            "champion": "Leona",
+            "kills": 0,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 30,
+            "damageThousands": 4.7
+          }
+        ],
+        "opponentKills": 8
+      },
+      {
+        "number": 3,
+        "winnerTeamId": "ironwood-gaming-lol",
+        "provenance": "narrated-canon",
+        "durationMinutes": 43,
+        "kairosKills": 18,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Yorick",
+            "kills": 4,
+            "deaths": 4,
+            "assists": 6,
+            "cs": 418,
+            "damageThousands": 42.8
+          },
+          {
+            "playerId": "benjamin-vex-carter",
+            "displayName": "vexemite",
+            "champion": "Vi",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 11,
+            "cs": 267,
+            "damageThousands": 25.4
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Hwei",
+            "kills": 4,
+            "deaths": 4,
+            "assists": 9,
+            "cs": 396,
+            "damageThousands": 48.6
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Zeri",
+            "kills": 6,
+            "deaths": 5,
+            "assists": 8,
+            "cs": 437,
+            "damageThousands": 51.2
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Bard",
+            "kills": 1,
+            "deaths": 3,
+            "assists": 15,
+            "cs": 46,
+            "damageThousands": 12.7
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "h3mlock",
+            "champion": "Gwen",
+            "kills": 4,
+            "deaths": 4,
+            "assists": 8,
+            "cs": 389,
+            "damageThousands": 44.3
+          },
+          {
+            "playerId": null,
+            "displayName": "unpaidreceipt",
+            "champion": "Poppy",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 12,
+            "cs": 258,
+            "damageThousands": 28.6
+          },
+          {
+            "playerId": null,
+            "displayName": "August",
+            "champion": "Azir",
+            "kills": 8,
+            "deaths": 3,
+            "assists": 9,
+            "cs": 425,
+            "damageThousands": 63.4
+          },
+          {
+            "playerId": null,
+            "displayName": "FRACTAL",
+            "champion": "Aphelios",
+            "kills": 5,
+            "deaths": 4,
+            "assists": 10,
+            "cs": 451,
+            "damageThousands": 54.8
+          },
+          {
+            "playerId": null,
+            "displayName": "LOWERCASE",
+            "champion": "Braum",
+            "kills": 0,
+            "deaths": 3,
+            "assists": 17,
+            "cs": 42,
+            "damageThousands": 7.1
+          }
+        ],
+        "opponentKills": 20
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Ironwood beat Academy White 2-1 on 2027-03-07 in a private series."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing."
+  ]
+}

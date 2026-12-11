@@ -1,0 +1,104 @@
+{
+  "id": "episode-161",
+  "slug": "episode-161",
+  "episodeNumber": 161,
+  "title": "O Sabor de Março",
+  "historicalTitle": "O Sabor de Março",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "early-march-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-03-10",
+  "datePrecision": "exact",
+  "publicationOrder": 161,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "benjamin-vex-carter",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Wednesday 2027-03-10. The campus restaurants launch March menus, the main CS team beats Academy Green in an internal series and loses 1-2 to NRG, the band plays a full song, and FISSURE London begins.",
+  "keyEvents": [
+    "10:08 — Scrim: Main 2-0 Academy Green.",
+    "12:24 — Scrim: Academy White 2-0 Boréal Québec.",
+    "14:16 — Scrim: Academy Blue 2-0 Evil Geniuses.",
+    "16:38 — ESL Challenger League: NRG 2-1 Kairos Gaming."
+  ],
+  "consequences": [],
+  "canonIntroduced": [],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-160"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_152_165_import/episode_161.txt",
+      "locator": "Episódio 161 — O Sabor de Março",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "NRG beat Kairos Gaming 2-1 in the ESL Challenger League."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

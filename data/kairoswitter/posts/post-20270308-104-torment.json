@@ -1,0 +1,24 @@
+{
+  "id": "post-20270308-104",
+  "slug": "torment",
+  "continuityId": "kairos-universe",
+  "authorType": "organization",
+  "authorId": "kairos-esports",
+  "text": "Welcome, Torment. Our Rocket League coaching staff is complete: Fireburner, head coach; Torment, assistant coach.",
+  "postedAt": "2027-03-08T13:20",
+  "timeZone": "PT",
+  "storyDate": "2027-03-08",
+  "episodeIds": [
+    "episode-159"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

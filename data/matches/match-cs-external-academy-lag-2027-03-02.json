@@ -1,0 +1,175 @@
+{
+  "id": "match-cs-external-academy-lag-2027-03-02",
+  "slug": "match-cs-external-academy-lag-2027-03-02",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-march-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-cs-academy",
+    "opponent-lag"
+  ],
+  "scheduledDate": "2027-03-02",
+  "date": "2027-03-02",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-academy",
+  "teamBId": "opponent-lag",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-cs-academy",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-153"
+  ],
+  "relatedPlayerIds": [
+    "milo-velcrodog-radovic",
+    "eirik-rimfrost-hakonsen",
+    "reid-wrongnumber-hart",
+    "nolan-dentalplan-hart",
+    "evan-soupcrime-nakamura"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_152_165_import/episode_153.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "LAG",
+    "opponentLeague": "Counter-Strike",
+    "games": [
+      {
+        "number": 1,
+        "map": "Inferno",
+        "kairosRounds": 13,
+        "opponentRounds": 6,
+        "roundsPlayed": 19,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-academy",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 21,
+            "deaths": 13,
+            "assists": 5,
+            "adr": 111
+          },
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 17,
+            "deaths": 10,
+            "assists": 4,
+            "adr": 86
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 16,
+            "deaths": 10,
+            "assists": 6,
+            "adr": 89
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 14,
+            "deaths": 11,
+            "assists": 3,
+            "adr": 75
+          },
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 13,
+            "deaths": 12,
+            "assists": 7,
+            "adr": 69
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Dust II",
+        "kairosRounds": 16,
+        "opponentRounds": 14,
+        "roundsPlayed": 30,
+        "overtime": true,
+        "winnerTeamId": "kairos-cs-academy",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 28,
+            "deaths": 18,
+            "assists": 4,
+            "adr": 99
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 25,
+            "deaths": 23,
+            "assists": 6,
+            "adr": 87
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 23,
+            "deaths": 20,
+            "assists": 8,
+            "adr": 84
+          },
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 22,
+            "deaths": 22,
+            "assists": 7,
+            "adr": 79
+          },
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 20,
+            "deaths": 21,
+            "assists": 11,
+            "adr": 73
+          }
+        ]
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Academy Green beat LAG 2-0 on 2027-03-02 in a private series."
+  ],
+  "unconfirmedDetails": [
+    "Opponent player statistics are not recorded."
+  ],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing."
+  ]
+}

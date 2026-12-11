@@ -116,7 +116,7 @@ export function LeagueResults({ teams, weeks, undatedRounds, roundLabels, advanc
       <div className={styles.weekHead}><strong>Round {index + 1}</strong><span>{roundLabels?.[index] ?? "Date TBD"}</span></div>
       {matches.map((match) => matchRow(match))}
     </div>) : weeks.map((week) => <div className={styles.week} key={week.number}>
-      <div className={styles.weekHead}><strong>Week {week.number}</strong><span>{dayLabel(week.start, "Fri")} – {dayLabel(week.end, "Sun")}</span></div>
+      <div className={styles.weekHead}><strong>Week {week.number}</strong><span>{dayLabel(week.start, week.days[0]!.weekday)} – {dayLabel(week.end, week.days.at(-1)!.weekday)}</span></div>
       {week.days.map((day) => <div key={day.date}>
         <div className={styles.day} title={formatDate(day.date) ?? undefined}>{dayLabel(day.date, day.weekday)}</div>
         {day.matches.map((match) => matchRow(match, day.date))}

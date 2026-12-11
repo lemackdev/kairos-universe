@@ -123,7 +123,7 @@ export function loadWorldState2027(): WorldState2027 {
   validateCsWorldRanking(csWorldRanking, csExternalRosters);
   const leagueResults = read<LeagueResults2027>("league-results-2027.json");
   validateLeagueResults(leagueResults);
-  const eventInvites = ["iem-dallas-invites-2027.json", "cct-north-america-1-invites-2027.json", "blast-toronto-invites-2027.json", "pgl-chicago-invites-2027.json", "elisa-masters-boston-invites-2027.json", "esl-challenger-league-season-51-invites-2027.json", "zotac-cup-masters-cordoba-invites-2027.json"].map((file) => read<EventInvites2027>(file));
+  const eventInvites = ["iem-dallas-invites-2027.json", "cct-north-america-1-invites-2027.json", "blast-toronto-invites-2027.json", "pgl-chicago-invites-2027.json", "elisa-masters-boston-invites-2027.json", "esl-challenger-league-season-51-invites-2027.json", "zotac-cup-masters-cordoba-invites-2027.json", "fissure-london-invites-2027.json"].map((file) => read<EventInvites2027>(file));
   for (const invites of eventInvites) validateEventInvites(invites, csExternalRosters);
   const seenPlayers = new Set<string>();
   for (const player of freeAgents.players) {

@@ -1,0 +1,107 @@
+{
+  "id": "episode-159",
+  "slug": "episode-159",
+  "episodeNumber": 159,
+  "title": "Novas Combinações",
+  "historicalTitle": "Novas Combinações",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "early-march-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-03-08",
+  "datePrecision": "exact",
+  "publicationOrder": 159,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "lucas-grit-foster",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California",
+    "Córdoba, Argentina"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Monday 2027-03-08. The academies start a week of tests that swaps vexemite and xNox and rotates Luma with japalenogrits. Torment accepts the Rocket League assistant coach job, and Sofia plans monthly birthday celebrations.",
+  "keyEvents": [
+    "8:32 — The four players are told about the tests.",
+    "10:16 — Scrim: Academy White 2-0 Saltline Miami.",
+    "12:34 — Torment accepts; the Rocket League staff is complete.",
+    "14:08 — Scrim: CLG 2-1 Academy Blue."
+  ],
+  "consequences": [
+    "Eighteen Rocket League candidates are evaluated from 2027-03-11."
+  ],
+  "canonIntroduced": [],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-158"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_152_165_import/episode_159.txt",
+      "locator": "Episódio 159 — Novas Combinações",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Torment (Kyle Storer) is assistant coach of the Rocket League project; he arrives from 2027-03-15."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

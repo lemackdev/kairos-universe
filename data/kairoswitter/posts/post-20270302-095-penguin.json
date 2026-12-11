@@ -1,0 +1,26 @@
+{
+  "id": "post-20270302-095",
+  "slug": "penguin",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "owen-glacier-fletcher",
+  "text": "bought a penguin at the aquarium. it is not for my grandpa. it is for me.",
+  "postedAt": "2027-03-02T09:30",
+  "timeZone": "PT",
+  "storyDate": "2027-03-02",
+  "episodeIds": [
+    "episode-153"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

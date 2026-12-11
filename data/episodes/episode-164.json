@@ -1,0 +1,104 @@
+{
+  "id": "episode-164",
+  "slug": "episode-164",
+  "episodeNumber": 164,
+  "title": "Nove Velas Atrasadas",
+  "historicalTitle": "Nove Velas Atrasadas",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-march-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-03-13",
+  "datePrecision": "exact",
+  "publicationOrder": 164,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "caleb-atlas-mercer",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Saturday 2027-03-13. Kairos Gaming beats GamerLegion 2-0 and wins Group B of the ESL Challenger League. Twelve Rocket League candidates advance, Academy White beats Rainfield Vancouver 2-0, and a birthday celebration for nine players is planned.",
+  "keyEvents": [
+    "9:14 — Twelve Rocket League candidates advance.",
+    "10:38 — Mold's second stream, from the bicycle workshop.",
+    "12:16 — ESL Challenger League: Kairos Gaming 2-0 GamerLegion.",
+    "15:28 — Scrim: Academy White 2-0 Rainfield Vancouver."
+  ],
+  "consequences": [],
+  "canonIntroduced": [],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-163"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_152_165_import/episode_164.txt",
+      "locator": "Episódio 164 — Nove Velas Atrasadas",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Kairos Gaming qualified first in Group B and meets TYLOO in the quarter-final."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

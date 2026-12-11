@@ -1,0 +1,26 @@
+{
+  "id": "post-20270310-108",
+  "slug": "full-song",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "milo-velcrodog-radovic",
+  "text": "WE FINISHED A SONG. the whole song. Claire clapped.",
+  "postedAt": "2027-03-10T19:45",
+  "timeZone": "PT",
+  "storyDate": "2027-03-10",
+  "episodeIds": [
+    "episode-161"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-academy"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

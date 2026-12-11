@@ -1,0 +1,283 @@
+{
+  "id": "match-lol-external-white-saltline-2027-03-08",
+  "slug": "match-lol-external-white-saltline-2027-03-08",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-march-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-white",
+    "saltline-esports-lol"
+  ],
+  "scheduledDate": "2027-03-08",
+  "date": "2027-03-08",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-white",
+  "teamBId": "saltline-esports-lol",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-lol-academy-white",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-159"
+  ],
+  "relatedPlayerIds": [
+    "isaac-pebble-young",
+    "jacob-xnox-price",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_152_165_import/episode_159.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Saltline Miami",
+    "opponentLeague": "NAOC",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "kairos-lol-academy-white",
+        "provenance": "narrated-canon",
+        "durationMinutes": 34,
+        "kairosKills": 16,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Camille",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 326,
+            "damageThousands": 34.2
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Vi",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 221,
+            "damageThousands": 25.6
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Ahri",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 10,
+            "cs": 314,
+            "damageThousands": 32.1
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Jhin",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 7,
+            "cs": 352,
+            "damageThousands": 38.7
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Braum",
+            "kills": 1,
+            "deaths": 2,
+            "assists": 13,
+            "cs": 34,
+            "damageThousands": 6.2
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "aguacero",
+            "champion": "Renekton",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 302,
+            "damageThousands": 29.1
+          },
+          {
+            "playerId": null,
+            "displayName": "Pulp",
+            "champion": "Wukong",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 6,
+            "cs": 209,
+            "damageThousands": 23.7
+          },
+          {
+            "playerId": null,
+            "displayName": "sinw1fi",
+            "champion": "Orianna",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 331,
+            "damageThousands": 34.8
+          },
+          {
+            "playerId": null,
+            "displayName": "jellyfish",
+            "champion": "Kai'Sa",
+            "kills": 4,
+            "deaths": 4,
+            "assists": 5,
+            "cs": 364,
+            "damageThousands": 40.2
+          },
+          {
+            "playerId": null,
+            "displayName": "BORICUA",
+            "champion": "Nautilus",
+            "kills": 0,
+            "deaths": 2,
+            "assists": 10,
+            "cs": 36,
+            "damageThousands": 5.8
+          }
+        ],
+        "opponentKills": 12
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-academy-white",
+        "provenance": "narrated-canon",
+        "durationMinutes": 38,
+        "kairosKills": 12,
+        "playerLines": [
+          {
+            "playerId": "isaac-pebble-young",
+            "displayName": "Pebble",
+            "champion": "Ornn",
+            "kills": 2,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 321,
+            "damageThousands": 27.6
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Kindred",
+            "kills": 4,
+            "deaths": 1,
+            "assists": 6,
+            "cs": 278,
+            "damageThousands": 37.4
+          },
+          {
+            "playerId": "nathan-0bit-hall",
+            "displayName": "0bit",
+            "champion": "Taliyah",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 349,
+            "damageThousands": 35.2
+          },
+          {
+            "playerId": "cole-june-mercer",
+            "displayName": "June",
+            "champion": "Ashe",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 7,
+            "cs": 387,
+            "damageThousands": 39.8
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Rell",
+            "kills": 0,
+            "deaths": 1,
+            "assists": 11,
+            "cs": 38,
+            "damageThousands": 6.7
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "aguacero",
+            "champion": "Gnar",
+            "kills": 2,
+            "deaths": 2,
+            "assists": 5,
+            "cs": 347,
+            "damageThousands": 31.4
+          },
+          {
+            "playerId": null,
+            "displayName": "Pulp",
+            "champion": "Xin Zhao",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 231,
+            "damageThousands": 22.8
+          },
+          {
+            "playerId": null,
+            "displayName": "sinw1fi",
+            "champion": "Azir",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 4,
+            "cs": 391,
+            "damageThousands": 46.7
+          },
+          {
+            "playerId": null,
+            "displayName": "jellyfish",
+            "champion": "Varus",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 6,
+            "cs": 399,
+            "damageThousands": 42.1
+          },
+          {
+            "playerId": null,
+            "displayName": "BORICUA",
+            "champion": "Karma",
+            "kills": 0,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 42,
+            "damageThousands": 13.6
+          }
+        ],
+        "opponentKills": 9
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Academy White beat Saltline Miami 2-0 on 2027-03-08 in a private series."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing."
+  ]
+}

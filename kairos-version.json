@@ -1,23 +1,23 @@
 {
-  "canonVersion": "0.40.0",
+  "canonVersion": "0.41.0",
   "project": "Kairos Universe",
-  "storyEpisode": 151,
+  "storyEpisode": 165,
   "storyStartPeriod": "early-2026",
-  "storyPeriod": "late-february-2027",
+  "storyPeriod": "mid-march-2027",
   "storyYear": 2027,
-  "currentNarrativeDate": "2027-02-28",
+  "currentNarrativeDate": "2027-03-14",
   "nextCompetitiveMilestone": {
     "period": "march-2027",
-    "displayName": "Elisa Masters Boston semi-final",
-    "exactDate": "2027-03-01",
-    "dateMeaning": "Kairos Gaming vs MIBR; the grand final is 2027-03-02"
+    "displayName": "FISSURE London semi-finals",
+    "exactDate": "2027-03-15",
+    "dateMeaning": "MOUZ v Vitality and Spirit v BetBoom; Kairos Gaming plays its ESL Challenger League quarter-final on 2027-03-17"
   },
   "websiteImplemented": true,
   "competitiveDatabaseImplemented": true,
-  "currentDocumentationPhase": "episodes-146-151-canonized",
+  "currentDocumentationPhase": "episodes-152-165-canonized",
   "nextPhase": "2027-preseason-competition-preparation",
-  "reconstructedThroughEpisode": 151,
-  "episodeRecordsCreatedThrough": 151,
+  "reconstructedThroughEpisode": 165,
+  "episodeRecordsCreatedThrough": 165,
   "lastValidated": null,
   "notes": [
     "Episodes 1-29 are reconstructed from the immutable historical PDF.",
@@ -100,6 +100,8 @@
     "BLAST Toronto 2027 is in progress: group stage 2027-02-18 to 2027-02-20, quarter-finals and semi-finals through 2027-02-22; the grand final FURIA vs The MongolZ (2027-02-23) is not yet played. The world ranking is not updated until the final.",
     "Kairos announces the Kairos Draft Lab initiative (2027-02-18) and approves a Rocket League division (2027-02-21) with no team, players or coach yet.",
     "Episodes 146-151 (2027-02-23 to 2027-02-28) are canonized; see docs/canon/EPISODES_146_151_IMPORT.md. Episode 151 is the current story episode and the current narrative date is 2027-02-28.",
-    "The MongolZ won BLAST Toronto 2027. Kairos Gaming is in the Elisa Masters Boston semi-finals; LCS and NACL week 2 are narrated and the other ten leagues are simulated by author authorization."
+    "The MongolZ won BLAST Toronto 2027. Kairos Gaming is in the Elisa Masters Boston semi-finals; LCS and NACL week 2 are narrated and the other ten leagues are simulated by author authorization.",
+    "Episodes 152-165 (2027-03-01 to 2027-03-14) are canonized; see docs/canon/EPISODES_152_165_IMPORT.md.",
+    "MIBR won Elisa Masters Boston, NAVI PGL Chicago and Legacy ZOTAC Córdoba; LCS and NACL week 3 are narrated and the other ten leagues are simulated by author authorization."
   ]
 }

@@ -1,0 +1,268 @@
+{
+  "id": "match-cs-internal-main-green-2027-03-10",
+  "slug": "match-cs-internal-main-green-2027-03-10",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-march-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy"
+  ],
+  "scheduledDate": "2027-03-10",
+  "date": "2027-03-10",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-main",
+  "teamBId": "kairos-cs-academy",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-cs-main",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-161"
+  ],
+  "relatedPlayerIds": [
+    "emiliano-moteconhuesillo-navarro",
+    "caleb-atlas-mercer",
+    "zayn-parkinglot-haddad",
+    "owen-glacier-fletcher",
+    "vincente-flacogomez-galan",
+    "eirik-rimfrost-hakonsen",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "evan-soupcrime-nakamura"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_152_165_import/episode_161.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Kairos Academy Green (internal)",
+    "opponentLeague": "Counter-Strike",
+    "games": [
+      {
+        "number": 1,
+        "map": "Inferno",
+        "kairosRounds": 13,
+        "opponentRounds": 5,
+        "roundsPlayed": 18,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 21,
+            "deaths": 8,
+            "assists": 5,
+            "adr": 112
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 17,
+            "deaths": 10,
+            "assists": 8,
+            "adr": 92
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 15,
+            "deaths": 9,
+            "assists": 4,
+            "adr": 88
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 13,
+            "deaths": 10,
+            "assists": 3,
+            "adr": 74
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 11,
+            "deaths": 9,
+            "assists": 7,
+            "adr": 69
+          },
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 14,
+            "deaths": 15,
+            "assists": 3,
+            "adr": 84
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 10,
+            "deaths": 16,
+            "assists": 4,
+            "adr": 66
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 9,
+            "deaths": 15,
+            "assists": 2,
+            "adr": 58
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 8,
+            "deaths": 15,
+            "assists": 5,
+            "adr": 54
+          },
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 5,
+            "deaths": 16,
+            "assists": 6,
+            "adr": 41
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Cache",
+        "kairosRounds": 13,
+        "opponentRounds": 9,
+        "roundsPlayed": 22,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 23,
+            "deaths": 14,
+            "assists": 4,
+            "adr": 106
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 20,
+            "deaths": 15,
+            "assists": 5,
+            "adr": 97
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 17,
+            "deaths": 13,
+            "assists": 6,
+            "adr": 85
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 16,
+            "deaths": 14,
+            "assists": 7,
+            "adr": 81
+          },
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 13,
+            "deaths": 13,
+            "assists": 9,
+            "adr": 68
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 20,
+            "deaths": 17,
+            "assists": 4,
+            "adr": 98
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 16,
+            "deaths": 18,
+            "assists": 6,
+            "adr": 85
+          },
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 13,
+            "deaths": 18,
+            "assists": 5,
+            "adr": 72
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 12,
+            "deaths": 18,
+            "assists": 4,
+            "adr": 67
+          },
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 8,
+            "deaths": 18,
+            "assists": 8,
+            "adr": 51
+          }
+        ]
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Kairos Gaming beat Kairos Academy Green (internal) 2-0 on 2027-03-10 in a private series."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing."
+  ]
+}

@@ -16,7 +16,13 @@
       "width": 1983,
       "height": 793,
       "sha256": "bd35c8529d220ab3a7a34161819d76cf69e215ff8d9c9945d08f61453942e0c1",
-      "playerIds": ["noah-rkn-bennett", "ethan-vanta-walker", "mason-404-brooks", "liam-aster-oconnor", "daniel-moss-reyes"]
+      "playerIds": [
+        "noah-rkn-bennett",
+        "ethan-vanta-walker",
+        "mason-404-brooks",
+        "liam-aster-oconnor",
+        "daniel-moss-reyes"
+      ]
     },
     {
       "teamId": "kairos-lol-academy-blue",
@@ -24,7 +30,14 @@
       "width": 1889,
       "height": 832,
       "sha256": "5b8ae06f7c1462ef200cb725a410ffe34cedaf206aa3ea1e36942b5b8d561855",
-      "playerIds": ["connor-mako-sullivan", "jacob-xnox-price", "owen-kite-hughes", "tyler-murmur-grant", "lucas-grit-foster"]
+      "playerIds": [
+        "connor-mako-sullivan",
+        "jacob-xnox-price",
+        "owen-kite-hughes",
+        "tyler-murmur-grant",
+        "lucas-grit-foster"
+      ],
+      "supersededDate": "2027-03-14"
     },
     {
       "teamId": "kairos-lol-academy-white",
@@ -32,7 +45,14 @@
       "width": 2055,
       "height": 765,
       "sha256": "085fc0546fd697614f13bdb65aa9364ad1f08c8b0ae110c92558eb5c4c2bbe82",
-      "playerIds": ["isaac-pebble-young", "benjamin-vex-carter", "nathan-0bit-hall", "cole-june-mercer", "ryan-luma-chen"]
+      "playerIds": [
+        "isaac-pebble-young",
+        "benjamin-vex-carter",
+        "nathan-0bit-hall",
+        "cole-june-mercer",
+        "ryan-luma-chen"
+      ],
+      "supersededDate": "2027-03-14"
     },
     {
       "teamId": "kairos-cs-main",
@@ -41,7 +61,13 @@
       "width": 2048,
       "height": 768,
       "sha256": "fdd3cd7640f9943b52cb0f887cc9c717f996a9e3039a09665347433df0a18296",
-      "playerIds": ["caleb-atlas-mercer", "owen-glacier-fletcher", "emiliano-moteconhuesillo-navarro", "zayn-parkinglot-haddad", "vincente-flacogomez-galan"]
+      "playerIds": [
+        "caleb-atlas-mercer",
+        "owen-glacier-fletcher",
+        "emiliano-moteconhuesillo-navarro",
+        "zayn-parkinglot-haddad",
+        "vincente-flacogomez-galan"
+      ]
     },
     {
       "teamId": "kairos-cs-academy",
@@ -50,7 +76,13 @@
       "width": 1983,
       "height": 793,
       "sha256": "c0dae459038d2e49c92e038eae2ef516628ac68a7cb42d5543048d89459f0d19",
-      "playerIds": ["evan-soupcrime-nakamura", "milo-velcrodog-radovic", "nolan-dentalplan-hart", "reid-wrongnumber-hart", "eirik-rimfrost-hakonsen"]
+      "playerIds": [
+        "evan-soupcrime-nakamura",
+        "milo-velcrodog-radovic",
+        "nolan-dentalplan-hart",
+        "reid-wrongnumber-hart",
+        "eirik-rimfrost-hakonsen"
+      ]
     }
   ]
 }

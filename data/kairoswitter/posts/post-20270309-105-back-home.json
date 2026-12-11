@@ -1,0 +1,28 @@
+{
+  "id": "post-20270309-105",
+  "slug": "back-home",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "evan-soupcrime-nakamura",
+  "text": "home. one win, two losses. next time I want to come back with a medal.",
+  "postedAt": "2027-03-09T21:50",
+  "timeZone": "PT",
+  "storyDate": "2027-03-09",
+  "episodeIds": [
+    "episode-160"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-academy"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "zotac-cup-masters-cordoba-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

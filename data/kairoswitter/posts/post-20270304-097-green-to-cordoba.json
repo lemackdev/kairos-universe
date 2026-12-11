@@ -1,0 +1,28 @@
+{
+  "id": "post-20270304-097",
+  "slug": "green-to-cordoba",
+  "continuityId": "kairos-universe",
+  "authorType": "organization",
+  "authorId": "kairos-esports",
+  "text": "Academy Green is on the way to Córdoba. First professional tournament, first trip abroad. ¡Vamos!",
+  "postedAt": "2027-03-04T07:55",
+  "timeZone": "PT",
+  "storyDate": "2027-03-04",
+  "episodeIds": [
+    "episode-155"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-academy"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "zotac-cup-masters-cordoba-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

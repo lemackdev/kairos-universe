@@ -1,0 +1,288 @@
+{
+  "id": "match-lol-internal-main-academy-blue-2027-03-03",
+  "slug": "match-lol-internal-main-academy-blue-2027-03-03",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "early-march-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-lol-main",
+    "kairos-lol-academy-blue"
+  ],
+  "scheduledDate": "2027-03-03",
+  "date": "2027-03-03",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-main",
+  "teamBId": "kairos-lol-academy-blue",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-lol-main",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-154"
+  ],
+  "relatedPlayerIds": [
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_152_165_import/episode_154.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Kairos Academy Blue (internal)",
+    "opponentLeague": "Kairos internal",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "kairos-lol-main",
+        "provenance": "narrated-canon",
+        "durationMinutes": 27,
+        "kairosKills": 19,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Camille",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 245,
+            "damageThousands": 25.8
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Vi",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 12,
+            "cs": 184,
+            "damageThousands": 17.6
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Taliyah",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 8,
+            "cs": 268,
+            "damageThousands": 29.4
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Jhin",
+            "kills": 6,
+            "deaths": 2,
+            "assists": 7,
+            "cs": 287,
+            "damageThousands": 32.7
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Rell",
+            "kills": 1,
+            "deaths": 1,
+            "assists": 15,
+            "cs": 29,
+            "damageThousands": 5.8
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": "connor-mako-sullivan",
+            "displayName": "SullCon",
+            "champion": "Gnar",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 3,
+            "cs": 232,
+            "damageThousands": 21.6
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Xin Zhao",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 5,
+            "cs": 163,
+            "damageThousands": 13.1
+          },
+          {
+            "playerId": "owen-kite-hughes",
+            "displayName": "Kite",
+            "champion": "Syndra",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 4,
+            "cs": 251,
+            "damageThousands": 24.7
+          },
+          {
+            "playerId": "tyler-murmur-grant",
+            "displayName": "Murmur",
+            "champion": "Kai'Sa",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 2,
+            "cs": 276,
+            "damageThousands": 28.2
+          },
+          {
+            "playerId": "lucas-grit-foster",
+            "displayName": "japalenogrits",
+            "champion": "Nautilus",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 7,
+            "cs": 26,
+            "damageThousands": 4.6
+          }
+        ],
+        "opponentKills": 8
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-main",
+        "provenance": "narrated-canon",
+        "durationMinutes": 38,
+        "kairosKills": 13,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Udyr",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 341,
+            "damageThousands": 28.3
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Maokai",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 6,
+            "cs": 228,
+            "damageThousands": 23.6
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Zoe",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 8,
+            "cs": 357,
+            "damageThousands": 42.8
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Ezreal",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 6,
+            "cs": 389,
+            "damageThousands": 46.1
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Bard",
+            "kills": 0,
+            "deaths": 2,
+            "assists": 11,
+            "cs": 39,
+            "damageThousands": 9.2
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": "connor-mako-sullivan",
+            "displayName": "SullCon",
+            "champion": "Renekton",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 319,
+            "damageThousands": 29.6
+          },
+          {
+            "playerId": "jacob-xnox-price",
+            "displayName": "xNox",
+            "champion": "Nocturne",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 6,
+            "cs": 241,
+            "damageThousands": 21.8
+          },
+          {
+            "playerId": "owen-kite-hughes",
+            "displayName": "Kite",
+            "champion": "Orianna",
+            "kills": 2,
+            "deaths": 2,
+            "assists": 6,
+            "cs": 362,
+            "damageThousands": 36.2
+          },
+          {
+            "playerId": "tyler-murmur-grant",
+            "displayName": "Murmur",
+            "champion": "Aphelios",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 4,
+            "cs": 401,
+            "damageThousands": 44.7
+          },
+          {
+            "playerId": "lucas-grit-foster",
+            "displayName": "japalenogrits",
+            "champion": "Thresh",
+            "kills": 0,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 35,
+            "damageThousands": 7.3
+          }
+        ],
+        "opponentKills": 11
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Kairos Gaming beat Kairos Academy Blue (internal) 2-0 on 2027-03-03 in a private series."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing."
+  ]
+}

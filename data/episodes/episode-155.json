@@ -1,0 +1,105 @@
+{
+  "id": "episode-155",
+  "slug": "episode-155",
+  "episodeNumber": 155,
+  "title": "Fora da Própria Bolha",
+  "historicalTitle": "Fora da Própria Bolha",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "early-march-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-03-04",
+  "datePrecision": "exact",
+  "publicationOrder": 155,
+  "narrator": "adrian-elias-vale",
+  "protagonist": "lucas-grit-foster",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher",
+    "cameron-mold-ruiz",
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "eirik-rimfrost-hakonsen",
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes",
+    "connor-mako-sullivan",
+    "jacob-xnox-price",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "lucas-grit-foster",
+    "isaac-pebble-young",
+    "benjamin-vex-carter",
+    "nathan-0bit-hall",
+    "cole-june-mercer",
+    "ryan-luma-chen"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Thursday 2027-03-04. Academy Green flies to Argentina, players begin financial-education talks, Pebble asks to learn cooking and Luma shows his illustrations. Vitality and Spirit complete the PGL Chicago semi-finals.",
+  "keyEvents": [
+    "7:48 — Academy Green leaves for Córdoba.",
+    "10:42 — Scrim: Kairos Gaming 2-0 100 Thieves.",
+    "13:24 — Scrim: Academy White 2-0 Highrise Chicago.",
+    "14:48 — Scrim: TSM 2-0 Academy Blue.",
+    "16:48 — Scrim: Kairos Gaming 2-0 Team Liquid."
+  ],
+  "consequences": [],
+  "canonIntroduced": [],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-154"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_152_165_import/episode_155.txt",
+      "locator": "Episódio 155 — Fora da Própria Bolha",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Vitality beat FURIA 2-1 and Spirit beat Nemiga 2-0 in the PGL Chicago quarter-finals."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

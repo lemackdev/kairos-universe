@@ -74,7 +74,9 @@
     "maya-torres",
     "evelyn-park",
     "tarik-kairos-cs-academy-head-coach",
-    "alex-xpecial-chu"
+    "alex-xpecial-chu",
+    "jayson-fireburner-nunez",
+    "kyle-torment-storer"
   ],
   "enabledCompetitions": [
     "americas-lan-1-2027",
@@ -166,7 +168,18 @@
     "match-cs-official-kairos-m80-2027-02-24",
     "match-cs-official-kairos-bestia-2027-02-25",
     "match-cs-official-kairos-gamerlegion-2027-02-26",
-    "match-cs-official-kairos-legacy-2027-02-27"
+    "match-cs-official-kairos-legacy-2027-02-27",
+    "match-cs-official-kairos-mibr-2027-03-01",
+    "match-lol-official-academy-blue-tsm-2027-03-05",
+    "match-cs-official-academy-dendele-2027-03-06",
+    "match-cs-official-kairos-heroic-2027-03-06",
+    "match-lol-official-academy-blue-dorado-2027-03-06",
+    "match-lol-official-kairos-team-liquid-2027-03-06",
+    "match-cs-official-academy-chinggis-warriors-2027-03-07",
+    "match-cs-official-academy-imperial-2027-03-07",
+    "match-lol-official-kairos-sentinels-2027-03-07",
+    "match-cs-official-kairos-nrg-2027-03-10",
+    "match-cs-official-kairos-gamerlegion-2027-03-13"
   ],
   "enabledTransfers": []
 }

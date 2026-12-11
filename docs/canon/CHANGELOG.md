@@ -1,5 +1,13 @@
 # Canon Changelog
 
+## 0.41.0 - Episodes 152-165 and league week 3
+
+- Canonized Episodes 152-165 (2027-03-01 to 2027-03-14); see EPISODES_152_165_IMPORT.md.
+- Completed Elisa Masters Boston, PGL Chicago and ZOTAC Córdoba; added ESL Challenger League S51 group stage and FISSURE London groups and quarter-finals.
+- League week 3: LCS and NACL narrated; the other ten leagues simulated. No league play on 12-14 March; week 4 is 16-18 March, so Stage 1 runs through 18 March. Tier-3 events no longer block league weekends.
+- Academy moves: vexemite and Luma to Blue; xNox and japalenogrits to White.
+- Added Fireburner and Torment staff records, Kairoswitter posts 094-113 and the CS world ranking of 2027-03-14.
+
 ## 0.40.0 - Episodes 146-151 and league week 2
 
 - Canonized Episodes 146-151 (2027-02-23 to 2027-02-28); see EPISODES_146_151_IMPORT.md.

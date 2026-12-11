@@ -1,0 +1,574 @@
+Episódio 160: Lugares Diferentes
+9 de março de 2027, terça-feira, 7h12
+Kairos Campus, Los Angeles / Córdoba, Argentina.
+vexemite (Benjamin) chegou à sala de treinamento da Academy Blue e encontrou
+SullCon (Connor) assistindo a uma partida antiga da LCK. O top laner havia anotado
+algumas situações nas quais junglers conseguiram criar vantagens sem
+necessariamente realizar ganks.
+Os dois passaram quase quarenta minutos discutindo o material. SullCon (Connor)
+percebeu que Benjamin possuía uma maneira diferente de interpretar o jogo.
+Enquanto xNox (Jacob) normalmente procurava acelerar as partidas, o novo
+companheiro demonstrava maior interesse em controlar recursos e antecipar
+movimentações adversárias.
+"Você sempre jogou assim?"
+"Na verdade, quando comecei, queria invadir a selva dos outros o tempo inteiro. O
+Sable quase enlouqueceu comigo."
+SullCon (Connor) começou a rir e contou algumas histórias sobre seus primeiros
+meses na Kairos.
+Antes de iniciarem os treinamentos, combinaram que Benjamin teria maior liberdade
+para determinar o ritmo da equipe naquela manhã.
+8h42, uma proposta de Adrian
+0bit (Nathan), Luma (Ryan) e japalenogrits (Lucas) reuniram-se com Adrian e Emily
+para apresentar a ideia de um pequeno aplicativo de análise competitiva.
+O projeto ainda estava bastante rudimentar. Nathan desenvolveria a programação,
+Ryan trabalharia na interface e Lucas ajudaria a definir quais informações seriam
+realmente úteis para os jogadores.
+Emily observou alguns dos primeiros esboços.
+"Vocês sabem que já existem ferramentas que fazem praticamente tudo isso, certo?"
+"Mas nenhuma foi feita por nós", respondeu 0bit (Nathan).
+Adrian gostou da resposta. Autorizou os três a utilizarem o Maker Lab durante o
+tempo livre, mas estabeleceu que não receberiam nenhuma obrigação comercial ou
+prazo de entrega.
+Luma (Ryan) sugeriu criar uma identidade visual própria para o aplicativo.
+japalenogrits (Lucas), entretanto, discordou de algumas escolhas apresentadas pelo
+companheiro.
+"Está bonito, mas não consigo encontrar as informações."
+"Porque ainda não terminei."
+"Você colocou seis cores diferentes."
+Adrian deixou que os dois discutissem. Aquela era, provavelmente, a primeira
+divergência entre um desenvolvedor, um designer e um usuário que Nathan
+acompanhava.
+13h18, horário de Córdoba
+A Academy Green deixou o hotel após assistir à primeira semifinal da ZOTAC. A
+Legacy havia derrotado a DENDELE por 2 a 1, encerrando a campanha surpreendente
+da equipe responsável pela primeira derrota oficial da Green.
+Durante o trajeto até o aeroporto, Tarik perguntou aos jogadores o que mais havia
+chamado sua atenção durante a viagem.
+wrongnumber (Reid) mencionou a proximidade dos torcedores com os jogadores.
+Rimfrost (Eirik) gostou de conhecer a cidade, enquanto dentalplan (Nolan) admitiu
+que havia ficado impressionado com a qualidade dos AWPers adversários.
+velcroDAWG (Milo) apresentou uma resposta diferente.
+"Quero voltar aqui quando meu espanhol estiver melhor."
+RAMENSOUP (Evan), sentado próximo à janela, permaneceu em silêncio durante
+algum tempo antes de responder.
+"Quero voltar para ganhar."
+Tarik sorriu. A primeira experiência profissional dos cinco havia terminado com uma
+vitória e duas derrotas, mas nenhum deles parecia satisfeito apenas por ter
+participado.
+10h24, Academy Blue x Blue Otter
+Hai organizou a segunda scrim externa com vexemite (Benjamin) na selva.
+No primeiro jogo, a Blue utilizou uma composição relativamente convencional, com
+Gnar, Wukong, Ahri, Varus e Nautilus. Benjamin demonstrou maior confiança em suas
+decisões, coordenando duas movimentações importantes com SullCon (Connor).
+japalenogrits (Lucas) também apresentou uma atuação consistente. Em vez de
+disputar espaço com o novo jungler nas comunicações, começou a complementar
+suas chamadas.
+A Blue venceu em 28 minutos.
+Para o segundo jogo, Hai colocou Luma (Ryan) no lugar de Lucas. A equipe utilizou
+uma composição centrada em Kog'Maw, com Ivern e Lulu oferecendo proteção.
+Diferentemente do treinamento anterior, Ryan conseguiu estabelecer uma boa
+conexão com Murmur (Tyler). Os dois controlaram a rota inferior e participaram
+diretamente das principais lutas coletivas.
+A Blue venceu em 34 minutos.
+Academy Blue 2–0 Blue Otter.
+Emily ficou satisfeita com as duas formações, mas alertou Hai sobre o perigo de
+comparar os resultados sem considerar os adversários e as composições utilizadas.
+Naquele momento, ainda não existia justificativa suficiente para uma alteração
+definitiva.
+12h46, a primeira aula de francês
+June (Cole) iniciou suas aulas particulares de francês naquela tarde. Esperava
+aprender rapidamente algumas expressões básicas, mas encontrou dificuldades
+principalmente na pronúncia.
+Ao terminar, enviou uma mensagem de áudio para fr0id, jogador da Boréal.
+Recebeu como resposta um áudio de vinte segundos, seguido de uma mensagem em
+inglês:
+"Não entendi absolutamente nada."
+June (Cole) começou a rir.
+Em outra sala, MoteConHuesillo (Emiliano) iniciou seus estudos de japonês. O
+professor explicou que o aprendizado dos sistemas de escrita exigiria bastante
+dedicação.
+Luma (Ryan) também recebeu o material introdutório de coreano, enquanto
+dentalplan (Nolan) começaria suas aulas de norueguês após retornar da Argentina.
+A organização optou por disponibilizar inicialmente duas sessões semanais de 45
+minutos para cada interessado, com horários flexíveis e possibilidade de desistência.
+14h18, Academy White x Sundown Phoenix
+xNox (Jacob) parecia mais confortável com os companheiros, embora ainda estivesse
+incomodado com a possibilidade de permanecer na White.
+No primeiro jogo, Sable utilizou uma composição com Malphite, Viego, Viktor, Jinx e
+Rakan. A equipe conseguiu estabelecer uma vantagem inicial, mas perdeu o controle
+da partida durante duas movimentações consecutivas em direção ao Barão.
+A Sundown venceu em 37 minutos.
+O segundo jogo foi consideravelmente mais difícil. d3scalzo apresentou uma
+excelente atuação de Elise, enquanto coyote conseguiu neutralizar 0bit (Nathan) no
+meio.
+xNox (Jacob) tentou recuperar a desvantagem através de iniciativas individuais, mas
+acabou expondo ainda mais os companheiros.
+A White perdeu em 24 minutos.
+Após a série, Jacob começou a reclamar sobre a falta de experiência coletiva da
+equipe.
+"Na Blue, quando eu faço uma chamada dessas, normalmente alguém me
+acompanha."
+Pebble (Isaac), que raramente entrava em discussões, respondeu imediatamente.
+"Então talvez você precise aprender a fazer chamadas para quem está jogando com
+você agora."
+O comentário deixou a sala em silêncio. xNox (Jacob) retirou os fones, levantou-se e
+saiu antes do início da análise.
+Sable decidiu conversar individualmente com ele.
+15h38, uma conversa desconfortável
+Maya Torres encontrou xNox (Jacob) sentado do lado de fora do Recreation Center. O
+jogador explicou que não estava gostando da experiência na White e que considerava
+injusto precisar demonstrar seu valor novamente depois de tudo o que havia feito
+pela Blue.
+"Você acha que está sendo tratado como um jogador inferior?", perguntou Maya.
+"É difícil não pensar assim."
+Maya perguntou como ele reagiria se a situação fosse inversa, caso vexemite
+(Benjamin) chegasse à Blue tratando os companheiros como jogadores inferiores.
+Jacob reconheceu que não gostaria daquela atitude.
+Mais tarde, retornou à sala da White e pediu desculpas aos companheiros. Pebble
+(Isaac) aceitou, mas deixou claro que esperava ser tratado com o mesmo respeito que
+os jogadores da Blue recebiam.
+Sable decidiu não antecipar o encerramento dos testes. A dificuldade de adaptação
+também fazia parte da avaliação.
+17h12, a primeira divergência no Rocket League
+Fireburner e Torment realizaram uma reunião remota para discutir os dezoito
+candidatos selecionados. Os dois treinadores concordavam sobre a maioria dos
+nomes, mas divergiam a respeito de três jogadores particularmente habilidosos.
+Fireburner acreditava que um deles possuía potencial para se tornar uma das
+principais revelações da América do Norte. Torment, entretanto, considerava
+preocupante sua tendência de abandonar responsabilidades defensivas.
+Adrian acompanhou parte da discussão.
+"Vocês não precisam concordar antes de começar os testes. É justamente por isso
+que contratamos dois treinadores."
+Emily sugeriu que cada candidato participasse de partidas com diferentes
+companheiros, evitando que o desempenho de um trio específico determinasse toda
+a avaliação.
+A lista de dezoito jogadores ficou dividida da seguinte maneira:
+Nacionalidade
+Candidato
+s
+Estados
+Unidos
+11
+Canadá 5
+México 2
+Total 18
+Todos possuem entre 15 e 18 anos. A primeira fase continuará marcada para quinta-
+feira, dia 11.
+18h26, o fechamento da oficina
+Claire recebeu a confirmação de que o antigo proprietário da oficina de bicicletas do
+Novo México havia aceitado a proposta de Mold (Cameron).
+As onze bicicletas e as ferramentas seriam transportadas para Los Angeles durante a
+próxima semana.
+Cameron ficou feliz, mas também recebeu uma fotografia do estabelecimento
+completamente vazio. A imagem provocou uma reação inesperada. Durante alguns
+minutos, permaneceu observando o lugar onde havia trabalhado antes de se tornar
+jogador profissional.
+Arthur encontrou-o no Commons.
+"Está triste por causa da oficina?"
+"Um pouco. Acho que sempre imaginei que poderia voltar lá algum dia."
+Os dois decidiram convidar o antigo proprietário para conhecer o projeto quando as
+primeiras bicicletas estivessem restauradas.
+Claire aprovou a ideia e ofereceu-se para organizar a visita futuramente.
+19h48, a decisão em Córdoba
+A grande final da ZOTAC terminou com uma vitória da Legacy sobre a MIBR por 3 a 2.
+A equipe brasileira havia perdido os dois primeiros mapas, mas conseguiu realizar
+uma recuperação impressionante. dumau foi o principal destaque da decisão,
+enquanto arT demonstrou excelente capacidade de adaptação durante a série.
+Era o primeiro título da Legacy na temporada.
+Durante o voo de retorno, os jogadores da Green acompanharam os resultados.
+Rimfrost (Eirik) ficou particularmente interessado na atuação individual dos riflers da
+equipe campeã.
+Tarik, entretanto, pediu que guardassem as análises competitivas para depois.
+Já haviam passado tempo suficiente pensando em Counter-Strike durante aquela
+viagem.
+21h36, o retorno dos cinco
+A Academy Green chegou ao campus durante a noite. velcroDAWG (Milo) foi recebido
+pelos integrantes da banda, que haviam preparado uma pequena surpresa.
+Luma (Ryan) criara uma ilustração provisória para representar o grupo. Era uma
+guitarra cercada por cinco personagens utilizando headsets.
+"Isso é a capa do nosso primeiro álbum?", perguntou velcroDAWG (Milo).
+"Vocês precisam aprender a tocar antes de gravar um álbum", respondeu Luma
+(Ryan).
+Na residência, wrongnumber (Reid) finalmente colocou seus novos discos na estante.
+dentalplan (Nolan) bateu na porta do irmão, carregando duas bebidas e perguntando
+se poderiam assistir a alguma coisa.
+RAMENSOUP (Evan) procurou Sofia para entregar uma pequena lembrança comprada
+na Argentina. Agradeceu pela ajuda com a documentação e os preparativos da
+viagem.
+Sofia perguntou se gostaria de viajar novamente.
+"Sim. Mas da próxima vez quero voltar com uma medalha."
+Enquanto os demais organizavam suas malas, Rimfrost (Eirik) foi visitar Arthur.
+Mostrou algumas fotografias de Córdoba e entregou-lhe um pequeno pacote de
+alfajores.
+Pela primeira vez em quase duas semanas, todos os jogadores da Kairos estavam
+novamente no campus.
+Fim do episódio 160.
+Relatório competitivo
+1. Academy Blue 2–0 Blue Otter
+Scrim externa, Fearless Draft.
+Jogo 1 | Vitória, 28 minutos | 18–9
+Jogador
+Campeã
+o
+K/D/A CS
+Dan
+o
+SullCon (Connor) Gnar 4/2/9
+27
+1
+29,4
+k
+vexemite
+(Benjamin)
+Wukong 4/2/12
+19
+8
+24,1
+k
+Kite (Owen) Ahri 3/1/10
+27
+9
+27,8
+k
+Murmur (Tyler) Varus 6/2/7
+30
+2
+35,6
+k
+japalenogrits
+(Lucas)
+Nautilus 1/2/15 31 7,3k
+Blue Otter
+Dcoy
+Renekto
+n
+2/4/4
+24
+6
+23,8
+k
+Niles Vi 3/4/4
+17
+9
+19,2
+k
+Retrozing Azir 1/3/6
+28
+3
+26,4
+k
+Hub Xayah 3/4/4
+29
+1
+28,1
+k
+Tubs Rell 0/3/8 28 4,8k
+MVP: vexemite (Benjamin).
+Jogo 2 | Vitória, 34 minutos | 15–10
+Jogador
+Campeã
+o
+K/D/A CS
+Dan
+o
+SullCon (Connor) Ornn 2/3/8
+29
+3
+24,7
+k
+vexemite
+(Benjamin)
+Ivern 2/1/11
+21
+8
+14,8
+k
+Kite (Owen) Taliyah 3/2/9
+31
+8
+32,6
+k
+Murmur (Tyler) Kog'Maw 7/2/6
+36
+9
+48,2
+k
+Luma (Ryan) Lulu 1/2/13 34 8,1k
+Blue Otter
+Dcoy Camille 3/3/4
+32
+1
+31,7
+k
+Niles Xin Zhao 2/3/6
+21
+3
+22,9
+k
+Retrozing Syndra 2/3/5
+32
+7
+34,8
+k
+Hub Ezreal 3/3/5
+35
+1
+38,6
+k
+Tubs Thresh 0/3/9 36 6,4k
+MVP: Murmur (Tyler).
+2. Academy White 0–2 Sundown Phoenix
+Scrim externa, Fearless Draft.
+Jogo 1 | Derrota, 37 minutos | 14–18
+Jogador
+Campeã
+o
+K/D/A CS
+Dan
+o
+Pebble (Isaac) Malphite 2/4/9
+30
+9
+23,8
+k
+xNox (Jacob) Viego 4/4/6
+23
+8
+28,1
+k
+0bit (Nathan) Viktor 3/3/8
+36
+5
+41,7
+k
+June (Cole) Jinx 5/3/5
+39
+2
+44,6
+k
+Luma (Ryan) Rakan 0/4/12 39 7,2k
+Sundown
+Phoenix
+Kiln Gwen 4/3/8
+35
+8
+39,6
+k
+d3scalzo
+Jarvan
+IV
+5/3/10
+24
+1
+29,4
+k
+coyote Hwei 4/3/9
+37
+3
+46,8
+k
+chicle Aphelios 5/3/8
+40
+7
+49,2
+k
+ABQ Nautilus 0/2/15 37 6,7k
+MVP: chicle.
+Jogo 2 | Derrota, 24 minutos | 4–20
+Jogador
+Campeã
+o
+K/D/A CS
+Dan
+o
+Pebble (Isaac) Kled 1/4/2
+20
+1
+16,2
+k
+xNox (Jacob) Nocturne 1/4/2
+16
+8
+12,7
+k
+0bit (Nathan) Akali 1/4/1
+21
+8
+18,6
+k
+June (Cole) Sivir 1/4/2
+24
+9
+22,4
+k
+Luma (Ryan) Karma 0/4/3 29 8,1k
+Sundown
+Phoenix
+Kiln Gnar 4/1/7
+23
+7
+24,6
+k
+d3scalzo Elise 5/1/11
+18
+9
+26,7
+k
+coyote Taliyah 5/1/9
+25
+4
+31,8
+k
+chicle Draven 5/1/8
+27
+8
+34,1
+k
+ABQ Leona 1/0/16 26 5,9k
+MVP: d3scalzo.
+O LoL Main e o CS Main realizaram treinamentos individuais e análises competitivas.
+Todas as scrims realizadas neste dia foram externas.
+3. Testes entre as academias: segundo dia
+DESEMPENHO ACUMULADO NOS TESTES · 08–09/03
+vexemite (Benjamin)
+Blue
+3V – 2D
+K/D/A: 14/13/48
+KDA: 4,54
+xNox (Jacob)
+White
+2V – 2D
+K/D/A: 13/11/23
+KDA: 3,55
+japalenogrits (Lucas)
+Blue
+2V – 1D
+K/D/A: 2/7/43
+KDA: 6,43
+Luma (Ryan)
+Blue
+1V – 1D
+K/D/A: 1/6/20
+KDA: 3,50
+Jogador Avaliação de Emily
+vexemite
+(Benjamin)
+Evolução coletiva e boa adaptação ao ritmo da Blue
+xNox (Jacob)
+Qualidade mecânica, mas dificuldades comportamentais na
+adaptação
+japalenogrits
+(Lucas)
+Consistência e evolução na comunicação
+Luma (Ryan) Potencial competitivo, ainda com poucos jogos pela Blue
+Nenhuma troca definitiva aprovada. A diferença de nível entre os adversários também
+será considerada na avaliação final.
+4. ZOTAC Cup Masters Córdoba 2027
+Semifinais
+Confronto
+Resultad
+o
+Mapas
+Legacy x DENDELE2–1
+Inferno 13–7, Train 8–13, Cache
+13–5
+MIBR x Luminosity 2–0 Dust II 13–4, Nuke 13–10
+Grande final
+09/03/2027 · MD5
+Legacy
+Campeã
+3 : 2
+MIBR
+Vice-campeã
+4
+Nuke
+13
+10
+Inferno
+13
+13
+Cache
+6
+16
+Overpass (OT)
+14
+13
+Dust II
+8
+MVP DO CAMPEONATO
+dumau
+Legacy · Rifler
+PREMIAÇÃO DA CAMPEÃ
+US$ 20.000
+Classificação final e premiação
+Colocaçã
+o
+Equipes
+Prêmio por
+equipe
+1º Legacy US$ 20.000
+2º MIBR US$ 7.500
+3º–4º DENDELE, Luminosity US$ 3.750
+5º–8º Fluxo, Metizport, BESTIA, Chinggis Warriors US$ 2.000
+9º–16º
+Academy Green, Imperial, OG, EYEBALLERS, SINNERS,
+Marsborne, FlyQuest, JiJieHao
+US$ 875
+Premiações acumuladas da Kairos em 2027
+Equipe Campeonato Premiação
+CS Main
+CCT North America
+#1
+US$ 4.000
+CS Main Elisa Masters Boston US$ 7.500
+Academy
+Green
+ZOTAC Córdoba US$ 875
+Total da organização
+US$
+12.375
+5. Situação da organização
+Jogadores no campus
+26/26
+Incluindo Mold em recuperação
+Rocket League
+18
+Candidatos selecionados
+Testes Blue e White
+2/7
+Dias realizados
+Aniversariantes de março
+2
+Confirmados entre os jogadores
+Próximos compromissos
+Data Evento
+10/0
+3
+Kairos CS Main x NRG, ESL Challenger
+10/0
+3
+Início da FISSURE London
+11/03Primeiras avaliações de Rocket League
+13/0
+3
+Kairos CS Main x GamerLegion, ESL
+Challenger
+14/0
+3
+Encerramento dos testes entre academias
+15/0
+3
+Chegada de Torment
+18/0
+3
+Aniversários de Atlas e 0bit
+20/0
+3
+Final da ESL Challenger
+22/0
+3
+Celebração mensal dos aniversariantes
+(provisória)
+03/0
+4
+Estreia da White no NAOC

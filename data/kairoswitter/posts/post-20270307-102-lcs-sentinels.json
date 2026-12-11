@@ -1,0 +1,28 @@
+{
+  "id": "post-20270307-102",
+  "slug": "lcs-sentinels",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-lol-main",
+  "text": "Kairos 2-1 Sentinels. Week 3 ends 4-2.",
+  "postedAt": "2027-03-07T15:50",
+  "timeZone": "PT",
+  "storyDate": "2027-03-07",
+  "episodeIds": [
+    "episode-158"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [
+    "lcs-2027"
+  ],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

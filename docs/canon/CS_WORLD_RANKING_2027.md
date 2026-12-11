@@ -14,7 +14,11 @@
 
 ## Current snapshot
 
-Ranking of 2027-02-28 (Episode 151), authored on the author's request from BLAST Toronto, the PGL Chicago group stage and Elisa Masters Boston through the quarter-finals. Premier results weigh more than Tier 2; upsets add weight. Kairos Gaming is 29th and Academy Green 51st. No episode narrates these positions.
+Ranking of 2027-03-14 (Episode 165), authored on the author's request from PGL Chicago, FISSURE London through the quarter-finals, Elisa Masters Boston, ZOTAC Córdoba and the ESL Challenger League S51 group stage. Premier results weigh more than Tier 2; upsets add weight. Top ten: 1 Spirit, 2 Natus Vincere, 3 Team Vitality, 4 Falcons, 5 MOUZ, 6 FURIA, 7 The MongolZ, 8 BetBoom, 9 PARIVISION, 10 MIBR. Kairos Gaming is 28th and Academy Green 51st. No episode narrates these positions.
+
+## Ranking of 2027-02-28
+
+Authored from BLAST Toronto, the PGL Chicago group stage and Elisa Masters Boston through the quarter-finals: Kairos Gaming 29th, Academy Green 51st.
 
 ## Previous snapshot
 

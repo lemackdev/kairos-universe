@@ -1,0 +1,27 @@
+{
+  "id": "post-20270314-113",
+  "slug": "pool-table",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "connor-mako-sullivan",
+  "text": "academy vs academy pool tournament as soon as the table arrives. bring tissues.",
+  "postedAt": "2027-03-14T22:00",
+  "timeZone": "PT",
+  "storyDate": "2027-03-14",
+  "episodeIds": [
+    "episode-165"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

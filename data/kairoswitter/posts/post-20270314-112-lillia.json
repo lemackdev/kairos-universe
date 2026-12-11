@@ -1,0 +1,26 @@
+{
+  "id": "post-20270314-112",
+  "slug": "lillia",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "benjamin-vex-carter",
+  "text": "first series as an Academy Blue player. 2-1 vs NRG. ok. I can sleep now.",
+  "postedAt": "2027-03-14T11:10",
+  "timeZone": "PT",
+  "storyDate": "2027-03-14",
+  "episodeIds": [
+    "episode-165"
+  ],
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-academy-blue"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

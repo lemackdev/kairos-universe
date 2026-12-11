@@ -1,10 +1,10 @@
 // Deterministic regular-season schedule for double round-robin leagues.
-// Each match week holds two rounds, so every team plays twice. Matches are best-of-three, Friday to Sunday.
+// Each match week holds two rounds, so every team plays twice. Matches are best-of-three, Friday to Sunday unless a midweek round is set.
 // No results exist yet, so every series is unplayed and every record is 0-0.
 
 export interface ScheduleTeam { key: string; name: string }
 export interface ScheduledMatch { home: ScheduleTeam; away: ScheduleTeam }
-export interface ScheduleDay { date: string; weekday: "Fri" | "Sat" | "Sun"; matches: ScheduledMatch[] }
+export interface ScheduleDay { date: string; weekday: "Tue" | "Wed" | "Thu" | "Fri" | "Sat" | "Sun"; matches: ScheduledMatch[] }
 export interface ScheduleWeek { number: number; start: string; end: string; days: ScheduleDay[] }
 export interface DateRange { start: string; end: string }
 
@@ -58,6 +58,11 @@ function assignDays(matches: ScheduledMatch[], capacity: number[]): ScheduledMat
   return days;
 }
 
+// Weekends with no league play in any region: Episodes 163-165 (12-14 March 2027) have no official match.
+const LEAGUE_BREAKS: DateRange[] = [{ start: "2027-03-12", end: "2027-03-14" }];
+// Tuesdays that open a Tuesday-Thursday match week: week 4 is played before First Stand.
+const MIDWEEK_STARTS = ["2027-03-16"];
+
 // Friday-Sunday weekends in [start, end]; weekends overlapping a blackout range are dropped.
 function openWeekends(start: string, end: string, blackouts: DateRange[]): number[] {
   const first = parse(start);
@@ -75,16 +80,17 @@ function openWeekends(start: string, end: string, blackouts: DateRange[]): numbe
 export function buildLeagueSchedule(teams: ScheduleTeam[], startDate: string, endDate: string, blackouts: DateRange[] = []): ScheduleWeek[] {
   const rounds = doubleRoundRobinRounds(teams);
   const matchWeeks = Array.from({ length: rounds.length / 2 }, (_, index) => [...rounds[index * 2]!, ...rounds[index * 2 + 1]!]);
-  const weekends = openWeekends(startDate, endDate, blackouts);
-  if (weekends.length < matchWeeks.length) throw new Error("League window has too few open weekends");
-  // Match weeks run on consecutive open weekends: Episodes 142-151 play weeks 1 and 2 back to back.
+  const midweeks = MIDWEEK_STARTS.map(parse).filter((tuesday) => tuesday >= parse(startDate) && tuesday + 2 * DAY_MS <= parse(endDate));
+  const slots = [...openWeekends(startDate, endDate, [...blackouts, ...LEAGUE_BREAKS]), ...midweeks].sort((a, b) => a - b);
+  if (slots.length < matchWeeks.length) throw new Error("League window has too few open match weeks");
+  // Match weeks run on consecutive open slots: Episodes 142-151 play weeks 1 and 2 back to back.
   return matchWeeks.map((matches, index) => {
-    const friday = weekends[index]!;
+    const first = slots[index]!;
     const perDay = Math.ceil(matches.length / 3);
     const assigned = assignDays(matches, [perDay, perDay, matches.length - perDay * 2]);
-    const weekdays = ["Fri", "Sat", "Sun"] as const;
-    const days = weekdays.map((weekday, dayIndex) => ({ date: iso(friday + dayIndex * DAY_MS), weekday, matches: assigned[dayIndex]! }))
+    const weekdays = midweeks.includes(first) ? ["Tue", "Wed", "Thu"] as const : ["Fri", "Sat", "Sun"] as const;
+    const days = weekdays.map((weekday, dayIndex) => ({ date: iso(first + dayIndex * DAY_MS), weekday, matches: assigned[dayIndex]! }))
       .filter((day) => day.matches.length);
-    return { number: index + 1, start: iso(friday), end: iso(friday + 2 * DAY_MS), days };
+    return { number: index + 1, start: iso(first), end: iso(first + 2 * DAY_MS), days };
   });
 }

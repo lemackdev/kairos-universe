@@ -1,0 +1,23 @@
+{
+  "id": "jacob-xnox-price-kairos-lol-academy-white",
+  "slug": "jacob-xnox-price-kairos-lol-academy-white",
+  "continuityId": "kairos-universe",
+  "playerId": "jacob-xnox-price",
+  "organizationId": "kairos-esports",
+  "teamId": "kairos-lol-academy-white",
+  "gameId": "game-league-of-legends",
+  "roleId": "role-jungle",
+  "rosterStatus": "active",
+  "isCaptain": false,
+  "isStarter": true,
+  "joinedDate": "2027-03-14",
+  "leftDate": null,
+  "datePrecision": "exact",
+  "announcementDate": "2027-03-14",
+  "effectiveDate": "2027-03-14",
+  "endReason": null,
+  "sourceIds": [
+    "source-episodes-152-165"
+  ],
+  "canonStatus": "confirmed"
+}

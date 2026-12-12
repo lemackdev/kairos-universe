@@ -108,6 +108,76 @@
       "file": "crossroads.png",
       "surface": "dark",
       "credit": "Original Kairos Universe competition identity generated for Crossroads Cup and Crossroads Challengers."
+    },
+    {
+      "slug": "first-stand",
+      "file": "first-stand.png",
+      "credit": "First Stand mark, matching the image supplied by the author."
+    },
+    {
+      "slug": "americas-lan",
+      "file": "americas-lan.png",
+      "surface": "light",
+      "credit": "Logo file already in the Kairos Universe repository; listed at the author's request."
+    },
+    {
+      "slug": "demacia-cup-global",
+      "file": "demacia-cup-global.png",
+      "credit": "Logo file already in the Kairos Universe repository; listed at the author's request."
+    },
+    {
+      "slug": "elisa-masters",
+      "file": "elisa-masters.svg",
+      "credit": "Logo file already in the Kairos Universe repository; listed at the author's request."
+    },
+    {
+      "slug": "epicenter",
+      "file": "epicenter.png",
+      "credit": "Logo file already in the Kairos Universe repository; listed at the author's request."
+    },
+    {
+      "slug": "fissure",
+      "file": "fissure.png",
+      "surface": "light",
+      "credit": "Logo file already in the Kairos Universe repository; listed at the author's request."
+    },
+    {
+      "slug": "mid-season-invitational",
+      "file": "mid-season-invitational.png",
+      "credit": "Logo file already in the Kairos Universe repository; listed at the author's request."
+    },
+    {
+      "slug": "rift-masters",
+      "file": "rift-masters.png",
+      "surface": "light",
+      "credit": "Logo file already in the Kairos Universe repository; listed at the author's request."
+    },
+    {
+      "slug": "starladder",
+      "file": "starladder.png",
+      "surface": "light",
+      "credit": "Logo file already in the Kairos Universe repository; listed at the author's request."
+    },
+    {
+      "slug": "world-championship",
+      "file": "world-championship.png",
+      "credit": "Logo file already in the Kairos Universe repository; listed at the author's request."
+    },
+    {
+      "slug": "wsci",
+      "file": "wsci.png",
+      "surface": "light",
+      "credit": "Logo file already in the Kairos Universe repository; listed at the author's request."
+    },
+    {
+      "slug": "xse-pro",
+      "file": "xse-pro.png",
+      "credit": "Logo file already in the Kairos Universe repository; listed at the author's request."
+    },
+    {
+      "slug": "zotac-cup-masters",
+      "file": "zotac-cup-masters.png",
+      "credit": "Logo file already in the Kairos Universe repository; listed at the author's request."
     }
   ]
 }

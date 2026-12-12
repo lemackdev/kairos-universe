@@ -1,14 +1,14 @@
-.rounds { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 8px; }
-.round { flex: 1 0 150px; display: flex; flex-direction: column; gap: 8px; }
-.round h4 { margin: 0; font-size: 13px; color: var(--article-muted); }
-.bucket { border: 1px solid var(--article-line); background: var(--article-panel); padding: 6px 8px; }
-.bucket strong { font-size: 13px; }
-.bucket ul { list-style: none; margin: 4px 0 0; padding: 0; }
-.bucket li { display: flex; justify-content: space-between; align-items: center; padding: 3px 0; font-size: 12px; border-top: 1px solid var(--article-line); }
-.bucket em { font-style: normal; font-size: 10px; color: var(--article-muted); }
-.outcomes { margin: 10px 0 0; display: grid; gap: 6px; }
-.outcomes div { display: flex; flex-wrap: wrap; gap: 8px; padding: 6px 10px; border-left: 3px solid; background: var(--article-panel); font-size: 13px; }
-.outcomes dt { font-weight: 700; }
-.outcomes dd { margin: 0; }
-.outcomes .advanced { border-color: #2fbf71; }
-.outcomes .eliminated { border-color: #e5534b; }
+.scroll { overflow-x: auto; padding-bottom: 6px; }
+.canvas { display: block; width: 100%; height: auto; }
+.board { fill: #2e3542; }
+.row { fill: #3b4353; }
+.slot { fill: #272d38; stroke: #4a5366; stroke-width: 1; }
+.unknown { fill: #8b95a7; font-size: 12px; font-weight: 700; text-anchor: middle; }
+.versus { fill: #aab3c2; font-size: 10px; text-anchor: middle; }
+.record { fill: #9aa4b5; font-size: 11px; font-weight: 700; }
+.advance { fill: #0f7a1c; }
+.eliminate { fill: #6d0808; }
+.exitRecord { fill: #fff; font-size: 11px; font-weight: 700; text-anchor: middle; }
+.won, .lost { fill: none; stroke-width: 1.8; }
+.won { stroke: #2f9e3c; }
+.lost { stroke: #a32b2b; }

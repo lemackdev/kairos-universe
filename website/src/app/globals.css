@@ -1814,3 +1814,22 @@ body:has(.wikiGrid) { background: var(--paper-muted); }
   .topNavLinks.isOpen .navMore { display: contents; }
   .topNavLinks.isOpen .navMoreList { display: contents; }
 }
+
+/* Phones: staff portraits in the infobox fill the width in a portrait crop (beats the infobox logo-size rule). */
+@media (max-width: 820px) {
+  .staffPortrait:not(.staffPortraitCompact) {
+    max-width: 420px;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    margin-inline: auto;
+  }
+
+  .staffPortrait:not(.staffPortraitCompact) img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    object-position: center 20%;
+  }
+}

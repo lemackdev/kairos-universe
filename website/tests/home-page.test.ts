@@ -16,6 +16,6 @@ describe("wiki front page", () => {
     const html = renderToStaticMarkup(createElement(WikiHomePage));
     const linked = new Set([...html.matchAll(/href="\/wiki\/competitions\/([a-z0-9-]+)"/g)].map((match) => match[1]!));
     expect([...linked].sort()).toEqual([
-      "esl-challenger-league-season-51", "lcs-2027", "lcs-tier-2-2027", "naoc-2027-split-1", "naoc-2027-split-2"]);
+      "dreamhack-open-1-2027", "esl-challenger-league-season-51", "fragadelphia-chicago-2027", "lcs-2027", "lcs-tier-2-2027", "naoc-2027-split-1", "naoc-2027-split-2"]);
   });
 });

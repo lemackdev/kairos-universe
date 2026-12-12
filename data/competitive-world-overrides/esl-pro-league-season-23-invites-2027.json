@@ -88,6 +88,68 @@
           "external-cs-team-mibr",
           "external-cs-team-aurora",
           "external-cs-team-imperial"
+        ],
+        "matches": [
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-spirit",
+            "teamBId": "external-cs-team-imperial",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-19",
+            "maps": []
+          },
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-mibr",
+            "teamBId": "external-cs-team-aurora",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-19",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-spirit",
+            "teamBId": "external-cs-team-aurora",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-23",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-imperial",
+            "teamBId": "external-cs-team-mibr",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-23",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-spirit",
+            "teamBId": "external-cs-team-mibr",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-aurora",
+            "teamBId": "external-cs-team-imperial",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          }
         ]
       },
       {
@@ -97,6 +159,68 @@
           "external-cs-team-betboom",
           "external-cs-team-astralis",
           "external-cs-team-sinners"
+        ],
+        "matches": [
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-natus-vincere",
+            "teamBId": "external-cs-team-sinners",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-19",
+            "maps": []
+          },
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-betboom",
+            "teamBId": "external-cs-team-astralis",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-19",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-natus-vincere",
+            "teamBId": "external-cs-team-astralis",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-23",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-sinners",
+            "teamBId": "external-cs-team-betboom",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-23",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-natus-vincere",
+            "teamBId": "external-cs-team-betboom",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-astralis",
+            "teamBId": "external-cs-team-sinners",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          }
         ]
       },
       {
@@ -106,6 +230,68 @@
           "external-cs-team-the-mongolz",
           "external-cs-team-legacy",
           "external-cs-team-luminosity"
+        ],
+        "matches": [
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-team-vitality",
+            "teamBId": "external-cs-team-luminosity",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-19",
+            "maps": []
+          },
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-the-mongolz",
+            "teamBId": "external-cs-team-legacy",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-19",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-team-vitality",
+            "teamBId": "external-cs-team-legacy",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-23",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-luminosity",
+            "teamBId": "external-cs-team-the-mongolz",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-23",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-team-vitality",
+            "teamBId": "external-cs-team-the-mongolz",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-legacy",
+            "teamBId": "external-cs-team-luminosity",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          }
         ]
       },
       {
@@ -115,12 +301,75 @@
           "external-cs-team-furia",
           "external-cs-team-pain-gaming",
           "external-cs-team-g2-esports"
+        ],
+        "matches": [
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-mouz",
+            "teamBId": "external-cs-team-g2-esports",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-19",
+            "maps": []
+          },
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-furia",
+            "teamBId": "external-cs-team-pain-gaming",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-19",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-mouz",
+            "teamBId": "external-cs-team-pain-gaming",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-23",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-g2-esports",
+            "teamBId": "external-cs-team-furia",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-23",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-mouz",
+            "teamBId": "external-cs-team-furia",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-pain-gaming",
+            "teamBId": "external-cs-team-g2-esports",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          }
         ]
       }
     ]
   },
   "notEstablished": [
-    "Invite date, match schedule and results are not established."
+    "Results are not established.",
+    "Times of play are not established."
   ],
   "playoffs": {
     "name": "Playoffs",
@@ -136,28 +385,32 @@
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-03-30"
           },
           {
             "teamAId": null,
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-03-30"
           },
           {
             "teamAId": null,
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-03-31"
           },
           {
             "teamAId": null,
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-03-31"
           }
         ]
       },
@@ -170,14 +423,16 @@
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-04-02"
           },
           {
             "teamAId": null,
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-04-02"
           }
         ]
       },
@@ -190,7 +445,8 @@
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-04-04"
           }
         ]
       }

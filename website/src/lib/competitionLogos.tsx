@@ -4,6 +4,7 @@ const logosBySlug = new Map(logos.logos.map((logo) => [logo.slug, logo]));
 
 const prefixes: Array<[string, string]> = [
   ["naoc-2027-", "naoc-2027"],
+  ["americas-lan-", "americas-lan"], ["demacia-cup-global-", "demacia-cup-global"], ["rift-masters-", "rift-masters"], ["wsci-", "wsci"], ["xse-pro-", "xse-pro"],
   ["lck-challengers-", "lck"], ["lck-", "lck"], ["lcp-challengers-", "lcp"], ["lcp-", "lcp"],
   ["lcs-", "lcs"], ["nacl-", "lcs"], ["lec-", "lec"], ["emea-masters-", "lec"],
   ["lpl-", "lpl"], ["ldl-", "lpl"], ["cblol-", "cblol"], ["circuito-desafiante-", "cblol"],

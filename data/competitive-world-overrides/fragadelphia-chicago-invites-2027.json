@@ -88,6 +88,68 @@
           "external-cs-team-gamerlegion",
           "kairos-cs-main",
           "external-cs-team-marsborne"
+        ],
+        "matches": [
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-falcons",
+            "teamBId": "external-cs-team-marsborne",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-gamerlegion",
+            "teamBId": "kairos-cs-main",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-falcons",
+            "teamBId": "kairos-cs-main",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-marsborne",
+            "teamBId": "external-cs-team-gamerlegion",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-falcons",
+            "teamBId": "external-cs-team-gamerlegion",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-28",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "kairos-cs-main",
+            "teamBId": "external-cs-team-marsborne",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-28",
+            "maps": []
+          }
         ]
       },
       {
@@ -97,6 +159,68 @@
           "external-cs-team-big",
           "external-cs-team-m80",
           "external-cs-team-wildcard"
+        ],
+        "matches": [
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-parivision",
+            "teamBId": "external-cs-team-wildcard",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-big",
+            "teamBId": "external-cs-team-m80",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-parivision",
+            "teamBId": "external-cs-team-m80",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-wildcard",
+            "teamBId": "external-cs-team-big",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-parivision",
+            "teamBId": "external-cs-team-big",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-28",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-m80",
+            "teamBId": "external-cs-team-wildcard",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-28",
+            "maps": []
+          }
         ]
       },
       {
@@ -106,6 +230,68 @@
           "external-cs-team-ninjas-in-pyjamas",
           "external-cs-team-nrg",
           "external-cs-team-bestia"
+        ],
+        "matches": [
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-heroic",
+            "teamBId": "external-cs-team-bestia",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-ninjas-in-pyjamas",
+            "teamBId": "external-cs-team-nrg",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-heroic",
+            "teamBId": "external-cs-team-nrg",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-bestia",
+            "teamBId": "external-cs-team-ninjas-in-pyjamas",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-heroic",
+            "teamBId": "external-cs-team-ninjas-in-pyjamas",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-28",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-nrg",
+            "teamBId": "external-cs-team-bestia",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-28",
+            "maps": []
+          }
         ]
       },
       {
@@ -115,12 +301,75 @@
           "external-cs-team-team-liquid",
           "external-cs-team-envy",
           "external-cs-team-100-thieves"
+        ],
+        "matches": [
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-faze",
+            "teamBId": "external-cs-team-100-thieves",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-team-liquid",
+            "teamBId": "external-cs-team-envy",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-faze",
+            "teamBId": "external-cs-team-envy",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-100-thieves",
+            "teamBId": "external-cs-team-team-liquid",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-27",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-faze",
+            "teamBId": "external-cs-team-team-liquid",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-28",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-envy",
+            "teamBId": "external-cs-team-100-thieves",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-28",
+            "maps": []
+          }
         ]
       }
     ]
   },
   "notEstablished": [
-    "Invite date, match schedule and results are not established."
+    "Results are not established.",
+    "Times of play are not established."
   ],
   "playoffs": {
     "name": "Playoffs",
@@ -136,28 +385,32 @@
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-03-29"
           },
           {
             "teamAId": null,
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-03-29"
           },
           {
             "teamAId": null,
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-03-29"
           },
           {
             "teamAId": null,
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-03-29"
           }
         ]
       },
@@ -170,14 +423,16 @@
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-03-29"
           },
           {
             "teamAId": null,
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-03-29"
           }
         ]
       },
@@ -190,7 +445,8 @@
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-03-30"
           }
         ]
       }

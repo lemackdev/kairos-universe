@@ -56,6 +56,68 @@
           "external-cs-team-chinggis-warriors",
           "external-cs-team-flyquest",
           "kairos-cs-academy"
+        ],
+        "matches": [
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-dendele",
+            "teamBId": "kairos-cs-academy",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-16",
+            "maps": []
+          },
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-chinggis-warriors",
+            "teamBId": "external-cs-team-flyquest",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-16",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-dendele",
+            "teamBId": "external-cs-team-flyquest",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-16",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "kairos-cs-academy",
+            "teamBId": "external-cs-team-chinggis-warriors",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-16",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-dendele",
+            "teamBId": "external-cs-team-chinggis-warriors",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-17",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-flyquest",
+            "teamBId": "kairos-cs-academy",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-17",
+            "maps": []
+          }
         ]
       },
       {
@@ -65,12 +127,75 @@
           "external-cs-team-metizport",
           "external-cs-team-eyeballers",
           "external-cs-team-og"
+        ],
+        "matches": [
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-fluxo",
+            "teamBId": "external-cs-team-og",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-16",
+            "maps": []
+          },
+          {
+            "round": 1,
+            "teamAId": "external-cs-team-metizport",
+            "teamBId": "external-cs-team-eyeballers",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-16",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-fluxo",
+            "teamBId": "external-cs-team-eyeballers",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-16",
+            "maps": []
+          },
+          {
+            "round": 2,
+            "teamAId": "external-cs-team-og",
+            "teamBId": "external-cs-team-metizport",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-16",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-fluxo",
+            "teamBId": "external-cs-team-metizport",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-17",
+            "maps": []
+          },
+          {
+            "round": 3,
+            "teamAId": "external-cs-team-eyeballers",
+            "teamBId": "external-cs-team-og",
+            "format": "Bo3",
+            "mapsA": null,
+            "mapsB": null,
+            "date": "2027-03-17",
+            "maps": []
+          }
         ]
       }
     ]
   },
   "notEstablished": [
-    "Invite date, match schedule and results are not established."
+    "Results are not established.",
+    "Times of play are not established."
   ],
   "playoffs": {
     "name": "Playoffs",
@@ -86,14 +211,16 @@
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-03-17"
           },
           {
             "teamAId": null,
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-03-17"
           }
         ]
       },
@@ -106,7 +233,8 @@
             "teamBId": null,
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-03-18"
           }
         ]
       }

@@ -7,11 +7,18 @@
   "status": "planned",
   "seasonIds": [],
   "sourceIds": [
-    "source-canon-directive-2027-competitive-calendar"
+    "source-canon-directive-2027-competitive-calendar",
+    "source-canon-directive-2027-swiss-format"
   ],
   "canonStatus": "confirmed",
   "overview": "A 2027 Counter-Strike Major event. No participants, qualification, or results have been confirmed yet.",
-  "format": [],
+  "format": [
+    "24 teams participate",
+    "Stage 1: 16 teams play a Swiss stage; three wins advance, three losses eliminate; eight teams advance",
+    "Stage 2: the eight Stage 1 qualifiers join eight waiting teams in a second Swiss stage; eight teams advance",
+    "Playoffs: single elimination (quarter-finals, semi-finals, grand final)",
+    "All matches are best of three, except the grand final, which is a best of five"
+  ],
   "organizer": null,
   "location": "Berlin, Germany",
   "startDate": "2027-10-08",
@@ -25,7 +32,7 @@
   "seriesId": "series-counter-strike-major",
   "tier": "major",
   "region": "europe",
-  "teamsCount": "TBD",
+  "teamsCount": 24,
   "eventType": "lan",
   "inviteDate": null,
   "rankingDate": null,

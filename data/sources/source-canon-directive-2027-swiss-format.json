@@ -1,0 +1,15 @@
+{
+  "id": "source-canon-directive-2027-swiss-format",
+  "slug": "source-canon-directive-2027-swiss-format",
+  "continuityId": "kairos-universe",
+  "sourceType": "canon-document",
+  "title": "Author directive: 2027 Swiss format",
+  "path": "docs/canon/SWISS_FORMAT_2027.md",
+  "locator": "Author-confirmed canon directive, Swiss format for selected 2027 events",
+  "publicLabel": "Kairos Universe canon directive: 2027 Swiss format",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "notes": [
+    "Direct author-confirmed canon directive, not sourced from episode prose."
+  ]
+}

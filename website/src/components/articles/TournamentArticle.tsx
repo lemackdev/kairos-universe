@@ -12,6 +12,8 @@ import { formatWindow, OPEN_CIRCUIT_SERIES, stageSummary } from "@/lib/openCircu
 import { PrizeCards, type PrizeTeam } from "./PrizeCards";
 import { PlayoffBracket, type BracketRound } from "./PlayoffBracket";
 import { GroupMatches, GroupStage, type GroupStageMatch, type GroupStageTeam } from "./GroupStage";
+import { SwissStage } from "./SwissStage";
+import type { SwissPattern } from "@/lib/tournamentPattern";
 
 const sections = [
   { id: "overview", title: "Overview" },
@@ -29,7 +31,20 @@ const tierLabels: Record<string, string> = {
   "postseason-international": "Postseason International",
 };
 
-export function TournamentArticle({ prizeTeams, tournament, regionalField2027, participantRosters, fieldCaption = "Participants (2027)", logo, leagueResults, groupStage, playoffs }: { prizeTeams?: Array<PrizeTeam | null>; playoffs?: { title: string; rounds: BracketRound[] }; groupStage?: { format: string; advancing: number; groups: Array<{ name: string; teams: GroupStageTeam[]; matches: GroupStageMatch[] }> }; leagueResults?: { teams: LeagueResultTeam[]; weeks: ScheduleWeek[]; undatedRounds?: ScheduledMatch[][]; roundLabels?: string[]; results?: LeagueSeriesScore[]; resultsNote?: LeagueResultsNote }; tournament: CompetitionView; regionalField2027?: CompetitionParticipant[]; participantRosters?: Record<string, CompetitionRosterPlayer[]>; fieldCaption?: string; logo?: ReactNode }) {
+// A format line indented by two spaces is a sub-item of the line above it.
+function FormatList({ rules }: { rules: string[] }) {
+  const items: Array<{ text: string; children: string[] }> = [];
+  for (const rule of rules) {
+    const parent = items.at(-1);
+    if (rule.startsWith("  ") && parent) parent.children.push(rule.trim());
+    else items.push({ text: rule, children: [] });
+  }
+  return <ul>{items.map((item) => <li key={item.text}>{item.text}
+    {item.children.length > 0 && <ul>{item.children.map((child) => <li key={child}>{child}</li>)}</ul>}
+  </li>)}</ul>;
+}
+
+export function TournamentArticle({ prizeTeams, tournament, regionalField2027, participantRosters, fieldCaption = "Participants (2027)", logo, leagueResults, groupStage, swissStages, playoffs }: { swissStages?: Array<SwissPattern & { title: string }>; prizeTeams?: Array<PrizeTeam | null>; playoffs?: { title: string; rounds: BracketRound[] }; groupStage?: { format: string; advancing: number; groups: Array<{ name: string; teams: GroupStageTeam[]; matches: GroupStageMatch[] }> }; leagueResults?: { teams: LeagueResultTeam[]; weeks: ScheduleWeek[]; undatedRounds?: ScheduledMatch[][]; roundLabels?: string[]; results?: LeagueSeriesScore[]; resultsNote?: LeagueResultsNote }; tournament: CompetitionView; regionalField2027?: CompetitionParticipant[]; participantRosters?: Record<string, CompetitionRosterPlayer[]>; fieldCaption?: string; logo?: ReactNode }) {
   const tierLabel = tournament.tier ? tierLabels[tournament.tier] ?? tournament.tier : null;
   const openCircuit = tournament.seriesId === OPEN_CIRCUIT_SERIES;
   const information = [
@@ -53,7 +68,7 @@ export function TournamentArticle({ prizeTeams, tournament, regionalField2027, p
       {tournament.kairosParticipating && <p><strong>KAIROS PARTICIPATING</strong></p>}
       <p>{tournament.overview ?? "The tournament overview is not yet recorded."}</p>
       <h3>Format</h3>
-      {tournament.format.length ? <ul>{tournament.format.map((rule) => <li key={rule}>{rule}</li>)}</ul> : <p>Format TBD.</p>}
+      {tournament.format.length ? <FormatList rules={tournament.format} /> : <p>Format TBD.</p>}
     </ArticleSection>
     <ArticleSection {...sections[1]!}>
       <p>Total prize pool: <strong>{tournament.prizePool ?? "TBD"}</strong></p>
@@ -68,13 +83,14 @@ export function TournamentArticle({ prizeTeams, tournament, regionalField2027, p
           key: team.id, name: team.name, href: `/wiki/teams/${team.slug}`, roster: participantRosters?.[team.id] ?? [],
         }))} />
       {groupStage && <><h3>Group stage</h3><GroupStage groups={groupStage.groups} format={groupStage.format} advancing={groupStage.advancing} /></>}
+      {swissStages?.map(({ title, ...stage }) => <div key={title}><h3>{title}</h3><SwissStage {...stage} /></div>)}
     </ArticleSection>
     <ArticleSection {...sections[3]!}>
       {groupStage && <GroupMatches title="Group stage matches" groups={groupStage.groups} />}
       {playoffs && <PlayoffBracket title={playoffs.title} rounds={playoffs.rounds} />}
       {leagueResults && <LeagueResults teams={leagueResults.teams} weeks={leagueResults.weeks} undatedRounds={leagueResults.undatedRounds} roundLabels={leagueResults.roundLabels} results={leagueResults.results} resultsNote={leagueResults.resultsNote} />}
       {openCircuit && <p>Not started: one round each weekend, {formatWindow(stageSummary(tournament).regular)}; the matchup order is not confirmed. The top six advance to an offline LAN in {stageSummary(tournament).playoffCity}, {formatWindow(stageSummary(tournament).playoffs)}; bracket, seeding, elimination format and venue are TBD.</p>}
-      {(tournament.results.length > 0 || !(groupStage || playoffs || leagueResults)) && <WikiTable caption="Tournament results" columns={["Place", "Team", "Date"]} empty="No confirmed results recorded."
+      {(tournament.results.length > 0 || !(groupStage || swissStages || playoffs || leagueResults)) && <WikiTable caption="Tournament results" columns={["Place", "Team", "Date"]} empty="No confirmed results recorded."
         rows={tournament.results.map((result) => ({ key: result.id, cells: [result.place,
           <ArticleLink key="team" href={result.teamSlug ? `/wiki/teams/${result.teamSlug}` : null}>{result.teamName}</ArticleLink>, formatDate(result.date)] }))} />}
     </ArticleSection>

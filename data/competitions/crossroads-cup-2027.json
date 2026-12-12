@@ -8,14 +8,17 @@
   "seasonIds": [],
   "sourceIds": [
     "source-episodes-076-090",
-    "source-canon-directive-2027-competitive-calendar"
+    "source-canon-directive-2027-competitive-calendar",
+    "source-canon-directive-2027-swiss-format"
   ],
   "canonStatus": "confirmed",
   "overview": "Crossroads Cup 2027 is a Tier 1 international League of Legends competition. Organized by Riot Games, it takes place in Toronto, Ontario, Canada, from May 22 to June 6, 2027, with a total prize pool of USD 1,000,000. Sixteen teams qualify through regional allocation: three each from the LCK, LPL, LEC and LCS, and two each from the LCP and CBLOL. Kairos has no automatic invitation and has not qualified.",
   "format": [
     "LCK 3; LPL 3; LEC 3; LCS 3; LCP 2; CBLOL 2.",
-    "Swiss stage; eight advance to knockout.",
-    "Early Swiss rounds should avoid same-region matchups."
+    "Early Swiss rounds should avoid same-region matchups.",
+    "Swiss stage: three wins advance, three losses eliminate; eight teams advance",
+    "Playoffs: single elimination (quarter-finals, semi-finals, grand final)",
+    "All matches are best of three, except the grand final, which is a best of five"
   ],
   "organizer": null,
   "location": "Toronto, Ontario, Canada",

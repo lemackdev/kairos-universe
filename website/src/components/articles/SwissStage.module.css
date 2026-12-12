@@ -1,0 +1,14 @@
+.rounds { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 8px; }
+.round { flex: 1 0 150px; display: flex; flex-direction: column; gap: 8px; }
+.round h4 { margin: 0; font-size: 13px; color: var(--article-muted); }
+.bucket { border: 1px solid var(--article-line); background: var(--article-panel); padding: 6px 8px; }
+.bucket strong { font-size: 13px; }
+.bucket ul { list-style: none; margin: 4px 0 0; padding: 0; }
+.bucket li { display: flex; justify-content: space-between; align-items: center; padding: 3px 0; font-size: 12px; border-top: 1px solid var(--article-line); }
+.bucket em { font-style: normal; font-size: 10px; color: var(--article-muted); }
+.outcomes { margin: 10px 0 0; display: grid; gap: 6px; }
+.outcomes div { display: flex; flex-wrap: wrap; gap: 8px; padding: 6px 10px; border-left: 3px solid; background: var(--article-panel); font-size: 13px; }
+.outcomes dt { font-weight: 700; }
+.outcomes dd { margin: 0; }
+.outcomes .advanced { border-color: #2fbf71; }
+.outcomes .eliminated { border-color: #e5534b; }

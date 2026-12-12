@@ -7,7 +7,7 @@ import { TournamentArticle } from "@/components/articles/TournamentArticle";
 import { getCatalog } from "@/lib/canon/server";
 import { csExternalTeams, csOrganizationSlugOf, csRankingRows, csRoleOf, fieldCaptionFor, findTier2Team, groupStageFor, groupStandings, playoffsFor, nationalitiesOf, regionCodeOfLeague, regionalCompetitionSlugs, leagueResultsFor, regionalFieldFor, rosterLeague, rosterSets } from "@/lib/external/worldState2027";
 import { buildLeagueSchedule } from "@/lib/leagueSchedule";
-import { buildTbdPattern, patternTeamCounts, prizeSlotTeams, quarterFinalSeedPairs, seedAdvancingTeams } from "@/lib/tournamentPattern";
+import { buildTbdPattern, buildTbdSwissPattern, patternTeamCounts, prizeSlotTeams, quarterFinalSeedPairs, seedAdvancingTeams } from "@/lib/tournamentPattern";
 import { externalLogoPath } from "@/lib/externalLogos";
 import { BrandLogo } from "@/components/UniformPanel";
 import { competitionLogo } from "@/lib/competitionLogos";
@@ -172,8 +172,13 @@ export default async function TournamentPage({ params }: { params: Promise<{ slu
     const team = teamId ? regionalField2027[(field ?? []).findIndex((entry) => entry.teamId === teamId)] : undefined;
     return team ? { name: team.name, href: team.href, logo: team.logo } : null;
   }) : undefined;
-  const tbdPattern = !drawn && tournament.gameName === "Counter-Strike" && tournament.teamsCount !== null && (patternTeamCounts as readonly number[]).includes(tournament.teamsCount) ? buildTbdPattern(tournament.teamsCount) : null;
-  return <TournamentArticle prizeTeams={prizeTeams} playoffs={playoffs ?? tbdPattern?.playoffs} groupStage={groupStage ?? tbdPattern?.groupStage} leagueResults={leagueResults} tournament={tournament} regionalField2027={regionalField2027} participantRosters={participantRosters} fieldCaption={fieldCaptionFor(worldState, slug)} logo={competitionLogo(slug, tournament.name)} />;
+  // Majors have two 16-team Swiss stages ("Stage 1:" / "Stage 2:" lines); other Swiss events have one of 8 or 16.
+  const twoStage = tournament.format.some((line) => line.startsWith("Stage 2:"));
+  const swissSize = twoStage ? 16 : tournament.teamsCount === 8 || tournament.teamsCount === 16 ? tournament.teamsCount : null;
+  const swiss = !drawn && swissSize && (twoStage || tournament.format.some((line) => line.startsWith("Swiss stage:") || line.includes("(Swiss Stage)"))) ? buildTbdSwissPattern(swissSize) : null;
+  const swissStages = swiss ? (twoStage ? ["Stage 1", "Stage 2"] : ["Swiss stage"]).map((title) => ({ title, ...swiss.swissStage })) : undefined;
+  const tbdPattern = !swiss && !drawn && tournament.gameName === "Counter-Strike" && tournament.teamsCount !== null && (patternTeamCounts as readonly number[]).includes(tournament.teamsCount) ? buildTbdPattern(tournament.teamsCount) : null;
+  return <TournamentArticle prizeTeams={prizeTeams} playoffs={playoffs ?? swiss?.playoffs ?? tbdPattern?.playoffs} swissStages={swissStages} groupStage={groupStage ?? tbdPattern?.groupStage} leagueResults={leagueResults} tournament={tournament} regionalField2027={regionalField2027} participantRosters={participantRosters} fieldCaption={fieldCaptionFor(worldState, slug)} logo={competitionLogo(slug, tournament.name)} />;
 }
 
 

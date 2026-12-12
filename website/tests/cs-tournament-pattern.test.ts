@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { buildTbdPattern, quarterFinalSeedPairs, seedAdvancingTeams } from "../src/lib/tournamentPattern";
+import { buildTbdPattern, buildTbdSwissPattern, quarterFinalSeedPairs, seedAdvancingTeams } from "../src/lib/tournamentPattern";
 import { loadWorldState2027 } from "../src/lib/external/worldState2027";
 
 const root = path.resolve(__dirname, "../..");
@@ -26,11 +26,22 @@ describe("Counter-Strike tournament page pattern", () => {
     }
   });
 
-  it("leaves the Majors without an invented format", () => {
+  it("gives the Majors the author-confirmed two-stage Swiss format and no invented prize split", () => {
     for (const record of competitions.filter((entry) => entry.tier === "major")) {
-      expect(record.teamsCount).toBe("TBD");
+      expect(record.teamsCount).toBe(24);
+      expect(record.format.join(" ")).toMatch(/Stage 1: 16 teams.*Stage 2: /);
       expect(record.prizeDistribution).toEqual([]);
     }
+  });
+
+  it("builds the TBD Swiss pattern: half the field advances", () => {
+    const sixteen = buildTbdSwissPattern(16).swissStage;
+    expect(sixteen.rounds).toHaveLength(5);
+    expect(sixteen.rounds[2]!.buckets).toEqual([{ record: "2-0", matches: 2 }, { record: "1-1", matches: 4 }, { record: "0-2", matches: 2 }]);
+    expect(sixteen.advanced.map((entry) => [entry.record, entry.teams])).toEqual([["3-0", 2], ["3-1", 3], ["3-2", 3]]);
+    const eight = buildTbdSwissPattern(8).swissStage;
+    expect(eight.rounds).toHaveLength(3);
+    expect(eight.advanced.reduce((sum, entry) => sum + entry.teams, 0)).toBe(4);
   });
 
   it("builds the TBD pattern: 16 teams in four groups plus quarter-finals, 8 teams in two groups with semi-finals", () => {

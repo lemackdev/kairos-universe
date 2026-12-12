@@ -7,14 +7,14 @@
   "status": "planned",
   "seasonIds": [],
   "sourceIds": [
-    "source-canon-directive-2027-tier-2-3-events"
+    "source-canon-directive-2027-tier-2-3-events",
+    "source-canon-directive-2027-swiss-format"
   ],
   "canonStatus": "confirmed",
   "overview": "A 2027 Counter-Strike Tier 2 event. No participants, qualification, or results have been confirmed yet.",
   "format": [
     "16 teams participate",
-    "Group stage: 4 groups of 4",
-    "The two best teams of each group advance",
+    "Swiss stage: three wins advance, three losses eliminate; eight teams advance",
     "Playoffs: single elimination (quarter-finals, semi-finals, grand final)",
     "All matches are best of three, except the grand final, which is a best of five"
   ],

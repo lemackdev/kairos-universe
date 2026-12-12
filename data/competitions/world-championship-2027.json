@@ -8,11 +8,17 @@
   "seasonIds": [],
   "sourceIds": [
     "source-episodes-076-090",
-    "source-canon-directive-2027-competitive-calendar"
+    "source-canon-directive-2027-competitive-calendar",
+    "source-canon-directive-2027-swiss-format"
   ],
   "canonStatus": "confirmed",
-  "overview": "The 2027 World Championship (Worlds 2027) is the conclusion of the 2027 League of Legends esports season and the highest-prestige event in the competitive calendar. Organized by Riot Games, the tournament takes place in London, United Kingdom, from October 16 to November 7, 2027, with a total prize pool of USD 2,500,000. The qualified teams, format and schedule have not been announced.",
-  "format": [],
+  "overview": "The 2027 World Championship (Worlds 2027) is the conclusion of the 2027 League of Legends esports season and the highest-prestige event in the competitive calendar. Organized by Riot Games, the tournament takes place in London, United Kingdom, from October 16 to November 7, 2027, with a total prize pool of USD 2,500,000. Sixteen teams will play a Swiss stage and single-elimination playoffs. The qualified teams and schedule have not been announced.",
+  "format": [
+    "16 teams participate",
+    "Swiss stage: three wins advance, three losses eliminate; eight teams advance",
+    "Playoffs: single elimination (quarter-finals, semi-finals, grand final)",
+    "All matches are best of three, except the grand final, which is a best of five"
+  ],
   "organizer": null,
   "location": "London, United Kingdom",
   "startDate": "2027-10-16",
@@ -24,7 +30,7 @@
   "seriesId": null,
   "tier": "world-championship",
   "region": "international",
-  "teamsCount": "TBD",
+  "teamsCount": 16,
   "eventType": "lan",
   "inviteDate": null,
   "rankingDate": null,

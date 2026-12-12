@@ -45,6 +45,35 @@ export function buildTbdPattern(teamsCount: number) {
   };
 }
 
+export interface SwissRound { name: string; buckets: Array<{ record: string; matches: number }> }
+export interface SwissPattern { wins: number; rounds: SwissRound[]; advanced: Array<{ record: string; teams: number }>; eliminated: Array<{ record: string; teams: number }> }
+
+// Swiss stage with every team still TBD: teams with the same record meet, and leave at `wins` wins or `wins` losses
+// (3 for 16 teams, 2 for 8). Half of the field advances to the single-elimination bracket of buildTbdPattern.
+export function buildTbdSwissPattern(teamsCount: 8 | 16) {
+  const wins = teamsCount === 16 ? 3 : 2;
+  const rounds: SwissRound[] = [];
+  const advanced: SwissPattern["advanced"] = [];
+  const eliminated: SwissPattern["eliminated"] = [];
+  let alive = new Map<string, number>([["0-0", teamsCount]]);
+  while (alive.size > 0) {
+    const next = new Map<string, number>();
+    const buckets = [...alive].map(([record, teams]) => {
+      const [won, lost] = record.split("-").map(Number) as [number, number];
+      for (const [w, l] of [[won + 1, lost], [won, lost + 1]] as const) {
+        const key = `${w}-${l}`;
+        if (w === wins) advanced.push({ record: key, teams: teams / 2 });
+        else if (l === wins) eliminated.push({ record: key, teams: teams / 2 });
+        else next.set(key, (next.get(key) ?? 0) + teams / 2);
+      }
+      return { record, matches: teams / 2 };
+    });
+    rounds.push({ name: `Round ${rounds.length + 1}`, buckets });
+    alive = next;
+  }
+  return { swissStage: { wins, rounds, advanced, eliminated }, playoffs: buildTbdPattern(teamsCount).playoffs };
+}
+
 /**
  * Which team holds each prize slot (slots ordered from 1st place down), from recorded results only.
  * Group-stage exits fill the bottom slots once every group match is played; a played playoff series

@@ -1,0 +1,199 @@
+{
+  "continuityId": "kairos-universe",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "sourceIds": [
+    "source-canon-directive-2027-march-cs-fields"
+  ],
+  "competitionId": "fragadelphia-chicago-2027",
+  "competitionSlug": "fragadelphia-chicago-2027",
+  "status": "planned",
+  "expectedTeamCount": 16,
+  "inviteDate": null,
+  "teams": [
+    {
+      "teamId": "external-cs-team-falcons",
+      "name": "Falcons"
+    },
+    {
+      "teamId": "external-cs-team-parivision",
+      "name": "PARIVISION"
+    },
+    {
+      "teamId": "external-cs-team-heroic",
+      "name": "HEROIC"
+    },
+    {
+      "teamId": "external-cs-team-faze",
+      "name": "FaZe"
+    },
+    {
+      "teamId": "external-cs-team-team-liquid",
+      "name": "Team Liquid"
+    },
+    {
+      "teamId": "external-cs-team-ninjas-in-pyjamas",
+      "name": "Ninjas in Pyjamas"
+    },
+    {
+      "teamId": "external-cs-team-big",
+      "name": "BIG"
+    },
+    {
+      "teamId": "external-cs-team-gamerlegion",
+      "name": "GamerLegion"
+    },
+    {
+      "teamId": "kairos-cs-main",
+      "name": "Kairos Gaming"
+    },
+    {
+      "teamId": "external-cs-team-m80",
+      "name": "M80"
+    },
+    {
+      "teamId": "external-cs-team-nrg",
+      "name": "NRG"
+    },
+    {
+      "teamId": "external-cs-team-envy",
+      "name": "Envy"
+    },
+    {
+      "teamId": "external-cs-team-100-thieves",
+      "name": "100 Thieves"
+    },
+    {
+      "teamId": "external-cs-team-bestia",
+      "name": "BESTIA"
+    },
+    {
+      "teamId": "external-cs-team-wildcard",
+      "name": "Wildcard"
+    },
+    {
+      "teamId": "external-cs-team-marsborne",
+      "name": "Marsborne"
+    }
+  ],
+  "groupStage": {
+    "format": "4 groups of 4",
+    "advancing": 2,
+    "drawMethod": "Seeded by world ranking of 2027-03-14, selected at the author's request",
+    "groups": [
+      {
+        "name": "Group A",
+        "teamIds": [
+          "external-cs-team-falcons",
+          "external-cs-team-gamerlegion",
+          "kairos-cs-main",
+          "external-cs-team-marsborne"
+        ]
+      },
+      {
+        "name": "Group B",
+        "teamIds": [
+          "external-cs-team-parivision",
+          "external-cs-team-big",
+          "external-cs-team-m80",
+          "external-cs-team-wildcard"
+        ]
+      },
+      {
+        "name": "Group C",
+        "teamIds": [
+          "external-cs-team-heroic",
+          "external-cs-team-ninjas-in-pyjamas",
+          "external-cs-team-nrg",
+          "external-cs-team-bestia"
+        ]
+      },
+      {
+        "name": "Group D",
+        "teamIds": [
+          "external-cs-team-faze",
+          "external-cs-team-team-liquid",
+          "external-cs-team-envy",
+          "external-cs-team-100-thieves"
+        ]
+      }
+    ]
+  },
+  "notEstablished": [
+    "Invite date, match schedule and results are not established."
+  ],
+  "playoffs": {
+    "name": "Playoffs",
+    "format": "Single elimination; best of three until the grand final, which is a best of five",
+    "participants": "The two best teams of each group",
+    "rounds": [
+      {
+        "name": "Quarter-finals",
+        "matchFormat": "Bo3",
+        "matches": [
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "maps": []
+          },
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "maps": []
+          },
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "maps": []
+          },
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "maps": []
+          }
+        ]
+      },
+      {
+        "name": "Semi-finals",
+        "matchFormat": "Bo3",
+        "matches": [
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "maps": []
+          },
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "maps": []
+          }
+        ]
+      },
+      {
+        "name": "Grand final",
+        "matchFormat": "Bo5",
+        "matches": [
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "maps": []
+          }
+        ]
+      }
+    ]
+  }
+}

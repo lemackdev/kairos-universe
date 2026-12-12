@@ -1,0 +1,199 @@
+{
+  "continuityId": "kairos-universe",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "sourceIds": [
+    "source-canon-directive-2027-march-cs-fields"
+  ],
+  "competitionId": "esl-pro-league-season-23",
+  "competitionSlug": "esl-pro-league-season-23",
+  "status": "planned",
+  "expectedTeamCount": 16,
+  "inviteDate": null,
+  "teams": [
+    {
+      "teamId": "external-cs-team-spirit",
+      "name": "Spirit"
+    },
+    {
+      "teamId": "external-cs-team-natus-vincere",
+      "name": "Natus Vincere"
+    },
+    {
+      "teamId": "external-cs-team-team-vitality",
+      "name": "Team Vitality"
+    },
+    {
+      "teamId": "external-cs-team-mouz",
+      "name": "MOUZ"
+    },
+    {
+      "teamId": "external-cs-team-furia",
+      "name": "FURIA"
+    },
+    {
+      "teamId": "external-cs-team-the-mongolz",
+      "name": "The MongolZ"
+    },
+    {
+      "teamId": "external-cs-team-betboom",
+      "name": "BetBoom"
+    },
+    {
+      "teamId": "external-cs-team-mibr",
+      "name": "MIBR"
+    },
+    {
+      "teamId": "external-cs-team-aurora",
+      "name": "Aurora"
+    },
+    {
+      "teamId": "external-cs-team-astralis",
+      "name": "Astralis"
+    },
+    {
+      "teamId": "external-cs-team-legacy",
+      "name": "Legacy"
+    },
+    {
+      "teamId": "external-cs-team-pain-gaming",
+      "name": "paiN Gaming"
+    },
+    {
+      "teamId": "external-cs-team-g2-esports",
+      "name": "G2 Esports"
+    },
+    {
+      "teamId": "external-cs-team-luminosity",
+      "name": "Luminosity"
+    },
+    {
+      "teamId": "external-cs-team-sinners",
+      "name": "SINNERS"
+    },
+    {
+      "teamId": "external-cs-team-imperial",
+      "name": "Imperial"
+    }
+  ],
+  "groupStage": {
+    "format": "4 groups of 4",
+    "advancing": 2,
+    "drawMethod": "Seeded by world ranking of 2027-03-14, selected at the author's request",
+    "groups": [
+      {
+        "name": "Group A",
+        "teamIds": [
+          "external-cs-team-spirit",
+          "external-cs-team-mibr",
+          "external-cs-team-aurora",
+          "external-cs-team-imperial"
+        ]
+      },
+      {
+        "name": "Group B",
+        "teamIds": [
+          "external-cs-team-natus-vincere",
+          "external-cs-team-betboom",
+          "external-cs-team-astralis",
+          "external-cs-team-sinners"
+        ]
+      },
+      {
+        "name": "Group C",
+        "teamIds": [
+          "external-cs-team-team-vitality",
+          "external-cs-team-the-mongolz",
+          "external-cs-team-legacy",
+          "external-cs-team-luminosity"
+        ]
+      },
+      {
+        "name": "Group D",
+        "teamIds": [
+          "external-cs-team-mouz",
+          "external-cs-team-furia",
+          "external-cs-team-pain-gaming",
+          "external-cs-team-g2-esports"
+        ]
+      }
+    ]
+  },
+  "notEstablished": [
+    "Invite date, match schedule and results are not established."
+  ],
+  "playoffs": {
+    "name": "Playoffs",
+    "format": "Single elimination; best of three until the grand final, which is a best of five",
+    "participants": "The two best teams of each group",
+    "rounds": [
+      {
+        "name": "Quarter-finals",
+        "matchFormat": "Bo3",
+        "matches": [
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "maps": []
+          },
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "maps": []
+          },
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "maps": []
+          },
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "maps": []
+          }
+        ]
+      },
+      {
+        "name": "Semi-finals",
+        "matchFormat": "Bo3",
+        "matches": [
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "maps": []
+          },
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "maps": []
+          }
+        ]
+      },
+      {
+        "name": "Grand final",
+        "matchFormat": "Bo5",
+        "matches": [
+          {
+            "teamAId": null,
+            "teamBId": null,
+            "mapsA": null,
+            "mapsB": null,
+            "maps": []
+          }
+        ]
+      }
+    ]
+  }
+}

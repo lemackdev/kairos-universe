@@ -15,6 +15,8 @@ const portraits: Record<string, { width: number; height: number; name: string }>
   "hai-du-lam": { width: 1163, height: 1352, name: "Hai" },
   "jake-stewie2k-yip": { width: 1145, height: 1374, name: "Stewie2K" },
   "lukas-luk-novak": { width: 1145, height: 1374, name: "Luk" },
+  "jayson-fireburner-nunez": { width: 1086, height: 1448, name: "Fireburner" },
+  "kyle-torment-storer": { width: 1086, height: 1448, name: "Torment" },
   "marcus-kairos-general-manager": { width: 1122, height: 1402, name: "Marcus Bell" },
   "maya-torres": { width: 1145, height: 1374, name: "Maya Torres" },
   "miles-sable-warren": { width: 1312, height: 1199, name: "Sable" },

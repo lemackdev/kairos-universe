@@ -77,8 +77,6 @@ describe("branding and Counter-Strike publication", () => {
     expect(portraits.every(p => p.width >= 1000 && p.height >= 1000)).toBe(true);
   });
   it("renders all academy portraits on their player articles", () => {
-    const [blue, white] = ["Kairos Academy Blue jersey", "Kairos Academy White jersey"];
-    const oldJersey: Record<string, string> = { "ryan-luma-chen": white, "benjamin-vex-carter": white, "jacob-xnox-price": blue, "lucas-grit-foster": blue };
     const catalog = buildCatalog(loadCanonUniverse(), loadPublicationManifest());
     for (const [teamId, jersey] of [["kairos-lol-academy-blue", "Kairos Academy Blue jersey"], ["kairos-lol-academy-white", "Kairos Academy White jersey"], ["kairos-cs-academy", "Kairos CS Academy green jersey"]]) {
       const team = catalog.teams.find(t => t.id === teamId)!;
@@ -87,18 +85,16 @@ describe("branding and Counter-Strike publication", () => {
       for (const player of players) {
         const page = renderToStaticMarkup(createElement(PlayerArticle, { player, team, narrativeDate: catalog.metadata.currentNarrativeDate }));
         expect(page).toContain(`${player.id}.png`);
-        // Academy players who changed squads on 2027-03-14 keep the portrait taken in their old jersey.
-        expect(page).toContain(oldJersey[player.id] ?? jersey);
+        expect(page).toContain(jersey);
       }
     }
   });
   it("publishes one canon-ordered lineup image on every Kairos team article", () => {
     const catalog = buildCatalog(loadCanonUniverse(), loadPublicationManifest());
     const lineups = readPublishedTeamLineups();
-    // The academy photos are superseded by the 2027-03-14 roster changes.
-    expect(lineups).toHaveLength(3);
-    expect(new Set(lineups.map(lineup => lineup.sha256)).size).toBe(3);
-    for (const team of catalog.teams.filter(t => !t.id.startsWith("kairos-lol-academy-"))) {
+    expect(lineups).toHaveLength(5);
+    expect(new Set(lineups.map(lineup => lineup.sha256)).size).toBe(5);
+    for (const team of catalog.teams) {
       const lineup = lineups.find(item => item.teamId === team.id);
       expect(lineup).toBeDefined();
       expect(lineup?.playerIds).toHaveLength(5);

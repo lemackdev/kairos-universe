@@ -7,6 +7,7 @@ const prefixes: Array<[string, string]> = [
   ["lck-challengers-", "lck"], ["lck-", "lck"], ["lcp-challengers-", "lcp"], ["lcp-", "lcp"],
   ["lcs-", "lcs"], ["nacl-", "lcs"], ["lec-", "lec"], ["emea-masters-", "lec"],
   ["lpl-", "lpl"], ["ldl-", "lpl"], ["cblol-", "cblol"], ["circuito-desafiante-", "cblol"],
+  ["crossroads-challengers-", "crossroads"], ["crossroads-cup-", "crossroads"],
   ["blast-", "blast"], ["cct-", "cct"], ["dreamhack-open-", "dreamhack-open"],
   ["elisa-masters-", "elisa-masters"], ["epicenter-", "epicenter"],
   ["esl-challenger-league-", "esl-challenger-league"], ["esl-pro-league-", "esl-pro-league"],

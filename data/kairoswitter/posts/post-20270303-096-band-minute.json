@@ -22,5 +22,9 @@
   "relatedCompetitionIds": [],
   "pinned": false,
   "canonStatus": "confirmed",
-  "notes": []
+  "notes": [],
+  "media": {
+    "src": "/kairoswitter/media/band-first-rehearsal.png",
+    "alt": "A candid doorway snapshot of the five bandmates trying their first song together: FLACOGOMEZ sings, Milo plays guitar, June bass, Kite keys, and Murmur drums."
+  }
 }

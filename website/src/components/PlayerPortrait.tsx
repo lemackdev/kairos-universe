@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { readPublishedPortraits } from "../../../shared/branding";
+import styles from "./PlayerPortrait.module.css";
 
 export function hasPortrait(playerId: string): boolean {
   return readPublishedPortraits().some((portrait) => portrait.playerId === playerId);
@@ -8,9 +9,9 @@ export function hasPortrait(playerId: string): boolean {
 export function PlayerPortrait({ playerId }: { playerId: string }) {
   const portrait = readPublishedPortraits().find(p => p.playerId === playerId);
   if (!portrait) return null;
-  return <figure style={{ margin: "0 auto", width: "100%", maxWidth: 360 }}>
+  return <figure className={styles.portrait}>
     <Image src={`/portraits/${portrait.playerId}.png`} alt={portrait.altText}
       width={portrait.width} height={portrait.height} sizes="(max-width: 640px) 95vw, 360px"
-      style={{ display: "block", width: "100%", height: "auto" }} />
+      className={styles.image} />
   </figure>;
 }

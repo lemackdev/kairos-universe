@@ -40,11 +40,11 @@
       "file": "assets/players/portraits-cs-academy/zayn-parkinglot-haddad.png",
       "width": 1145,
       "height": 1374,
-      "sha256": "7bfac4d56ef6054beb4408358f3864745aecc535368de1c66cb4220e6b444f6b",
+      "sha256": "99c9102e2998f2b1051664fd7ab0ef82b66b1fb6ef80dfaccaa16747a5bd0f90",
       "age": 16,
-      "altText": "AI-generated illustrative portrait of Zayn Haddad (parkinglot) in the Kairos CS Academy green jersey",
+      "altText": "AI-generated illustrative portrait of Zayn Haddad (parkinglot) in the Kairos CS black jersey",
       "sourceRecord": "data/players/zayn-parkinglot-haddad.json",
-      "artDirection": "Angular face, short curls and thoughtful expression; Irvine palms-inspired background."
+      "artDirection": "Existing character face retained while updating to the current team uniform."
     },
     {
       "playerId": "nolan-dentalplan-hart",

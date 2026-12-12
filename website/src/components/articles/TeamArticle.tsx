@@ -8,17 +8,17 @@ import { LocationValue } from "@/components/LocationValue";
 import type { OrganizationView, TeamView } from "@/types/catalog";
 import { SourceList } from "@/components/SourceList";
 import { ManagementTable } from "@/components/ManagementTable";
-import { asterionUrl, hasKairosDbProfile, kairosDbTeamUrl } from "@/lib/links";
+import { asterionUrl } from "@/lib/links";
 import { formatDate } from "@/lib/formatting/date";
 import { ArticleInfobox, ArticleLink, ArticleSection, WikiArticle, WikiTable } from "./WikiArticle";
 import { TeamLineupBanner } from "./TeamLineupBanner";
 
 const sections = [
-  { id: "history", title: "History" }, { id: "team-information", title: "Team Information" },
   { id: "timeline", title: "Timeline" }, { id: "player-roster", title: "Player Roster" },
-  { id: "former", title: "Former" }, { id: "organization", title: "Organization" },
-  { id: "uniform", title: "Uniform" }, { id: "sources", title: "Sources" },
+  { id: "official-matches", title: "Official Matches" }, { id: "former", title: "Former" },
+  { id: "organization", title: "Organization" }, { id: "uniform", title: "Uniform" }, { id: "sources", title: "Sources" },
 ];
+const section = (id: string) => sections.find((entry) => entry.id === id)!;
 
 const countryFlags: Record<string, string> = {
   "United States": "us", Canada: "ca", Mexico: "mx", Chile: "cl", Brazil: "br",
@@ -72,30 +72,25 @@ export function TeamArticle({ team, organization, banner, logo, overview, extern
       ...(external ? [] : [{ title: "History", rows: historyFacts }]),
     ]} />}>
     {overview ?? <p><strong>{team.name}</strong> is the {team.gameName} {team.rosterLevel} roster of {organization?.name ?? "an organization yet to be published"}, a Los Angeles-based esports organization founded by Adrian Vale under parent company Asterion Intelligence. Rather than assembling the roster through a club acquisition, Kairos built it through its own player-development recruitment process, beginning in early 2026. {team.officialMatchCount === 0 ? `The ${team.gameName} division is intended to debut in the ${team.intendedCompetition}, and as of ${team.currentStoryPeriod} has not yet played an official match.` : `As of ${team.currentStoryPeriod} it has played ${team.officialMatchCount} official series.`}</p>}
-    <ArticleSection {...sections[0]!}>
-      {team.history.length ? team.history.map((fact) => <p key={fact}>{fact}</p>) : <p>No team history is recorded.</p>}
-    </ArticleSection>
-    <ArticleSection {...sections[1]!}>
-      {team.officialMatchCount === 0 && <p>No official matches recorded.</p>}
-      {!!officialResults?.length && <WikiTable caption="Official matches" columns={["Date", "Stage", "Opponent", "Result"]} empty="No official matches recorded."
-        rows={officialResults.map((entry) => ({ key: entry.key, cells: [entry.date ? formatDate(entry.date) : "TBD", entry.stage, entry.opponent, <ArticleLink key="link" href={entry.href}>{`${entry.outcome} ${entry.score}`}</ArticleLink>] }))} />}
-      {schedule}
-      <p>Information current to {team.currentStoryPeriod}. Planned participation is subject to confirmation.</p>
-      {hasKairosDbProfile("team", team.id) && <p><a href={kairosDbTeamUrl(team.slug)}>Competitive profile on KairosDB</a></p>}
-    </ArticleSection>
-    <ArticleSection {...sections[2]!}>
+    <ArticleSection {...section("timeline")}>
       {team.transactions.length
         ? <ul className="articleTimeline">{team.transactions.map((entry) => <li key={entry.id}>
             <strong>{entry.date ? formatDate(entry.date) : "—"}</strong> <span>{entry.text}</span>
           </li>)}</ul>
         : <p>No roster or staff transactions recorded.</p>}
     </ArticleSection>
-    <ArticleSection {...sections[3]!}>
+    <ArticleSection {...section("player-roster")}>
       <h3>Active</h3>
       <TeamRosterTable roster={team.roster} caption={`${team.shortName} active roster`} showRegion={team.gameName !== "Counter-Strike"} />
       <TeamLineupBanner team={team} />
     </ArticleSection>
-    <ArticleSection {...sections[4]!}>
+    <ArticleSection {...section("official-matches")}>
+      {team.officialMatchCount === 0 && <p>No official matches recorded.</p>}
+      {!!officialResults?.length && <WikiTable caption="Official matches" columns={["Date", "Stage", "Opponent", "Result"]} empty="No official matches recorded."
+        rows={officialResults.map((entry) => ({ key: entry.key, cells: [entry.date ? formatDate(entry.date) : "TBD", entry.stage, entry.opponent, <ArticleLink key="link" href={entry.href}>{`${entry.outcome} ${entry.score}`}</ArticleLink>] }))} />}
+      {schedule}
+    </ArticleSection>
+    <ArticleSection {...section("former")}>
       <TeamRosterTable roster={team.formerRoster} caption={`${team.shortName} former players`} empty="No former players recorded." showRegion={team.gameName !== "Counter-Strike"} />
       {!external && <WikiTable caption="Former staff" columns={["Staff", "Name", "Former role", "Mentored"]}
         empty="No former staff recorded." rows={team.formerStaff.map((person) => ({
@@ -103,7 +98,7 @@ export function TeamArticle({ team, organization, banner, logo, overview, extern
             person.realName, person.role, person.playerNickname],
         }))} />}
     </ArticleSection>
-    <ArticleSection {...sections[5]!}>
+    <ArticleSection {...section("organization")}>
       {organization && <p><Link href={`/wiki/organizations/${organization.slug}`}>{organization.name}</Link></p>}
       {!external && <>
         <h3>Management and staff</h3>
@@ -117,8 +112,8 @@ export function TeamArticle({ team, organization, banner, logo, overview, extern
         )} />
       </>}
     </ArticleSection>
-    {!external && <ArticleSection {...sections[6]!}><UniformPanel teamId={team.id} /></ArticleSection>}
-    <ArticleSection {...sections[7]!}>
+    {!external && <ArticleSection {...section("uniform")}><UniformPanel teamId={team.id} /></ArticleSection>}
+    <ArticleSection {...section("sources")}>
       <details><summary>Sources ({team.sources.length})</summary><SourceList sources={team.sources} /></details>
     </ArticleSection>
   </WikiArticle>;

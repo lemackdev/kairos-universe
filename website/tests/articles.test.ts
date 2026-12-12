@@ -24,7 +24,7 @@ describe("encyclopedia article templates", () => {
   it("renders the requested team sections, five active players and no invented former players", () => {
     const team = catalog.teams[0]!;
     const html = renderToStaticMarkup(createElement(TeamArticle, { team, organization: catalog.organizations[0] }));
-    checkSections(html, ["history", "team-information", "timeline", "player-roster", "former", "organization", "sources"]);
+    checkSections(html, ["timeline", "player-roster", "official-matches", "former", "organization", "sources"]);
     expect(team.roster).toHaveLength(5);
     expect(team.formerRoster).toEqual([]);
     expect(html).toContain("No former players recorded.");

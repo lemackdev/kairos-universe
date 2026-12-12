@@ -24,17 +24,6 @@
       "artDirection": "Short twists, compact face, visible acne; Akron riverfront-inspired background."
     },
     {
-      "playerId": "benjamin-vex-carter",
-      "file": "assets/players/portraits-academy-white/benjamin-vex-carter.png",
-      "width": 1254,
-      "height": 1254,
-      "sha256": "ddcc481a5cecea9e600118ca9d85f868b74cd8d2db0d44c50abd505f9f3fbf27",
-      "age": 17,
-      "altText": "AI-generated illustrative portrait of Benjamin Carter (Vex) in the Kairos Academy White jersey",
-      "sourceRecord": "data/players/benjamin-vex-carter.json",
-      "artDirection": "Heavier build, round face, straight short hair and shy smile; Madison lake-inspired background."
-    },
-    {
       "playerId": "nathan-0bit-hall",
       "file": "assets/players/portraits-academy-white/nathan-0bit-hall.png",
       "width": 1312,
@@ -57,15 +46,26 @@
       "artDirection": "Lanky build, short ash-blond hair, freckles and prominent ears; Regina lake-inspired background."
     },
     {
-      "playerId": "ryan-luma-chen",
-      "file": "assets/players/portraits-academy-white/ryan-luma-chen.png",
-      "width": 1132,
-      "height": 1390,
-      "sha256": "392a8d1e6e61afeda7d276f8253f076b486797744fef29c14374bff73a30142b",
-      "age": 16,
-      "altText": "AI-generated illustrative portrait of Ryan Chen (Luma) in the Kairos Academy White jersey",
-      "sourceRecord": "data/players/ryan-luma-chen.json",
-      "artDirection": "Round face, chin-length dark hair and soft expression; Richmond waterfront-inspired background."
+      "playerId": "jacob-xnox-price",
+      "file": "assets/players/portraits-academy-white/jacob-xnox-price.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "507ab98eebab29d239e43babb8b50ce5244b336c96b47456fdc9fa3a83bed93e",
+      "age": 17,
+      "altText": "AI-generated illustrative portrait of Jacob Price (xNox) in the Kairos Academy White jersey",
+      "sourceRecord": "data/players/jacob-xnox-price.json",
+      "artDirection": "Existing character face retained in the current academy kit."
+    },
+    {
+      "playerId": "lucas-grit-foster",
+      "file": "assets/players/portraits-academy-white/lucas-grit-foster.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "007289c46567226906d05683f73c51b22c5da39c5e5a9944846dbf5ea206fa03",
+      "age": 18,
+      "altText": "AI-generated illustrative portrait of Lucas Foster (Grit) in the Kairos Academy White jersey",
+      "sourceRecord": "data/players/lucas-grit-foster.json",
+      "artDirection": "Existing character face retained in the current academy kit."
     }
   ]
 }

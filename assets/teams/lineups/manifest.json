@@ -27,32 +27,30 @@
     {
       "teamId": "kairos-lol-academy-blue",
       "file": "assets/teams/lineups/kairos-lol-academy-blue.png",
-      "width": 1889,
-      "height": 832,
-      "sha256": "5b8ae06f7c1462ef200cb725a410ffe34cedaf206aa3ea1e36942b5b8d561855",
+      "width": 2172,
+      "height": 724,
+      "sha256": "0157254a981753161ec146ecbb98bf036829dd4f8a7667e979aa320e5b2f1f46",
       "playerIds": [
         "connor-mako-sullivan",
-        "jacob-xnox-price",
+        "benjamin-vex-carter",
         "owen-kite-hughes",
         "tyler-murmur-grant",
-        "lucas-grit-foster"
-      ],
-      "supersededDate": "2027-03-14"
+        "ryan-luma-chen"
+      ]
     },
     {
       "teamId": "kairos-lol-academy-white",
       "file": "assets/teams/lineups/kairos-lol-academy-white.png",
-      "width": 2055,
-      "height": 765,
-      "sha256": "085fc0546fd697614f13bdb65aa9364ad1f08c8b0ae110c92558eb5c4c2bbe82",
+      "width": 2172,
+      "height": 724,
+      "sha256": "5cad265e7df9a3b3def40688b29abec95663e071634fd1a2e98b11405ef783e8",
       "playerIds": [
         "isaac-pebble-young",
-        "benjamin-vex-carter",
+        "jacob-xnox-price",
         "nathan-0bit-hall",
         "cole-june-mercer",
-        "ryan-luma-chen"
-      ],
-      "supersededDate": "2027-03-14"
+        "lucas-grit-foster"
+      ]
     },
     {
       "teamId": "kairos-cs-main",

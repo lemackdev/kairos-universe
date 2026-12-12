@@ -102,6 +102,12 @@
       "file": "thunderpick.png",
       "sourceUrl": "https://liquipedia.net/commons/images/3/3e/Thunderpick_World_Championship_2025_lightmode.png",
       "sourcePage": "https://liquipedia.net/counterstrike/Thunderpick_World_Championship"
+    },
+    {
+      "slug": "crossroads",
+      "file": "crossroads.png",
+      "surface": "dark",
+      "credit": "Original Kairos Universe competition identity generated for Crossroads Cup and Crossroads Challengers."
     }
   ]
 }

@@ -22,5 +22,9 @@
   "relatedCompetitionIds": [],
   "pinned": false,
   "canonStatus": "confirmed",
-  "notes": []
+  "notes": [],
+  "media": {
+    "src": "/kairoswitter/media/flaco-cheesecake-pov.png",
+    "alt": "A phone snapshot from the table of a slice of homemade cheesecake, with someone seated just beside it."
+  }
 }

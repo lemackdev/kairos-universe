@@ -11,8 +11,8 @@ export const metadata = { title: "Counter-Strike world ranking" };
 
 function movement({ position, previousPosition }: { position: number; previousPosition: number | null }) {
   const places = previousPosition === null ? 0 : previousPosition - position;
-  if (places === 0) return { text: "\u2013", label: "No change" };
-  return places > 0 ? { text: `\u25B2 ${places}`, label: `Up ${places}` } : { text: `\u25BC ${-places}`, label: `Down ${-places}` };
+  if (places === 0) return { text: "\u2013", label: "No change", tone: "" };
+  return places > 0 ? { text: `\u25B2 ${places}`, label: `Up ${places}`, tone: styles.up } : { text: `\u25BC ${-places}`, label: `Down ${-places}`, tone: styles.down };
 }
 
 export default function CsWorldRankingPage() {
@@ -34,7 +34,7 @@ export default function CsWorldRankingPage() {
     return { href: team ? `/wiki/teams/${team.slug}` : null, logo, nicknames: (team?.starters ?? []).map((starter) => players.get(starter.playerId)?.nickname ?? starter.nickname) };
   };
   return <article className={styles.page}><Breadcrumbs items={[{ label: "Kairospedia", href: "/wiki" }, { label: "Rankings" }, { label: "Counter-Strike" }]} />
-    <PageHeader eyebrow="Counter-Strike 2" title="World ranking" description="Every Counter-Strike team of the Kairos Universe, ranked as of 17-02-2027, with the change since the opening order." compact />
+    <PageHeader eyebrow="Counter-Strike 2" title="World ranking" description="Every Counter-Strike team of the Kairos Universe, ranked as of 14-03-2027, with the change since the previous ranking." compact />
     <ol className={styles.list}>
       {rows.map((row) => {
         const { href, logo, nicknames } = view(row.teamId);
@@ -45,7 +45,7 @@ export default function CsWorldRankingPage() {
             <span className={styles.title}>{href ? <Link href={href}>{row.name}</Link> : row.name}</span>
             <span className={styles.roster}>{nicknames.join(" \u00B7 ")}</span>
           </span>
-          <span className={styles.change} title={movement(row).label}><span aria-hidden="true">{movement(row).text}</span><span className="srOnly">{movement(row).label}</span></span>
+          <span className={`${styles.change} ${movement(row).tone}`} title={movement(row).label}><span aria-hidden="true">{movement(row).text}</span><span className="srOnly">{movement(row).label}</span></span>
         </li>;
       })}
     </ol>

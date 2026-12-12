@@ -22,5 +22,9 @@
   "relatedCompetitionIds": [],
   "pinned": false,
   "canonStatus": "confirmed",
-  "notes": []
+  "notes": [],
+  "media": {
+    "src": "/kairoswitter/media/song-finished-band.png",
+    "alt": "A candid snapshot of all five bandmates laughing and catching their breath after finishing When I Come Around, with their guitar, bass, keyboard, drums, and microphone in the practice room."
+  }
 }

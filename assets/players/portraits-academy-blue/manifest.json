@@ -24,17 +24,6 @@
       "artDirection": "Broad face, short crop, natural skin texture; Spokane riverfront-inspired background."
     },
     {
-      "playerId": "jacob-xnox-price",
-      "file": "assets/players/portraits-academy-blue/jacob-xnox-price.png",
-      "width": 1254,
-      "height": 1254,
-      "sha256": "1ef04d3421aa7d4f49cd3a376724b3a96af91c496ff234db6408774119397b46",
-      "age": 17,
-      "altText": "AI-generated illustrative portrait of Jacob Price (xNox) in the Kairos Academy Blue jersey",
-      "sourceRecord": "data/players/jacob-xnox-price.json",
-      "artDirection": "Close-cropped hair, rounded features, no glasses; Baton Rouge riverfront-inspired background."
-    },
-    {
       "playerId": "owen-kite-hughes",
       "file": "assets/players/portraits-academy-blue/owen-kite-hughes.png",
       "width": 1254,
@@ -57,15 +46,26 @@
       "artDirection": "Straight short red hair, prominent ears and acne; Boise foothills-inspired background."
     },
     {
-      "playerId": "lucas-grit-foster",
-      "file": "assets/players/portraits-academy-blue/lucas-grit-foster.png",
+      "playerId": "benjamin-vex-carter",
+      "file": "assets/players/portraits-academy-blue/benjamin-vex-carter.png",
       "width": 1254,
       "height": 1254,
-      "sha256": "ef885bb2817b140550823b3db07dfa1dd84c179fe5777cbc8a624e6cafa11fed",
-      "age": 18,
-      "altText": "AI-generated illustrative portrait of Lucas Foster (Grit) in the Kairos Academy Blue jersey",
-      "sourceRecord": "data/players/lucas-grit-foster.json",
-      "artDirection": "Short dark hair and reserved expression; Tucson desert-inspired background."
+      "sha256": "0fa1a1cde2eeb4e71ad26356d950bb7d904413797c486331a7ae3e0c78454e5f",
+      "age": 17,
+      "altText": "AI-generated illustrative portrait of Benjamin Carter (Vex) in the Kairos Academy Blue jersey",
+      "sourceRecord": "data/players/benjamin-vex-carter.json",
+      "artDirection": "Existing character face retained in the current academy kit."
+    },
+    {
+      "playerId": "ryan-luma-chen",
+      "file": "assets/players/portraits-academy-blue/ryan-luma-chen.png",
+      "width": 1132,
+      "height": 1390,
+      "sha256": "3255c85ba2da3211b146d2774f1b3d31c35fce42578153c2be49cb960b8c3787",
+      "age": 16,
+      "altText": "AI-generated illustrative portrait of Ryan Chen (Luma) in the Kairos Academy Blue jersey",
+      "sourceRecord": "data/players/ryan-luma-chen.json",
+      "artDirection": "Existing character face retained in the current academy kit."
     }
   ]
 }

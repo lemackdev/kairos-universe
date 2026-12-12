@@ -20,5 +20,9 @@
   "relatedCompetitionIds": [],
   "pinned": false,
   "canonStatus": "confirmed",
-  "notes": []
+  "notes": [],
+  "media": {
+    "src": "/kairoswitter/media/march-menu-table-pov.png",
+    "alt": "A first-person view of the campus lunch spread and hand-drawn menu cards on a table by the window."
+  }
 }

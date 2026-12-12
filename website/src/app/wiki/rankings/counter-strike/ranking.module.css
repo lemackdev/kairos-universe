@@ -17,4 +17,6 @@
 .title a:hover { text-decoration: underline; }
 .roster { color: color-mix(in srgb, currentColor 65%, transparent); font-size: 12px; overflow-wrap: anywhere; }
 .change { text-align: center; font-weight: 700; color: color-mix(in srgb, currentColor 65%, transparent); }
+.change.up { color: #2fbf71; }
+.change.down { color: #e5534b; }
 @media (max-width: 520px) { .row { grid-template-columns: 44px 40px minmax(0, 1fr) 28px; gap: 8px; padding-right: 8px; } .rank { font-size: 15px; } .logo, .logo img { width: 36px; height: 36px; } }

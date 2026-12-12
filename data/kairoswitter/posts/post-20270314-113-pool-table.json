@@ -23,5 +23,9 @@
   "relatedCompetitionIds": [],
   "pinned": false,
   "canonStatus": "confirmed",
-  "notes": []
+  "notes": [],
+  "media": {
+    "src": "/kairoswitter/media/pool-table-install.png",
+    "alt": "A teammate catches two academy players joking beside the pool table as they unwrap it in the common room."
+  }
 }

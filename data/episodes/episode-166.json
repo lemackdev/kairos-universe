@@ -1,0 +1,101 @@
+{
+  "id": "episode-166",
+  "slug": "episode-166",
+  "episodeNumber": 166,
+  "title": "Antes de Fazer as Malas",
+  "historicalTitle": "Antes de Fazer as Malas",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-march-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-03-15",
+  "datePrecision": "exact",
+  "publicationOrder": 166,
+  "narrator": "daniel-moss-reyes",
+  "protagonist": "daniel-moss-reyes",
+  "divisions": [
+    "Rocket League",
+    "Counter-Strike",
+    "League of Legends"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "benjamin-vex-carter",
+    "caleb-atlas-mercer",
+    "cameron-mold-ruiz",
+    "cole-june-mercer",
+    "daniel-moss-reyes",
+    "emiliano-moteconhuesillo-navarro",
+    "ethan-vanta-walker",
+    "isaac-pebble-young",
+    "jacob-xnox-price",
+    "liam-aster-oconnor",
+    "lucas-grit-foster",
+    "mason-404-brooks",
+    "milo-velcrodog-radovic",
+    "nathan-0bit-hall",
+    "noah-rkn-bennett",
+    "owen-kite-hughes",
+    "ryan-luma-chen",
+    "tyler-murmur-grant",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Monday 2027-03-15. Four LCS wins are not yet a First Stand place. Academy White beats Nopal 2-0, Torment starts on campus, vexemite and Luma are confirmed eligible for the NACL and the band has a bad rehearsal.",
+  "keyEvents": [
+    "Torment makes the first campus visit for the Rocket League tryouts.",
+    "Academy White 2-0 Nopal.",
+    "vexemite and Luma are confirmed eligible for NACL week 4.",
+    "Sofia asks whether the band would play at Kairos Birthday Day."
+  ],
+  "consequences": [],
+  "canonIntroduced": [],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-165"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_166_169_import/episode_166.txt",
+      "locator": "Episódio 166 — Antes de Fazer as Malas",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Torment makes the first campus visit for the Rocket League tryouts.",
+    "Academy White 2-0 Nopal.",
+    "vexemite and Luma are confirmed eligible for NACL week 4.",
+    "Sofia asks whether the band would play at Kairos Birthday Day."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

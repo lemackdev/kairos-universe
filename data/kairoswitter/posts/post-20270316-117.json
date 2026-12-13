@@ -1,0 +1,26 @@
+{
+  "id": "post-20270316-117",
+  "slug": "flyquest",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-lol-main",
+  "text": "FlyQuest takes it 2-1. One more series tomorrow.",
+  "postedAt": "2027-03-16T17:02",
+  "timeZone": "PT",
+  "storyDate": "2027-03-16",
+  "episodeIds": [
+    "episode-167"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

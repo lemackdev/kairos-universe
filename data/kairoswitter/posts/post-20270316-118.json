@@ -1,0 +1,26 @@
+{
+  "id": "post-20270316-118",
+  "slug": "day-one",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "eirik-rimfrost-hakonsen",
+  "text": "lost one, won one. tomorrow decides the group.",
+  "postedAt": "2027-03-16T19:10",
+  "timeZone": "PT",
+  "storyDate": "2027-03-16",
+  "episodeIds": [
+    "episode-167"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-academy"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

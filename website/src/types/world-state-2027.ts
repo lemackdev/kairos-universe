@@ -431,6 +431,7 @@ export interface LeagueResults2027 {
 export interface WorldState2027 {
   leagueResults: LeagueResults2027;
   eventInvites: EventInvites2027[];
+  firstStandField: FirstStandField2027;
   lcsRosters: LcsRosters2027;
   lecRosters: LcsRosters2027;
   lplRosters: LcsRosters2027;
@@ -454,4 +455,10 @@ export interface WorldState2027 {
   membership: LeagueRegionalMembership2027;
   freeAgents: FreeAgents2027;
   tier2Leagues: Record<string, Tier2League2027>;
+}
+
+export interface FirstStandField2027 {
+  competitionSlug: string;
+  expectedTeamCount: number;
+  teams: Array<{ teamId: string; name: string; league: string; seed: number }>;
 }

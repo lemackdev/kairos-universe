@@ -4,13 +4,14 @@
   "continuityId": "kairos-universe",
   "name": "DreamHack Open #1",
   "gameId": "game-counter-strike",
-  "status": "planned",
+  "status": "completed",
   "seasonIds": [],
   "sourceIds": [
-    "source-canon-directive-2027-tier-2-3-events"
+    "source-canon-directive-2027-tier-2-3-events",
+    "source-episodes-166-169"
   ],
   "canonStatus": "confirmed",
-  "overview": "A 2027 Counter-Strike Tier 3 event. No participants, qualification, or results have been confirmed yet.",
+  "overview": "A 2027 Counter-Strike Tier 3 online event with eight teams. DENDELE beat Fluxo 3-2 in the final on 2027-03-18; gafolo was the MVP of the final and of the tournament. Kairos Academy Green went out in the group stage (5th-8th).",
   "format": [
     "8 teams participate",
     "Group stage: 2 groups of 4",

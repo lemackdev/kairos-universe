@@ -14,7 +14,7 @@
   "dateOfBirth": "2010-05-20",
   "ageAtCurrentStoryDate": 16,
   "game": "Counter-Strike",
-  "role": "Anchor / Support Rifler",
+  "role": "Lurker / Flex Rifler",
   "currentTeam": "kairos-cs-academy",
   "rosterLevel": "academy",
   "status": "active-training-pre-debut",
@@ -77,7 +77,8 @@
     "Episode 128 (2027-02-07): Travels to Austin as an accredited guest.",
     "Episode 130 (2027-02-08): Watches the debut and points to the recovery on Overpass.",
     "Episode 131 (2027-02-09): Reminds the others that a bad half is not over.",
-    "Episode 132 (2027-02-10): Promises to be loud enough for Zayn to hear him."
+    "Episode 132 (2027-02-10): Promises to be loud enough for Zayn to hear him.",
+    "Episode 169 (2027-03-18): Moves from anchor and support to lurker and flex rifler."
   ],
   "statistics": {},
   "achievements": [],
@@ -90,7 +91,7 @@
   "currentState": [
     "Active Kairos Academy Green player.",
     "Training and pre-debut.",
-    "Current role: Anchor / Support Rifler, assigned episode-091 and reconfirmed as current episode-093.",
+    "Current role: Lurker / Flex Rifler.",
     "Not the team's captain; CS Academy captain remains TBD."
   ],
   "nationalities": [
@@ -105,7 +106,7 @@
     "He lives in Long Beach, California.",
     "He is Nolan Hart's twin brother and is eleven minutes younger.",
     "He is selected for Kairos Academy Green in Episode 74.",
-    "His current role is Anchor / Support Rifler, assigned episode-091 and reconfirmed as current episode-093.",
+    "He was Anchor / Support Rifler from episode-091 until the role change of episode-169.",
     "He is not the team's captain; the CS Academy captaincy remains TBD."
   ],
   "unconfirmedDetails": [
@@ -115,7 +116,7 @@
   ],
   "canonNotes": [
     "Do not capitalize or alter the nickname wrongnumber.",
-    "His Anchor / Support Rifler role is current, not necessarily permanent; do not assign him the team captaincy, which remains TBD.",
+    "His role is current, not necessarily permanent; do not assign him the team captaincy, which remains TBD.",
     "Do not treat Nolan and Reid as a single entity or inseparable roster package."
   ],
   "publicTrivia": [

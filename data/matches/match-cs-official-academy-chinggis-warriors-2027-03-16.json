@@ -1,0 +1,365 @@
+{
+  "id": "match-cs-official-academy-chinggis-warriors-2027-03-16",
+  "slug": "match-cs-official-academy-chinggis-warriors-2027-03-16",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "mid-march-2027",
+  "competition": "dreamhack-open-1-2027",
+  "season": null,
+  "teams": [
+    "kairos-cs-academy",
+    "external-cs-team-chinggis-warriors"
+  ],
+  "scheduledDate": "2027-03-16",
+  "date": "2027-03-16",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-academy",
+  "teamBId": "external-cs-team-chinggis-warriors",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 1,
+  "winnerTeamId": "kairos-cs-academy",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-167"
+  ],
+  "relatedPlayerIds": [
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "eirik-rimfrost-hakonsen"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_166_169_import/episode_167.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Chinggis Warriors",
+    "stage": "Group A, round 2",
+    "games": [
+      {
+        "number": 1,
+        "map": "Train",
+        "kairosRounds": 13,
+        "opponentRounds": 6,
+        "roundsPlayed": 19,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-academy",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 16,
+            "deaths": 11,
+            "assists": 7,
+            "adr": 83.1
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 18,
+            "deaths": 12,
+            "assists": 5,
+            "adr": 98.2
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 19,
+            "deaths": 10,
+            "assists": 4,
+            "adr": 94.5
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 12,
+            "deaths": 12,
+            "assists": 8,
+            "adr": 66.3
+          },
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 15,
+            "deaths": 12,
+            "assists": 6,
+            "adr": 81.7
+          },
+          {
+            "playerId": null,
+            "displayName": "sk0R",
+            "team": "external-cs-team-chinggis-warriors",
+            "kills": 13,
+            "deaths": 16,
+            "assists": 5,
+            "adr": 77.4
+          },
+          {
+            "playerId": null,
+            "displayName": "ROUX",
+            "team": "external-cs-team-chinggis-warriors",
+            "kills": 11,
+            "deaths": 16,
+            "assists": 4,
+            "adr": 63.2
+          },
+          {
+            "playerId": null,
+            "displayName": "cool4st",
+            "team": "external-cs-team-chinggis-warriors",
+            "kills": 12,
+            "deaths": 15,
+            "assists": 3,
+            "adr": 69.6
+          },
+          {
+            "playerId": null,
+            "displayName": "fury5k",
+            "team": "external-cs-team-chinggis-warriors",
+            "kills": 10,
+            "deaths": 17,
+            "assists": 6,
+            "adr": 57.9
+          },
+          {
+            "playerId": null,
+            "displayName": "tikuak",
+            "team": "external-cs-team-chinggis-warriors",
+            "kills": 11,
+            "deaths": 16,
+            "assists": 4,
+            "adr": 62.8
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Inferno",
+        "kairosRounds": 9,
+        "opponentRounds": 13,
+        "roundsPlayed": 22,
+        "overtime": false,
+        "winnerTeamId": "external-cs-team-chinggis-warriors",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 13,
+            "deaths": 17,
+            "assists": 6,
+            "adr": 62.5
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 16,
+            "deaths": 17,
+            "assists": 5,
+            "adr": 80.4
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 17,
+            "deaths": 16,
+            "assists": 3,
+            "adr": 81.8
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 10,
+            "deaths": 18,
+            "assists": 6,
+            "adr": 51.4
+          },
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 15,
+            "deaths": 17,
+            "assists": 4,
+            "adr": 73.6
+          },
+          {
+            "playerId": null,
+            "displayName": "sk0R",
+            "team": "external-cs-team-chinggis-warriors",
+            "kills": 20,
+            "deaths": 14,
+            "assists": 6,
+            "adr": 103.1
+          },
+          {
+            "playerId": null,
+            "displayName": "ROUX",
+            "team": "external-cs-team-chinggis-warriors",
+            "kills": 17,
+            "deaths": 15,
+            "assists": 5,
+            "adr": 85.6
+          },
+          {
+            "playerId": null,
+            "displayName": "cool4st",
+            "team": "external-cs-team-chinggis-warriors",
+            "kills": 18,
+            "deaths": 13,
+            "assists": 4,
+            "adr": 87.9
+          },
+          {
+            "playerId": null,
+            "displayName": "fury5k",
+            "team": "external-cs-team-chinggis-warriors",
+            "kills": 14,
+            "deaths": 14,
+            "assists": 8,
+            "adr": 73.3
+          },
+          {
+            "playerId": null,
+            "displayName": "tikuak",
+            "team": "external-cs-team-chinggis-warriors",
+            "kills": 16,
+            "deaths": 15,
+            "assists": 5,
+            "adr": 79.4
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "map": "Cobblestone",
+        "kairosRounds": 13,
+        "opponentRounds": 10,
+        "roundsPlayed": 23,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-academy",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 17,
+            "deaths": 16,
+            "assists": 8,
+            "adr": 83.6
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 20,
+            "deaths": 17,
+            "assists": 6,
+            "adr": 99.1
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 19,
+            "deaths": 15,
+            "assists": 3,
+            "adr": 87.4
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 13,
+            "deaths": 17,
+            "assists": 8,
+            "adr": 61.8
+          },
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 18,
+            "deaths": 16,
+            "assists": 6,
+            "adr": 85.2
+          },
+          {
+            "playerId": null,
+            "displayName": "sk0R",
+            "team": "external-cs-team-chinggis-warriors",
+            "kills": 18,
+            "deaths": 18,
+            "assists": 5,
+            "adr": 92.4
+          },
+          {
+            "playerId": null,
+            "displayName": "ROUX",
+            "team": "external-cs-team-chinggis-warriors",
+            "kills": 16,
+            "deaths": 17,
+            "assists": 6,
+            "adr": 75.6
+          },
+          {
+            "playerId": null,
+            "displayName": "cool4st",
+            "team": "external-cs-team-chinggis-warriors",
+            "kills": 19,
+            "deaths": 17,
+            "assists": 4,
+            "adr": 87.3
+          },
+          {
+            "playerId": null,
+            "displayName": "fury5k",
+            "team": "external-cs-team-chinggis-warriors",
+            "kills": 13,
+            "deaths": 18,
+            "assists": 6,
+            "adr": 66.7
+          },
+          {
+            "playerId": null,
+            "displayName": "tikuak",
+            "team": "external-cs-team-chinggis-warriors",
+            "kills": 15,
+            "deaths": 17,
+            "assists": 5,
+            "adr": 72.1
+          }
+        ]
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Academy Green 2-1 Chinggis Warriors on 2027-03-16."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Official series."
+  ]
+}

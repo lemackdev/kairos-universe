@@ -1,23 +1,23 @@
 {
-  "canonVersion": "0.41.0",
+  "canonVersion": "0.42.0",
   "project": "Kairos Universe",
-  "storyEpisode": 165,
+  "storyEpisode": 169,
   "storyStartPeriod": "early-2026",
   "storyPeriod": "mid-march-2027",
   "storyYear": 2027,
-  "currentNarrativeDate": "2027-03-14",
+  "currentNarrativeDate": "2027-03-18",
   "nextCompetitiveMilestone": {
     "period": "march-2027",
-    "displayName": "FISSURE London semi-finals",
-    "exactDate": "2027-03-15",
-    "dateMeaning": "MOUZ v Vitality and Spirit v BetBoom; Kairos Gaming plays its ESL Challenger League quarter-final on 2027-03-17"
+    "displayName": "ESL Challenger League semi-final",
+    "exactDate": "2027-03-19",
+    "dateMeaning": "Kairos Gaming v FaZe; First Stand 2027 begins on 2027-03-20 without Kairos"
   },
   "websiteImplemented": true,
   "competitiveDatabaseImplemented": true,
-  "currentDocumentationPhase": "episodes-152-165-canonized",
+  "currentDocumentationPhase": "episodes-166-169-canonized",
   "nextPhase": "2027-preseason-competition-preparation",
-  "reconstructedThroughEpisode": 165,
-  "episodeRecordsCreatedThrough": 165,
+  "reconstructedThroughEpisode": 169,
+  "episodeRecordsCreatedThrough": 169,
   "lastValidated": null,
   "notes": [
     "Episodes 1-29 are reconstructed from the immutable historical PDF.",
@@ -102,6 +102,7 @@
     "Episodes 146-151 (2027-02-23 to 2027-02-28) are canonized; see docs/canon/EPISODES_146_151_IMPORT.md. Episode 151 is the current story episode and the current narrative date is 2027-02-28.",
     "The MongolZ won BLAST Toronto 2027. Kairos Gaming is in the Elisa Masters Boston semi-finals; LCS and NACL week 2 are narrated and the other ten leagues are simulated by author authorization.",
     "Episodes 152-165 (2027-03-01 to 2027-03-14) are canonized; see docs/canon/EPISODES_152_165_IMPORT.md.",
-    "MIBR won Elisa Masters Boston, NAVI PGL Chicago and Legacy ZOTAC Córdoba; LCS and NACL week 3 are narrated and the other ten leagues are simulated by author authorization."
+    "MIBR won Elisa Masters Boston, NAVI PGL Chicago and Legacy ZOTAC Córdoba; LCS and NACL week 3 are narrated and the other ten leagues are simulated by author authorization.",
+    "Episodes 166-169 (2027-03-15 to 2027-03-18) are canonized; see docs/canon/EPISODES_166_169_IMPORT.md."
   ]
 }

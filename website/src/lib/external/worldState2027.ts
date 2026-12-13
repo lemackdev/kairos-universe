@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { repositoryRoot } from "@/lib/canon/paths";
-import type { CounterStrikeRosterFreeze2027, CsExternalRosters2027, CsPlayerRoles2027, CsWorldRanking2027, EventInvites2027, FreeAgents2027, GroupMatch2027, LcsRosters2027, LeagueRegionalMembership2027, LeagueResults2027, OrganizationOverviews2027, PlayerLegalNames2027, TeamLocations2027, PlayerNationalities2027, Tier2League2027, WorldState2027 } from "@/types/world-state-2027";
+import type { CounterStrikeRosterFreeze2027, CsExternalRosters2027, CsPlayerRoles2027, CsWorldRanking2027, EventInvites2027, FirstStandField2027, FreeAgents2027, GroupMatch2027, LcsRosters2027, LeagueRegionalMembership2027, LeagueResults2027, OrganizationOverviews2027, PlayerLegalNames2027, TeamLocations2027, PlayerNationalities2027, Tier2League2027, WorldState2027 } from "@/types/world-state-2027";
 
 export const regionalCompetitionSlugs: Record<string, { league: string } | { tier2: string }> = {
   "lck-2027": { league: "LCK" },
@@ -19,6 +19,7 @@ export const regionalCompetitionSlugs: Record<string, { league: string } | { tie
 };
 
 export function fieldCaptionFor(worldState: WorldState2027 | undefined, competitionSlug: string): string {
+  if (worldState?.firstStandField.competitionSlug === competitionSlug) return "Qualified teams (2027)";
   return worldState?.eventInvites.some((entry) => entry.competitionSlug === competitionSlug) ? "Invited teams (2027)" : "Participants (2027)";
 }
 
@@ -65,6 +66,7 @@ export function regionalFieldFor(worldState: WorldState2027 | undefined, competi
   if (!worldState) return null;
   const invited = worldState.eventInvites.find((entry) => entry.competitionSlug === competitionSlug);
   if (invited) return invited.teams.map((team) => ({ name: team.name, teamId: team.teamId }));
+  if (competitionSlug === worldState.firstStandField.competitionSlug) return worldState.firstStandField.teams.map((team) => ({ name: team.name, teamId: team.teamId }));
   const entry = regionalCompetitionSlugs[competitionSlug];
   if (!entry) return null;
   if ("league" in entry) {
@@ -125,6 +127,9 @@ export function loadWorldState2027(): WorldState2027 {
   validateLeagueResults(leagueResults);
   const eventInvites = ["iem-dallas-invites-2027.json", "cct-north-america-1-invites-2027.json", "blast-toronto-invites-2027.json", "pgl-chicago-invites-2027.json", "elisa-masters-boston-invites-2027.json", "esl-challenger-league-season-51-invites-2027.json", "zotac-cup-masters-cordoba-invites-2027.json", "fissure-london-invites-2027.json", "esl-pro-league-season-23-invites-2027.json", "fragadelphia-chicago-invites-2027.json", "dreamhack-open-1-invites-2027.json"].map((file) => read<EventInvites2027>(file));
   for (const invites of eventInvites) validateEventInvites(invites, csExternalRosters);
+  const firstStandField = read<FirstStandField2027>("first-stand-2027-field.json");
+  if (firstStandField.teams.length !== firstStandField.expectedTeamCount || new Set(firstStandField.teams.map((team) => team.teamId)).size !== firstStandField.teams.length) throw new Error("First Stand 2027 field must list sixteen different teams");
+  for (const team of firstStandField.teams) if (!activeIds.has(team.teamId)) throw new Error(`First Stand 2027 field has a team outside the Tier 1 leagues: ${team.teamId}`);
   const seenPlayers = new Set<string>();
   for (const player of freeAgents.players) {
     if (seenPlayers.has(player.playerId)) throw new Error(`Duplicate 2027 free agent entry: ${player.playerId}`);
@@ -140,7 +145,7 @@ export function loadWorldState2027(): WorldState2027 {
     tier2Leagues[key] = league;
   }
 
-  return { membership, freeAgents, tier2Leagues, lcsRosters, lecRosters, lplRosters, cblolRosters, lckRosters, lcpRosters, naclRosters, emeaMastersRosters, lckChallengersRosters, ldlRosters, lcpChallengersRosters, circuitoDesafianteRosters, playerNationalities, playerLegalNames, csPlayerRoles, csWorldRanking, organizationOverviews, teamLocations, csRosterFreeze, csExternalRosters, eventInvites, leagueResults };
+  return { membership, freeAgents, tier2Leagues, lcsRosters, lecRosters, lplRosters, cblolRosters, lckRosters, lcpRosters, naclRosters, emeaMastersRosters, lckChallengersRosters, ldlRosters, lcpChallengersRosters, circuitoDesafianteRosters, playerNationalities, playerLegalNames, csPlayerRoles, csWorldRanking, organizationOverviews, teamLocations, csRosterFreeze, csExternalRosters, eventInvites, firstStandField, leagueResults };
 }
 
 function validateLeagueResults(results: LeagueResults2027) {

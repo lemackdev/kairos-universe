@@ -1,0 +1,24 @@
+{
+  "id": "post-20270315-115",
+  "slug": "rehearsal",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "tyler-murmur-grant",
+  "text": "band update: we will not be discussing tonight's rehearsal.",
+  "postedAt": "2027-03-15T21:40",
+  "timeZone": "PT",
+  "storyDate": "2027-03-15",
+  "episodeIds": [
+    "episode-166"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "relatedTeamIds": [],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

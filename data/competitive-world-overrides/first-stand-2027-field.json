@@ -1,0 +1,115 @@
+{
+  "continuityId": "kairos-universe",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "sourceIds": [
+    "source-canon-directive-2027-swiss-format",
+    "source-episodes-166-169"
+  ],
+  "competitionId": "first-stand-2027",
+  "competitionSlug": "first-stand-2027",
+  "expectedTeamCount": 16,
+  "teams": [
+    {
+      "teamId": "external-lol-team-dplus",
+      "name": "Dplus",
+      "league": "lck-2027",
+      "seed": 1
+    },
+    {
+      "teamId": "external-lol-team-hanwha-life-esports",
+      "name": "Hanwha Life Esports",
+      "league": "lck-2027",
+      "seed": 2
+    },
+    {
+      "teamId": "external-lol-team-t1",
+      "name": "T1",
+      "league": "lck-2027",
+      "seed": 3
+    },
+    {
+      "teamId": "external-lol-team-gen-g-esports",
+      "name": "Gen.G Esports",
+      "league": "lck-2027",
+      "seed": 4
+    },
+    {
+      "teamId": "external-lol-team-bilibili-gaming",
+      "name": "Bilibili Gaming",
+      "league": "lpl-2027",
+      "seed": 1
+    },
+    {
+      "teamId": "external-lol-team-lng-esports",
+      "name": "LNG Esports",
+      "league": "lpl-2027",
+      "seed": 2
+    },
+    {
+      "teamId": "external-lol-team-jd-gaming",
+      "name": "JD Gaming",
+      "league": "lpl-2027",
+      "seed": 3
+    },
+    {
+      "teamId": "external-lol-team-top-esports",
+      "name": "Top Esports",
+      "league": "lpl-2027",
+      "seed": 4
+    },
+    {
+      "teamId": "external-lol-team-g2-esports",
+      "name": "G2 Esports",
+      "league": "lec-2027",
+      "seed": 1
+    },
+    {
+      "teamId": "external-lol-team-karmine-corp",
+      "name": "Karmine Corp",
+      "league": "lec-2027",
+      "seed": 2
+    },
+    {
+      "teamId": "external-lol-team-giantx",
+      "name": "GIANTX",
+      "league": "lec-2027",
+      "seed": 3
+    },
+    {
+      "teamId": "external-lol-team-team-liquid",
+      "name": "Team Liquid",
+      "league": "lcs-2027",
+      "seed": 1
+    },
+    {
+      "teamId": "external-lol-team-flyquest",
+      "name": "FlyQuest",
+      "league": "lcs-2027",
+      "seed": 2
+    },
+    {
+      "teamId": "external-lol-team-ctbc-flying-oyster",
+      "name": "CTBC Flying Oyster",
+      "league": "lcp-2027",
+      "seed": 1
+    },
+    {
+      "teamId": "external-lol-team-softbank-hawks-gaming",
+      "name": "SoftBank HAWKS gaming",
+      "league": "lcp-2027",
+      "seed": 2
+    },
+    {
+      "teamId": "external-lol-team-loud",
+      "name": "LOUD",
+      "league": "cblol-2027",
+      "seed": 1
+    }
+  ],
+  "notes": [
+    "The best-placed Stage 1 teams of each league after week 4.",
+    "Team Liquid and FlyQuest are narrated in Episode 168; the other fourteen follow the authorized simulation of their league.",
+    "The Swiss stage draw has not been made."
+  ]
+}

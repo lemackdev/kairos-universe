@@ -1,0 +1,26 @@
+{
+  "id": "post-20270318-126",
+  "slug": "cake",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "caleb-atlas-mercer",
+  "text": "19. good cake. FaZe tomorrow.",
+  "postedAt": "2027-03-18T20:48",
+  "timeZone": "PT",
+  "storyDate": "2027-03-18",
+  "episodeIds": [
+    "episode-169"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

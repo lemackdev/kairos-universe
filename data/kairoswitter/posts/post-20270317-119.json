@@ -1,0 +1,26 @@
+{
+  "id": "post-20270317-119",
+  "slug": "dreamhack-out",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-academy",
+  "text": "FlyQuest 2-0. Our DreamHack Open ends in the group stage, one win and two losses.",
+  "postedAt": "2027-03-17T11:30",
+  "timeZone": "PT",
+  "storyDate": "2027-03-17",
+  "episodeIds": [
+    "episode-168"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-academy"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

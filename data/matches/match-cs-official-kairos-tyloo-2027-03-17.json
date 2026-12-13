@@ -1,0 +1,365 @@
+{
+  "id": "match-cs-official-kairos-tyloo-2027-03-17",
+  "slug": "match-cs-official-kairos-tyloo-2027-03-17",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "mid-march-2027",
+  "competition": "esl-challenger-league-season-51",
+  "season": null,
+  "teams": [
+    "kairos-cs-main",
+    "external-cs-team-tyloo"
+  ],
+  "scheduledDate": "2027-03-17",
+  "date": "2027-03-17",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-main",
+  "teamBId": "external-cs-team-tyloo",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 1,
+  "winnerTeamId": "kairos-cs-main",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-168"
+  ],
+  "relatedPlayerIds": [
+    "caleb-atlas-mercer",
+    "owen-glacier-fletcher",
+    "emiliano-moteconhuesillo-navarro",
+    "zayn-parkinglot-haddad",
+    "vincente-flacogomez-galan"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_166_169_import/episode_168.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "TYLOO",
+    "stage": "Quarter-finals",
+    "games": [
+      {
+        "number": 1,
+        "map": "Cache",
+        "kairosRounds": 13,
+        "opponentRounds": 4,
+        "roundsPlayed": 17,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 18,
+            "deaths": 8,
+            "assists": 7,
+            "adr": 104.8
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 16,
+            "deaths": 9,
+            "assists": 4,
+            "adr": 93.6
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 14,
+            "deaths": 9,
+            "assists": 5,
+            "adr": 88.1
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 15,
+            "deaths": 10,
+            "assists": 6,
+            "adr": 91.4
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 12,
+            "deaths": 10,
+            "assists": 7,
+            "adr": 77.2
+          },
+          {
+            "playerId": null,
+            "displayName": "JamYoung",
+            "team": "external-cs-team-tyloo",
+            "kills": 11,
+            "deaths": 15,
+            "assists": 3,
+            "adr": 72.1
+          },
+          {
+            "playerId": null,
+            "displayName": "Jee",
+            "team": "external-cs-team-tyloo",
+            "kills": 10,
+            "deaths": 14,
+            "assists": 3,
+            "adr": 61.2
+          },
+          {
+            "playerId": null,
+            "displayName": "Mercury",
+            "team": "external-cs-team-tyloo",
+            "kills": 8,
+            "deaths": 16,
+            "assists": 4,
+            "adr": 52.4
+          },
+          {
+            "playerId": null,
+            "displayName": "Moseyuh",
+            "team": "external-cs-team-tyloo",
+            "kills": 9,
+            "deaths": 15,
+            "assists": 5,
+            "adr": 58.9
+          },
+          {
+            "playerId": null,
+            "displayName": "Zero",
+            "team": "external-cs-team-tyloo",
+            "kills": 8,
+            "deaths": 15,
+            "assists": 4,
+            "adr": 53.3
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Dust II",
+        "kairosRounds": 6,
+        "opponentRounds": 13,
+        "roundsPlayed": 19,
+        "overtime": false,
+        "winnerTeamId": "external-cs-team-tyloo",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 11,
+            "deaths": 16,
+            "assists": 5,
+            "adr": 62.7
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 13,
+            "deaths": 15,
+            "assists": 3,
+            "adr": 73.5
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 10,
+            "deaths": 17,
+            "assists": 4,
+            "adr": 58.8
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 12,
+            "deaths": 16,
+            "assists": 5,
+            "adr": 70.1
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 9,
+            "deaths": 16,
+            "assists": 4,
+            "adr": 49.6
+          },
+          {
+            "playerId": null,
+            "displayName": "JamYoung",
+            "team": "external-cs-team-tyloo",
+            "kills": 21,
+            "deaths": 11,
+            "assists": 6,
+            "adr": 116.2
+          },
+          {
+            "playerId": null,
+            "displayName": "Jee",
+            "team": "external-cs-team-tyloo",
+            "kills": 17,
+            "deaths": 10,
+            "assists": 4,
+            "adr": 91.5
+          },
+          {
+            "playerId": null,
+            "displayName": "Mercury",
+            "team": "external-cs-team-tyloo",
+            "kills": 16,
+            "deaths": 11,
+            "assists": 5,
+            "adr": 86.3
+          },
+          {
+            "playerId": null,
+            "displayName": "Moseyuh",
+            "team": "external-cs-team-tyloo",
+            "kills": 14,
+            "deaths": 12,
+            "assists": 6,
+            "adr": 78.4
+          },
+          {
+            "playerId": null,
+            "displayName": "Zero",
+            "team": "external-cs-team-tyloo",
+            "kills": 12,
+            "deaths": 11,
+            "assists": 7,
+            "adr": 71.2
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "map": "Train",
+        "kairosRounds": 16,
+        "opponentRounds": 14,
+        "roundsPlayed": 30,
+        "overtime": true,
+        "winnerTeamId": "kairos-cs-main",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "caleb-atlas-mercer",
+            "displayName": "Atlas",
+            "team": "kairos-cs-main",
+            "kills": 22,
+            "deaths": 21,
+            "assists": 9,
+            "adr": 84.1
+          },
+          {
+            "playerId": "owen-glacier-fletcher",
+            "displayName": "Glacier",
+            "team": "kairos-cs-main",
+            "kills": 24,
+            "deaths": 20,
+            "assists": 5,
+            "adr": 90.6
+          },
+          {
+            "playerId": "emiliano-moteconhuesillo-navarro",
+            "displayName": "MoteConHuesillo",
+            "team": "kairos-cs-main",
+            "kills": 20,
+            "deaths": 22,
+            "assists": 8,
+            "adr": 78.8
+          },
+          {
+            "playerId": "zayn-parkinglot-haddad",
+            "displayName": "p4rkingl0t",
+            "team": "kairos-cs-main",
+            "kills": 24,
+            "deaths": 21,
+            "assists": 7,
+            "adr": 95.2
+          },
+          {
+            "playerId": "vincente-flacogomez-galan",
+            "displayName": "FLACOGOMEZ",
+            "team": "kairos-cs-main",
+            "kills": 19,
+            "deaths": 23,
+            "assists": 10,
+            "adr": 74.6
+          },
+          {
+            "playerId": null,
+            "displayName": "JamYoung",
+            "team": "external-cs-team-tyloo",
+            "kills": 26,
+            "deaths": 22,
+            "assists": 7,
+            "adr": 99.1
+          },
+          {
+            "playerId": null,
+            "displayName": "Jee",
+            "team": "external-cs-team-tyloo",
+            "kills": 24,
+            "deaths": 20,
+            "assists": 4,
+            "adr": 89.5
+          },
+          {
+            "playerId": null,
+            "displayName": "Mercury",
+            "team": "external-cs-team-tyloo",
+            "kills": 19,
+            "deaths": 22,
+            "assists": 8,
+            "adr": 73.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Moseyuh",
+            "team": "external-cs-team-tyloo",
+            "kills": 20,
+            "deaths": 23,
+            "assists": 6,
+            "adr": 79.5
+          },
+          {
+            "playerId": null,
+            "displayName": "Zero",
+            "team": "external-cs-team-tyloo",
+            "kills": 18,
+            "deaths": 22,
+            "assists": 7,
+            "adr": 71.9
+          }
+        ]
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Kairos Gaming 2-1 TYLOO on 2027-03-17."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Official series."
+  ]
+}

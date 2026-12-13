@@ -1,0 +1,15 @@
+{
+  "id": "source-episodes-166-169",
+  "slug": "source-episodes-166-169",
+  "continuityId": "kairos-universe",
+  "sourceType": "episode",
+  "title": "Episodes 166-169 — author-supplied episode prose",
+  "path": "archive/episode-sources/kairos_166_169_import/",
+  "locator": "Episodes 166 (2027-03-15) through 169 (2027-03-18), extracted from 166 -169.pdf into episode_166.txt through episode_169.txt",
+  "publicLabel": "Kairos Universe, Episodes 166-169",
+  "originType": "fictional",
+  "canonStatus": "confirmed",
+  "notes": [
+    "Full episode prose and statistical reports supplied by the author and archived as extracted plain text, one file per episode; each report is kept with the episode it follows."
+  ]
+}

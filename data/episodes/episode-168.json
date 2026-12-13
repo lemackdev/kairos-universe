@@ -1,0 +1,105 @@
+{
+  "id": "episode-168",
+  "slug": "episode-168",
+  "episodeNumber": 168,
+  "title": "O Peso de Uma Vitória",
+  "historicalTitle": "O Peso de Uma Vitória",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-march-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-03-17",
+  "datePrecision": "exact",
+  "publicationOrder": 168,
+  "narrator": "owen-glacier-fletcher",
+  "protagonist": "owen-glacier-fletcher",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends",
+    "Rocket League"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "benjamin-vex-carter",
+    "caleb-atlas-mercer",
+    "connor-mako-sullivan",
+    "daniel-moss-reyes",
+    "eirik-rimfrost-hakonsen",
+    "emiliano-moteconhuesillo-navarro",
+    "ethan-vanta-walker",
+    "evan-soupcrime-nakamura",
+    "liam-aster-oconnor",
+    "mason-404-brooks",
+    "milo-velcrodog-radovic",
+    "nathan-0bit-hall",
+    "noah-rkn-bennett",
+    "nolan-dentalplan-hart",
+    "owen-glacier-fletcher",
+    "owen-kite-hughes",
+    "reid-wrongnumber-hart",
+    "ryan-luma-chen",
+    "tyler-murmur-grant",
+    "vincente-flacogomez-galan",
+    "zayn-parkinglot-haddad",
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Wednesday 2027-03-17. Academy Green and Academy Blue lose, Kairos Gaming beats TYLOO in overtime, and Kairos beats Cloud9 but finishes fifth: Team Liquid and FlyQuest take the two LCS places at First Stand.",
+  "keyEvents": [
+    "FlyQuest eliminates Academy Green from DreamHack Open #1.",
+    "Complexity 2-0 Academy Blue.",
+    "Kairos Gaming 2-1 TYLOO.",
+    "Kairos Gaming 2-1 Cloud9; no First Stand place.",
+    "DENDELE and Fluxo reach the DreamHack final."
+  ],
+  "consequences": [],
+  "canonIntroduced": [],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-167"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_166_169_import/episode_168.txt",
+      "locator": "Episódio 168 — O Peso de Uma Vitória",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "FlyQuest eliminates Academy Green from DreamHack Open #1.",
+    "Complexity 2-0 Academy Blue.",
+    "Kairos Gaming 2-1 TYLOO.",
+    "Kairos Gaming 2-1 Cloud9; no First Stand place.",
+    "DENDELE and Fluxo reach the DreamHack final."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

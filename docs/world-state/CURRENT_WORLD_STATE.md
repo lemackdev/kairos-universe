@@ -1,6 +1,16 @@
 # Current World State
 
-## Canonical Endpoint: 14 March 2027
+## Canonical Endpoint: 18 March 2027
+
+- **Current episode:** 169, "A Arma de Outro Jogador".
+- **Current narrative date:** 2027-03-18.
+- **League:** Stage 1 is complete. Kairos Gaming finished 5-3, fifth, without a First Stand place; Academy Blue finished 4-4, fifth. Team Liquid and FlyQuest represent the LCS. Week 5 starts 2027-04-02.
+- **First Stand (2027-03-20 to 2027-03-28):** sixteen teams set; the Swiss draw is not made.
+- **Counter-Strike:** Kairos meets FaZe in the ESL Challenger League S51 semi-final on 2027-03-19. Academy Green went out in the DreamHack Open #1 group stage (DENDELE champion) and changed roles, with Rimfrost as primary AWPer. Spirit won FISSURE London. World ranking of 2027-03-18: Kairos 26th, Academy Green 51st.
+- **Rocket League:** eight candidates remain; no player signed.
+- **Open threads:** Kairos Birthday Day provisionally 2027-03-22; Fragadelphia Chicago 2027-03-27 to 2027-03-30.
+
+## Previous Endpoint: 14 March 2027
 
 - **Current episode:** 165, "A Escolha dos Quatro".
 - **Current narrative date:** 2027-03-14.

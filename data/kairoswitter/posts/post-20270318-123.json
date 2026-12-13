@@ -1,0 +1,27 @@
+{
+  "id": "post-20270318-123",
+  "slug": "birthdays",
+  "continuityId": "kairos-universe",
+  "authorType": "organization",
+  "authorId": "kairos-esports",
+  "text": "Happy birthday, Atlas (19) and 0bit (17).",
+  "postedAt": "2027-03-18T09:00",
+  "timeZone": "PT",
+  "storyDate": "2027-03-18",
+  "episodeIds": [
+    "episode-169"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main",
+    "kairos-lol-academy-white"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

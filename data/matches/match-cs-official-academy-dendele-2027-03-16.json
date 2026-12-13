@@ -1,0 +1,263 @@
+{
+  "id": "match-cs-official-academy-dendele-2027-03-16",
+  "slug": "match-cs-official-academy-dendele-2027-03-16",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "mid-march-2027",
+  "competition": "dreamhack-open-1-2027",
+  "season": null,
+  "teams": [
+    "kairos-cs-academy",
+    "external-cs-team-dendele"
+  ],
+  "scheduledDate": "2027-03-16",
+  "date": "2027-03-16",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-academy",
+  "teamBId": "external-cs-team-dendele",
+  "bestOf": 3,
+  "teamAScore": 0,
+  "teamBScore": 2,
+  "winnerTeamId": "external-cs-team-dendele",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-167"
+  ],
+  "relatedPlayerIds": [
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "eirik-rimfrost-hakonsen"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_166_169_import/episode_167.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "DENDELE",
+    "stage": "Group A, round 1",
+    "games": [
+      {
+        "number": 1,
+        "map": "Cache",
+        "kairosRounds": 5,
+        "opponentRounds": 13,
+        "roundsPlayed": 18,
+        "overtime": false,
+        "winnerTeamId": "external-cs-team-dendele",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 9,
+            "deaths": 15,
+            "assists": 4,
+            "adr": 56.8
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 11,
+            "deaths": 15,
+            "assists": 3,
+            "adr": 67.4
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 12,
+            "deaths": 14,
+            "assists": 3,
+            "adr": 73.1
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 7,
+            "deaths": 15,
+            "assists": 5,
+            "adr": 48.6
+          },
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 10,
+            "deaths": 14,
+            "assists": 4,
+            "adr": 61.2
+          },
+          {
+            "playerId": null,
+            "displayName": "gafolo",
+            "team": "external-cs-team-dendele",
+            "kills": 18,
+            "deaths": 9,
+            "assists": 5,
+            "adr": 101.4
+          },
+          {
+            "playerId": null,
+            "displayName": "koala",
+            "team": "external-cs-team-dendele",
+            "kills": 15,
+            "deaths": 10,
+            "assists": 7,
+            "adr": 91.2
+          },
+          {
+            "playerId": null,
+            "displayName": "maxxkor",
+            "team": "external-cs-team-dendele",
+            "kills": 17,
+            "deaths": 11,
+            "assists": 5,
+            "adr": 98.7
+          },
+          {
+            "playerId": null,
+            "displayName": "rdnzao",
+            "team": "external-cs-team-dendele",
+            "kills": 11,
+            "deaths": 10,
+            "assists": 6,
+            "adr": 68.2
+          },
+          {
+            "playerId": null,
+            "displayName": "doc",
+            "team": "external-cs-team-dendele",
+            "kills": 12,
+            "deaths": 9,
+            "assists": 7,
+            "adr": 77.9
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Nuke",
+        "kairosRounds": 7,
+        "opponentRounds": 13,
+        "roundsPlayed": 20,
+        "overtime": false,
+        "winnerTeamId": "external-cs-team-dendele",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 11,
+            "deaths": 16,
+            "assists": 6,
+            "adr": 65.2
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 14,
+            "deaths": 16,
+            "assists": 4,
+            "adr": 78.6
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 15,
+            "deaths": 14,
+            "assists": 4,
+            "adr": 81.3
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 8,
+            "deaths": 17,
+            "assists": 6,
+            "adr": 51.4
+          },
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 12,
+            "deaths": 16,
+            "assists": 5,
+            "adr": 70.8
+          },
+          {
+            "playerId": null,
+            "displayName": "gafolo",
+            "team": "external-cs-team-dendele",
+            "kills": 17,
+            "deaths": 11,
+            "assists": 5,
+            "adr": 93.1
+          },
+          {
+            "playerId": null,
+            "displayName": "koala",
+            "team": "external-cs-team-dendele",
+            "kills": 15,
+            "deaths": 12,
+            "assists": 8,
+            "adr": 87.5
+          },
+          {
+            "playerId": null,
+            "displayName": "maxxkor",
+            "team": "external-cs-team-dendele",
+            "kills": 21,
+            "deaths": 13,
+            "assists": 5,
+            "adr": 112.4
+          },
+          {
+            "playerId": null,
+            "displayName": "rdnzao",
+            "team": "external-cs-team-dendele",
+            "kills": 12,
+            "deaths": 12,
+            "assists": 7,
+            "adr": 70.2
+          },
+          {
+            "playerId": null,
+            "displayName": "doc",
+            "team": "external-cs-team-dendele",
+            "kills": 14,
+            "deaths": 12,
+            "assists": 6,
+            "adr": 76.9
+          }
+        ]
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Academy Green 0-2 DENDELE on 2027-03-16."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Official series."
+  ]
+}

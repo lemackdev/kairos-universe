@@ -53,8 +53,8 @@ describe("2027 Tier 2 and Tier 3 Counter-Strike events", () => {
       const event = find(slug);
       expect(event.teamsCount).toBe(event.tier === "tier-3" ? 8 : 16);
       expect(event.participants).toEqual([]);
-      // ZOTAC Córdoba was played in Episodes 156-160.
-      expect(event.status).toBe(slug === "zotac-cup-masters-cordoba-2027" ? "completed" : "planned");
+      // ZOTAC Córdoba was played in Episodes 156-160, DreamHack Open #1 in Episodes 167-169.
+      expect(event.status).toBe(["zotac-cup-masters-cordoba-2027", "dreamhack-open-1-2027"].includes(slug) ? "completed" : "planned");
       expect(event.prizePool).toMatch(/^USD [\d,]+$/);
     }
   });

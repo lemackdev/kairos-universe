@@ -1,0 +1,24 @@
+{
+  "id": "lineup-lol-official-academy-blue-complexity-2027-03-17-kairos",
+  "slug": "lineup-lol-official-academy-blue-complexity-2027-03-17-kairos",
+  "continuityId": "kairos-universe",
+  "matchId": "match-lol-official-academy-blue-complexity-2027-03-17",
+  "teamId": "kairos-lol-academy-blue",
+  "playerIds": [
+    "connor-mako-sullivan",
+    "benjamin-vex-carter",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "ryan-luma-chen"
+  ],
+  "substitutePlayerIds": [],
+  "coachIds": [
+    "hai-du-lam"
+  ],
+  "captainPlayerId": null,
+  "roleAssignments": {},
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "canonStatus": "confirmed"
+}

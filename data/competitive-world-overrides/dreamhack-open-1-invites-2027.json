@@ -3,11 +3,12 @@
   "originType": "fictional",
   "canonStatus": "confirmed",
   "sourceIds": [
-    "source-canon-directive-2027-march-cs-fields"
+    "source-canon-directive-2027-march-cs-fields",
+    "source-episodes-166-169"
   ],
   "competitionId": "dreamhack-open-1-2027",
   "competitionSlug": "dreamhack-open-1-2027",
-  "status": "planned",
+  "status": "completed",
   "expectedTeamCount": 8,
   "inviteDate": null,
   "teams": [
@@ -63,60 +64,153 @@
             "teamAId": "external-cs-team-dendele",
             "teamBId": "kairos-cs-academy",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 0,
             "date": "2027-03-16",
-            "maps": []
+            "maps": [
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 5
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 7
+              }
+            ],
+            "roundsA": 26,
+            "roundsB": 12
           },
           {
             "round": 1,
             "teamAId": "external-cs-team-chinggis-warriors",
             "teamBId": "external-cs-team-flyquest",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 1,
+            "mapsB": 2,
             "date": "2027-03-16",
-            "maps": []
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 8,
+                "scoreB": 13
+              },
+              {
+                "map": "Train",
+                "scoreA": 13,
+                "scoreB": 9
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 6,
+                "scoreB": 13
+              }
+            ],
+            "roundsA": 27,
+            "roundsB": 35
           },
           {
             "round": 2,
             "teamAId": "external-cs-team-dendele",
             "teamBId": "external-cs-team-flyquest",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 1,
             "date": "2027-03-16",
-            "maps": []
+            "maps": [
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 8
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 8,
+                "scoreB": 13
+              },
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 10
+              }
+            ],
+            "roundsA": 34,
+            "roundsB": 31
           },
           {
             "round": 2,
             "teamAId": "kairos-cs-academy",
             "teamBId": "external-cs-team-chinggis-warriors",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 1,
             "date": "2027-03-16",
-            "maps": []
+            "maps": [
+              {
+                "map": "Train",
+                "scoreA": 13,
+                "scoreB": 6
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 9,
+                "scoreB": 13
+              },
+              {
+                "map": "Cobblestone",
+                "scoreA": 13,
+                "scoreB": 10
+              }
+            ],
+            "roundsA": 35,
+            "roundsB": 29
           },
           {
             "round": 3,
             "teamAId": "external-cs-team-dendele",
             "teamBId": "external-cs-team-chinggis-warriors",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 0,
             "date": "2027-03-17",
-            "maps": []
+            "maps": [
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 8
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 3
+              }
+            ],
+            "roundsA": 26,
+            "roundsB": 11
           },
           {
             "round": 3,
             "teamAId": "external-cs-team-flyquest",
             "teamBId": "kairos-cs-academy",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 0,
             "date": "2027-03-17",
-            "maps": []
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 4
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 11
+              }
+            ],
+            "roundsA": 26,
+            "roundsB": 15
           }
         ]
       },
@@ -134,67 +228,159 @@
             "teamAId": "external-cs-team-fluxo",
             "teamBId": "external-cs-team-og",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 0,
             "date": "2027-03-16",
-            "maps": []
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 7
+              },
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 4
+              }
+            ],
+            "roundsA": 26,
+            "roundsB": 11
           },
           {
             "round": 1,
             "teamAId": "external-cs-team-metizport",
             "teamBId": "external-cs-team-eyeballers",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 1,
             "date": "2027-03-16",
-            "maps": []
+            "maps": [
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 9
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 10,
+                "scoreB": 13
+              },
+              {
+                "map": "Train",
+                "scoreA": 16,
+                "scoreB": 14
+              }
+            ],
+            "roundsA": 39,
+            "roundsB": 36
           },
           {
             "round": 2,
             "teamAId": "external-cs-team-fluxo",
             "teamBId": "external-cs-team-eyeballers",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 0,
             "date": "2027-03-16",
-            "maps": []
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 5
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 11
+              }
+            ],
+            "roundsA": 26,
+            "roundsB": 16
           },
           {
             "round": 2,
             "teamAId": "external-cs-team-og",
             "teamBId": "external-cs-team-metizport",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 1,
             "date": "2027-03-16",
-            "maps": []
+            "maps": [
+              {
+                "map": "Train",
+                "scoreA": 6,
+                "scoreB": 13
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 7
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 16,
+                "scoreB": 13
+              }
+            ],
+            "roundsA": 35,
+            "roundsB": 33
           },
           {
             "round": 3,
             "teamAId": "external-cs-team-fluxo",
             "teamBId": "external-cs-team-metizport",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 1,
             "date": "2027-03-17",
-            "maps": []
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 6
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 10,
+                "scoreB": 13
+              },
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 8
+              }
+            ],
+            "roundsA": 36,
+            "roundsB": 27
           },
           {
             "round": 3,
             "teamAId": "external-cs-team-eyeballers",
             "teamBId": "external-cs-team-og",
             "format": "Bo3",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 0,
+            "mapsB": 2,
             "date": "2027-03-17",
-            "maps": []
+            "maps": [
+              {
+                "map": "Dust II",
+                "scoreA": 7,
+                "scoreB": 13
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 9,
+                "scoreB": 13
+              }
+            ],
+            "roundsA": 16,
+            "roundsB": 26
           }
         ]
       }
     ]
   },
   "notEstablished": [
-    "Results are not established.",
     "Times of play are not established."
   ],
   "playoffs": {
@@ -207,19 +393,46 @@
         "matchFormat": "Bo3",
         "matches": [
           {
-            "teamAId": null,
-            "teamBId": null,
-            "mapsA": null,
-            "mapsB": null,
-            "maps": [],
+            "teamAId": "external-cs-team-dendele",
+            "teamBId": "external-cs-team-og",
+            "mapsA": 2,
+            "mapsB": 0,
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 6
+              },
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 8
+              }
+            ],
             "date": "2027-03-17"
           },
           {
-            "teamAId": null,
-            "teamBId": null,
-            "mapsA": null,
-            "mapsB": null,
-            "maps": [],
+            "teamAId": "external-cs-team-fluxo",
+            "teamBId": "external-cs-team-flyquest",
+            "mapsA": 2,
+            "mapsB": 1,
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 13,
+                "scoreB": 9
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 7,
+                "scoreB": 13
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 5
+              }
+            ],
             "date": "2027-03-17"
           }
         ]
@@ -229,11 +442,37 @@
         "matchFormat": "Bo5",
         "matches": [
           {
-            "teamAId": null,
-            "teamBId": null,
-            "mapsA": null,
-            "mapsB": null,
-            "maps": [],
+            "teamAId": "external-cs-team-dendele",
+            "teamBId": "external-cs-team-fluxo",
+            "mapsA": 3,
+            "mapsB": 2,
+            "maps": [
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 5
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 8,
+                "scoreB": 13
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 10,
+                "scoreB": 13
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 7
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 9
+              }
+            ],
             "date": "2027-03-18"
           }
         ]

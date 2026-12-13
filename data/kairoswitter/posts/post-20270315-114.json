@@ -1,0 +1,26 @@
+{
+  "id": "post-20270315-114",
+  "slug": "white-nopal",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-lol-academy-white",
+  "text": "Academy White 2-0 Nopal. 27 and 35 minutes. Scrim done, notes taken.",
+  "postedAt": "2027-03-15T11:58",
+  "timeZone": "PT",
+  "storyDate": "2027-03-15",
+  "episodeIds": [
+    "episode-166"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-academy-white"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

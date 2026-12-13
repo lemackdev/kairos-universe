@@ -1,0 +1,454 @@
+Episódio 169: A Arma de Outro
+Jogador
+
+18 de março de 2027, quinta-feira, 7h12
+Kairos Campus, Los Angeles.
+
+Atlas (Caleb) completava 19 anos naquela manhã. Ao chegar à praça de alimentação,
+encontrou MoteConHuesillo (Emiliano) e FLACOGOMEZ (Vincente) discutindo sobre a
+possibilidade de presenteá-lo com alguma coisa relacionada ao Counter-Strike.
+
+Vincente sugeriu uma camiseta com a frase “Foi mal, capitão”, acompanhada das
+assinaturas dos quatro titulares.
+
+“Seria mais útil se vocês simplesmente parassem de fazer coisas pelas quais precisam
+pedir desculpas”, respondeu Caleb.
+
+Emiliano achou a resposta injusta.
+
+Na outra extremidade da praça, 0bit (Nathan), que completava 17 anos, tentava convencer
+xNox (Jacob) a não informar a todos que também era seu aniversário. O companheiro já
+havia contado para praticamente toda a Academy White antes das sete da manhã.
+
+Os dois aniversariantes haviam nascido no Novo México, com exatamente dois anos de
+diferença. Apesar de pertencerem a divisões diferentes, compartilhariam a comemoração
+daquela noite.
+
+8h36, os problemas da Green
+
+Tarik e Trace passaram a primeira parte da manhã reunidos com Emily Chen. A eliminação
+na DreamHack havia evidenciado problemas que não poderiam ser atribuídos
+exclusivamente à diferença de experiência entre a Green e seus adversários.
+
+A equipe possuía jogadores talentosos, mas algumas funções estavam limitando suas
+características individuais.
+
+wrongnumber (Reid) demonstrava dificuldades quando precisava permanecer em posições
+defensivas durante longos períodos. Seu desempenho melhorava consideravelmente
+quando recebia liberdade para interpretar situações e encontrar soluções por conta própria.
+dentalplan (Nolan), apesar de ser um AWP consistente, possuía uma disciplina que poderia
+beneficiar outras responsabilidades coletivas.
+
+Rimfrost (Eirik), por sua vez, havia apresentado bons resultados nos treinamentos
+individuais utilizando a AWP. Desde sua chegada, exercia a função de segundo AWPer, mas
+raramente recebia prioridade econômica ou liberdade para desenvolver seu próprio estilo
+com a arma.
+
+Trace apresentou uma proposta de reorganização.
+
+Tarik concordou com a maior parte das mudanças, embora considerasse necessário
+conversar individualmente com Nolan antes de apresentar a decisão à equipe.
+
+Não queria que o garoto descobrisse diante dos companheiros que perderia uma posição
+conquistada meses antes.
+
+9h14, uma conversa difícil
+
+dentalplan (Nolan) entrou na sala de reuniões imaginando que discutiria seu desempenho
+na DreamHack. Encontrou Tarik e Trace com algumas gravações de seus treinamentos
+anteriores.
+
+Tarik explicou que estava considerando transferir a responsabilidade principal da AWP para
+Rimfrost (Eirik).
+
+Nolan permaneceu em silêncio.
+
+“Eu fui mal?”
+
+“Não. Você foi um dos nossos jogadores mais consistentes no campeonato.”
+
+“Então por que eu estou perdendo minha posição?”
+
+Trace explicou que a decisão não representava uma avaliação negativa de suas
+capacidades. A Green precisava encontrar uma distribuição melhor das características dos
+cinco jogadores, e Nolan possuía habilidades que estavam sendo pouco aproveitadas.
+
+O garoto demonstrou resistência. Havia dedicado meses ao desenvolvimento como AWPer
+e imaginava continuar exercendo aquela função durante toda a temporada.
+
+Tarik propôs que passasse a atuar como anchor e support rifler, mantendo a
+responsabilidade de utilizar uma segunda AWP quando a situação favorecesse essa
+escolha.
+
+Nolan perguntou se a mudança já estava decidida.
+
+“Sim. Mas isso não significa que sua opinião deixou de importar.”
+O garoto concordou em trabalhar na nova função. Entretanto, pediu que os treinadores não
+esperassem que estivesse imediatamente satisfeito com a decisão.
+
+Tarik considerou o pedido perfeitamente razoável.
+
+10h06, uma nova Academy Green
+
+Os cinco jogadores foram reunidos na sala de treinamento. Tarik explicou que a
+reorganização não envolveria contratações, dispensas ou mudanças contratuais.
+
+RAMENSOUP (Evan) permaneceria como IGL e rifler, enquanto velcroDAWG (Milo)
+continuaria sendo o entry principal. A diferença era que Evan não precisaria mais
+administrar todas as movimentações individuais de Reid.
+
+wrongnumber (Reid) assumiria a função de lurker, com responsabilidades de flex rifler.
+Receberia mais autonomia nas rotas secundárias, mas precisaria desenvolver paciência e
+reduzir a quantidade de informações desnecessárias durante os rounds.
+
+dentalplan (Nolan) passaria a exercer as funções de anchor e support, acumulando a
+responsabilidade de segundo AWPer. Rimfrost (Eirik) seria o AWPer principal.
+
+Jogador | Função anterior | Nova função
+RAMENSOUP (Evan) | IGL / Rifler | IGL / Rifler
+velcroDAWG (Milo) | Entry Rifler | Entry Rifler
+wrongnumber (Reid) | Anchor / Support | Lurker / Flex Rifler
+dentalplan (Nolan) | Primary AWPer | Anchor / Support / Secondary AWPer
+Rimfrost (Eirik) | Flex Rifler / Secondary AWPer | Primary AWPer
+
+Reid demonstrou entusiasmo até perceber que o irmão não estava compartilhando da
+mesma felicidade.
+
+Eirik também parecia desconfortável. Ao final da reunião, aproximou-se de Nolan e
+perguntou se gostaria de conversar.
+
+“Não agora”, respondeu Nolan.
+
+Milo, que normalmente preencheria qualquer silêncio com uma piada, decidiu não dizer
+nada.
+
+11h32, o primeiro teste contra a NRG
+
+Tarik havia conseguido agendar uma scrim contra a NRG, eliminada da ESL Challenger na
+fase de grupos. A equipe norte-americana ocupava a 30ª posição mundial, vinte e uma
+acima da Green.
+
+Mapa 1: Nuke
+A nova distribuição de funções apresentou dificuldades imediatamente. Reid demorava a
+reconhecer algumas situações em que precisava aproximar-se dos companheiros, enquanto
+Nolan ainda demonstrava o hábito de procurar posições tradicionalmente ocupadas pela
+AWP.
+
+hallzerk e Grim aproveitaram a desorganização. A NRG venceu por 13 a 6.
+
+Mapa 2: Overpass
+
+A Green apresentou uma evolução importante. Rimfrost (Eirik) conseguiu encontrar
+oportunidades sem depender excessivamente da proteção dos outros jogadores. Nolan, por
+sua vez, teve participação importante em diversas defesas, permitindo que a equipe
+mantivesse sua estrutura.
+
+Aos 10 a 10, Reid encontrou uma abertura que permitiu à Green assumir a liderança. Eirik
+encerrou o mapa com 22 eliminações.
+
+Academy Green 13–10 NRG.
+
+Mapa 3: Cobblestone
+
+Reid apresentou seu melhor desempenho individual da série. Entretanto, a NRG conseguiu
+explorar a falta de coordenação entre as novas funções da Green durante a segunda
+metade. nitr0 e hallzerk foram importantes para impedir a reação adversária.
+
+NRG 13–9 Academy Green.
+
+NRG 2–1 Academy Green. MVP da série: hallzerk.
+
+Tarik ficou satisfeito com algumas características da nova formação, mas evitou utilizar a
+vitória em Overpass como prova de que todas as mudanças haviam funcionado.
+
+Nolan havia terminado a série com estatísticas inferiores àquelas que costumava
+apresentar. Reid, por outro lado, encontrou oportunidades que raramente surgiam em sua
+função anterior.
+
+O treinador decidiu que a nova distribuição seria mantida nas próximas scrims e
+competições, sujeita à avaliação contínua.
+
+14h18, uma semifinal contra jogadores experientes
+
+Luk reuniu a equipe principal para estudar a FaZe. A organização ocupava a 19ª posição
+mundial e possuía jogadores particularmente perigosos, como frozen e Twistzz, além de
+Neityu, jcobbb e JBOEN.
+
+A Kairos havia derrotado a TYLOO na prorrogação, mas cometera erros importantes em
+Dust II. Luk considerava que a equipe não poderia depender de uma recuperação
+semelhante em todas as séries.
+Atlas (Caleb) apresentou aos companheiros algumas situações em que havia tomado
+decisões precipitadas no confronto anterior.
+
+MoteConHuesillo (Emiliano) perguntou se o capitão pretendia passar o aniversário inteiro
+revendo partidas.
+
+“Até o jantar.”
+
+“Isso é muito triste.”
+
+Caleb discordou. Gostava de estudar Counter-Strike e não considerava aquela atividade
+uma obrigação particularmente desagradável.
+
+Luk encerrou a preparação coletiva no fim da tarde, sem marcar uma scrim externa
+completa na véspera da semifinal.
+
+15h42, a conversa que faltava
+
+Rimfrost (Eirik) encontrou Glacier (Owen) na sala de treinamento individual. O novo AWPer
+da Green perguntou como Owen havia aprendido a lidar com a expectativa de ser um dos
+jogadores mais importantes da equipe.
+
+Glacier explicou que ainda estava aprendendo.
+
+“Às vezes parece que, se eu não fizer alguma coisa incrível, estou jogando mal. Mas nem
+todo round precisa de uma coisa incrível.”
+
+Eirik contou que estava preocupado com Nolan. Desde que chegara à Kairos, os dois
+haviam conversado bastante sobre AWP, inclusive depois de um pequeno desentendimento
+nos primeiros dias.
+
+Owen sugeriu que não tentasse justificar uma decisão que não havia sido dele.
+
+Pouco depois, Eirik encontrou Nolan organizando suas configurações. Perguntou se poderia
+ajudá-lo a revisar algumas situações em que a segunda AWP seria útil.
+
+“Você quer ajuda para jogar de AWP ou quer me ensinar a jogar de rifle?”
+
+“Quero que a gente consiga jogar junto.”
+
+Nolan olhou para o companheiro e abriu espaço na mesa.
+
+Os dois passaram os próximos quarenta minutos discutindo a scrim. Nolan continuava
+insatisfeito com a mudança, mas não culpava Eirik por ela.
+
+16h38, o campeão da DreamHack
+A DENDELE conquistou a DreamHack Open #1 após derrotar o Fluxo por 3 a 2.
+
+Os dois times brasileiros chegaram ao decisivo depois de alternarem momentos de
+superioridade. A DENDELE dominou Cache, enquanto o Fluxo reagiu em Nuke e Inferno.
+Em Overpass, a equipe de gafolo conseguiu igualar a série. O último mapa, Dust II,
+terminou por 13 a 9 para a DENDELE.
+
+Tarik acompanhou parte da final com os jogadores da Green. A derrota por 2 a 0 na estreia
+agora havia sido contra a campeã do torneio, mas o treinador não utilizou isso como
+justificativa para o desempenho da academia.
+
+Reid comentou que gostaria de enfrentar novamente a equipe brasileira.
+
+Nolan respondeu que, da próxima vez, gostaria de jogar todos os mapas contra ela.
+
+17h24, os preparativos que não aconteceram
+
+Aphromoo reuniu a equipe principal de League of Legends. A ausência no First Stand havia
+liberado uma parte considerável do calendário, mas o treinador não pretendia preencher
+automaticamente todos os dias com scrims.
+
+Os jogadores teriam a oportunidade de assistir ao campeonato, estudar as equipes
+internacionais e trabalhar limitações individuais antes da Week 5.
+
+A confirmação da Team Liquid e da FlyQuest como representantes da LCS no First Stand
+despertou particular interesse de 404 (Mason). As demais equipes participantes e os
+confrontos iniciais ainda não haviam sido anunciados.
+
+Mason imaginou como teria sido disputar o campeonato. Depois, enviou uma mensagem a
+um dos amigos que havia feito durante a temporada, desejando boa viagem aos
+representantes norte-americanos.
+
+Não havia ressentimento. Apenas a vontade de conquistar aquela oportunidade no próximo
+campeonato internacional.
+
+18h11, duas formações promissoras
+
+Fireburner e Torment trabalharam com dois trios de Rocket League que haviam
+apresentado características interessantes nos últimos dias.
+
+Trio A: mailbox (Oliver), raincheck (Elliot), tlacuache (Mateo).
+Trio B: ziplock (Adrian), 2ndgear (Vincent), 401 (Malik).
+HAZE (Dominic) e nevermind (Isaiah) participaram de combinações alternadas com
+integrantes de ambos.
+
+A formação de Oliver continuou apresentando maior consistência coletiva. A de Vincent,
+entretanto, conseguiu produzir jogadas ofensivas que surpreenderam os treinadores.
+Dominic demonstrou maior tranquilidade ao receber críticas, enquanto Isaiah apresentou
+bons resultados quando assumiu responsabilidades defensivas.
+
+Torment sugeriu que o próximo estágio incluísse adversários externos. Fireburner
+concordou, mas ainda não anunciou nenhum confronto.
+
+Os oito candidatos permanecem em avaliação. Nenhum contrato foi oferecido.
+
+19h46, dois aniversariantes
+
+Sofia havia reservado uma parte da praça de alimentação para o jantar dos aniversariantes.
+Conforme Nathan solicitara, a refeição incluía comida japonesa.
+
+Caleb recebeu uma camiseta assinada pelos companheiros, embora Vincente tivesse sido
+convencido a abandonar a frase que sugerira pela manhã. No lugar dela, os jogadores
+escreveram pequenas mensagens individuais.
+
+Cameron demorou mais do que os outros para entregar a camiseta. Havia escrito uma
+mensagem agradecendo ao capitão por continuar incluindo-o nas atividades da equipe
+durante a recuperação.
+
+Caleb leu o texto e abraçou o companheiro.
+
+Nathan recebeu dos integrantes da White uma caixa organizada com componentes
+eletrônicos, pequenos sensores e botões para seus projetos no Maker Lab. Jacob havia
+descoberto quais peças faltavam observando as anotações do amigo.
+
+“Vocês mexeram nas minhas coisas?”
+
+“Só nas anotações”, respondeu Jacob.
+
+Nathan passou os minutos seguintes examinando cada componente.
+
+Quando Sofia trouxe os bolos, Lucas começou a cantar parabéns. Nathan olhou
+imediatamente para ele, mas percebeu que já era tarde. A mesa inteira havia
+acompanhado.
+
+Arthur pediu uma segunda fatia. Vincente comentou que finalmente havia encontrado
+alguém capaz de competir com Emiliano na quantidade de sobremesa consumida.
+
+A comemoração permaneceu pequena e informal. O Kairos Birthday Day continuava
+provisoriamente marcado para 22 de março.
+
+21h34, o novo lugar de Reid
+
+Reid encontrou Nolan na área residencial. Durante o jantar, havia evitado falar sobre a
+mudança de funções, mas não queria terminar o dia sem conversar com o irmão.
+“Eu fiquei feliz quando o Tarik falou que eu seria lurker.”
+
+“Eu percebi.”
+
+“Depois fiquei meio mal por estar feliz.”
+
+Nolan explicou que uma coisa não anulava a outra. Não queria que Reid sentisse culpa por
+receber uma oportunidade que havia desejado durante meses.
+
+“Você não precisa jogar mal para eu me sentir melhor.”
+
+Reid começou a rir.
+
+Nolan admitiu que ainda gostaria de voltar a ser o AWPer principal algum dia. Entretanto,
+antes disso, queria descobrir se conseguiria ser um bom rifler.
+
+Os dois decidiram revisar juntos algumas partidas durante a manhã seguinte.
+
+Naquela noite, a Academy Green não havia se tornado uma equipe melhor por decreto.
+Apenas havia encontrado uma nova maneira de tentar evoluir.
+
+Fim do episódio 169.
+
+Relatório competitivo
+
+1. Reorganização da Academy Green
+Data efetiva: 18/03/2027.
+RAMENSOUP (Evan): IGL / Rifler, mantido.
+velcroDAWG (Milo): Entry Rifler, mantido.
+wrongnumber (Reid): Lurker / Flex Rifler, anteriormente Anchor / Support.
+dentalplan (Nolan): Anchor / Support Rifler e Secondary AWPer, anteriormente Primary
+AWPer.
+Rimfrost (Eirik): Primary AWPer, anteriormente Flex Rifler e Secondary AWPer.
+Evan mantém as chamadas; nenhum capitão formal designado. Cinco titulares mantidos,
+nenhum contrato alterado. Tarik e Trace permanecem no staff. Nova distribuição entra em
+vigor nesta data, sujeita à avaliação de desempenho.
+
+2. Scrim: Academy Green 1–2 NRG
+MD3 externa, sem efeito no ranking ou nas estatísticas oficiais.
+Mapa 1 | Nuke | Derrota, 6–13
+Jogador | K/D/A | ADR
+RAMENSOUP (Evan) | 9/17/5 | 52,6
+velcroDAWG (Milo) | 12/15/4 | 69,2
+dentalplan (Nolan) | 10/16/6 | 58,4
+wrongnumber (Reid) | 8/17/3 | 49,7
+Rimfrost (Eirik) | 13/15/3 | 72,8
+nitr0 | 14/10/8 | 79,4
+Sonic | 16/11/5 | 86,5
+hallzerk | 19/9/4 | 107,2
+Grim | 18/12/7 | 99,3
+Jeorge | 13/10/6 | 73,5
+MVP: hallzerk.
+
+Mapa 2 | Overpass | Vitória, 13–10
+Jogador | K/D/A | ADR
+RAMENSOUP (Evan) | 17/16/8 | 78,2
+velcroDAWG (Milo) | 20/17/5 | 94,1
+dentalplan (Nolan) | 16/16/9 | 72,6
+wrongnumber (Reid) | 14/15/6 | 68,4
+Rimfrost (Eirik) | 22/14/4 | 102,7
+nitr0 | 14/18/7 | 67,2
+Sonic | 16/19/5 | 76,1
+hallzerk | 18/16/3 | 84,5
+Grim | 17/18/6 | 82,3
+Jeorge | 13/18/5 | 62,9
+MVP: Rimfrost (Eirik).
+
+Mapa 3 | Cobblestone | Derrota, 9–13
+Jogador | K/D/A | ADR
+RAMENSOUP (Evan) | 13/18/6 | 65,1
+velcroDAWG (Milo) | 15/18/4 | 73,9
+dentalplan (Nolan) | 13/16/7 | 63,7
+wrongnumber (Reid) | 17/15/5 | 88,6
+Rimfrost (Eirik) | 16/17/3 | 79,5
+nitr0 | 15/14/9 | 77,4
+Sonic | 16/15/6 | 82,1
+hallzerk | 20/14/4 | 95,6
+Grim | 19/16/5 | 93,3
+Jeorge | 14/15/7 | 72,8
+MVP: hallzerk.
+
+MVP da série: hallzerk (57/39/11).
+Academy Green acumulado: RAMENSOUP 39/51/19; velcroDAWG 47/50/13; dentalplan
+39/48/22; wrongnumber 39/47/14; Rimfrost 51/46/10.
+Nenhuma outra equipe da Kairos realizou scrim externa completa.
+
+3. DreamHack Open #1: grande final
+DENDELE 3–2 Fluxo, MD5.
+Cache 13–5; Nuke 8–13; Inferno 10–13; Overpass 13–7; Dust II 13–9.
+MVP da final e do campeonato: gafolo.
+Classificação e premiação (distribuição canônica):
+1º DENDELE — US$ 6.760
+2º Fluxo — US$ 3.000
+3º–4º FlyQuest e OG — US$ 1.500 cada
+5º–8º Academy Green, Chinggis Warriors, Metizport e EYEBALLERS — US$ 560 cada
+Total: US$ 15.000.
+Green terminou terceira do grupo A; campanha 1–2, mapas 2–5. A faixa oficial de
+premiação é 5º–8º, não 5º–6º como informado no episódio 168.
+
+5. Rocket League
+8 candidatos restantes: mailbox (Oliver), raincheck (Elliot), tlacuache (Mateo), ziplock
+(Adrian), 2ndgear (Vincent), 401 (Malik), HAZE (Dominic), nevermind (Isaiah). Nenhuma
+eliminação ou contratação. Scrims externas sugeridas, sem adversários ou datas
+confirmados.
+
+6. Aniversários
+Atlas (Caleb Mercer), nascido em 18/03/2008, 19 anos.
+0bit (Nathan Hall), nascido em 18/03/2010, 17 anos.
+Jantar compartilhado no campus; comemoração comunitária de 22/03 permanece
+provisória.
+
+7. Próximos compromissos
+19/03: semifinal ESL Challenger, Kairos x FaZe (#19); HEROIC x Team Liquid. ESL Pro
+League S23, Round 1: Spirit x Imperial; MIBR x Aurora; NAVI x SINNERS; BetBoom x
+Astralis; Vitality x Luminosity; The MongolZ x Legacy; MOUZ x G2; FURIA x paiN. Nenhuma
+equipe da Kairos convidada para ESL Pro League.
+20/03: final da ESL Challenger, MD5; primeira rodada do First Stand.
+22/03: Kairos Birthday Day provisório.
+23/03: Round 2 ESL Pro League.
+27/03: Kairos x GamerLegion e Falcons na Fragadelphia Chicago; Round 3 ESL Pro
+League.
+28/03: Kairos x Marsborne; final First Stand.
+29/03: quartas e semifinais Fragadelphia.
+30/03: final Fragadelphia.
+02/04: Week 5 LCS/NACL.
+03/04: estreia NAOC.
+
+Continuidade: funções anteriores, aniversários, calendário, elencos, convites e premiação
+conferidos no GitHub (commit c6f3ca7691ca4640fb7cf40625bacb03b7a67a42). Rimfrost
+passa a AWPer principal por diretriz do autor; demais funções e resultados são decisões
+narrativas novas. Corrigida a faixa de colocação da DreamHack para a distribuição canônica
+5º–8º, sem alterar os resultados. Sorteio do First Stand pendente; somente Team Liquid e
+FlyQuest estão definidas como participantes. Ranking mundial permanece no snapshot de
+14/03, sem atualização. Nenhum novo convite encontrado nos arquivos de março, nenhuma
+contratação e nenhum Kweet gerado. Canonização pendente.

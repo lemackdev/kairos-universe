@@ -14,7 +14,7 @@
   "dateOfBirth": "2010-05-20",
   "ageAtCurrentStoryDate": 16,
   "game": "Counter-Strike",
-  "role": "Primary AWPer",
+  "role": "Anchor / Support Rifler",
   "currentTeam": "kairos-cs-academy",
   "rosterLevel": "academy",
   "status": "active-training-pre-debut",
@@ -77,7 +77,8 @@
     "Episode 128 (2027-02-07): Travels to Austin as an accredited guest; talks AWP routines with Owen; tells Zayn he is not upset about the registration.",
     "Episode 130 (2027-02-08): Says he wants to be on that stage one day.",
     "Episode 131 (2027-02-09): Asks Tarik for individual training with Glacier.",
-    "Episode 132 (2027-02-10): Wishes Zayn luck before his debut."
+    "Episode 132 (2027-02-10): Wishes Zayn luck before his debut.",
+    "Episode 169 (2027-03-18): Moves from primary AWPer to anchor and support rifler with the second AWP; he accepts it without being happy about it."
   ],
   "statistics": {},
   "achievements": [],
@@ -90,7 +91,7 @@
   "currentState": [
     "Active Kairos Academy Green player.",
     "Training and pre-debut.",
-    "Current role: Primary AWPer, assigned episode-091 and reconfirmed as current episode-093.",
+    "Current role: Anchor / Support Rifler, secondary AWPer.",
     "Not the team's captain; CS Academy captain remains TBD."
   ],
   "nationalities": [
@@ -105,7 +106,7 @@
     "He lives in Long Beach, California.",
     "He is Reid Hart's twin brother and is eleven minutes older.",
     "He is selected for Kairos Academy Green in Episode 74.",
-    "His current role is Primary AWPer, assigned episode-091 and reconfirmed as current episode-093.",
+    "He was Primary AWPer from episode-091 until the role change of episode-169.",
     "He is not the team's captain; the CS Academy captaincy remains TBD."
   ],
   "unconfirmedDetails": [
@@ -115,7 +116,7 @@
   ],
   "canonNotes": [
     "Do not capitalize or alter the nickname dentalplan.",
-    "His Primary AWPer role is current, not necessarily permanent; do not assign him the team captaincy, which remains TBD.",
+    "His role is current, not necessarily permanent; do not assign him the team captaincy, which remains TBD.",
     "Do not treat Nolan and Reid as a single entity or inseparable roster package."
   ],
   "publicTrivia": [

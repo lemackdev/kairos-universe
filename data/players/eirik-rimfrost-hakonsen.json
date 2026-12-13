@@ -23,7 +23,7 @@
   "dateOfBirth": "2010-05-23",
   "ageAtCurrentStoryDate": 16,
   "game": "Counter-Strike",
-  "role": "Flex Rifler",
+  "role": "Primary AWPer",
   "currentTeam": "kairos-cs-academy",
   "rosterLevel": "academy",
   "status": "active-training-pre-debut",
@@ -42,7 +42,7 @@
     "Spent part of his childhood holidays in Norway, where he began playing Counter-Strike on an uncle's old computer, with his cousins."
   ],
   "personality": "Reserved outside the server, communicative during matches.",
-  "playstyle": "Flex rifler who switches between offensive and defensive duties; secondary AWPer.",
+  "playstyle": "Primary AWPer since 2027-03-18; before that a flex rifler switching between offensive and defensive duties.",
   "strengths": [
     "Game reading.",
     "Spray control.",
@@ -73,7 +73,8 @@
     "Episode 137 (2027-02-14): Arrives on campus with his mother, Ingrid; joins the Academy Green five directly because Zayn is promoted to the Main.",
     "Episode 138 (2027-02-15): First training day with Academy Green.",
     "Episode 139 (2027-02-16): Clashes briefly with dentalplan over AWP advice; they make up the same day.",
-    "Episode 140 (2027-02-17): Receives his New Balance kit and has his first photo session."
+    "Episode 140 (2027-02-17): Receives his New Balance kit and has his first photo session.",
+    "Episode 169 (2027-03-18): Becomes the primary AWPer of Academy Green."
   ],
   "statistics": {},
   "achievements": [],
@@ -88,7 +89,7 @@
   "currentState": [
     "Active Kairos Academy Green player.",
     "Pre-debut.",
-    "Current role: Flex Rifler, secondary AWPer."
+    "Current role: Primary AWPer."
   ],
   "confirmedFacts": [
     "Eirik Håkonsen, nickname Rimfrost, is a 16-year-old American and Norwegian Counter-Strike player from Bellingham, Washington.",

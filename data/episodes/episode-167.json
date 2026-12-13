@@ -1,0 +1,106 @@
+{
+  "id": "episode-167",
+  "slug": "episode-167",
+  "episodeNumber": 167,
+  "title": "Ainda Existe uma Chance",
+  "historicalTitle": "Ainda Existe uma Chance",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-march-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-03-16",
+  "datePrecision": "exact",
+  "publicationOrder": 167,
+  "narrator": "liam-aster-oconnor",
+  "protagonist": "liam-aster-oconnor",
+  "divisions": [
+    "League of Legends",
+    "Counter-Strike",
+    "Rocket League"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "benjamin-vex-carter",
+    "caleb-atlas-mercer",
+    "cameron-mold-ruiz",
+    "connor-mako-sullivan",
+    "daniel-moss-reyes",
+    "eirik-rimfrost-hakonsen",
+    "emiliano-moteconhuesillo-navarro",
+    "ethan-vanta-walker",
+    "evan-soupcrime-nakamura",
+    "jacob-xnox-price",
+    "liam-aster-oconnor",
+    "lucas-grit-foster",
+    "mason-404-brooks",
+    "milo-velcrodog-radovic",
+    "nathan-0bit-hall",
+    "noah-rkn-bennett",
+    "nolan-dentalplan-hart",
+    "owen-glacier-fletcher",
+    "owen-kite-hughes",
+    "reid-wrongnumber-hart",
+    "ryan-luma-chen",
+    "tyler-murmur-grant",
+    "adrian-elias-vale",
+    "marcus-kairos-general-manager",
+    "arthur-fletcher"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Tuesday 2027-03-16. Academy Blue wins on the NACL debut of vexemite and Luma, FlyQuest beats Kairos, Spirit wins FISSURE London, Academy Green splits its first DreamHack day and eight Rocket League candidates remain.",
+  "keyEvents": [
+    "Academy Blue 2-0 Blue Otter.",
+    "Spirit 3-1 MOUZ in the FISSURE London grand final.",
+    "FlyQuest 2-1 Kairos Gaming.",
+    "Academy Green loses to DENDELE and beats Chinggis Warriors.",
+    "Rocket League tryouts are cut from twelve to eight."
+  ],
+  "consequences": [],
+  "canonIntroduced": [],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-166"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_166_169_import/episode_167.txt",
+      "locator": "Episódio 167 — Ainda Existe uma Chance",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Academy Blue 2-0 Blue Otter.",
+    "Spirit 3-1 MOUZ in the FISSURE London grand final.",
+    "FlyQuest 2-1 Kairos Gaming.",
+    "Academy Green loses to DENDELE and beats Chinggis Warriors.",
+    "Rocket League tryouts are cut from twelve to eight."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

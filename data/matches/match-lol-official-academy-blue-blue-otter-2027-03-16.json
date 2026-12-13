@@ -1,0 +1,283 @@
+{
+  "id": "match-lol-official-academy-blue-blue-otter-2027-03-16",
+  "slug": "match-lol-official-academy-blue-blue-otter-2027-03-16",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "mid-march-2027",
+  "competition": "lcs-tier-2-2027",
+  "season": null,
+  "teams": [
+    "kairos-lol-academy-blue",
+    "external-lol-team-blue-otter"
+  ],
+  "scheduledDate": "2027-03-16",
+  "date": "2027-03-16",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-academy-blue",
+  "teamBId": "external-lol-team-blue-otter",
+  "bestOf": 3,
+  "teamAScore": 2,
+  "teamBScore": 0,
+  "winnerTeamId": "kairos-lol-academy-blue",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-167"
+  ],
+  "relatedPlayerIds": [
+    "connor-mako-sullivan",
+    "benjamin-vex-carter",
+    "owen-kite-hughes",
+    "tyler-murmur-grant",
+    "ryan-luma-chen"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_166_169_import/episode_167.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "Blue Otter",
+    "stage": "Week 4",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "kairos-lol-academy-blue",
+        "provenance": "narrated-canon",
+        "durationMinutes": 26,
+        "kairosKills": 18,
+        "playerLines": [
+          {
+            "playerId": "connor-mako-sullivan",
+            "displayName": "SullCon",
+            "champion": "Renekton",
+            "kills": 4,
+            "deaths": 1,
+            "assists": 5,
+            "cs": 263,
+            "damageThousands": 25.8
+          },
+          {
+            "playerId": "benjamin-vex-carter",
+            "displayName": "vexemite",
+            "champion": "Lillia",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 218,
+            "damageThousands": 31.2
+          },
+          {
+            "playerId": "owen-kite-hughes",
+            "displayName": "Kite",
+            "champion": "Hwei",
+            "kills": 4,
+            "deaths": 1,
+            "assists": 10,
+            "cs": 258,
+            "damageThousands": 28.4
+          },
+          {
+            "playerId": "tyler-murmur-grant",
+            "displayName": "Murmur",
+            "champion": "Varus",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 7,
+            "cs": 277,
+            "damageThousands": 29.5
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Rell",
+            "kills": 0,
+            "deaths": 1,
+            "assists": 15,
+            "cs": 29,
+            "damageThousands": 6.2
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Dcoy",
+            "champion": "Gnar",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 2,
+            "cs": 221,
+            "damageThousands": 17.3
+          },
+          {
+            "playerId": null,
+            "displayName": "Niles",
+            "champion": "Vi",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 3,
+            "cs": 165,
+            "damageThousands": 14.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Retrozing",
+            "champion": "Ahri",
+            "kills": 1,
+            "deaths": 3,
+            "assists": 3,
+            "cs": 237,
+            "damageThousands": 18.6
+          },
+          {
+            "playerId": null,
+            "displayName": "Hub",
+            "champion": "Kai'Sa",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 1,
+            "cs": 247,
+            "damageThousands": 21.7
+          },
+          {
+            "playerId": null,
+            "displayName": "Tubs",
+            "champion": "Nautilus",
+            "kills": 0,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 27,
+            "damageThousands": 4.1
+          }
+        ],
+        "opponentKills": 6
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "kairos-lol-academy-blue",
+        "provenance": "narrated-canon",
+        "durationMinutes": 34,
+        "kairosKills": 16,
+        "playerLines": [
+          {
+            "playerId": "connor-mako-sullivan",
+            "displayName": "SullCon",
+            "champion": "K'Sante",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 298,
+            "damageThousands": 26.2
+          },
+          {
+            "playerId": "benjamin-vex-carter",
+            "displayName": "vexemite",
+            "champion": "Poppy",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 10,
+            "cs": 231,
+            "damageThousands": 22.7
+          },
+          {
+            "playerId": "owen-kite-hughes",
+            "displayName": "Kite",
+            "champion": "Taliyah",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 337,
+            "damageThousands": 35.1
+          },
+          {
+            "playerId": "tyler-murmur-grant",
+            "displayName": "Murmur",
+            "champion": "Jinx",
+            "kills": 6,
+            "deaths": 2,
+            "assists": 6,
+            "cs": 365,
+            "damageThousands": 41.8
+          },
+          {
+            "playerId": "ryan-luma-chen",
+            "displayName": "Luma",
+            "champion": "Braum",
+            "kills": 0,
+            "deaths": 2,
+            "assists": 13,
+            "cs": 36,
+            "damageThousands": 5.9
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "Dcoy",
+            "champion": "Camille",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 340,
+            "damageThousands": 31.4
+          },
+          {
+            "playerId": null,
+            "displayName": "Niles",
+            "champion": "Xin Zhao",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 6,
+            "cs": 242,
+            "damageThousands": 24.3
+          },
+          {
+            "playerId": null,
+            "displayName": "Retrozing",
+            "champion": "Orianna",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 6,
+            "cs": 319,
+            "damageThousands": 33.5
+          },
+          {
+            "playerId": null,
+            "displayName": "Hub",
+            "champion": "Aphelios",
+            "kills": 4,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 350,
+            "damageThousands": 35.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Tubs",
+            "champion": "Rakan",
+            "kills": 0,
+            "deaths": 3,
+            "assists": 9,
+            "cs": 34,
+            "damageThousands": 6.8
+          }
+        ],
+        "opponentKills": 12
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Academy Blue 2-0 Blue Otter on 2027-03-16."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Official series."
+  ]
+}

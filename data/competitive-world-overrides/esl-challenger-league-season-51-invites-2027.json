@@ -4,7 +4,8 @@
   "canonStatus": "confirmed",
   "sourceIds": [
     "source-author-directive-2026-12-07-pgl-elisa-fields",
-    "source-episodes-152-165"
+    "source-episodes-152-165",
+    "source-episodes-166-169"
   ],
   "competitionId": "esl-challenger-league-season-51",
   "competitionSlug": "esl-challenger-league-season-51",
@@ -731,8 +732,7 @@
     ]
   },
   "notEstablished": [
-    "The quarter-finals of 2027-03-16 and 17, the semi-finals and the final have not been played.",
-    "Times of play are not established."
+    "The semi-finals of 2027-03-19 and the grand final of 2027-03-20 have not been played."
   ],
   "playoffs": {
     "name": "Playoffs",
@@ -746,34 +746,93 @@
           {
             "teamAId": "external-cs-team-fnatic",
             "teamBId": "external-cs-team-heroic",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 0,
+            "mapsB": 2,
             "date": "2027-03-16",
-            "maps": []
+            "maps": [
+              {
+                "map": "Inferno",
+                "scoreA": 6,
+                "scoreB": 13
+              },
+              {
+                "map": "Nuke",
+                "scoreA": 10,
+                "scoreB": 13
+              }
+            ]
           },
           {
             "teamAId": "external-cs-team-team-liquid",
             "teamBId": "external-cs-team-100-thieves",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 1,
             "date": "2027-03-16",
-            "maps": []
+            "maps": [
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 7
+              },
+              {
+                "map": "Cache",
+                "scoreA": 9,
+                "scoreB": 13
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 5
+              }
+            ]
           },
           {
             "teamAId": "kairos-cs-main",
             "teamBId": "external-cs-team-tyloo",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 1,
             "date": "2027-03-17",
-            "maps": []
+            "maps": [
+              {
+                "map": "Cache",
+                "scoreA": 13,
+                "scoreB": 4
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 6,
+                "scoreB": 13
+              },
+              {
+                "map": "Train",
+                "scoreA": 16,
+                "scoreB": 14
+              }
+            ]
           },
           {
             "teamAId": "external-cs-team-faze",
             "teamBId": "external-cs-team-big",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 1,
             "date": "2027-03-17",
-            "maps": []
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 5
+              },
+              {
+                "map": "Cache",
+                "scoreA": 9,
+                "scoreB": 13
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 16,
+                "scoreB": 13
+              }
+            ]
           }
         ]
       },
@@ -782,18 +841,20 @@
         "matchFormat": "Bo3",
         "matches": [
           {
-            "teamAId": null,
-            "teamBId": null,
+            "teamAId": "external-cs-team-heroic",
+            "teamBId": "external-cs-team-team-liquid",
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-03-19"
           },
           {
-            "teamAId": null,
-            "teamBId": null,
+            "teamAId": "kairos-cs-main",
+            "teamBId": "external-cs-team-faze",
             "mapsA": null,
             "mapsB": null,
-            "maps": []
+            "maps": [],
+            "date": "2027-03-19"
           }
         ]
       },

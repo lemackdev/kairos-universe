@@ -1,0 +1,26 @@
+{
+  "id": "post-20270318-125",
+  "slug": "singing",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "nathan-0bit-hall",
+  "text": "i asked for NO singing.",
+  "postedAt": "2027-03-18T20:30",
+  "timeZone": "PT",
+  "storyDate": "2027-03-18",
+  "episodeIds": [
+    "episode-169"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-academy-white"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

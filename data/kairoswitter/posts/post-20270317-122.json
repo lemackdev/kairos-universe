@@ -1,0 +1,26 @@
+{
+  "id": "post-20270317-122",
+  "slug": "passport",
+  "continuityId": "kairos-universe",
+  "authorType": "player",
+  "authorId": "liam-aster-oconnor",
+  "text": "mom says Germany can wait.",
+  "postedAt": "2027-03-17T22:15",
+  "timeZone": "PT",
+  "storyDate": "2027-03-17",
+  "episodeIds": [
+    "episode-168"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

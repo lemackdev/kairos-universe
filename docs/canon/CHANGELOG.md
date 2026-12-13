@@ -1,5 +1,14 @@
 # Canon Changelog
 
+## 0.42.0 - Episodes 166-169 and league week 4
+
+- Canonized Episodes 166-169 (2027-03-15 to 2027-03-18); see EPISODES_166_169_IMPORT.md.
+- Completed FISSURE London (Spirit) and DreamHack Open #1 (DENDELE); ESL Challenger League S51 semi-finals set (HEROIC v Team Liquid, Kairos v FaZe).
+- League week 4: LCS and NACL narrated; the other ten leagues simulated. Stage 1 is complete.
+- First Stand 2027 field of sixteen teams set from the standings.
+- Academy Green roles: Rimfrost primary AWPer, dentalplan anchor/support and second AWP, wrongnumber lurker.
+- Added Kairoswitter posts 114-126 and the CS world ranking of 2027-03-18 (Kairos 26th).
+
 ## 0.41.0 - Episodes 152-165 and league week 3
 
 - Canonized Episodes 152-165 (2027-03-01 to 2027-03-14); see EPISODES_152_165_IMPORT.md.

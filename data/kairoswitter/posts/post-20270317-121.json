@@ -1,0 +1,26 @@
+{
+  "id": "post-20270317-121",
+  "slug": "stage-one-end",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-lol-main",
+  "text": "Kairos 2-1 Cloud9. We finish Stage 1 5-3, fifth place. No First Stand this time. Good luck to Team Liquid and FlyQuest in Berlin.",
+  "postedAt": "2027-03-17T17:45",
+  "timeZone": "PT",
+  "storyDate": "2027-03-17",
+  "episodeIds": [
+    "episode-168"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "relatedTeamIds": [
+    "kairos-lol-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

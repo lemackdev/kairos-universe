@@ -14,6 +14,10 @@
 
 ## Current snapshot
 
+Ranking of 2027-03-18 (Episode 169), authored on the author's request from the FISSURE London finals, DreamHack Open #1 and the ESL Challenger League S51 quarter-finals. Top ten: 1 Spirit, 2 Natus Vincere, 3 MOUZ, 4 Team Vitality, 5 Falcons, 6 FURIA, 7 The MongolZ, 8 BetBoom, 9 PARIVISION, 10 MIBR. Kairos Gaming is 26th and Academy Green 51st. No episode narrates these positions.
+
+## Ranking of 2027-03-14
+
 Ranking of 2027-03-14 (Episode 165), authored on the author's request from PGL Chicago, FISSURE London through the quarter-finals, Elisa Masters Boston, ZOTAC Córdoba and the ESL Challenger League S51 group stage. Premier results weigh more than Tier 2; upsets add weight. Top ten: 1 Spirit, 2 Natus Vincere, 3 Team Vitality, 4 Falcons, 5 MOUZ, 6 FURIA, 7 The MongolZ, 8 BetBoom, 9 PARIVISION, 10 MIBR. Kairos Gaming is 28th and Academy Green 51st. No episode narrates these positions.
 
 ## Ranking of 2027-02-28

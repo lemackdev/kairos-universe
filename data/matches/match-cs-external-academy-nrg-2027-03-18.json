@@ -1,0 +1,364 @@
+{
+  "id": "match-cs-external-academy-nrg-2027-03-18",
+  "slug": "match-cs-external-academy-nrg-2027-03-18",
+  "continuityId": "kairos-universe",
+  "game": "Counter-Strike",
+  "matchType": "private-scrim",
+  "status": "confirmed",
+  "storyPeriod": "mid-march-2027",
+  "competition": null,
+  "season": null,
+  "teams": [
+    "kairos-cs-academy",
+    "opponent-nrg"
+  ],
+  "scheduledDate": "2027-03-18",
+  "date": "2027-03-18",
+  "datePrecision": "exact",
+  "teamAId": "kairos-cs-academy",
+  "teamBId": "opponent-nrg",
+  "bestOf": 3,
+  "teamAScore": 1,
+  "teamBScore": 2,
+  "winnerTeamId": "opponent-nrg",
+  "visibility": "public",
+  "officialStatus": "practice",
+  "provenance": "narrated-canon",
+  "affectsStandings": false,
+  "relatedEpisodeIds": [
+    "episode-169"
+  ],
+  "relatedPlayerIds": [
+    "evan-soupcrime-nakamura",
+    "milo-velcrodog-radovic",
+    "nolan-dentalplan-hart",
+    "reid-wrongnumber-hart",
+    "eirik-rimfrost-hakonsen"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_166_169_import/episode_169.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "NRG",
+    "games": [
+      {
+        "number": 1,
+        "map": "Nuke",
+        "kairosRounds": 6,
+        "opponentRounds": 13,
+        "roundsPlayed": 19,
+        "overtime": false,
+        "winnerTeamId": "opponent-nrg",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 9,
+            "deaths": 17,
+            "assists": 5,
+            "adr": 52.6
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 12,
+            "deaths": 15,
+            "assists": 4,
+            "adr": 69.2
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 10,
+            "deaths": 16,
+            "assists": 6,
+            "adr": 58.4
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 8,
+            "deaths": 17,
+            "assists": 3,
+            "adr": 49.7
+          },
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 13,
+            "deaths": 15,
+            "assists": 3,
+            "adr": 72.8
+          },
+          {
+            "playerId": null,
+            "displayName": "nitr0",
+            "team": "opponent-nrg",
+            "kills": 14,
+            "deaths": 10,
+            "assists": 8,
+            "adr": 79.4
+          },
+          {
+            "playerId": null,
+            "displayName": "Sonic",
+            "team": "opponent-nrg",
+            "kills": 16,
+            "deaths": 11,
+            "assists": 5,
+            "adr": 86.5
+          },
+          {
+            "playerId": null,
+            "displayName": "hallzerk",
+            "team": "opponent-nrg",
+            "kills": 19,
+            "deaths": 9,
+            "assists": 4,
+            "adr": 107.2
+          },
+          {
+            "playerId": null,
+            "displayName": "Grim",
+            "team": "opponent-nrg",
+            "kills": 18,
+            "deaths": 12,
+            "assists": 7,
+            "adr": 99.3
+          },
+          {
+            "playerId": null,
+            "displayName": "Jeorge",
+            "team": "opponent-nrg",
+            "kills": 13,
+            "deaths": 10,
+            "assists": 6,
+            "adr": 73.5
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "map": "Overpass",
+        "kairosRounds": 13,
+        "opponentRounds": 10,
+        "roundsPlayed": 23,
+        "overtime": false,
+        "winnerTeamId": "kairos-cs-academy",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 17,
+            "deaths": 16,
+            "assists": 8,
+            "adr": 78.2
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 20,
+            "deaths": 17,
+            "assists": 5,
+            "adr": 94.1
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 16,
+            "deaths": 16,
+            "assists": 9,
+            "adr": 72.6
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 14,
+            "deaths": 15,
+            "assists": 6,
+            "adr": 68.4
+          },
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 22,
+            "deaths": 14,
+            "assists": 4,
+            "adr": 102.7
+          },
+          {
+            "playerId": null,
+            "displayName": "nitr0",
+            "team": "opponent-nrg",
+            "kills": 14,
+            "deaths": 18,
+            "assists": 7,
+            "adr": 67.2
+          },
+          {
+            "playerId": null,
+            "displayName": "Sonic",
+            "team": "opponent-nrg",
+            "kills": 16,
+            "deaths": 19,
+            "assists": 5,
+            "adr": 76.1
+          },
+          {
+            "playerId": null,
+            "displayName": "hallzerk",
+            "team": "opponent-nrg",
+            "kills": 18,
+            "deaths": 16,
+            "assists": 3,
+            "adr": 84.5
+          },
+          {
+            "playerId": null,
+            "displayName": "Grim",
+            "team": "opponent-nrg",
+            "kills": 17,
+            "deaths": 18,
+            "assists": 6,
+            "adr": 82.3
+          },
+          {
+            "playerId": null,
+            "displayName": "Jeorge",
+            "team": "opponent-nrg",
+            "kills": 13,
+            "deaths": 18,
+            "assists": 5,
+            "adr": 62.9
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "map": "Cobblestone",
+        "kairosRounds": 9,
+        "opponentRounds": 13,
+        "roundsPlayed": 22,
+        "overtime": false,
+        "winnerTeamId": "opponent-nrg",
+        "provenance": "narrated-canon",
+        "players": [
+          {
+            "playerId": "evan-soupcrime-nakamura",
+            "displayName": "RAMENSOUP",
+            "team": "kairos-cs-academy",
+            "kills": 13,
+            "deaths": 18,
+            "assists": 6,
+            "adr": 65.1
+          },
+          {
+            "playerId": "milo-velcrodog-radovic",
+            "displayName": "velcroDAWG",
+            "team": "kairos-cs-academy",
+            "kills": 15,
+            "deaths": 18,
+            "assists": 4,
+            "adr": 73.9
+          },
+          {
+            "playerId": "nolan-dentalplan-hart",
+            "displayName": "dentalplan",
+            "team": "kairos-cs-academy",
+            "kills": 13,
+            "deaths": 16,
+            "assists": 7,
+            "adr": 63.7
+          },
+          {
+            "playerId": "reid-wrongnumber-hart",
+            "displayName": "wrongnumber",
+            "team": "kairos-cs-academy",
+            "kills": 17,
+            "deaths": 15,
+            "assists": 5,
+            "adr": 88.6
+          },
+          {
+            "playerId": "eirik-rimfrost-hakonsen",
+            "displayName": "Rimfrost",
+            "team": "kairos-cs-academy",
+            "kills": 16,
+            "deaths": 17,
+            "assists": 3,
+            "adr": 79.5
+          },
+          {
+            "playerId": null,
+            "displayName": "nitr0",
+            "team": "opponent-nrg",
+            "kills": 15,
+            "deaths": 14,
+            "assists": 9,
+            "adr": 77.4
+          },
+          {
+            "playerId": null,
+            "displayName": "Sonic",
+            "team": "opponent-nrg",
+            "kills": 16,
+            "deaths": 15,
+            "assists": 6,
+            "adr": 82.1
+          },
+          {
+            "playerId": null,
+            "displayName": "hallzerk",
+            "team": "opponent-nrg",
+            "kills": 20,
+            "deaths": 14,
+            "assists": 4,
+            "adr": 95.6
+          },
+          {
+            "playerId": null,
+            "displayName": "Grim",
+            "team": "opponent-nrg",
+            "kills": 19,
+            "deaths": 16,
+            "assists": 5,
+            "adr": 93.3
+          },
+          {
+            "playerId": null,
+            "displayName": "Jeorge",
+            "team": "opponent-nrg",
+            "kills": 14,
+            "deaths": 15,
+            "assists": 7,
+            "adr": 72.8
+          }
+        ]
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Academy Green 1-2 NRG on 2027-03-18."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Private practice; not an official match, does not affect any ranking, official statistic, achievement or standing."
+  ]
+}

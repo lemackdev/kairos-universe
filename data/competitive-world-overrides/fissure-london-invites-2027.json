@@ -3,11 +3,12 @@
   "originType": "fictional",
   "canonStatus": "confirmed",
   "sourceIds": [
-    "source-episodes-152-165"
+    "source-episodes-152-165",
+    "source-episodes-166-169"
   ],
   "competitionId": "fissure-london-2027",
   "competitionSlug": "fissure-london-2027",
-  "status": "in-progress",
+  "status": "completed",
   "expectedTeamCount": 16,
   "inviteDate": null,
   "teams": [
@@ -740,7 +741,6 @@
     ]
   },
   "notEstablished": [
-    "The semi-finals of 2027-03-15 and the grand final of 2027-03-16 have not been played.",
     "Times of play are not established."
   ],
   "playoffs": {
@@ -852,18 +852,45 @@
           {
             "teamAId": "external-cs-team-mouz",
             "teamBId": "external-cs-team-team-vitality",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 1,
             "date": "2027-03-15",
-            "maps": []
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 13,
+                "scoreB": 6
+              },
+              {
+                "map": "Inferno",
+                "scoreA": 10,
+                "scoreB": 13
+              },
+              {
+                "map": "Cache",
+                "scoreA": 16,
+                "scoreB": 12
+              }
+            ]
           },
           {
             "teamAId": "external-cs-team-spirit",
             "teamBId": "external-cs-team-betboom",
-            "mapsA": null,
-            "mapsB": null,
+            "mapsA": 2,
+            "mapsB": 0,
             "date": "2027-03-15",
-            "maps": []
+            "maps": [
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 3
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 7
+              }
+            ]
           }
         ]
       },
@@ -872,12 +899,33 @@
         "matchFormat": "Bo5",
         "matches": [
           {
-            "teamAId": null,
-            "teamBId": null,
-            "mapsA": null,
-            "mapsB": null,
+            "teamAId": "external-cs-team-spirit",
+            "teamBId": "external-cs-team-mouz",
+            "mapsA": 3,
+            "mapsB": 1,
             "date": "2027-03-16",
-            "maps": []
+            "maps": [
+              {
+                "map": "Nuke",
+                "scoreA": 10,
+                "scoreB": 13
+              },
+              {
+                "map": "Dust II",
+                "scoreA": 13,
+                "scoreB": 5
+              },
+              {
+                "map": "Train",
+                "scoreA": 16,
+                "scoreB": 14
+              },
+              {
+                "map": "Overpass",
+                "scoreA": 13,
+                "scoreB": 4
+              }
+            ]
           }
         ]
       }

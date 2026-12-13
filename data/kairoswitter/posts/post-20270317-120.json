@@ -1,0 +1,26 @@
+{
+  "id": "post-20270317-120",
+  "slug": "tyloo-overtime",
+  "continuityId": "kairos-universe",
+  "authorType": "team",
+  "authorId": "kairos-cs-main",
+  "text": "KAIROS 2-1 TYLOO. Train, 16-14, overtime. SEMIFINAL. FaZe on Friday.",
+  "postedAt": "2027-03-17T15:20",
+  "timeZone": "PT",
+  "storyDate": "2027-03-17",
+  "episodeIds": [
+    "episode-168"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "relatedTeamIds": [
+    "kairos-cs-main"
+  ],
+  "relatedPlayerIds": [],
+  "relatedStaffIds": [],
+  "relatedCompetitionIds": [],
+  "pinned": false,
+  "canonStatus": "confirmed",
+  "notes": []
+}

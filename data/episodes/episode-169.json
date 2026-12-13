@@ -1,0 +1,93 @@
+{
+  "id": "episode-169",
+  "slug": "episode-169",
+  "episodeNumber": 169,
+  "title": "A Arma de Outro Jogador",
+  "historicalTitle": "A Arma de Outro Jogador",
+  "archiveSource": null,
+  "recordStatus": "reconstructed",
+  "canonStatus": "confirmed",
+  "reconstructionStatus": "source-recovered",
+  "approximateStoryPeriod": "mid-march-2027",
+  "storyYear": 2027,
+  "exactStoryDate": "2027-03-18",
+  "datePrecision": "exact",
+  "publicationOrder": 169,
+  "narrator": "eirik-rimfrost-hakonsen",
+  "protagonist": "eirik-rimfrost-hakonsen",
+  "divisions": [
+    "Counter-Strike",
+    "League of Legends",
+    "Rocket League"
+  ],
+  "locations": [
+    "Kairos Campus, Los Angeles, California"
+  ],
+  "characters": [
+    "caleb-atlas-mercer",
+    "eirik-rimfrost-hakonsen",
+    "emiliano-moteconhuesillo-navarro",
+    "evan-soupcrime-nakamura",
+    "jacob-xnox-price",
+    "mason-404-brooks",
+    "milo-velcrodog-radovic",
+    "nathan-0bit-hall",
+    "nolan-dentalplan-hart",
+    "owen-glacier-fletcher",
+    "reid-wrongnumber-hart",
+    "vincente-flacogomez-galan",
+    "adrian-elias-vale",
+    "arthur-fletcher"
+  ],
+  "firstAppearances": [],
+  "organizations": [
+    "kairos-esports"
+  ],
+  "teams": [
+    "kairos-cs-main",
+    "kairos-cs-academy",
+    "kairos-lol-main",
+    "kairos-lol-academy-blue",
+    "kairos-lol-academy-white"
+  ],
+  "summary": "Thursday 2027-03-18, the birthdays of Atlas and 0bit. Academy Green changes roles, with Rimfrost as primary AWPer, scrims NRG, and DENDELE wins DreamHack Open #1.",
+  "keyEvents": [
+    "Atlas turns 19 and 0bit turns 17.",
+    "Academy Green roles are reorganized.",
+    "NRG 2-1 Academy Green.",
+    "DENDELE 3-2 Fluxo wins DreamHack Open #1."
+  ],
+  "consequences": [],
+  "canonIntroduced": [],
+  "canonChanged": [],
+  "continuityDependencies": [
+    "episode-168"
+  ],
+  "continuityNotes": [],
+  "historicalNotes": [],
+  "realWorldReferences": [
+    "Every external organization, player, brand and event operator is a real-world reference used in fictional canon."
+  ],
+  "retcons": [],
+  "sourceReferences": [
+    {
+      "sourceType": "original-episode",
+      "sourcePath": "archive/episode-sources/kairos_166_169_import/episode_169.txt",
+      "locator": "Episódio 169 — A Arma de Outro Jogador",
+      "information": "Supplies the full episode prose.",
+      "evidenceLevel": "explicit",
+      "confidence": "confirmed",
+      "userConfirmationRequired": false
+    }
+  ],
+  "confidence": "confirmed",
+  "missingInformation": [],
+  "confirmedFacts": [
+    "Atlas turns 19 and 0bit turns 17.",
+    "Academy Green roles are reorganized.",
+    "NRG 2-1 Academy Green.",
+    "DENDELE 3-2 Fluxo wins DreamHack Open #1."
+  ],
+  "unconfirmedDetails": [],
+  "notes": []
+}

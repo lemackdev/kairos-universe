@@ -1,0 +1,395 @@
+{
+  "id": "match-lol-official-kairos-flyquest-2027-03-16",
+  "slug": "match-lol-official-kairos-flyquest-2027-03-16",
+  "continuityId": "kairos-universe",
+  "game": "League of Legends",
+  "matchType": "official-match",
+  "status": "confirmed",
+  "storyPeriod": "mid-march-2027",
+  "competition": "lcs-2027",
+  "season": null,
+  "teams": [
+    "kairos-lol-main",
+    "external-lol-team-flyquest"
+  ],
+  "scheduledDate": "2027-03-16",
+  "date": "2027-03-16",
+  "datePrecision": "exact",
+  "teamAId": "kairos-lol-main",
+  "teamBId": "external-lol-team-flyquest",
+  "bestOf": 3,
+  "teamAScore": 1,
+  "teamBScore": 2,
+  "winnerTeamId": "external-lol-team-flyquest",
+  "visibility": "public",
+  "officialStatus": "official",
+  "provenance": "narrated-canon",
+  "affectsStandings": true,
+  "relatedEpisodeIds": [
+    "episode-167"
+  ],
+  "relatedPlayerIds": [
+    "noah-rkn-bennett",
+    "ethan-vanta-walker",
+    "mason-404-brooks",
+    "liam-aster-oconnor",
+    "daniel-moss-reyes"
+  ],
+  "statistics": {},
+  "sources": [
+    "archive/episode-sources/kairos_166_169_import/episode_167.txt"
+  ],
+  "sourceIds": [
+    "source-episodes-166-169"
+  ],
+  "canonStatus": "confirmed",
+  "result": {
+    "opponentName": "FlyQuest",
+    "stage": "Week 4",
+    "games": [
+      {
+        "number": 1,
+        "winnerTeamId": "kairos-lol-main",
+        "provenance": "narrated-canon",
+        "durationMinutes": 32,
+        "kairosKills": 16,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Gnar",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 7,
+            "cs": 306,
+            "damageThousands": 28.7
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Vi",
+            "kills": 4,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 230,
+            "damageThousands": 24.6
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Orianna",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 10,
+            "cs": 320,
+            "damageThousands": 33.2
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Xayah",
+            "kills": 6,
+            "deaths": 2,
+            "assists": 6,
+            "cs": 351,
+            "damageThousands": 39.6
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Rakan",
+            "kills": 0,
+            "deaths": 2,
+            "assists": 14,
+            "cs": 35,
+            "damageThousands": 7.6
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "arbrio",
+            "champion": "Renekton",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 4,
+            "cs": 290,
+            "damageThousands": 25.4
+          },
+          {
+            "playerId": null,
+            "displayName": "Gryffinn",
+            "champion": "Xin Zhao",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 216,
+            "damageThousands": 23.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Insanity",
+            "champion": "Ahri",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 312,
+            "damageThousands": 28.1
+          },
+          {
+            "playerId": null,
+            "displayName": "sajed",
+            "champion": "Kai'Sa",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 4,
+            "cs": 337,
+            "damageThousands": 32.7
+          },
+          {
+            "playerId": null,
+            "displayName": "Vulcan",
+            "champion": "Nautilus",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 8,
+            "cs": 34,
+            "damageThousands": 5.8
+          }
+        ],
+        "opponentKills": 10
+      },
+      {
+        "number": 2,
+        "winnerTeamId": "external-lol-team-flyquest",
+        "provenance": "narrated-canon",
+        "durationMinutes": 25,
+        "kairosKills": 5,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Jax",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 2,
+            "cs": 219,
+            "damageThousands": 15.3
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Viego",
+            "kills": 1,
+            "deaths": 5,
+            "assists": 2,
+            "cs": 165,
+            "damageThousands": 11.8
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Taliyah",
+            "kills": 1,
+            "deaths": 4,
+            "assists": 2,
+            "cs": 231,
+            "damageThousands": 18.5
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Ezreal",
+            "kills": 2,
+            "deaths": 4,
+            "assists": 1,
+            "cs": 244,
+            "damageThousands": 20.6
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Karma",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 4,
+            "cs": 24,
+            "damageThousands": 6.4
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "arbrio",
+            "champion": "K'Sante",
+            "kills": 4,
+            "deaths": 1,
+            "assists": 11,
+            "cs": 258,
+            "damageThousands": 23.7
+          },
+          {
+            "playerId": null,
+            "displayName": "Gryffinn",
+            "champion": "Sejuani",
+            "kills": 5,
+            "deaths": 1,
+            "assists": 12,
+            "cs": 203,
+            "damageThousands": 24.5
+          },
+          {
+            "playerId": null,
+            "displayName": "Insanity",
+            "champion": "Azir",
+            "kills": 4,
+            "deaths": 1,
+            "assists": 11,
+            "cs": 283,
+            "damageThousands": 30.8
+          },
+          {
+            "playerId": null,
+            "displayName": "sajed",
+            "champion": "Varus",
+            "kills": 7,
+            "deaths": 1,
+            "assists": 8,
+            "cs": 291,
+            "damageThousands": 34.2
+          },
+          {
+            "playerId": null,
+            "displayName": "Vulcan",
+            "champion": "Leona",
+            "kills": 1,
+            "deaths": 1,
+            "assists": 16,
+            "cs": 27,
+            "damageThousands": 6.1
+          }
+        ],
+        "opponentKills": 21
+      },
+      {
+        "number": 3,
+        "winnerTeamId": "external-lol-team-flyquest",
+        "provenance": "narrated-canon",
+        "durationMinutes": 38,
+        "kairosKills": 12,
+        "playerLines": [
+          {
+            "playerId": "noah-rkn-bennett",
+            "displayName": "rkN",
+            "champion": "Rumble",
+            "kills": 2,
+            "deaths": 3,
+            "assists": 6,
+            "cs": 351,
+            "damageThousands": 37.4
+          },
+          {
+            "playerId": "ethan-vanta-walker",
+            "displayName": "Vanta",
+            "champion": "Poppy",
+            "kills": 3,
+            "deaths": 4,
+            "assists": 6,
+            "cs": 251,
+            "damageThousands": 25.2
+          },
+          {
+            "playerId": "mason-404-brooks",
+            "displayName": "404",
+            "champion": "Hwei",
+            "kills": 3,
+            "deaths": 3,
+            "assists": 7,
+            "cs": 372,
+            "damageThousands": 39.7
+          },
+          {
+            "playerId": "liam-aster-oconnor",
+            "displayName": "Aster",
+            "champion": "Jinx",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 5,
+            "cs": 405,
+            "damageThousands": 43.6
+          },
+          {
+            "playerId": "daniel-moss-reyes",
+            "displayName": "Moss",
+            "champion": "Thresh",
+            "kills": 0,
+            "deaths": 3,
+            "assists": 10,
+            "cs": 40,
+            "damageThousands": 8.3
+          }
+        ],
+        "opponentLines": [
+          {
+            "playerId": null,
+            "displayName": "arbrio",
+            "champion": "Ornn",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 322,
+            "damageThousands": 28.8
+          },
+          {
+            "playerId": null,
+            "displayName": "Gryffinn",
+            "champion": "Jarvan IV",
+            "kills": 4,
+            "deaths": 3,
+            "assists": 10,
+            "cs": 264,
+            "damageThousands": 30.1
+          },
+          {
+            "playerId": null,
+            "displayName": "Insanity",
+            "champion": "Syndra",
+            "kills": 3,
+            "deaths": 2,
+            "assists": 9,
+            "cs": 385,
+            "damageThousands": 42.6
+          },
+          {
+            "playerId": null,
+            "displayName": "sajed",
+            "champion": "Aphelios",
+            "kills": 5,
+            "deaths": 3,
+            "assists": 8,
+            "cs": 419,
+            "damageThousands": 49.3
+          },
+          {
+            "playerId": null,
+            "displayName": "Vulcan",
+            "champion": "Braum",
+            "kills": 1,
+            "deaths": 2,
+            "assists": 13,
+            "cs": 39,
+            "damageThousands": 7.6
+          }
+        ],
+        "opponentKills": 16
+      }
+    ]
+  },
+  "confirmedFacts": [
+    "Kairos 1-2 FlyQuest on 2027-03-16."
+  ],
+  "unconfirmedDetails": [],
+  "canonNotes": [
+    "Official series."
+  ]
+}
